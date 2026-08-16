@@ -1,0 +1,1 @@
+run_id,candidate_id,evidence_level,task_spec_version,case_ids,workflow_snapshot,model_configuration,generator_tokens,evaluator_tokens,repair_tokens,total_tokens,wall_clock_seconds,monetary_cost,evaluator_validity,notes,evidence_path

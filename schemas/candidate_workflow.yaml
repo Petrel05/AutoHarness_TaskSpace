@@ -1,0 +1,47 @@
+# Record each proposed workflow candidate in a file that conforms to this shape.
+candidate:
+  id: "TODO"
+  parent_candidate: null
+  task_spec_version: "TODO"
+  workflow_snapshot: "TODO: immutable path or revision"
+  status: proposed # proposed | screened | diagnostic | validating | promoted | rejected | blocked
+
+hypothesis:
+  problem_statement: "TODO: observed, classified failure"
+  proposed_mechanism: "TODO: abstract capability and concrete implementation"
+  expected_effect: "TODO"
+  falsification_condition: "TODO"
+  applicability_assumptions: []
+
+workflow:
+  inputs: []
+  state_contracts: []
+  operators: []
+  scheduler: []
+  validators: []
+  repair_policy: "TODO or none"
+  budget_policy: "TODO"
+
+experiment:
+  evidence_level: "TODO: mock | generator_only | real_diagnostic | real_panel"
+  cases: []
+  evaluator_version: "TODO"
+  model_configuration: "TODO"
+  success_conditions: []
+  failure_conditions: []
+  expected_cost: "TODO"
+
+mechanism_audit:
+  state_populated: null
+  state_passed_forward: null
+  affects_decision_or_artifact: null
+  evidence_paths: []
+
+result:
+  run_ids: []
+  quality_summary: null
+  constraint_summary: null
+  cost_summary: null
+  validity_summary: null
+  decision: null
+  rationale: null

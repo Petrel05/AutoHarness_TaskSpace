@@ -1,0 +1,91 @@
+# Copy to task_spec.yaml and replace all TODO values during intake.
+schema_version: "0.1"
+task_space:
+  id: "TODO.short_stable_id"
+  name: "TODO human-readable task-space name"
+  description: |
+    TODO: Describe the task family, intended users, and the transformation from
+    input to final artifact. Do not prescribe a workflow strategy here.
+  owner: "TODO"
+  status: draft # draft | approved | researching | frozen | blocked
+
+delivery:
+  artifact:
+    type: "TODO" # e.g. text, structured document, code, plan, mixed media
+    format: "TODO"
+    language: "TODO or null"
+  input_contract:
+    description: "TODO"
+    sources: []
+  output_contract:
+    description: "TODO"
+    required_sections: []
+    hard_constraints: []
+    local_checks: []
+
+quality:
+  objective: "TODO: quality goal and priority order"
+  rubric:
+    version: "TODO"
+    dimensions: []
+    evaluator_protocol: "TODO: evaluator, prompt/procedure, validity rules"
+  unacceptable_failures: []
+  human_review:
+    required_for_promotion: true
+    reviewer: "TODO"
+    review_protocol: "TODO"
+
+evaluation:
+  diagnostic_cases: []
+  promotion_panel: []
+  panel_lock_policy: >-
+    TODO: Define when the panel becomes fixed and how evaluator or panel
+    versions are handled.
+  comparison_policy: >-
+    Candidates are comparable only when task cases, evaluator version, model
+    configuration, and relevant budget policy are compatible.
+
+resources:
+  models:
+    generator: "TODO"
+    evaluator: "TODO"
+  per_run:
+    max_total_tokens: null
+    max_wall_clock_seconds: null
+    max_model_calls: null
+  campaign:
+    max_real_runs: null
+    max_total_tokens: null
+    max_wall_clock_seconds: null
+    max_monetary_cost: null
+  real_run_approval: "TODO: named approver or policy"
+
+environment:
+  allowed_tools: []
+  allowed_data: []
+  prohibited_actions: []
+  privacy_and_safety_constraints: []
+
+search:
+  # These are possible abstract capabilities, not required workflow stages.
+  available_primitives:
+    - input_normalization
+    - state_representation
+    - planning
+    - generation
+    - state_transfer
+    - validation
+    - selection
+    - bounded_repair
+    - assembly
+  forbidden_mechanisms: []
+  mechanism_audit_required: true
+  candidate_limit_per_round: 3
+
+assumptions: []
+open_questions: []
+approval:
+  task_spec_approved_by: null
+  task_spec_approved_at: null
+  real_budget_approved_by: null
+  real_budget_approved_at: null
