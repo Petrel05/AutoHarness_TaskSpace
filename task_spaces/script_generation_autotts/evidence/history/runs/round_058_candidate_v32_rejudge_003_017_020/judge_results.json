@@ -1,0 +1,164 @@
+[
+  {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v32",
+    "script_path": "runs/round_058_candidate_v32_rejudge_003_017_020/scripts/script_003_beta_0p5.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1745,
+      "completion_tokens": 2530,
+      "total_tokens": 4275
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 85.0,
+        "theme_depth": 82.0,
+        "character_depth": 80.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约950，符合要求；人物3个；必备元素齐全。"
+      },
+      "strengths": [
+        "核心主题明确，通过旧手机承载友谊与误解，情感真挚。",
+        "结构完整，分集剧情起承转合清晰，结尾温暖自然。",
+        "人物关系变化合理，从冲突到和解过渡顺畅。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段争执场景",
+          "description": "母亲被质问时不解释，仅沉默落泪，虽体现隐忍，但推进冲突略显刻意。",
+          "suggestion": "增加母亲简短回应后情绪失控的细节，使不解释更合理。"
+        }
+      ],
+      "revision_advice": [
+        "强化母亲在冲突中的心理状态，补充其因好友离世而脆弱的心境。",
+        "铺垫小梅误解的合理性，如她曾听闻类似事件，加深怀疑。",
+        "结尾和解场景可增加具体互动细节，如一起翻看照片时的对话。"
+      ],
+      "scoring_rationale": "剧本完整满足硬约束，情节逻辑清晰，主题有情感深度，人物动机基本合理，结构完整，结尾温暖，但转折稍显常规，母亲沉默动机可强化，总体良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 85,\n    \"theme_depth\": 82,\n    \"character_depth\": 80,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约950，符合要求；人物3个；必备元素齐全。\"\n  },\n  \"strengths\": [\n    \"核心主题明确，通过旧手机承载友谊与误解，情感真挚。\",\n    \"结构完整，分集剧情起承转合清晰，结尾温暖自然。\",\n    \"人物关系变化合理，从冲突到和解过渡顺畅。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段争执场景\",\n      \"description\": \"母亲被质问时不解释，仅沉默落泪，虽体现隐忍，但推进冲突略显刻意。\",\n      \"suggestion\": \"增加母亲简短回应后情绪失控的细节，使不解释更合理。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化母亲在冲突中的心理状态，补充其因好友离世而脆弱的心境。\",\n    \"铺垫小梅误解的合理性，如她曾听闻类似事件，加深怀疑。\",\n    \"结尾和解场景可增加具体互动细节，如一起翻看照片时的对话。\"\n  ],\n  \"scoring_rationale\": \"剧本完整满足硬约束，情节逻辑清晰，主题有情感深度，人物动机基本合理，结构完整，结尾温暖，但转折稍显常规，母亲沉默动机可强化，总体良好。\"\n}"
+  },
+  {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v32",
+    "script_path": "runs/round_058_candidate_v32_rejudge_003_017_020/scripts/script_017_beta_0p5.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1936,
+      "completion_tokens": 3748,
+      "total_tokens": 5684
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 80.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 85.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "总字符数约1400，超出1300上限约100字。"
+      },
+      "strengths": [
+        "时间循环与答辩前夜结合，喜剧感强，设定新颖。",
+        "人物关系简单但有互动，王教授点拨推动核心转变。",
+        "因果链清晰，从形式追求到内容真诚的转变自然合理。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "全文长度",
+          "description": "估计全文字数约1400，超出1300要求。",
+          "suggestion": "删减括号内动作说明或合并段落，确保字数在1300以内。"
+        },
+        {
+          "severity": "minor",
+          "location": "第二段",
+          "description": "张伟用猫脸表情包替换柱状图表达数据，缺乏真实感。",
+          "suggestion": "可改为插入搞笑图片或修改标题文字，不破坏数据图表逻辑。"
+        }
+      ],
+      "revision_advice": [
+        "删减冗余动作说明，控制总字数在1300以内。",
+        "调整张伟恶作剧细节，增强可信度。",
+        "增加李明主动探索循环机制的细节，强化悬念。"
+      ],
+      "scoring_rationale": "剧本完整，主题明确，人物有成长，结构清晰，但字数超标，恶作剧细节欠合理，整体质量良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 80,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 85,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"总字符数约1400，超出1300上限约100字。\"\n  },\n  \"strengths\": [\n    \"时间循环与答辩前夜结合，喜剧感强，设定新颖。\",\n    \"人物关系简单但有互动，王教授点拨推动核心转变。\",\n    \"因果链清晰，从形式追求到内容真诚的转变自然合理。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全文长度\",\n      \"description\": \"估计全文字数约1400，超出1300要求。\",\n      \"suggestion\": \"删减括号内动作说明或合并段落，确保字数在1300以内。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段\",\n      \"description\": \"张伟用猫脸表情包替换柱状图表达数据，缺乏真实感。\",\n      \"suggestion\": \"可改为插入搞笑图片或修改标题文字，不破坏数据图表逻辑。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"删减冗余动作说明，控制总字数在1300以内。\",\n    \"调整张伟恶作剧细节，增强可信度。\",\n    \"增加李明主动探索循环机制的细节，强化悬念。\"\n  ],\n  \"scoring_rationale\": \"剧本完整，主题明确，人物有成长，结构清晰，但字数超标，恶作剧细节欠合理，整体质量良好。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v32",
+    "script_path": "runs/round_058_candidate_v32_rejudge_003_017_020/scripts/script_020_beta_0p5.md",
+    "overall_score": 91.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1990,
+      "completion_tokens": 1732,
+      "total_tokens": 3722
+    },
+    "judge": {
+      "overall_score": 91.0,
+      "dimension_scores": {
+        "task_following": 98.0,
+        "logic_causality": 95.0,
+        "theme_depth": 90.0,
+        "character_depth": 85.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束完全满足，无缺失。"
+      },
+      "strengths": [
+        "主题鲜明深刻，通过偷窃记忆的安眠药探讨创伤与逃避，层次丰富且不空洞。",
+        "人物动机明确，林深的挣扎与苏晚梦境的揭示推动情节合理，情感张力足。",
+        "结构完整紧凑，五段分集起承转合清晰，每集留有悬念，节奏把控到位。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第五段结局电话打错",
+          "description": "林深忘记打给谁的解释稍显跳跃，未铺垫他多次遗忘这一细节。",
+          "suggestion": "可在前段增加他记录号码但不断丢失的细节，强化逻辑。"
+        }
+      ],
+      "revision_advice": [
+        "结局可增加更具体的视觉符号（如照片模糊）暗示记忆持续消退。",
+        "梦境数据流场景可设计得更具象，例如记忆碎片以影像形式闪现。",
+        "第二段心理医生揭示真相的对话可更精炼，避免信息一次性集中抛出。"
+      ],
+      "scoring_rationale": "剧本高度契合任务要求，主题深刻，结构完整，人物与悬念设计到位。唯一小瑕疵是结局转折稍显突兀，整体品质优秀，适合作为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 91,\n  \"dimension_scores\": {\n    \"task_following\": 98,\n    \"logic_causality\": 95,\n    \"theme_depth\": 90,\n    \"character_depth\": 85,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束完全满足，无缺失。\"\n  },\n  \"strengths\": [\n    \"主题鲜明深刻，通过偷窃记忆的安眠药探讨创伤与逃避，层次丰富且不空洞。\",\n    \"人物动机明确，林深的挣扎与苏晚梦境的揭示推动情节合理，情感张力足。\",\n    \"结构完整紧凑，五段分集起承转合清晰，每集留有悬念，节奏把控到位。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段结局电话打错\",\n      \"description\": \"林深忘记打给谁的解释稍显跳跃，未铺垫他多次遗忘这一细节。\",\n      \"suggestion\": \"可在前段增加他记录号码但不断丢失的细节，强化逻辑。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"结局可增加更具体的视觉符号（如照片模糊）暗示记忆持续消退。\",\n    \"梦境数据流场景可设计得更具象，例如记忆碎片以影像形式闪现。\",\n    \"第二段心理医生揭示真相的对话可更精炼，避免信息一次性集中抛出。\"\n  ],\n  \"scoring_rationale\": \"剧本高度契合任务要求，主题深刻，结构完整，人物与悬念设计到位。唯一小瑕疵是结局转折稍显突兀，整体品质优秀，适合作为高质量初稿。\"\n}"
+  }
+]

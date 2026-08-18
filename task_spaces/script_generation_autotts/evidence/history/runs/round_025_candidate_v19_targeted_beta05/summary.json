@@ -1,0 +1,42 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v19",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_025_candidate_v19_targeted_beta05/candidate_reflective_blueprint_v19_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 2,
+  "record_count": 2,
+  "mean_quality": 89.5,
+  "mean_quality_valid_judges": 89.5,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 15125,
+  "judge_tokens": 9425,
+  "direct_baseline_tokens": 15125,
+  "penalty_weight": 2.0,
+  "utility": 89.5,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 89.5,
+      "mean_quality_valid_judges": 89.5,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 15125,
+      "judge_tokens": 9425,
+      "utility": 89.5
+    }
+  },
+  "best_record": {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "overall_score": 92.0,
+    "production_tokens": 2657,
+    "script_preview": "# 标题\n永远过不完的答辩前夜\n\n## 具体主题\n一个追求完美的学生被困在答辩前夜的时间循环中，每次修复PPT都因不同意外失败，最终学会放下焦虑、自信表达，成长是在接受不完美中完成的。\n\n## 人物表\n- **王小明**：大四学生，强迫症完美主义，反复修改PPT到最后一刻，内心焦虑但嘴硬。\n- **李雷**：王小明的室友，乐天派毒舌吃货，喜欢拉王小明吃夜宵，无意中破坏循环但也是关键助攻。\n\n## 故事大纲\n王小明在答辩前夜熬夜改PPT，电脑蓝屏后陷入时间循环，每次醒来都是同一天的23:00。他尝试备份、拒绝干扰、按导师要求修改，却总因舍友拉夜宵、猫咬U盘、打印机卡纸等意外失败。第四次循环他放弃完美用极简版，却因紧张忘词。最终他不再执着细节，用幽默开场和核心观点自信答辩，循环终止，他真正成长。\n\n## 分集剧情\n\n**第一段：蓝屏噩梦**\n凌晨两点，王小明还在宿舍对着PPT删改第三十七遍动画效果。“这个转场再平滑0.5秒就完美了。”他自言自语，手指刚点下“预览”，屏幕突然蓝屏——代码乱跳，硬盘卡顿，所有文件消失。他拍打显示器，绝望地趴在桌上睡着。闹钟响起，时间是23:00，他低头看手机："
+  },
+  "issue_histogram": {
+    "minor": 3
+  }
+}

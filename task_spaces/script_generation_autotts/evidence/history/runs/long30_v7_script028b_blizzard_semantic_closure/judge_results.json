@@ -1,0 +1,61 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v7_semantic_closure_anchor_timeline",
+    "script_path": "runs/long30_v7_script028b_blizzard_semantic_closure/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 37768,
+      "completion_tokens": 2847,
+      "total_tokens": 40615
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 75.0,
+        "logic_causality": 85.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "第10、14、18集结尾句子截断，未完整完成。"
+      },
+      "strengths": [
+        "人物立体，每个角色有隐瞒和转变轨迹，动机与处境契合。",
+        "主题深刻，通过物资选择与规则崩坏探讨信任与人性的低温阈。",
+        "对白和场景描写细腻，画面感强，适合短剧拍摄。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第10、14、18集结尾",
+          "description": "这些集结尾句子突然截断，未完整收束，损害剧集内容的完整性。",
+          "suggestion": "补全结尾，使每集结束在一个完整的叙事点上。"
+        },
+        {
+          "severity": "minor",
+          "location": "气井秘密(第21集)与前期铺垫",
+          "description": "苏迟的气井秘密揭示稍晚，前期伏笔稍显不足，转折略显突兀。",
+          "suggestion": "在前几集适当增加气井异常的细节暗示，增强铺垫。"
+        }
+      ],
+      "revision_advice": [
+        "补全截断集数的结尾，确保三十集每集都完整。",
+        "在前期分散放置更多关于气井的侧面信息，使后期转折更自然。",
+        "深化方姐个人转变的心理描写，使她的规则放弃更有说服力。"
+      ],
+      "scoring_rationale": "剧本整体完成度高，人物塑造与主题突出，但部分集数结尾截断，影响任务遵循和结构完整性，故扣分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 75,\n    \"logic_causality\": 85,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"第10、14、18集结尾句子截断，未完整完成。\"\n  },\n  \"strengths\": [\n    \"人物立体，每个角色有隐瞒和转变轨迹，动机与处境契合。\",\n    \"主题深刻，通过物资选择与规则崩坏探讨信任与人性的低温阈。\",\n    \"对白和场景描写细腻，画面感强，适合短剧拍摄。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第10、14、18集结尾\",\n      \"description\": \"这些集结尾句子突然截断，未完整收束，损害剧集内容的完整性。\",\n      \"suggestion\": \"补全结尾，使每集结束在一个完整的叙事点上。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"气井秘密(第21集)与前期铺垫\",\n      \"description\": \"苏迟的气井秘密揭示稍晚，前期伏笔稍显不足，转折略显突兀。\",\n      \"suggestion\": \"在前几集适当增加气井异常的细节暗示，增强铺垫。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补全截断集数的结尾，确保三十集每集都完整。\",\n    \"在前期分散放置更多关于气井的侧面信息，使后期转折更自然。\",\n    \"深化方姐个人转变的心理描写，使她的规则放弃更有说服力。\"\n  ],\n  \"scoring_rationale\": \"剧本整体完成度高，人物塑造与主题突出，但部分集数结尾截断，影响任务遵循和结构完整性，故扣分。\"\n}"
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "workflow_name": "long30_v10_terminal_hygiene_anchor_timeline",
+  "workflow_path": "workflows/long30_v10_terminal_hygiene_workflow.py",
+  "workflow_snapshot": "runs/long30_v10_script028b_blizzard_terminal_hygiene/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v10_script028b_blizzard_terminal_hygiene/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 45.0,
+  "mean_quality_valid_judges": 45.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 305418,
+  "judge_tokens": 41595,
+  "records_path": "runs/long30_v10_script028b_blizzard_terminal_hygiene/records.jsonl",
+  "judge_results_path": "runs/long30_v10_script028b_blizzard_terminal_hygiene/judge_results.json",
+  "scripts_path": "runs/long30_v10_script028b_blizzard_terminal_hygiene/scripts",
+  "llm_checkpoint_path": "runs/long30_v10_script028b_blizzard_terminal_hygiene/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v10_script028b_blizzard_terminal_hygiene/reflection.md",
+  "reflection_template_path": "runs/long30_v10_script028b_blizzard_terminal_hygiene/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 45.0,
+      "mean_quality_valid_judges": 45.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 305418,
+      "judge_tokens": 41595,
+      "utility": 45.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 45.0,
+    "production_tokens": 305418,
+    "script_preview": "# 短剧头部信息\n\n## 标题：《冰封三十天》\n\n## 具体主题\n\n一场持续六周的极端暴雪使百万人口城市沦为冰雪孤岛，供电、供暖、通信、交通依次瘫痪。七名幸存者被困在公寓地下车库中，从互不信任到被迫协作，在物资短缺、疫情威胁与地下武装势力的多重挤压下，经历八次生死抉择，最终以半数牺牲的代价冲出封锁线。本剧核心探讨在文明秩序解体的极端环境中，人与人之间信任的重建远比抵御冰雪更艰难——每一度体温的保存、每一份药品的共享、每一次为他人让步，都在重写末日生存的定义。城市基础设施的每一层失效都在逼迫人物向内审视：当外部规则崩塌，内心深处的规则究竟能否守住？\n\n---\n\n## 人物表\n\n### 实际出场人物\n\n**林工（男，35岁，建筑结构工程师）**\n- **身份**：北城地铁三号线维保工程师，公寓住户\n- **关系**：与护士许玫认识但非亲密；与退伍军人张烈存在路线分歧；与年轻男友刘洋有松散的上下楼层关系\n- **动机**：渴望用专业知识证明自己不是“只会画图的技术员”，恐惧因自己胆小或判断失误导致他人丧生——这是他隐瞒维修通道的核心心理根源\n- **性格矛盾**：表面谨慎细致，面对二进制图纸"
+  },
+  "issue_histogram": {
+    "critical": 1,
+    "major": 2
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

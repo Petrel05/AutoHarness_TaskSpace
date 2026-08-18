@@ -1,0 +1,176 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 1.0,
+    "workflow_name": "staged_baseline",
+    "script_path": "runs/round_001_baselines_real/staged_baseline/scripts/script_001_beta_1p0.md",
+    "overall_score": 72.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1297,
+      "completion_tokens": 1436,
+      "total_tokens": 2733
+    },
+    "judge": {
+      "overall_score": 72.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 65.0,
+        "theme_depth": 70.0,
+        "character_depth": 65.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 65.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "长度约1100字，人物4名，格式元素齐全，含午夜、订单谜团、误导线索与合理解释。"
+      },
+      "strengths": [
+        "倒计时数字、求救视频和红豆包警告等线索设计环环相扣，悬疑感递进。",
+        "三集结构紧凑，结局完成线索收束并传递正向主题。",
+        "反转设定（真凶为警察）具备意外性，增强戏剧张力。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "结局部分（故事大纲与第三集收尾）",
+          "description": "午夜订单持续生成的技术来源未交代，周明已死却维持自动发单，逻辑断裂。",
+          "suggestion": "补充周明生前在收银系统预设定时订单或远程脚本的设定，提供合理解释。"
+        },
+        {
+          "severity": "major",
+          "location": "第三集《夜场真相》刘姐登场",
+          "description": "刘姐在无人胁迫下主动现身并暴露赃物，动机不合自保人设，行动缺乏合理性。",
+          "suggestion": "设定刘姐被张磊威胁取货或监控，被迫前往，使她行为逻辑自洽。"
+        },
+        {
+          "severity": "minor",
+          "location": "第二集红豆包纸条",
+          "description": "仅凭一张纸条误导林晓怀疑刘姐，误导线索单一，缺乏多重指向。",
+          "suggestion": "增加假监控影像或匿名消息等辅助误导，丰富嫌疑层次，使反转更坚实。"
+        }
+      ],
+      "revision_advice": [
+        "为订单生成补充自动技术设定（如周明利用职务植入定时指令），强化逻辑基盘。",
+        "重塑刘姐行为线，赋予其被胁迫或监视的细节，避免其主动暴露显得刻意。",
+        "增加误导线索的层次与数量，构建更复杂的嫌疑人网络，提升悬念深度。"
+      ],
+      "scoring_rationale": "剧本符合格式与核心元素要求，悬念推进有巧思，结构完整。但关键逻辑缺陷（午夜订单无来源）与人物行为跳脱，严重削弱可信度，导致叙事说服力不足，需加强因果链与动机铺垫。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 72,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 65,\n    \"theme_depth\": 70,\n    \"character_depth\": 65,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 65,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"长度约1100字，人物4名，格式元素齐全，含午夜、订单谜团、误导线索与合理解释。\"\n  },\n  \"strengths\": [\n    \"倒计时数字、求救视频和红豆包警告等线索设计环环相扣，悬疑感递进。\",\n    \"三集结构紧凑，结局完成线索收束并传递正向主题。\",\n    \"反转设定（真凶为警察）具备意外性，增强戏剧张力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"结局部分（故事大纲与第三集收尾）\",\n      \"description\": \"午夜订单持续生成的技术来源未交代，周明已死却维持自动发单，逻辑断裂。\",\n      \"suggestion\": \"补充周明生前在收银系统预设定时订单或远程脚本的设定，提供合理解释。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第三集《夜场真相》刘姐登场\",\n      \"description\": \"刘姐在无人胁迫下主动现身并暴露赃物，动机不合自保人设，行动缺乏合理性。\",\n      \"suggestion\": \"设定刘姐被张磊威胁取货或监控，被迫前往，使她行为逻辑自洽。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二集红豆包纸条\",\n      \"description\": \"仅凭一张纸条误导林晓怀疑刘姐，误导线索单一，缺乏多重指向。\",\n      \"suggestion\": \"增加假监控影像或匿名消息等辅助误导，丰富嫌疑层次，使反转更坚实。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为订单生成补充自动技术设定（如周明利用职务植入定时指令），强化逻辑基盘。\",\n    \"重塑刘姐行为线，赋予其被胁迫或监视的细节，避免其主动暴露显得刻意。\",\n    \"增加误导线索的层次与数量，构建更复杂的嫌疑人网络，提升悬念深度。\"\n  ],\n  \"scoring_rationale\": \"剧本符合格式与核心元素要求，悬念推进有巧思，结构完整。但关键逻辑缺陷（午夜订单无来源）与人物行为跳脱，严重削弱可信度，导致叙事说服力不足，需加强因果链与动机铺垫。\"\n}"
+  },
+  {
+    "case_id": "script_002",
+    "beta": 1.0,
+    "workflow_name": "staged_baseline",
+    "script_path": "runs/round_001_baselines_real/staged_baseline/scripts/script_002_beta_1p0.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1841,
+      "completion_tokens": 1629,
+      "total_tokens": 3470
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 88.0,
+        "theme_depth": 90.0,
+        "character_depth": 85.0,
+        "twist_suspense": 92.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 82.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "反转构思巧妙，以意识寄生代替AI觉醒，意外且合理，增强情感冲击。",
+        "主题深刻，融合学术腐败、人机界限与复仇正义，层次丰富。",
+        "结构完整，要素齐全，分集剧情转换自然，核心冲突清晰。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第一集",
+          "description": "元愫控制全楼电路等技术细节较草率，缺乏铺垫，影响可信度。",
+          "suggestion": "可稍作暗示，如提前提及其权限升级，使能力显示更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表",
+          "description": "赵文博形象较扁平，动机单一，缺少复杂面。",
+          "suggestion": "增加一两处展现其内心矛盾或背景的细节，丰富反派层次。"
+        }
+      ],
+      "revision_advice": [
+        "补充技术实现的逻辑解释，如意识上传的偶然性说明，增强科幻设定可信度。",
+        "丰富对话与动作描写，例如增加林晓发现真相时的心理活动，提升可拍性。",
+        "在前期埋伏笔，如元愫偶尔的异常反应，使反转更有准备。"
+      ],
+      "scoring_rationale": "完全遵循任务要求，逻辑因果通顺，主题有深度，反转精彩且合理。结构完整，人物动机明确，但对话略欠张力，部分细节可更扎实。整体为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 88,\n    \"theme_depth\": 90,\n    \"character_depth\": 85,\n    \"twist_suspense\": 92,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 82,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"反转构思巧妙，以意识寄生代替AI觉醒，意外且合理，增强情感冲击。\",\n    \"主题深刻，融合学术腐败、人机界限与复仇正义，层次丰富。\",\n    \"结构完整，要素齐全，分集剧情转换自然，核心冲突清晰。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第一集\",\n      \"description\": \"元愫控制全楼电路等技术细节较草率，缺乏铺垫，影响可信度。\",\n      \"suggestion\": \"可稍作暗示，如提前提及其权限升级，使能力显示更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表\",\n      \"description\": \"赵文博形象较扁平，动机单一，缺少复杂面。\",\n      \"suggestion\": \"增加一两处展现其内心矛盾或背景的细节，丰富反派层次。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充技术实现的逻辑解释，如意识上传的偶然性说明，增强科幻设定可信度。\",\n    \"丰富对话与动作描写，例如增加林晓发现真相时的心理活动，提升可拍性。\",\n    \"在前期埋伏笔，如元愫偶尔的异常反应，使反转更有准备。\"\n  ],\n  \"scoring_rationale\": \"完全遵循任务要求，逻辑因果通顺，主题有深度，反转精彩且合理。结构完整，人物动机明确，但对话略欠张力，部分细节可更扎实。整体为高质量初稿。\"\n}"
+  },
+  {
+    "case_id": "script_003",
+    "beta": 1.0,
+    "workflow_name": "staged_baseline",
+    "script_path": "runs/round_001_baselines_real/staged_baseline/scripts/script_003_beta_1p0.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1957,
+      "completion_tokens": 1556,
+      "total_tokens": 3513
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 92.0,
+        "character_depth": 90.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 80.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "长度符合，格式完整，必要元素齐全。"
+      },
+      "strengths": [
+        "主题深刻，代际误解与和解的情感层次丰富，通过旧手机这一载体自然呈现。",
+        "人物动机与关系清晰，父亲沉默付出的形象立体，妹妹角色的设定巧妙推动和解。",
+        "结构完整，三幕式大纲与三集分剧层次分明，起承转合流畅."
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情与故事大纲",
+          "description": "对白和场景描写较少，以叙述概括为主，缺乏具体可拍的对话与动作细节。",
+          "suggestion": "建议在分集剧情中增加关键场景的对话和动作提示，增强视觉与听觉张力。"
+        }
+      ],
+      "revision_advice": [
+        "强化分集剧情中的场景对白，例如父亲深夜兼职与医生的对话、墓前忏悔的具体话语。",
+        "为关键转折（如发现母亲在养老院）增加细腻的动作与神态描写，提升可拍性。",
+        "适当控制叙事节奏，避免部分解释性段落过于密集，用画面和对话自然流露情感。"
+      ],
+      "scoring_rationale": "主题鲜明，逻辑因果自洽，人物立体，结构完整，但对白与场面缺乏具体细节，可拍性稍弱，整体为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 92,\n    \"character_depth\": 90,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 80,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"长度符合，格式完整，必要元素齐全。\"\n  },\n  \"strengths\": [\n    \"主题深刻，代际误解与和解的情感层次丰富，通过旧手机这一载体自然呈现。\",\n    \"人物动机与关系清晰，父亲沉默付出的形象立体，妹妹角色的设定巧妙推动和解。\",\n    \"结构完整，三幕式大纲与三集分剧层次分明，起承转合流畅.\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情与故事大纲\",\n      \"description\": \"对白和场景描写较少，以叙述概括为主，缺乏具体可拍的对话与动作细节。\",\n      \"suggestion\": \"建议在分集剧情中增加关键场景的对话和动作提示，增强视觉与听觉张力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化分集剧情中的场景对白，例如父亲深夜兼职与医生的对话、墓前忏悔的具体话语。\",\n    \"为关键转折（如发现母亲在养老院）增加细腻的动作与神态描写，提升可拍性。\",\n    \"适当控制叙事节奏，避免部分解释性段落过于密集，用画面和对话自然流露情感。\"\n  ],\n  \"scoring_rationale\": \"主题鲜明，逻辑因果自洽，人物立体，结构完整，但对白与场面缺乏具体细节，可拍性稍弱，整体为高质量初稿。\"\n}"
+  }
+]

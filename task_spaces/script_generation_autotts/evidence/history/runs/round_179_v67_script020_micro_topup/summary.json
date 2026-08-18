@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v67",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_179_v67_script020_micro_topup/candidate_reflective_blueprint_v67_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 87.0,
+  "mean_quality_valid_judges": 87.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 8664,
+  "judge_tokens": 3713,
+  "direct_baseline_tokens": 8664,
+  "penalty_weight": 2.0,
+  "utility": 87.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 87.0,
+      "mean_quality_valid_judges": 87.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 8664,
+      "judge_tokens": 3713,
+      "utility": 87.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 87.0,
+    "production_tokens": 8664,
+    "script_preview": "# 标题\n梦忆\n\n## 具体主题\n一款定制美梦的安眠药，每次服用都会永久丢失一段真实记忆。当科技让人沉浸在理想梦境，代价却是抹去活过的证据——记忆是否比快乐更值得捍卫？\n\n## 人物表\n- 林深：32岁神经科学研究员，失眠多年，为研发梦境疗法自愿试药，逐渐沉迷于虚拟幸福，却在遗忘中动摇。\n- 李薇：30岁林深妻子，温柔敏感，从丈夫的反复遗忘中察觉异常，试图用真实回忆唤醒他，却为理解他而服药。\n\n## 故事大纲\n林深服用实验安眠药“梦忆”，每晚做定制美梦，但每次醒来都会丢失一段记忆。李薇发现他忘记关键生活事件，从瓶子和科研笔记中推断出真相。林深在数据中明白机制，却已无法割舍梦境；李薇为体会他也服药，两人陷入遗忘漩涡。最终林深销毁药瓶，却因失眠与记忆空白而动摇，伸手触向仅剩的一粒药。\n\n## 分集剧情\n\n深夜，林深在实验室的躺椅上，从铝箔包装中取出一粒淡蓝色药片，药面映着屏幕微光。他将药片含入舌下，感受到薄荷般的凉意后躺下，闭上眼。梦境迅速铺开：樱花树下，李薇穿着白裙，笑着递来一杯热咖啡，花瓣落在她的发梢，他伸手想接，她却忽然模糊。凌晨四点，林深惊醒，额头冷汗涔涔。他坐起身，瞥见桌上李薇的"
+  },
+  "issue_histogram": {
+    "minor": 1
+  }
+}

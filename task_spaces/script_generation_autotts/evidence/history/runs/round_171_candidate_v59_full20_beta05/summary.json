@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v59",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_171_candidate_v59_full20_beta05/candidate_reflective_blueprint_v59_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 20,
+  "repeats": 1,
+  "record_count": 20,
+  "mean_quality": 82.75,
+  "mean_quality_valid_judges": 82.75,
+  "valid_judge_count": 20,
+  "invalid_judge_count": 0,
+  "production_tokens": 69441,
+  "judge_tokens": 73179,
+  "direct_baseline_tokens": 69441,
+  "penalty_weight": 2.0,
+  "utility": 82.75,
+  "by_beta": {
+    "0.5": {
+      "case_count": 20,
+      "mean_quality": 82.75,
+      "mean_quality_valid_judges": 82.75,
+      "valid_judge_count": 20,
+      "invalid_judge_count": 0,
+      "production_tokens": 69441,
+      "judge_tokens": 73179,
+      "utility": 82.75
+    }
+  },
+  "best_record": {
+    "case_id": "script_011",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 2723,
+    "script_preview": "# 标题：算法之眼\n\n## 具体主题\n当预测算法提前警示患者风险，临床医生与家属在信任数据与依赖经验之间陷入伦理抉择，最终发现医学的本质是在不确定性中寻找平衡。\n\n## 人物表\n- 陈立文：45岁，心内科副主任医师，坚持以临床观察为准，对新生算法持保留态度，责任感强但略显固执。\n- 李敏：38岁，金融公司高管，父亲病情的焦虑让她将数据视为救命稻草，行动力强但易情绪化。\n- 李国栋：72岁，退休教师，李敏父亲，慢性心脏病患者，性情温和，不愿给女儿添麻烦，但有自己的判断。\n\n## 故事大纲\n医院为心内科引入预测算法，李国栋被标记为90天内心脏骤停高风险。陈立文认为算法未考虑患者慢性肾病史，可能高估风险，建议保守治疗。李敏坚信算法权威，要求立即手术。陈立文通过动态心电图证明患者当前稳定，李国栋本人选择相信医生。一个月后，李国栋因药物调整出现轻微心慌，但及时控制；陈立文重新审视算法价值，与李敏达成理性共识——两者结合才是最优解。\n\n## 分集剧情\n\n### 第一段：预警降临\n陈立文在晨会看到系统弹窗：72岁患者李国栋的预测风险等级飙升至85%。他调出病历——冠状动脉狭窄仅40%，肾功能却持续下"
+  },
+  "issue_histogram": {
+    "minor": 30,
+    "critical": 2,
+    "major": 8
+  }
+}

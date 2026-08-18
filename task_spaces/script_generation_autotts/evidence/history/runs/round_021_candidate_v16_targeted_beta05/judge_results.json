@@ -1,0 +1,292 @@
+[
+  {
+    "case_id": "script_006",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v16",
+    "script_path": "runs/round_021_candidate_v16_targeted_beta05/scripts/script_006_beta_0p5.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2076,
+      "completion_tokens": 1651,
+      "total_tokens": 3727
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 87.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 92.0,
+        "dialogue_scene": 88.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "总字数约1100字，符合1000-1400字要求，必备元素齐全。"
+      },
+      "strengths": [
+        "桂花糕与铜钱作为情感意象贯穿，结尾收束巧妙，强化了主题。",
+        "沈远从隐瞒到坦白的心理转折真实有力，人物内疚与救赎层次清晰。",
+        "分集剧情节奏紧凑，场景集中驿站，对白动作均具可拍性。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "场景三赵娘子听信谣言部分",
+          "description": "赵娘子对孙少爷不经核实的谣言接受过快，缺少短暂怀疑或求证动作。",
+          "suggestion": "加入细微神情变化或追问细节，增强角色真实感。"
+        },
+        {
+          "severity": "minor",
+          "location": "孙少爷人物单薄",
+          "description": "孙少爷作为反派，动机仅一笔带过，略工具化。",
+          "suggestion": "可稍补充其当年打压迫害的缘由，哪怕一句台词。"
+        }
+      ],
+      "revision_advice": [
+        "可在谣言场景中加入赵娘子内心挣扎的细节，如攥信物犹豫再去驿站。",
+        "酌情丰富孙少爷的台词或态度，使其压迫感更立体。",
+        "结尾可稍延长沈远独处时的动作描写，强化情感余韵。"
+      ],
+      "scoring_rationale": "作品完成度高，硬约束全部满足，主题明确，人物可信，情节因果流畅。局部人物反应稍快，反派略显扁平，但不影响整体质量。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 87,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 92,\n    \"dialogue_scene\": 88,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"总字数约1100字，符合1000-1400字要求，必备元素齐全。\"\n  },\n  \"strengths\": [\n    \"桂花糕与铜钱作为情感意象贯穿，结尾收束巧妙，强化了主题。\",\n    \"沈远从隐瞒到坦白的心理转折真实有力，人物内疚与救赎层次清晰。\",\n    \"分集剧情节奏紧凑，场景集中驿站，对白动作均具可拍性。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"场景三赵娘子听信谣言部分\",\n      \"description\": \"赵娘子对孙少爷不经核实的谣言接受过快，缺少短暂怀疑或求证动作。\",\n      \"suggestion\": \"加入细微神情变化或追问细节，增强角色真实感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"孙少爷人物单薄\",\n      \"description\": \"孙少爷作为反派，动机仅一笔带过，略工具化。\",\n      \"suggestion\": \"可稍补充其当年打压迫害的缘由，哪怕一句台词。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可在谣言场景中加入赵娘子内心挣扎的细节，如攥信物犹豫再去驿站。\",\n    \"酌情丰富孙少爷的台词或态度，使其压迫感更立体。\",\n    \"结尾可稍延长沈远独处时的动作描写，强化情感余韵。\"\n  ],\n  \"scoring_rationale\": \"作品完成度高，硬约束全部满足，主题明确，人物可信，情节因果流畅。局部人物反应稍快，反派略显扁平，但不影响整体质量。\"\n}"
+  },
+  {
+    "case_id": "script_012",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v16",
+    "script_path": "runs/round_021_candidate_v16_targeted_beta05/scripts/script_012_beta_0p5.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1732,
+      "completion_tokens": 2128,
+      "total_tokens": 3860
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 75.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "均包含训练场、配速器、自我怀疑和最后一圈，字符数约950，格式完整。"
+      },
+      "strengths": [
+        "硬约束完全满足，元素与格式正确，情节紧扣主题。",
+        "转折铺垫合理，教练调数据的设定既意外又有力推动主题。",
+        "主题鲜明，摆脱数据依赖具有现实意义，非说教。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情整体",
+          "description": "描述偏概括，缺乏具体对话和动作细节，场面可拍性不足。",
+          "suggestion": "增加关键场景的对白和动作描写，如训练、对峙和比赛过程。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四段真相反转",
+          "description": "李阳从发现真相到决心转变稍显仓促，心理铺垫不够。",
+          "suggestion": "加入内心独白或微小动作，展现从愤怒到觉醒的过渡。"
+        },
+        {
+          "severity": "minor",
+          "location": "第二段教练互动",
+          "description": "周健调数据动机虽合理但缺乏铺垫，可能显得专断。",
+          "suggestion": "在前文增加细节暗示教练对李阳潜力的信任和担忧。"
+        }
+      ],
+      "revision_advice": [
+        "加强分集剧情中的对白和动作描写，增强画面感和张力。",
+        "增加李阳在发现真相后的内心戏，使转变更细腻可信。",
+        "为教练行为补充暗示或后续解释，让人物动机更立体。"
+      ],
+      "scoring_rationale": "整体结构完整，硬约束满足，因果清晰、主题鲜明，但剧本偏大纲性质，对白和场面描写薄弱，人物转变略仓促，故综合评分86。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 75,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"均包含训练场、配速器、自我怀疑和最后一圈，字符数约950，格式完整。\"\n  },\n  \"strengths\": [\n    \"硬约束完全满足，元素与格式正确，情节紧扣主题。\",\n    \"转折铺垫合理，教练调数据的设定既意外又有力推动主题。\",\n    \"主题鲜明，摆脱数据依赖具有现实意义，非说教。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"描述偏概括，缺乏具体对话和动作细节，场面可拍性不足。\",\n      \"suggestion\": \"增加关键场景的对白和动作描写，如训练、对峙和比赛过程。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段真相反转\",\n      \"description\": \"李阳从发现真相到决心转变稍显仓促，心理铺垫不够。\",\n      \"suggestion\": \"加入内心独白或微小动作，展现从愤怒到觉醒的过渡。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段教练互动\",\n      \"description\": \"周健调数据动机虽合理但缺乏铺垫，可能显得专断。\",\n      \"suggestion\": \"在前文增加细节暗示教练对李阳潜力的信任和担忧。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"加强分集剧情中的对白和动作描写，增强画面感和张力。\",\n    \"增加李阳在发现真相后的内心戏，使转变更细腻可信。\",\n    \"为教练行为补充暗示或后续解释，让人物动机更立体。\"\n  ],\n  \"scoring_rationale\": \"整体结构完整，硬约束满足，因果清晰、主题鲜明，但剧本偏大纲性质，对白和场面描写薄弱，人物转变略仓促，故综合评分86。\"\n}"
+  },
+  {
+    "case_id": "script_015",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v16",
+    "script_path": "runs/round_021_candidate_v16_targeted_beta05/scripts/script_015_beta_0p5.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1845,
+      "completion_tokens": 2444,
+      "total_tokens": 4289
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 88.0,
+        "theme_depth": 85.0,
+        "character_depth": 85.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 88.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "满足所有硬约束，格式完整，字数符合要求。"
+      },
+      "strengths": [
+        "法庭辩论层次分明，从证据出示、算法演示到价值交锋，节奏紧凑有力。",
+        "林悦与陈哲的形象对立鲜明，情感与理性冲突贯穿始终，人物动机清晰。",
+        "折中判决既承认现实法律灰色地带，又指向对话可能，主题深度足。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三场结尾",
+          "description": "林悦突然掏出更早标记的复印件，此证据前文无铺垫，转折稍显生硬。",
+          "suggestion": "在第一场或第二场埋伏笔，如林悦整理文件时扫过一份标注日期的副本。"
+        }
+      ],
+      "revision_advice": [
+        "强化关键证据的铺垫，让复印件出现更自然，提升反转说服力。",
+        "部分对白可调整得更口语化，如陈哲结辩稍显书面，以增强表演性。",
+        "可略微扩展开庭陈述，简笔勾画双方社会身份，让价值观对立更丰满。"
+      ],
+      "scoring_rationale": "剧本紧扣AI署名权争议，结构完整，辩论逻辑清晰。人物塑造有层次，主题探讨现实且不空泛。转折设置基本合理，对白与场景有可拍性。细节铺垫稍弱，但整体已达良好水平，可作为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 88,\n    \"theme_depth\": 85,\n    \"character_depth\": 85,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 88,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"满足所有硬约束，格式完整，字数符合要求。\"\n  },\n  \"strengths\": [\n    \"法庭辩论层次分明，从证据出示、算法演示到价值交锋，节奏紧凑有力。\",\n    \"林悦与陈哲的形象对立鲜明，情感与理性冲突贯穿始终，人物动机清晰。\",\n    \"折中判决既承认现实法律灰色地带，又指向对话可能，主题深度足。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场结尾\",\n      \"description\": \"林悦突然掏出更早标记的复印件，此证据前文无铺垫，转折稍显生硬。\",\n      \"suggestion\": \"在第一场或第二场埋伏笔，如林悦整理文件时扫过一份标注日期的副本。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化关键证据的铺垫，让复印件出现更自然，提升反转说服力。\",\n    \"部分对白可调整得更口语化，如陈哲结辩稍显书面，以增强表演性。\",\n    \"可略微扩展开庭陈述，简笔勾画双方社会身份，让价值观对立更丰满。\"\n  ],\n  \"scoring_rationale\": \"剧本紧扣AI署名权争议，结构完整，辩论逻辑清晰。人物塑造有层次，主题探讨现实且不空泛。转折设置基本合理，对白与场景有可拍性。细节铺垫稍弱，但整体已达良好水平，可作为高质量初稿。\"\n}"
+  },
+  {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v16",
+    "script_path": "runs/round_021_candidate_v16_targeted_beta05/scripts/script_017_beta_0p5.md",
+    "overall_score": 81.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1742,
+      "completion_tokens": 1368,
+      "total_tokens": 3110
+    },
+    "judge": {
+      "overall_score": 81.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 70.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，剧本字符数约1200，人物3个，必备元素齐全。"
+      },
+      "strengths": [
+        "主题落地自然，从技术完美主义到内容真实的成长弧线清晰。",
+        "结构完整，分集剧情层层递进，起承转合符合短剧节奏。",
+        "循环中的失误因果设计合理，自我归因的转折有铺垫。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "整体对话与场景",
+          "description": "对白较少，场面多依赖叙述，喜剧性和可拍性不足。",
+          "suggestion": "增加人物互动中的幽默对白，如循环中的吐槽或夸张反应。"
+        },
+        {
+          "severity": "minor",
+          "location": "循环触发机制",
+          "description": "未解释时间循环的原因，容易让观众困惑。",
+          "suggestion": "可添加一句暗示（如实验室神秘实验）或干脆留白但增强喜剧自嘲。"
+        }
+      ],
+      "revision_advice": [
+        "丰富林韵和王教授的对话，增加喜剧冲突和默契瞬间。",
+        "强化王教授在答辩现场的质疑与认可，使主题升华更有力。",
+        "在第四次循环中增加一次险些失败的小波折，强化悬念。"
+      ],
+      "scoring_rationale": "剧本完整满足任务要求，主题明确、结构清晰、人物成长合理。但对白和喜剧节奏偏弱，循环悬念较平淡，可拍性有提升空间。整体质量良好，可作为初稿进一步打磨。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 81,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 70,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，剧本字符数约1200，人物3个，必备元素齐全。\"\n  },\n  \"strengths\": [\n    \"主题落地自然，从技术完美主义到内容真实的成长弧线清晰。\",\n    \"结构完整，分集剧情层层递进，起承转合符合短剧节奏。\",\n    \"循环中的失误因果设计合理，自我归因的转折有铺垫。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体对话与场景\",\n      \"description\": \"对白较少，场面多依赖叙述，喜剧性和可拍性不足。\",\n      \"suggestion\": \"增加人物互动中的幽默对白，如循环中的吐槽或夸张反应。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"循环触发机制\",\n      \"description\": \"未解释时间循环的原因，容易让观众困惑。\",\n      \"suggestion\": \"可添加一句暗示（如实验室神秘实验）或干脆留白但增强喜剧自嘲。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"丰富林韵和王教授的对话，增加喜剧冲突和默契瞬间。\",\n    \"强化王教授在答辩现场的质疑与认可，使主题升华更有力。\",\n    \"在第四次循环中增加一次险些失败的小波折，强化悬念。\"\n  ],\n  \"scoring_rationale\": \"剧本完整满足任务要求，主题明确、结构清晰、人物成长合理。但对白和喜剧节奏偏弱，循环悬念较平淡，可拍性有提升空间。整体质量良好，可作为初稿进一步打磨。\"\n}"
+  },
+  {
+    "case_id": "script_018",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v16",
+    "script_path": "runs/round_021_candidate_v16_targeted_beta05/scripts/script_018_beta_0p5.md",
+    "overall_score": 65.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1347,
+      "completion_tokens": 3899,
+      "total_tokens": 5246
+    },
+    "judge": {
+      "overall_score": 65.0,
+      "dimension_scores": {
+        "task_following": 50.0,
+        "logic_causality": 80.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 70.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "中文字符数约880字，未达1000-1400硬性要求。"
+      },
+      "strengths": [
+        "谜题递进合理，录音与纸片构成有效误导，最终借邮件与压痕达成现实解释。",
+        "人物动机鲜明：林晓的执念、周晓雨的复仇、教授的保全形成自然冲突。",
+        "结局回收线索，揭示剪辑真相并删除录音，情感收束干净。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "全剧本",
+          "description": "总中文字符约880字，远低于硬约束1000-1400字，严重影响任务完成度。",
+          "suggestion": "为每集剧情增补场景、心理与对话，扩充至1200字以上。"
+        },
+        {
+          "severity": "minor",
+          "location": "第二集纸片与第四集揭示",
+          "description": "纸片藏于书脊与直接撕页保密行为存在轻微矛盾，动机未充分交代。",
+          "suggestion": "补充陈默留下纸片的内心动机，如为日后提醒自己。"
+        }
+      ],
+      "revision_advice": [
+        "将每集剧情扩展至250-300字，增添环境描写和动作细节。",
+        "在第三集加入林晓调查实验数据的详细过程，增强真实感。",
+        "为压痕留言增加铺垫，如在扉页写铅笔擦痕。"
+      ],
+      "scoring_rationale": "核心谜题设计合理，现实解释闭环，反转有力，人物动机成立；但字数严重不足，硬约束未满足，导致任务遵循度低，整体完成度打折，故评65分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 65,\n  \"dimension_scores\": {\n    \"task_following\": 50,\n    \"logic_causality\": 80,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 70,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"中文字符数约880字，未达1000-1400硬性要求。\"\n  },\n  \"strengths\": [\n    \"谜题递进合理，录音与纸片构成有效误导，最终借邮件与压痕达成现实解释。\",\n    \"人物动机鲜明：林晓的执念、周晓雨的复仇、教授的保全形成自然冲突。\",\n    \"结局回收线索，揭示剪辑真相并删除录音，情感收束干净。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"全剧本\",\n      \"description\": \"总中文字符约880字，远低于硬约束1000-1400字，严重影响任务完成度。\",\n      \"suggestion\": \"为每集剧情增补场景、心理与对话，扩充至1200字以上。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二集纸片与第四集揭示\",\n      \"description\": \"纸片藏于书脊与直接撕页保密行为存在轻微矛盾，动机未充分交代。\",\n      \"suggestion\": \"补充陈默留下纸片的内心动机，如为日后提醒自己。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"将每集剧情扩展至250-300字，增添环境描写和动作细节。\",\n    \"在第三集加入林晓调查实验数据的详细过程，增强真实感。\",\n    \"为压痕留言增加铺垫，如在扉页写铅笔擦痕。\"\n  ],\n  \"scoring_rationale\": \"核心谜题设计合理，现实解释闭环，反转有力，人物动机成立；但字数严重不足，硬约束未满足，导致任务遵循度低，整体完成度打折，故评65分。\"\n}"
+  }
+]

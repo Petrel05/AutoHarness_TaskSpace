@@ -1,0 +1,36 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v4",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/candidate_v4_smoke/candidate_reflective_blueprint_v4_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "record_count": 1,
+  "mean_quality": 88.0,
+  "production_tokens": 6638,
+  "judge_tokens": 4410,
+  "direct_baseline_tokens": 6638,
+  "penalty_weight": 2.0,
+  "utility": 88.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 88.0,
+      "production_tokens": 6638,
+      "judge_tokens": 4410,
+      "utility": 88.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 88.0,
+    "production_tokens": 6638,
+    "script_preview": "**标题**：《午夜订单》\n\n**具体主题**：通过一桩看似神秘的午夜订单谜团，探讨遗忘与执念、孤独与救赎。揭示真相背后是一个失智老人对抗遗忘的悲壮努力。\n\n**人物表**：\n- 小陈（男，25岁）：便利店夜班店员，好奇心重、心地善良。被订单规律吸引，执着于挖掘真相。\n- 老刘（男，50岁）：便利店店主，经验丰富、胆小怕事。曾因五年前类似事件差点被吊销执照，极力劝阻小陈。\n- 神秘老者（男，70岁）：每晚下单的客户，患有阿尔茨海默症。通过自编程序重复下单，试图保留对亡妻的记忆。\n\n**故事大纲**：\n小陈在便利店夜班时，连续三周发现每晚11:55准时出现一笔匿名订单——一束白玫瑰和一盒巧克力，收货地址是城西废弃仓库。他跟踪配送发现仓库内有一个上锁的铁盒，老刘警告他五年前有类似诈骗案导致店铺被查，小陈怀疑是毒品交易。他蹲守时撞见一位老者颤抖着填写订单，老者惊慌逃走遗落钥匙。小陈打开铁盒，发现照片、病历和录音机，录音里老者妻子说“记住每天给我送花”。真相是老者妻子已去世，他通过自编程序自动化下单送到曾是两人家的仓库，而自己已不记得。小陈联系救助机构，在订单上附便条，此后订单消失。\n\n**分"
+  },
+  "issue_histogram": {
+    "minor": 1
+  }
+}

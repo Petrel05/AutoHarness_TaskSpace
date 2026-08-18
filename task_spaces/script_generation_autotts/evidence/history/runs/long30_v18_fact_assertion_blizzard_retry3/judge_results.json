@@ -1,0 +1,81 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_fact_assertion",
+    "script_path": "runs/long30_v18_fact_assertion_blizzard_retry3/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 40.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 16567,
+      "completion_tokens": 3139,
+      "total_tokens": 19706
+    },
+    "judge": {
+      "overall_score": 40.0,
+      "dimension_scores": {
+        "task_following": 40.0,
+        "logic_causality": 20.0,
+        "theme_depth": 60.0,
+        "character_depth": 40.0,
+        "twist_suspense": 50.0,
+        "structure_completeness": 20.0,
+        "dialogue_scene": 50.0,
+        "originality": 40.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "必备元素表面未命中但实质均有覆盖；格式完整，集数足够；人物表6人主要，背景轴心不计。"
+      },
+      "longform_consistency_audit": {
+        "contract_body_consistency": "critical",
+        "narrative_scale_consistency": "minor",
+        "event_role_consistency": "pass",
+        "relationship_phase_consistency": "major",
+        "notes": "王秀兰第19集去世后第29集出现，严重矛盾；物业经理死亡未兑现；刘伟脱险无交代。"
+      },
+      "strengths": [
+        "对极端环境下通信、医疗、取暖等生存细节描写具体，增强真实感。",
+        "人物关系从冲突到协作的转变层次较分明，部分场景张力足。",
+        "开场暴雪降临的紧张感和基础设施逐步崩溃的节奏控制较好。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "第19集与第29-30集",
+          "description": "王秀兰在第19集明确去世，但在第29集又出现并存活，前后严重矛盾。",
+          "suggestion": "统一人物命运线，要么改写死亡场景，要么删除复活情节，确保逻辑自洽。"
+        },
+        {
+          "severity": "critical",
+          "location": "第4集与第9集",
+          "description": "物业经理老周在第4集被驱逐后应于第7天冻死，但第9集再次出现带队抢夺，承诺未兑现。",
+          "suggestion": "明确老周出场结局，或修改人物表中承诺，以避免关键矛盾。"
+        },
+        {
+          "severity": "major",
+          "location": "第24集与第30集",
+          "description": "刘伟被匪徒带走后无逃生描写，第30集却出现在通讯站，因果断裂。",
+          "suggestion": "增加刘伟脱险的伏笔或场景，解释其如何到达通讯站。"
+        }
+      ],
+      "revision_advice": [
+        "彻底修正王秀兰、老周等角色的生死矛盾，确保人物弧线闭环。",
+        "为刘伟的脱险和重逢添加合理过渡，补全因果链。",
+        "后段集数可稍增细节，避免依赖概括叙述，强化每集的行动与后果。"
+      ],
+      "scoring_rationale": "剧本存在关键角色生死的严重逻辑矛盾，导致结构断裂和人物塑造失信，核心质量不合格；但文本完整、基本任务要素到位，可给40分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 40,\n  \"dimension_scores\": {\n    \"task_following\": 40,\n    \"logic_causality\": 20,\n    \"theme_depth\": 60,\n    \"character_depth\": 40,\n    \"twist_suspense\": 50,\n    \"structure_completeness\": 20,\n    \"dialogue_scene\": 50,\n    \"originality\": 40\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"必备元素表面未命中但实质均有覆盖；格式完整，集数足够；人物表6人主要，背景轴心不计。\"\n  },\n  \"longform_consistency_audit\": {\n    \"contract_body_consistency\": \"critical\",\n    \"narrative_scale_consistency\": \"minor\",\n    \"event_role_consistency\": \"pass\",\n    \"relationship_phase_consistency\": \"major\",\n    \"notes\": \"王秀兰第19集去世后第29集出现，严重矛盾；物业经理死亡未兑现；刘伟脱险无交代。\"\n  },\n  \"strengths\": [\n    \"对极端环境下通信、医疗、取暖等生存细节描写具体，增强真实感。\",\n    \"人物关系从冲突到协作的转变层次较分明，部分场景张力足。\",\n    \"开场暴雪降临的紧张感和基础设施逐步崩溃的节奏控制较好。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"第19集与第29-30集\",\n      \"description\": \"王秀兰在第19集明确去世，但在第29集又出现并存活，前后严重矛盾。\",\n      \"suggestion\": \"统一人物命运线，要么改写死亡场景，要么删除复活情节，确保逻辑自洽。\"\n    },\n    {\n      \"severity\": \"critical\",\n      \"location\": \"第4集与第9集\",\n      \"description\": \"物业经理老周在第4集被驱逐后应于第7天冻死，但第9集再次出现带队抢夺，承诺未兑现。\",\n      \"suggestion\": \"明确老周出场结局，或修改人物表中承诺，以避免关键矛盾。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第24集与第30集\",\n      \"description\": \"刘伟被匪徒带走后无逃生描写，第30集却出现在通讯站，因果断裂。\",\n      \"suggestion\": \"增加刘伟脱险的伏笔或场景，解释其如何到达通讯站。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"彻底修正王秀兰、老周等角色的生死矛盾，确保人物弧线闭环。\",\n    \"为刘伟的脱险和重逢添加合理过渡，补全因果链。\",\n    \"后段集数可稍增细节，避免依赖概括叙述，强化每集的行动与后果。\"\n  ],\n  \"scoring_rationale\": \"剧本存在关键角色生死的严重逻辑矛盾，导致结构断裂和人物塑造失信，核心质量不合格；但文本完整、基本任务要素到位，可给40分。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_fact_assertion_blizzard_retry3/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_fact_assertion_blizzard_retry3/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_fact_assertion_blizzard_retry3/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_fact_assertion_blizzard_retry3/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_bible_final.json",
+      "fact_assertion_index": "runs/long30_v18_fact_assertion_blizzard_retry3/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_fact_assertion_index.json"
+    }
+  }
+]

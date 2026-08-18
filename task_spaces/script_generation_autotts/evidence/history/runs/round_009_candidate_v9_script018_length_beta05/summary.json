@@ -1,0 +1,42 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v9",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_009_candidate_v9_script018_length_beta05/candidate_reflective_blueprint_v9_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "record_count": 1,
+  "mean_quality": 83.0,
+  "mean_quality_valid_judges": 83.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 6618,
+  "judge_tokens": 4117,
+  "direct_baseline_tokens": 6618,
+  "penalty_weight": 2.0,
+  "utility": 83.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 83.0,
+      "mean_quality_valid_judges": 83.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 6618,
+      "judge_tokens": 4117,
+      "utility": 83.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_018",
+    "beta": 0.5,
+    "overall_score": 83.0,
+    "production_tokens": 6618,
+    "script_preview": "# 标题  \n《蒸发笔记》\n\n## 具体主题  \n一页看似被神秘抹去的实验记录，实则是学长因学术压力而人为销毁——探讨完美主义下的自我掩盖与信任重建。\n\n## 人物表  \n- **陈默**（大二物理系学生，内向执拗）：获得学长林远赠送的实验记录本，发现第十三页缺失后执意追查，动机是崇拜学长，渴望得到认可。  \n- **林远**（大四学长，表面完美，实则焦虑）：赠本后因害怕暴露实验失败而销毁第十三页，动机是维持天才形象，避免影响保研。  \n- **周老师**（实验室导师，冷静理性）：在结尾提供现实解释的关键线索，帮助学生解开心结。\n\n## 故事大纲  \n陈默获赠林远的旧实验记录本，发现第十三页被齐整撕去，页面残留咖啡渍（误导线索：意外污损）。他在书架暗格找到一张画有符号和“13”字样的草稿纸（误导线索：隐藏密码）。陈默怀疑林远隐瞒重大公式，当面质问时林远神色慌张。周老师介入，调出实验室监控：显示林远在毕业前夜独自销毁第十三页。现实解释：第十三页记录了错误实验数据（算错常数），林远因恐惧批评而烧毁，咖啡渍是手抖洒落，草稿纸是随手废稿。陈默最终理解，两人和解。\n\n## 分集剧情  \n**第一"
+  },
+  "issue_histogram": {
+    "minor": 3
+  }
+}

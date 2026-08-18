@@ -1,0 +1,55 @@
+{
+  "workflow_name": "long30_v9_final_clause_tail_repair_anchor_timeline",
+  "workflow_path": "workflows/long30_v9_final_clause_workflow.py",
+  "workflow_snapshot": "runs/long30_v9_script028b_blizzard_final_clause_gate/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v9_script028b_blizzard_final_clause_gate/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 79.0,
+  "mean_quality_valid_judges": 79.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 290707,
+  "judge_tokens": 46080,
+  "records_path": "runs/long30_v9_script028b_blizzard_final_clause_gate/records.jsonl",
+  "judge_results_path": "runs/long30_v9_script028b_blizzard_final_clause_gate/judge_results.json",
+  "scripts_path": "runs/long30_v9_script028b_blizzard_final_clause_gate/scripts",
+  "llm_checkpoint_path": "runs/long30_v9_script028b_blizzard_final_clause_gate/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v9_script028b_blizzard_final_clause_gate/reflection.md",
+  "reflection_template_path": "runs/long30_v9_script028b_blizzard_final_clause_gate/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 79.0,
+      "mean_quality_valid_judges": 79.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 290707,
+      "judge_tokens": 46080,
+      "utility": 79.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 79.0,
+    "production_tokens": 290707,
+    "script_preview": "## 标题\n暴雪围城\n\n# 暴雪围城\n\n## 具体主题\n\n一场持续四十八天的极端暴雪将一座北方工业城市从现代文明拖回原始生存状态。当政府救援因交通瘫痪、通信中断和能源枯竭而无法到达时，三十名被困在社区避难所的幸存者必须在秩序崩塌中重构生存法则。这不仅是一场对抗自然的求生战，更是人性在匮乏与恐惧中的试炼：当资源不足以让所有人活下去时，谁来决定谁死？当秩序守护者带着队伍走入绝境时，谁来承担死者的记忆？当囤积者终于交出最后的救命药时，他是否找到了比活着更重要的事？\n\n本剧将严格遵循城市暴雪的递进式生存压力，从基础设施逐步失效、物资短缺到社区秩序重建与瓦解，最终在生死决择中完成人物弧光的闭环。每集都是上一个选择的必然代价，每场暴雪都是对人性底线的重新定义。\n\n## 人物表\n\n### 主要人物（实际出场，贯穿全剧）\n\n**1. 苏敏**（别名：敏姐）\n- **身份**：35岁，街道办副主任，社区原住民，暴雪时正在办公室加班处理纠纷\n- **外部目标**：维持三十人避难所的按需分配与基本秩序，确保尽可能多人存活\n- **内在恐惧**：因自己的决策错误导致他人身亡；秩序瓦解后自己成为暴君\n- **性"
+  },
+  "issue_histogram": {
+    "major": 2,
+    "minor": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

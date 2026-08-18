@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v5",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_003_candidate_v5_full_beta05/candidate_reflective_blueprint_v5_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 20,
+  "record_count": 20,
+  "mean_quality": 71.5,
+  "mean_quality_valid_judges": 84.11764705882354,
+  "valid_judge_count": 17,
+  "invalid_judge_count": 3,
+  "production_tokens": 118892,
+  "judge_tokens": 71056,
+  "direct_baseline_tokens": 118892,
+  "penalty_weight": 2.0,
+  "utility": 71.5,
+  "by_beta": {
+    "0.5": {
+      "case_count": 20,
+      "mean_quality": 71.5,
+      "mean_quality_valid_judges": 84.11764705882354,
+      "valid_judge_count": 17,
+      "invalid_judge_count": 3,
+      "production_tokens": 118892,
+      "judge_tokens": 71056,
+      "utility": 71.5
+    }
+  },
+  "best_record": {
+    "case_id": "script_005",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 8212,
+    "script_preview": "标题：《最后一程》\n\n**具体主题**：深夜疲劳驾驶预警系统在司机反复忽视警告后自动介入，避免致命事故，警示安全不是靠运气，而是每一次对防控信号的认真对待。\n\n**人物表**：\n- **老赵**（40岁，货运司机）：固执疲惫，急于赶路，与妻子通话时敷衍。动机：养家糊口，多赚运费。\n- **妻子**（电话中）：声音疲惫焦急，反复提醒休息，体现家庭牵挂。\n- **故障车司机**（30岁，轿车车主）：深夜抛锚在快车道，无助后转为庆幸。\n\n**故事大纲**：\n深夜2点，高速无路灯，老赵因疲劳驾驶打瞌睡。预警系统多次以灯光、语音、震动座椅提醒，他拍掉提示音并关闭系统音量。妻子来电劝休息，他挂断。前方弯道时，一辆故障轿车停在快车道与应急车道间无双闪，老赵未察觉。预警系统自动紧急刹车，车距故障车仅半米停住。老赵下车与故障车司机沉默抽完一根烟后，主动驶入服务区休息，告诉妻子“不走了”。\n\n**分集剧情**：\n1. **引子/谜团出现**\n   深夜2点，高速无路灯，雾气缭绕。老赵眼皮打架，咖啡罐掉到脚下。仪表盘预警系统灯光闪烁，语音播报：“检测到疲劳驾驶，请休息。”老赵一巴掌拍掉提示音，骂“烦不烦”，"
+  },
+  "issue_histogram": {
+    "major": 6,
+    "minor": 33,
+    "critical": 3
+  }
+}

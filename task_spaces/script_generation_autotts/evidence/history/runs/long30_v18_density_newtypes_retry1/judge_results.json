@@ -1,0 +1,82 @@
+[
+  {
+    "case_id": "script_041b_30ep_old_case_archive",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_fact_assertion",
+    "script_path": "runs/long30_v18_density_newtypes_retry1/scripts/script_041b_30ep_old_case_archive_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 16260,
+      "completion_tokens": 2551,
+      "total_tokens": 18811
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 88.0,
+        "theme_depth": 85.0,
+        "character_depth": 87.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 82.0,
+        "originality": 83.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有必备元素已进入正文因果，人物数6符合。"
+      },
+      "longform_consistency_audit": {
+        "contract_body_consistency": "pass",
+        "narrative_scale_consistency": "pass",
+        "event_role_consistency": "pass",
+        "relationship_phase_consistency": "pass",
+        "notes": "世界观、时间线、人物关系与终局均与头部契约一致，无重大漂移。"
+      },
+      "strengths": [
+        "线索层层递进，证据链从缺页、病历到录音完整闭合，逻辑严密。",
+        "人物关系复杂且动机充分，各自隐瞒与坦白推动剧情，转变可信。",
+        "悬念设置得当，多重反转既意外又有铺垫，节奏紧凑。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第13-14集苏晴转变",
+          "description": "苏晴从利用林霜到坦白转折稍显突兀，内心挣扎铺垫不足。",
+          "suggestion": "增加苏晴独处时对复仇与良知的纠结描写，让转变更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "第25-26集李姐反水",
+          "description": "李姐因女儿被要挟而反水的过程仓促，情感铺垫不够。",
+          "suggestion": "提前穿插李姐与女儿的日常细节，强化抉择的艰难与合理性。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体对白密度",
+          "description": "部分集对白较少，偏向叙述动作，戏剧张力可进一步加强。",
+          "suggestion": "增加关键场景的人物对话交锋，提升现场感和可拍性。"
+        }
+      ],
+      "revision_advice": [
+        "强化苏晴、李姐等角色的心理层次，提前铺垫转变动机。",
+        "增加对峙戏份的对话密度，突出人物性格碰撞与冲突。",
+        "细描林霜心理创伤的逐步揭示，使其与主线融合更紧密。"
+      ],
+      "scoring_rationale": "剧本完整覆盖硬约束，逻辑因果清晰，人物立体，反转合理，结构完整。少许局部转折仓促、对白密度不均，但整体为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 88,\n    \"theme_depth\": 85,\n    \"character_depth\": 87,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 82,\n    \"originality\": 83\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有必备元素已进入正文因果，人物数6符合。\"\n  },\n  \"longform_consistency_audit\": {\n    \"contract_body_consistency\": \"pass\",\n    \"narrative_scale_consistency\": \"pass\",\n    \"event_role_consistency\": \"pass\",\n    \"relationship_phase_consistency\": \"pass\",\n    \"notes\": \"世界观、时间线、人物关系与终局均与头部契约一致，无重大漂移。\"\n  },\n  \"strengths\": [\n    \"线索层层递进，证据链从缺页、病历到录音完整闭合，逻辑严密。\",\n    \"人物关系复杂且动机充分，各自隐瞒与坦白推动剧情，转变可信。\",\n    \"悬念设置得当，多重反转既意外又有铺垫，节奏紧凑。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第13-14集苏晴转变\",\n      \"description\": \"苏晴从利用林霜到坦白转折稍显突兀，内心挣扎铺垫不足。\",\n      \"suggestion\": \"增加苏晴独处时对复仇与良知的纠结描写，让转变更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第25-26集李姐反水\",\n      \"description\": \"李姐因女儿被要挟而反水的过程仓促，情感铺垫不够。\",\n      \"suggestion\": \"提前穿插李姐与女儿的日常细节，强化抉择的艰难与合理性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体对白密度\",\n      \"description\": \"部分集对白较少，偏向叙述动作，戏剧张力可进一步加强。\",\n      \"suggestion\": \"增加关键场景的人物对话交锋，提升现场感和可拍性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化苏晴、李姐等角色的心理层次，提前铺垫转变动机。\",\n    \"增加对峙戏份的对话密度，突出人物性格碰撞与冲突。\",\n    \"细描林霜心理创伤的逐步揭示，使其与主线融合更紧密。\"\n  ],\n  \"scoring_rationale\": \"剧本完整覆盖硬约束，逻辑因果清晰，人物立体，反转合理，结构完整。少许局部转折仓促、对白密度不均，但整体为高质量初稿。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_density_newtypes_retry1/artifacts/canon/script_041b_30ep_old_case_archive_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_density_newtypes_retry1/artifacts/canon/script_041b_30ep_old_case_archive_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_density_newtypes_retry1/artifacts/canon/script_041b_30ep_old_case_archive_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_density_newtypes_retry1/artifacts/canon/script_041b_30ep_old_case_archive_beta_0p5_sample_01_canon_bible_final.json",
+      "fact_assertion_index": "runs/long30_v18_density_newtypes_retry1/artifacts/canon/script_041b_30ep_old_case_archive_beta_0p5_sample_01_fact_assertion_index.json",
+      "immutable_fact_register": "runs/long30_v18_density_newtypes_retry1/artifacts/canon/script_041b_30ep_old_case_archive_beta_0p5_sample_01_immutable_fact_register.json"
+    }
+  }
+]

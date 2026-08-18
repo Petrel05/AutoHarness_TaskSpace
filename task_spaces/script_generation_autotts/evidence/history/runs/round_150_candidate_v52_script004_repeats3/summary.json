@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v52",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_150_candidate_v52_script004_repeats3/candidate_reflective_blueprint_v52_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 82.66666666666667,
+  "mean_quality_valid_judges": 82.66666666666667,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 10348,
+  "judge_tokens": 12959,
+  "direct_baseline_tokens": 10348,
+  "penalty_weight": 2.0,
+  "utility": 82.66666666666667,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 82.66666666666667,
+      "mean_quality_valid_judges": 82.66666666666667,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 10348,
+      "judge_tokens": 12959,
+      "utility": 82.66666666666667
+    }
+  },
+  "best_record": {
+    "case_id": "script_004",
+    "beta": 0.5,
+    "overall_score": 86.0,
+    "production_tokens": 3110,
+    "script_preview": "# 标题\n误会打卡\n\n# 具体主题\n新自动打卡系统因时区配置错误快半小时，导致准时员工被记迟到，引发主管怀疑与同事误会，最终真相大白，轻松化解。\n\n# 人物表\n小张 —— 技术部员工，老实准时，连续三天被系统记录迟到，百口莫辩。\n李经理 —— 行政主管，严谨守制，坚信系统数据可靠，按规章处罚。\n小刘 —— IT部新人，粗心大意，配置打卡系统时设错时区，却不敢承认。\n王姐 —— 人事部老员工，热心细致，在小张和李经理之间调和，发现数据异常。\n\n# 故事大纲\n公司启用自动打卡系统，小张每天准时上班却被记迟到，李经理不信解释并通报处罚。小张与王姐核查后台数据，发现多人同期被记迟到，怀疑系统故障。李经理要求IT彻查，小刘检查后承认时区设置错误。系统修复，误会解除，李经理道歉，大家笑谈打卡风波。\n\n# 分集剧情\n第一段 办公室入口打卡机前，小张刷卡，屏幕跳出“9:01，迟到”。他掏出手机显示8:31，怒示机器：“我明明提前半小时！”李经理走过来，冷冷道：“系统自动记录，后台统一时间，不会有误。连续三天迟到，按制度通报。”小张急得额头冒汗：“我真的八点半就到了！”周围同事低头不语，李经理转身离开，"
+  },
+  "issue_histogram": {
+    "minor": 2,
+    "major": 1
+  }
+}

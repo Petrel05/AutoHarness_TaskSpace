@@ -1,0 +1,54 @@
+{
+  "workflow_name": "long30_v6_repair_safe_anchor_timeline",
+  "workflow_path": "workflows/long30_v6_repair_safe_workflow.py",
+  "workflow_snapshot": "runs/long30_v6_script028b_blizzard_batch_gate/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v6_script028b_blizzard_batch_gate/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 55.0,
+  "mean_quality_valid_judges": 55.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 277613,
+  "judge_tokens": 38699,
+  "records_path": "runs/long30_v6_script028b_blizzard_batch_gate/records.jsonl",
+  "judge_results_path": "runs/long30_v6_script028b_blizzard_batch_gate/judge_results.json",
+  "scripts_path": "runs/long30_v6_script028b_blizzard_batch_gate/scripts",
+  "llm_checkpoint_path": "runs/long30_v6_script028b_blizzard_batch_gate/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v6_script028b_blizzard_batch_gate/reflection.md",
+  "reflection_template_path": "runs/long30_v6_script028b_blizzard_batch_gate/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 55.0,
+      "mean_quality_valid_judges": 55.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 277613,
+      "judge_tokens": 38699,
+      "utility": 55.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 55.0,
+    "production_tokens": 277613,
+    "script_preview": "标题：《暴雪纪元：三十日契约》\n\n具体主题：一场城市暴雪与基础设施失效让一座公寓楼与外切断。在三十集压力递进中，七名幸存者挣扎于物资短缺、信任危机和外部信号的混乱，从孤立生存转向相互依赖的社区秩序。他们经历多次生死选择，最终在死亡代价中选择写下自己的规则。\n\n人物表：\n1. 赵远征（前物业主管，47岁）：在城市暴雪与基础设施失效的背景下，维持整栋公寓的社区秩序，使用手写黑板与旧门禁手牌构建分配系统，私下隐瞒第5天未转发市政融雪盐预警。性格矛盾——喜欢规则权威但缺乏制裁体力，从“按户分配”的经手人转变为“在劳动者栏签字”的认错立约者。出场。\n2. 林小满（外卖骑手，23岁）：面对持续的物资短缺，他作为探路者，唯一能无GPS跑通街区地形，私藏半倒卡车冰柜中的压缩饼干坐标。动机——保护白化病表妹并摆脱“透明人”身份，从单打独斗到被迫共享信息度过信任危机，最终成为新室外探险者。出场。\n3. 周敏行（退休语文教师，68岁）：经历生死选择——孙女因缺药死亡后拒绝划掉名字，转而书写社区公约。性格矛盾——拒绝体力劳动却整夜用手电发出SOS信号，从执着等待救援到主动建立规则文本。出场。\n4. 阿措（流浪"
+  },
+  "issue_histogram": {
+    "critical": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

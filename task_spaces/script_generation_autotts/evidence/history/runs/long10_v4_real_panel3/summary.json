@@ -1,0 +1,43 @@
+{
+  "workflow_name": "long10_v4",
+  "workflow_path": "workflows/long10_workflow.py",
+  "workflow_snapshot": "runs/long10_v4_real_panel3/long10_v4_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "mean_quality": 87.33333333333333,
+  "mean_quality_valid_judges": 87.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 38438,
+  "judge_tokens": 13470,
+  "direct_baseline_tokens": 36717,
+  "penalty_weight": 2.0,
+  "utility": 87.20116316275889,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 87.33333333333333,
+      "mean_quality_valid_judges": 87.33333333333333,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 38438,
+      "judge_tokens": 13470,
+      "utility": 87.20116316275889
+    }
+  },
+  "best_record": {
+    "case_id": "script_039_10ep",
+    "beta": 0.5,
+    "overall_score": 89.0,
+    "production_tokens": 15627,
+    "script_preview": "# 标题：碗沿上的静默\n\n## 具体主题\n餐桌上的沉默不是缺席的爱，而是未被解读的伤痕语言。当沉默成为家庭唯一的沟通方式，一人打破安静，足以让整个系统失衡，也足以让彼此听到潜藏多年的回声。\n\n## 人物表\n苏禾（女儿，28岁，城市归来）：敏锐不安，试图用问题撬开父母心门\n苏国栋（父亲，55岁，退休工人）：话少到近乎冷漠，沉默是盔甲也是囚笼\n林秀芝（母亲，53岁，家庭主妇）：用忙碌填补情绪缝隙，织毛衣的手比嘴更诚实\n\n## 故事大纲\n苏禾回家第一晚，餐桌沉默如旧。她试图触碰童年摔碗创口，父亲回避，母亲毛衣针断。她坚持追问，父亲几次想逃，母亲积抑崩溃。往事被拆解，旧照片从桌下抽屉翻出，一次笨拙的相视，新沉默终于不再是监牢，而是开口的余韵。\n\n## 分集剧情\n\n### 第1集\n窗外雨声压过碗筷碰撞。苏禾放下筷子，等一句“回来就好”，等来的只有母亲林秀芝添汤的动作和父亲苏国栋低头喝粥的背影。微弱的咀嚼声里，她看见父亲眉头跳了一下又平复——那是不准自己开口的开关。她无声地抿住嘴唇，把准备好的话和粥一起咽了回去。沉默如碗沿的水渍，不消不散。雨滴沿着窗玻璃滑下，留下细长的痕，像一条没说完的句子。\n\n"
+  },
+  "issue_histogram": {
+    "minor": 5
+  }
+}

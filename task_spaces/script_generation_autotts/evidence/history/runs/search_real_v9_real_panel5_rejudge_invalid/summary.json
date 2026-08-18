@@ -1,0 +1,15 @@
+{
+  "source_records": "runs/search_real_v9_real_panel5/records.jsonl",
+  "record_count": 5,
+  "judged_record_count": 5,
+  "new_judge_count": 2,
+  "resumed_judge_count": 0,
+  "mean_quality": 47.6,
+  "mean_quality_valid_judges": 79.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 2,
+  "production_tokens": 46361,
+  "judge_tokens": 18004,
+  "records_path": "runs/search_real_v9_real_panel5_rejudge_invalid/records.jsonl",
+  "judge_results_path": "runs/search_real_v9_real_panel5_rejudge_invalid/judge_results.json"
+}

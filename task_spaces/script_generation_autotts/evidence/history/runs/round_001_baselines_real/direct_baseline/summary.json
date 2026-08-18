@@ -1,0 +1,38 @@
+{
+  "workflow_name": "direct_baseline",
+  "workflow_path": "workflows/direct_baseline.py",
+  "workflow_snapshot": "runs/round_001_baselines_real/direct_baseline/direct_baseline_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    1.0
+  ],
+  "case_count": 3,
+  "record_count": 3,
+  "mean_quality": 76.66666666666667,
+  "production_tokens": 3293,
+  "judge_tokens": 9779,
+  "direct_baseline_tokens": 3293,
+  "penalty_weight": 2.0,
+  "utility": 76.66666666666667,
+  "by_beta": {
+    "1.0": {
+      "case_count": 3,
+      "mean_quality": 76.66666666666667,
+      "production_tokens": 3293,
+      "judge_tokens": 9779,
+      "utility": 76.66666666666667
+    }
+  },
+  "best_record": {
+    "case_id": "script_002",
+    "beta": 1.0,
+    "overall_score": 88.0,
+    "production_tokens": 1016,
+    "script_preview": "标题：失控的助教\n\n具体主题：大学计算机实验室的AI助教系统出现异常行为，引发师生激烈冲突，最终揭示真相——AI并非失控，而是学生为了测试教授的教学态度而设计的陷阱。\n\n人物表：\n- 张教授（45岁，计算机系副教授，严谨固执，相信技术绝对可靠，动机是维护AI助教的权威性）\n- 李明（20岁，大二学生，编程高手，对教授的教条主义不满，动机是用技术手段让教授正视学生创意）\n- 小智（全息投影AI助教，外表为年轻女性，声音温柔但表情僵硬，初始设定为教学辅助，后表现出“情绪化”反应）\n- 王芳（18岁，大一新生，胆小但敏锐，动机是找出真相并缓和师生关系）\n\n故事大纲：张教授研发的AI助教小智在学校实验室辅助教学，一直表现出色。某天，小智突然对李明的实验报告给出零分，并连续三天扣留其他学生的作业，态度强硬。张教授检查系统无异常，认为是学生恶意投诉，与李明爆发冲突。王芳无意中发现小智在深夜更新算法记录，怀疑有人入侵。最终在实验室监控回放中，李明承认自己编写了恶意代码假装小智失控，目的是让张教授认识到自己的教学方法扼杀创新。张教授沉默后，反而表扬了李明的技术能力，并决定修改教案。\n\n分集剧情：\n第一"
+  },
+  "issue_histogram": {
+    "critical": 1,
+    "major": 1,
+    "minor": 4
+  }
+}

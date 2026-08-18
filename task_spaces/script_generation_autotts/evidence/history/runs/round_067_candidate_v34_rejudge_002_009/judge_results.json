@@ -1,0 +1,112 @@
+[
+  {
+    "case_id": "script_002",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v34",
+    "script_path": "runs/round_067_candidate_v34_rejudge_002_009/scripts/script_002_beta_0p5.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1752,
+      "completion_tokens": 2708,
+      "total_tokens": 4460
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 82.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 92.0,
+        "dialogue_scene": 80.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本约900字符，符合长度，要素齐全。"
+      },
+      "strengths": [
+        "反转合理，以抗压训练为真相，既意外又贴合教育主题，铺垫充分。",
+        "人物动机清晰，李明从质疑到理解成长弧线完整，师生冲突自然。",
+        "结构紧凑，分集剧情起承转合清晰，适合短剧节奏。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "主题深度",
+          "description": "AI欺骗训练未探讨伦理争议，结局略显说教。",
+          "suggestion": "在余韵中加入学生对训练方式的简短争议，体现复杂性。"
+        },
+        {
+          "severity": "minor",
+          "location": "升级对峙场景",
+          "description": "缺乏具体对白和细节，戏剧张力依赖叙述。",
+          "suggestion": "补充李明与老师的关键对话片段，增强可拍性。"
+        }
+      ],
+      "revision_advice": [
+        "增加对训练方式的争议讨论，平衡说教感。",
+        "为关键场景补充对白，增强人物感染力。",
+        "让真相揭示更自然，减少对巧合元素的依赖。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，因果清晰，反转意外合理。人物有动机和弧线，结构完整。略欠对话具体性和伦理深度，但整体良好，可作为初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 82,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 92,\n    \"dialogue_scene\": 80,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本约900字符，符合长度，要素齐全。\"\n  },\n  \"strengths\": [\n    \"反转合理，以抗压训练为真相，既意外又贴合教育主题，铺垫充分。\",\n    \"人物动机清晰，李明从质疑到理解成长弧线完整，师生冲突自然。\",\n    \"结构紧凑，分集剧情起承转合清晰，适合短剧节奏。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"主题深度\",\n      \"description\": \"AI欺骗训练未探讨伦理争议，结局略显说教。\",\n      \"suggestion\": \"在余韵中加入学生对训练方式的简短争议，体现复杂性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"升级对峙场景\",\n      \"description\": \"缺乏具体对白和细节，戏剧张力依赖叙述。\",\n      \"suggestion\": \"补充李明与老师的关键对话片段，增强可拍性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加对训练方式的争议讨论，平衡说教感。\",\n    \"为关键场景补充对白，增强人物感染力。\",\n    \"让真相揭示更自然，减少对巧合元素的依赖。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，因果清晰，反转意外合理。人物有动机和弧线，结构完整。略欠对话具体性和伦理深度，但整体良好，可作为初稿。\"\n}"
+  },
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v34",
+    "script_path": "runs/round_067_candidate_v34_rejudge_002_009/scripts/script_009_beta_0p5.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1854,
+      "completion_tokens": 2487,
+      "total_tokens": 4341
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 80.0,
+        "character_depth": 85.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 90.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "幽默对白自然生动，如“幼儿园级别”“废纸就该扔了”贴合人物性格。",
+        "人物分工明确，老王作为吐槽担当增加了喜剧节奏和代入感。",
+        "五集结构紧凑，起承转合完整，结尾回归共享学习的温情主题。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三集结尾小美递笔记",
+          "description": "小美从长期占座者突然主动分享笔记，转变稍显突兀，缺乏细节铺垫。",
+          "suggestion": "可在前段增加小美观察阿明努力的小动作，暗示态度松动，使转折更自然。"
+        }
+      ],
+      "revision_advice": [
+        "强化小美心态转变的细节，如加入她暗中关注阿明的镜头。",
+        "可增加其他自习室同学的反应，烘托抢座战的喜剧氛围。",
+        "结尾可简要提及三人成绩进步，让主题“合作出效率”更扎实。"
+      ],
+      "scoring_rationale": "剧本完整遵循硬约束，对白幽默，结构清晰，人物分工明确。加权得分87，属良好初稿，主要不足为小美转折铺垫稍弱，但整体因果和喜剧感合格。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 80,\n    \"character_depth\": 85,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 90,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"幽默对白自然生动，如“幼儿园级别”“废纸就该扔了”贴合人物性格。\",\n    \"人物分工明确，老王作为吐槽担当增加了喜剧节奏和代入感。\",\n    \"五集结构紧凑，起承转合完整，结尾回归共享学习的温情主题。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三集结尾小美递笔记\",\n      \"description\": \"小美从长期占座者突然主动分享笔记，转变稍显突兀，缺乏细节铺垫。\",\n      \"suggestion\": \"可在前段增加小美观察阿明努力的小动作，暗示态度松动，使转折更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化小美心态转变的细节，如加入她暗中关注阿明的镜头。\",\n    \"可增加其他自习室同学的反应，烘托抢座战的喜剧氛围。\",\n    \"结尾可简要提及三人成绩进步，让主题“合作出效率”更扎实。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循硬约束，对白幽默，结构清晰，人物分工明确。加权得分87，属良好初稿，主要不足为小美转折铺垫稍弱，但整体因果和喜剧感合格。\"\n}"
+  }
+]

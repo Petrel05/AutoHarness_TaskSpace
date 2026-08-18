@@ -1,0 +1,191 @@
+[
+  {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v51",
+    "script_path": "runs/round_144_candidate_v51_script007_repeats3/scripts/script_007_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1200,
+      "completion_tokens": 1360,
+      "total_tokens": 2560
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 80.0,
+        "theme_depth": 78.0,
+        "character_depth": 80.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 70.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约950，元素齐全，输出格式完整。"
+      },
+      "strengths": [
+        "结局温暖有成长感，自然完成从孤独到友谊的转变。",
+        "图书馆爷爷形象神秘克制，不解释魔法，留下想象空间。",
+        "用草屑、泥印等道具强化虚实交织，适合儿童理解。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情3：小明拿出太阳能电池片",
+          "description": "电池片来源缺失，只在未来城市扶起女孩，未提及获得电池片，逻辑断裂。",
+          "suggestion": "增加小明扶女孩时对方赠送或自己捡到发光电池片的细节，铺垫归还证据。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情4：小美从嘲笑到好奇转变",
+          "description": "小美态度转折过快，缺乏内心挣扎，削弱人物立体感。",
+          "suggestion": "在第3集结尾增加小美独自把玩电池片、陷入沉思的片段，使转变更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "全文对白稀少，以叙述为主",
+          "description": "关键冒险场景（草原、龙宫）几乎无对话，削弱儿童剧的生动性和角色互动。",
+          "suggestion": "在草原呐喊、龙宫保护小美时加入简短有力的童言对话，增强感染力。"
+        }
+      ],
+      "revision_advice": [
+        "补充道具（电池片）获得过程，强化逻辑因果。",
+        "在嘲笑与好奇之间插入小美视角的内心戏，增加人物弧光。",
+        "为每集高潮添加3-4句角色对话，提升场面活泼度。"
+      ],
+      "scoring_rationale": "完美遵循格式与硬约束，主题积极。但部分情节衔接生硬（电池片来源），对白缺失导致场面偏干，人物转变稍快。整体完成度高，适合儿童奇幻短剧基本要求。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 80,\n    \"theme_depth\": 78,\n    \"character_depth\": 80,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 70,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约950，元素齐全，输出格式完整。\"\n  },\n  \"strengths\": [\n    \"结局温暖有成长感，自然完成从孤独到友谊的转变。\",\n    \"图书馆爷爷形象神秘克制，不解释魔法，留下想象空间。\",\n    \"用草屑、泥印等道具强化虚实交织，适合儿童理解。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情3：小明拿出太阳能电池片\",\n      \"description\": \"电池片来源缺失，只在未来城市扶起女孩，未提及获得电池片，逻辑断裂。\",\n      \"suggestion\": \"增加小明扶女孩时对方赠送或自己捡到发光电池片的细节，铺垫归还证据。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情4：小美从嘲笑到好奇转变\",\n      \"description\": \"小美态度转折过快，缺乏内心挣扎，削弱人物立体感。\",\n      \"suggestion\": \"在第3集结尾增加小美独自把玩电池片、陷入沉思的片段，使转变更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全文对白稀少，以叙述为主\",\n      \"description\": \"关键冒险场景（草原、龙宫）几乎无对话，削弱儿童剧的生动性和角色互动。\",\n      \"suggestion\": \"在草原呐喊、龙宫保护小美时加入简短有力的童言对话，增强感染力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充道具（电池片）获得过程，强化逻辑因果。\",\n    \"在嘲笑与好奇之间插入小美视角的内心戏，增加人物弧光。\",\n    \"为每集高潮添加3-4句角色对话，提升场面活泼度。\"\n  ],\n  \"scoring_rationale\": \"完美遵循格式与硬约束，主题积极。但部分情节衔接生硬（电池片来源），对白缺失导致场面偏干，人物转变稍快。整体完成度高，适合儿童奇幻短剧基本要求。\"\n}"
+  },
+  {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v51",
+    "script_path": "runs/round_144_candidate_v51_script007_repeats3/scripts/script_007_beta_0p5_sample_02.md",
+    "overall_score": 83.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1809,
+      "completion_tokens": 2141,
+      "total_tokens": 3950
+    },
+    "judge": {
+      "overall_score": 83.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 75.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "儿童视角的成长主题温暖积极，结局体现勇敢与分享。",
+        "古今未来人物互动带来时空交错的新鲜感。",
+        "四段分集结构清晰，节奏适合短剧呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第三段：误解与危机",
+          "description": "照片中出现小云和小明的未来合影缺乏前因铺垫，因果关系断裂。",
+          "suggestion": "增加情节说明时空书能记录交汇瞬间的回忆。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段：误解与危机",
+          "description": "砸书突然引发图书馆震动，未解释动作如何影响时空。",
+          "suggestion": "铺垫书是时空门核心，外力破坏会引发不稳定。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段：林老师台词",
+          "description": "“时间宝石在你们心里”解决方案口号化，缺乏具象展示。",
+          "suggestion": "让小明分享自己与图书馆的温暖回忆来触发宝石效果。"
+        }
+      ],
+      "revision_advice": [
+        "铺垫时空图书馆的运行规则，如照片的预言性形成闭环。",
+        "细化小明内心转变的具象动作，代替抽象心理描述。",
+        "优化对白，减少直接说教，通过角色互动自然表露主题。"
+      ],
+      "scoring_rationale": "任务遵循度高，主题与结构完整。但关键转折的因果铺垫薄弱，核心冲突解决偏概念化，影响整体逻辑力与可信度。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 83,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 75,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"儿童视角的成长主题温暖积极，结局体现勇敢与分享。\",\n    \"古今未来人物互动带来时空交错的新鲜感。\",\n    \"四段分集结构清晰，节奏适合短剧呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第三段：误解与危机\",\n      \"description\": \"照片中出现小云和小明的未来合影缺乏前因铺垫，因果关系断裂。\",\n      \"suggestion\": \"增加情节说明时空书能记录交汇瞬间的回忆。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段：误解与危机\",\n      \"description\": \"砸书突然引发图书馆震动，未解释动作如何影响时空。\",\n      \"suggestion\": \"铺垫书是时空门核心，外力破坏会引发不稳定。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段：林老师台词\",\n      \"description\": \"“时间宝石在你们心里”解决方案口号化，缺乏具象展示。\",\n      \"suggestion\": \"让小明分享自己与图书馆的温暖回忆来触发宝石效果。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"铺垫时空图书馆的运行规则，如照片的预言性形成闭环。\",\n    \"细化小明内心转变的具象动作，代替抽象心理描述。\",\n    \"优化对白，减少直接说教，通过角色互动自然表露主题。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，主题与结构完整。但关键转折的因果铺垫薄弱，核心冲突解决偏概念化，影响整体逻辑力与可信度。\"\n}"
+  },
+  {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v51",
+    "script_path": "runs/round_144_candidate_v51_script007_repeats3/scripts/script_007_beta_0p5_sample_03.md",
+    "overall_score": 80.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1760,
+      "completion_tokens": 2965,
+      "total_tokens": 4725
+    },
+    "judge": {
+      "overall_score": 80.0,
+      "dimension_scores": {
+        "task_following": 80.0,
+        "logic_causality": 82.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 83.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 80.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "实际字数约770，略低于800字要求。"
+      },
+      "strengths": [
+        "主题积极温暖，通过帮助他人实现自我成长，避免说教。",
+        "诗句补全的转折有铺垫且合理，结尾温馨留有想象空间。",
+        "结构完整，分场清晰，易于短剧呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "全文长度",
+          "description": "剧本总字数约770，不满足800-1100字要求。",
+          "suggestion": "扩充场景细节或对话，将字数补至最低800字。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情第二场到第三场",
+          "description": "直接给出前三句诗，未展示寻找过程，导致“找诗”情节跳跃。",
+          "suggestion": "添加简短寻找桥段，如从书中发现线索，使逻辑更连贯。"
+        }
+      ],
+      "revision_advice": [
+        "增加约30-50字，可在对话或环境描写中丰富，达标长度。",
+        "补充小鹿和小墨尝试寻找前三句诗的互动，强化因果。",
+        "适度强化张爷爷的引导作用，使人物行为更有支撑。"
+      ],
+      "scoring_rationale": "任务基本遵循，主题与成长元素表达良好，结构完整。字数略不足，寻诗过程缺失影响逻辑细部。整体达标，可作初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 80,\n  \"dimension_scores\": {\n    \"task_following\": 80,\n    \"logic_causality\": 82,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 83,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 80,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"实际字数约770，略低于800字要求。\"\n  },\n  \"strengths\": [\n    \"主题积极温暖，通过帮助他人实现自我成长，避免说教。\",\n    \"诗句补全的转折有铺垫且合理，结尾温馨留有想象空间。\",\n    \"结构完整，分场清晰，易于短剧呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"全文长度\",\n      \"description\": \"剧本总字数约770，不满足800-1100字要求。\",\n      \"suggestion\": \"扩充场景细节或对话，将字数补至最低800字。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第二场到第三场\",\n      \"description\": \"直接给出前三句诗，未展示寻找过程，导致“找诗”情节跳跃。\",\n      \"suggestion\": \"添加简短寻找桥段，如从书中发现线索，使逻辑更连贯。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加约30-50字，可在对话或环境描写中丰富，达标长度。\",\n    \"补充小鹿和小墨尝试寻找前三句诗的互动，强化因果。\",\n    \"适度强化张爷爷的引导作用，使人物行为更有支撑。\"\n  ],\n  \"scoring_rationale\": \"任务基本遵循，主题与成长元素表达良好，结构完整。字数略不足，寻诗过程缺失影响逻辑细部。整体达标，可作初稿。\"\n}"
+  }
+]

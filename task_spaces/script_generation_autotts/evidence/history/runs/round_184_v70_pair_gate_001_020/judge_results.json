@@ -1,0 +1,120 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v70",
+    "script_path": "runs/round_184_v70_pair_gate_001_020/scripts/script_001_beta_0p5_sample_01.md",
+    "overall_score": 91.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1811,
+      "completion_tokens": 1900,
+      "total_tokens": 3711
+    },
+    "judge": {
+      "overall_score": 91.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 92.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "硬约束全部满足，元素完整。"
+      },
+      "strengths": [
+        "悬念铺设层层递进，从疑虑到跟踪再揭真相，转折合理且情感落地温暖。",
+        "人物动机清晰，小陈的孤独感与林婉的思念形成共鸣，关系变化自然。",
+        "分集结构完整，起承转合清晰，场景动作与对白设计适合微电影拍摄。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第一段",
+          "description": "订单来源未说明是外卖平台或自助机，可能造成便利店运营逻辑的短暂困惑。",
+          "suggestion": "可加一句‘这是线上自助点单，顾客支付后店内存根’之类解释，增强现实感。"
+        }
+      ],
+      "revision_advice": [
+        "强化订单生成的技术合理性，如增加屏幕显示或提示音细节。",
+        "店长的戏份可稍增，使其态度转变成为小陈改变的侧面烘托。",
+        "结尾可加一个订单打印机重新启动的小细节，象征生活继续但善意回归。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，悬疑结构清晰，主题以孤独与纪念展开，情感层次丰富。误导线索有效，最终解释合理且温暖。人物动机扎实，对话可拍性强。仅订单来源交代稍欠明确，属轻微瑕疵。整体为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 91,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 92,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"硬约束全部满足，元素完整。\"\n  },\n  \"strengths\": [\n    \"悬念铺设层层递进，从疑虑到跟踪再揭真相，转折合理且情感落地温暖。\",\n    \"人物动机清晰，小陈的孤独感与林婉的思念形成共鸣，关系变化自然。\",\n    \"分集结构完整，起承转合清晰，场景动作与对白设计适合微电影拍摄。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第一段\",\n      \"description\": \"订单来源未说明是外卖平台或自助机，可能造成便利店运营逻辑的短暂困惑。\",\n      \"suggestion\": \"可加一句‘这是线上自助点单，顾客支付后店内存根’之类解释，增强现实感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化订单生成的技术合理性，如增加屏幕显示或提示音细节。\",\n    \"店长的戏份可稍增，使其态度转变成为小陈改变的侧面烘托。\",\n    \"结尾可加一个订单打印机重新启动的小细节，象征生活继续但善意回归。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，悬疑结构清晰，主题以孤独与纪念展开，情感层次丰富。误导线索有效，最终解释合理且温暖。人物动机扎实，对话可拍性强。仅订单来源交代稍欠明确，属轻微瑕疵。整体为高质量初稿。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v70",
+    "script_path": "runs/round_184_v70_pair_gate_001_020/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 78.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1490,
+      "completion_tokens": 2039,
+      "total_tokens": 3529
+    },
+    "judge": {
+      "overall_score": 78.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 72.0,
+        "theme_depth": 85.0,
+        "character_depth": 75.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "分集剧情以场景体呈现符合短剧惯例，所有元素齐全。"
+      },
+      "strengths": [
+        "梦境与现实的对照细腻，情感张力饱满，尤其是公园对话的温柔与醒来后的空洞形成强烈反差。",
+        "以记忆为代价换取欢愉的设定挖掘了存在与自我认同的哲学困境，主题发人深省。",
+        "开放式结局干净利落，最后一句‘你还记得我吗？’的留白和药瓶静立的画面耐人寻味。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第二段：手机日志被空白覆盖",
+          "description": "记忆提取导致物理文字消失，破坏现实逻辑，使科幻设定偏向奇幻。",
+          "suggestion": "改为日志仍存在但他无法理解内容，或记录时大脑已遗忘导致笔记混乱，更合理。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段：医生坦白动机薄弱",
+          "description": "医生明知副作用却不阻止试验，仅说‘无力阻止’，未交代其深层原因。",
+          "suggestion": "增补背景，如她被利益或上级胁迫，或过去过错使她默许，让矛盾更真实。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段：药瓶小字‘美好，值得遗忘’",
+          "description": "直接点题像标语，削弱含蓄美感，与全篇克制基调稍有不搭。",
+          "suggestion": "以林息的无意识动作或环境细节暗示主题，如他反复擦去相框灰尘却困惑。"
+        }
+      ],
+      "revision_advice": [
+        "清理记忆提取对实体媒介的影响规则，保持科幻设定的内在一致，用认知盲区代替物理消失。",
+        "为医生添加极简的前史暗示，如一封工牌下的旧照片或一句欲言又止的道歉，增强厚度。",
+        "结局的哲思可通过镜头语言传递，避免角色或道具直接说出主题金句，让余味更绵长。"
+      ],
+      "scoring_rationale": "剧本紧扣安眠药窃取记忆的设定，情感真挚，主题有哲思深度，结构完整且留白得当。但日志物理消失的逻辑瑕疵和医生动机单薄一定程度上削弱了可信度与人物立体度，结尾写法稍欠克制。整体完成度良好，值得打磨提升。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 78,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 72,\n    \"theme_depth\": 85,\n    \"character_depth\": 75,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"分集剧情以场景体呈现符合短剧惯例，所有元素齐全。\"\n  },\n  \"strengths\": [\n    \"梦境与现实的对照细腻，情感张力饱满，尤其是公园对话的温柔与醒来后的空洞形成强烈反差。\",\n    \"以记忆为代价换取欢愉的设定挖掘了存在与自我认同的哲学困境，主题发人深省。\",\n    \"开放式结局干净利落，最后一句‘你还记得我吗？’的留白和药瓶静立的画面耐人寻味。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第二段：手机日志被空白覆盖\",\n      \"description\": \"记忆提取导致物理文字消失，破坏现实逻辑，使科幻设定偏向奇幻。\",\n      \"suggestion\": \"改为日志仍存在但他无法理解内容，或记录时大脑已遗忘导致笔记混乱，更合理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段：医生坦白动机薄弱\",\n      \"description\": \"医生明知副作用却不阻止试验，仅说‘无力阻止’，未交代其深层原因。\",\n      \"suggestion\": \"增补背景，如她被利益或上级胁迫，或过去过错使她默许，让矛盾更真实。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段：药瓶小字‘美好，值得遗忘’\",\n      \"description\": \"直接点题像标语，削弱含蓄美感，与全篇克制基调稍有不搭。\",\n      \"suggestion\": \"以林息的无意识动作或环境细节暗示主题，如他反复擦去相框灰尘却困惑。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"清理记忆提取对实体媒介的影响规则，保持科幻设定的内在一致，用认知盲区代替物理消失。\",\n    \"为医生添加极简的前史暗示，如一封工牌下的旧照片或一句欲言又止的道歉，增强厚度。\",\n    \"结局的哲思可通过镜头语言传递，避免角色或道具直接说出主题金句，让余味更绵长。\"\n  ],\n  \"scoring_rationale\": \"剧本紧扣安眠药窃取记忆的设定，情感真挚，主题有哲思深度，结构完整且留白得当。但日志物理消失的逻辑瑕疵和医生动机单薄一定程度上削弱了可信度与人物立体度，结尾写法稍欠克制。整体完成度良好，值得打磨提升。\"\n}"
+  }
+]

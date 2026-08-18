@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v9",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_011_candidate_v9_full_beta05/candidate_reflective_blueprint_v9_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 20,
+  "record_count": 20,
+  "mean_quality": 72.1,
+  "mean_quality_valid_judges": 84.82352941176471,
+  "valid_judge_count": 17,
+  "invalid_judge_count": 3,
+  "production_tokens": 128063,
+  "judge_tokens": 76981,
+  "direct_baseline_tokens": 128063,
+  "penalty_weight": 2.0,
+  "utility": 72.1,
+  "by_beta": {
+    "0.5": {
+      "case_count": 20,
+      "mean_quality": 72.1,
+      "mean_quality_valid_judges": 84.82352941176471,
+      "valid_judge_count": 17,
+      "invalid_judge_count": 3,
+      "production_tokens": 128063,
+      "judge_tokens": 76981,
+      "utility": 72.1
+    }
+  },
+  "best_record": {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "overall_score": 91.0,
+    "production_tokens": 4036,
+    "script_preview": "标题：《旧手机里的沉默》\n\n**具体主题**  \n代际误解源于沟通缺位——父亲将已故妻子的旧手机视为情感载体，女儿却误以为这是父亲对过去的执念，实则手机里藏着她童年时期父亲录制的成长录音。故事揭示：最深的爱往往藏在最沉默的角落，只有放下对立才能听见彼此。\n\n**人物表**  \n1. **父亲林建国（50岁）**：退休工匠，沉默寡言。动机：保留女儿6-12岁每年生日录音，计划在女儿婚礼时播放，以此弥补缺席的陪伴。  \n2. **女儿林小雨（25岁）**：城市白领，强势独立。动机：认为父亲沉溺旧情、忽视自己，想用删除手机数据逼迫父亲“向前看”。  \n3. **邻居张姨（60岁）**：知情人，曾帮父亲备份录音。动机：在关键时刻提供密码线索，推动转折。\n\n**故事大纲**  \n小雨回家撞见父亲对着旧手机落泪，争吵中父亲拒绝扔掉手机。小雨偷走手机试图格式化，因密码错误触发“10次错误自动擦除”警告，误以为父亲藏有私密视频，冲突激化。张姨告知密码是女儿生日倒写，并说出录音真相。小雨输入密码听到童年录音，父亲播放最后一则婚礼祝福录音，两人相拥和解。\n\n**分集剧情**  \n1. **引子/谜团出现*"
+  },
+  "issue_histogram": {
+    "critical": 4,
+    "major": 4,
+    "minor": 33
+  }
+}

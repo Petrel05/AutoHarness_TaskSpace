@@ -1,0 +1,51 @@
+[
+  {
+    "case_id": "script_042_30ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v2_obligation_ledger",
+    "script_path": "runs/long30_v2_script042_obligation_ledger/scripts/script_042_30ep_beta_0p5_sample_01.md",
+    "overall_score": 0.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1338,
+      "completion_tokens": 480,
+      "total_tokens": 1818
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {
+        "task_following": 0.0,
+        "logic_causality": 0.0,
+        "theme_depth": 0.0,
+        "character_depth": 0.0,
+        "twist_suspense": 0.0,
+        "structure_completeness": 0.0,
+        "dialogue_scene": 0.0,
+        "originality": 0.0
+      },
+      "constraint_check": {
+        "format_complete": false,
+        "length_ok": false,
+        "required_elements_ok": false,
+        "notes": "剧本内容完全为空，未提供任何文本，所有硬约束均未满足。"
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "整体",
+          "description": "未生成任何剧本内容，完全缺失。",
+          "suggestion": "需根据任务要求撰写完整30集剧本，包含所有必需元素。"
+        }
+      ],
+      "revision_advice": [
+        "请提供包含标题、主题、人物表、大纲和分集剧情的完整剧本。",
+        "确保满足集数、字数、人物数等硬约束，并融入必需元素。",
+        "严格按照输出格式撰写，每集须有完整推进和选择。"
+      ],
+      "scoring_rationale": "因待评价剧本为空，无法评估任何剧作维度，故所有维度得分为0。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 0,\n  \"dimension_scores\": {\n    \"task_following\": 0,\n    \"logic_causality\": 0,\n    \"theme_depth\": 0,\n    \"character_depth\": 0,\n    \"twist_suspense\": 0,\n    \"structure_completeness\": 0,\n    \"dialogue_scene\": 0,\n    \"originality\": 0\n  },\n  \"constraint_check\": {\n    \"format_complete\": false,\n    \"length_ok\": false,\n    \"required_elements_ok\": false,\n    \"notes\": \"剧本内容完全为空，未提供任何文本，所有硬约束均未满足。\"\n  },\n  \"strengths\": [],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"整体\",\n      \"description\": \"未生成任何剧本内容，完全缺失。\",\n      \"suggestion\": \"需根据任务要求撰写完整30集剧本，包含所有必需元素。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"请提供包含标题、主题、人物表、大纲和分集剧情的完整剧本。\",\n    \"确保满足集数、字数、人物数等硬约束，并融入必需元素。\",\n    \"严格按照输出格式撰写，每集须有完整推进和选择。\"\n  ],\n  \"scoring_rationale\": \"因待评价剧本为空，无法评估任何剧作维度，故所有维度得分为0。\"\n}"
+  }
+]

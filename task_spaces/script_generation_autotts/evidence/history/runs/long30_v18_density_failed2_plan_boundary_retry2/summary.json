@@ -1,0 +1,65 @@
+{
+  "workflow_name": "long30_v18_invariant_fact_assertion",
+  "workflow_path": "workflows/long30_v18_invariant_workflow.py",
+  "workflow_snapshot": "runs/long30_v18_density_failed2_plan_boundary_retry2/workflow_snapshot.py",
+  "workflow_dependencies": [],
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v18_density_failed2_plan_boundary_retry2/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_039b_30ep_table_30years",
+    "script_042b_30ep_youth_esports_team"
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 2,
+  "mean_quality": 84.0,
+  "mean_quality_valid_judges": 84.0,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 1640746,
+  "judge_tokens": 47591,
+  "records_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/records.jsonl",
+  "judge_results_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/judge_results.json",
+  "scripts_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/scripts",
+  "llm_checkpoint_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/llm_checkpoint.jsonl",
+  "stage_events_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/stage_events.jsonl",
+  "stage_outputs_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/stage_outputs",
+  "live_monitor_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/live.html",
+  "review_index_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/review_index.html",
+  "review_index_markdown_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/review_index.md",
+  "diagnostics_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/diagnostics.html",
+  "diagnostics_markdown_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/diagnostics.md",
+  "diagnostics_json_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/diagnostics.json",
+  "batch_reviews_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/batch_reviews",
+  "reflection_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/reflection.md",
+  "reflection_template_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_longform_consistency_audit_v2",
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 84.0,
+      "mean_quality_valid_judges": 84.0,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 1640746,
+      "judge_tokens": 47591,
+      "utility": 84.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_039b_30ep_table_30years",
+    "beta": 0.5,
+    "overall_score": 85.0,
+    "production_tokens": 788094,
+    "script_preview": "标题：餐桌上的三十年\n\n具体主题：一张餐桌见证三代人三十年的误解、冲突、生死、离散与和解，家庭关系在沉默与爆发中重塑\n\n人物表：\n- 陈建国：父亲，一家之主，退休工人，固执沉默；不善言辞，用行动表达爱，但常被误解；极度重视餐桌礼仪和家庭秩序；关系/轨迹：从专制家长到学会倾听，临终前坦白隐藏二十年的秘密 李秀英（妻子，压抑情感）；陈明远（长子，冲突最多）；陈晓芳（长女，偏爱对象）；陈明杰（次子，最像自己）\n- 李秀英：母亲，家庭主妇，隐忍调和者；温柔但内心有力量，总是用饭菜传递情感，对丈夫的专制有怨但从未反抗；关系/轨迹：从被动顺从到主动打破沉默，最终在丈夫去世后重建自我 陈建国（丈夫，复杂感情）；陈明远（长子，愧疚之源）；陈晓芳（长女，理解者）；陈明杰（次子，护短对象）\n- 陈明远：长子，叛逆者，离家出走的建筑师；聪明敏感，少年时因误解与父亲决裂，二十年后才回归餐桌；关系/轨迹：从逃离家庭到主动修复关系，最终继承父亲的遗志（重建老宅） 陈建国（父亲，恨与爱的矛盾）；李秀英（母亲，牵挂）；陈晓芳（妹妹，同盟）；陈明杰（弟弟，嫉妒）\n- 陈晓芳：长女，教师，家庭的粘合剂；善解人意，总在冲突"
+  },
+  "issue_histogram": {
+    "minor": 6
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

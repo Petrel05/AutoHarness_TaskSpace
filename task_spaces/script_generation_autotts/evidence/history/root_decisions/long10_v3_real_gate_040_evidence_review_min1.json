@@ -1,0 +1,161 @@
+{
+  "records_path": "runs/long10_v3_real_gate_040/records.jsonl",
+  "workflow_names": [
+    "long10_v3"
+  ],
+  "record_count": 1,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "include_invalid": false,
+  "min_case_support": 1,
+  "families": [
+    {
+      "family": "length_constraint",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "critical": 1
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 62.0,
+          "judge_valid_json": true,
+          "severity": "critical",
+          "location": "全剧",
+          "description": "总长度仅1604字符，远低于2200字要求，单集内容过于单薄。",
+          "suggestion": "需大幅扩充每集场面、对白和心理活动，达到单集150-400字标准。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 62.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "人物表及全剧",
+          "description": "人物性格较扁平，动机简单，缺乏层次变化。",
+          "suggestion": "增加人物背景细节和内心矛盾，使行为更立体可信。"
+        }
+      ]
+    },
+    {
+      "family": "character_depth",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 62.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "人物表及全剧",
+          "description": "人物性格较扁平，动机简单，缺乏层次变化。",
+          "suggestion": "增加人物背景细节和内心矛盾，使行为更立体可信。"
+        }
+      ]
+    }
+  ],
+  "mechanism_candidates": [
+    {
+      "family": "length_constraint",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "critical": 1
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 62.0,
+          "judge_valid_json": true,
+          "severity": "critical",
+          "location": "全剧",
+          "description": "总长度仅1604字符，远低于2200字要求，单集内容过于单薄。",
+          "suggestion": "需大幅扩充每集场面、对白和心理活动，达到单集150-400字标准。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 62.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "人物表及全剧",
+          "description": "人物性格较扁平，动机简单，缺乏层次变化。",
+          "suggestion": "增加人物背景细节和内心矛盾，使行为更立体可信。"
+        }
+      ]
+    },
+    {
+      "family": "character_depth",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 62.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "人物表及全剧",
+          "description": "人物性格较扁平，动机简单，缺乏层次变化。",
+          "suggestion": "增加人物背景细节和内心矛盾，使行为更立体可信。"
+        }
+      ]
+    }
+  ],
+  "evaluation_infrastructure_candidates": [],
+  "single_case_observations": []
+}

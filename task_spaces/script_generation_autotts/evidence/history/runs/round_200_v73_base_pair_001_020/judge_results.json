@@ -1,0 +1,120 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v73",
+    "script_path": "runs/round_200_v73_base_pair_001_020/scripts/script_001_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1828,
+      "completion_tokens": 2992,
+      "total_tokens": 4820
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 85.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 85.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "标题仅填写“标题”二字，缺乏实质片名，格式存在但内容不完整；其余元素齐全。"
+      },
+      "strengths": [
+        "悬念设置层层递进，利用监控模糊、老陈反常等误导线索，直到林小姐现身揭开真相。",
+        "以梦游症自动下单为核心解释，既意外又充满温情，主题从猜疑转向守护，层次自然。",
+        "人物动机清晰，阿杰从执着追查到愧疚转变，老陈表面冷漠实则关怀，转变可信。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "标题部分",
+          "description": "剧本标题仅填写“标题”二字，缺少具体片名，影响结构完整性和辨识度。",
+          "suggestion": "补充一个贴合主题的标题，如《午夜守梦人》或《订单谜踪》，增强作品感。"
+        }
+      ],
+      "revision_advice": [
+        "为剧本添加一个具体、有吸引力的标题，紧扣午夜订单与守护主题。",
+        "可补充便利店日常细节（如其他顾客、午夜氛围），增强真实感和场景可拍性。",
+        "结局部分可稍加笔触展现阿杰的内心成长，突出从质疑到主动守护的升华。"
+      ],
+      "scoring_rationale": "剧本完整回应用户任务，逻辑因果清晰，人物立体，转折合理且温情，具备悬疑与情感层次。标题空缺是唯一明显疏漏，不影响核心质量，故评为良好偏上。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 85,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 85,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"标题仅填写“标题”二字，缺乏实质片名，格式存在但内容不完整；其余元素齐全。\"\n  },\n  \"strengths\": [\n    \"悬念设置层层递进，利用监控模糊、老陈反常等误导线索，直到林小姐现身揭开真相。\",\n    \"以梦游症自动下单为核心解释，既意外又充满温情，主题从猜疑转向守护，层次自然。\",\n    \"人物动机清晰，阿杰从执着追查到愧疚转变，老陈表面冷漠实则关怀，转变可信。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"标题部分\",\n      \"description\": \"剧本标题仅填写“标题”二字，缺少具体片名，影响结构完整性和辨识度。\",\n      \"suggestion\": \"补充一个贴合主题的标题，如《午夜守梦人》或《订单谜踪》，增强作品感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为剧本添加一个具体、有吸引力的标题，紧扣午夜订单与守护主题。\",\n    \"可补充便利店日常细节（如其他顾客、午夜氛围），增强真实感和场景可拍性。\",\n    \"结局部分可稍加笔触展现阿杰的内心成长，突出从质疑到主动守护的升华。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应用户任务，逻辑因果清晰，人物立体，转折合理且温情，具备悬疑与情感层次。标题空缺是唯一明显疏漏，不影响核心质量，故评为良好偏上。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v73",
+    "script_path": "runs/round_200_v73_base_pair_001_020/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 80.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1559,
+      "completion_tokens": 2590,
+      "total_tokens": 4149
+    },
+    "judge": {
+      "overall_score": 80.0,
+      "dimension_scores": {
+        "task_following": 70.0,
+        "logic_causality": 85.0,
+        "theme_depth": 85.0,
+        "character_depth": 75.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 70.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": false,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "标题字段为空，不符合输出格式要求；其他约束均满足。"
+      },
+      "strengths": [
+        "核心悖论——以记忆换美梦，直指逃避痛苦与丧失自我之间的哲思张力。",
+        "开放式结局处理得克制而有力，视觉意象（药瓶、月光）强化了悬念。",
+        "细节描写沉稳，如钥匙握在手中却以为丢失，精准呈现记忆错位的恐怖感。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "剧本开头“标题”字段",
+          "description": "标题完全缺失，不符合硬性要求的输出格式，直接违反任务约束。",
+          "suggestion": "补写一个照应主题的标题，如《梦境燃料》或《遗忘之药》。"
+        },
+        {
+          "severity": "major",
+          "location": "人物表老林部分",
+          "description": "老林动机单薄，仅一句“相信短暂快乐胜过痛苦”，缺少个人背景支撑其执念。",
+          "suggestion": "在人物表中补充老林曾因痛苦经历而转向遗忘哲学的简要前史。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情全篇",
+          "description": "对白占比偏低，多数关键场景以叙述推进，削弱人物直接互动的张力。",
+          "suggestion": "在药店对峙、电话空号等场景增加对话节奏，用对白呈现情绪冲突。"
+        }
+      ],
+      "revision_advice": [
+        "立即为剧本添加一个凝练主题的标题。",
+        "丰富老林的人物前史，使他的价值观更具悲剧说服力。",
+        "在关键情节点增加陈默与小周、老林的对话，增强即时戏剧感。"
+      ],
+      "scoring_rationale": "剧本完整兑现了安眠药、做梦、记忆与开放式结局，哲思设定深刻，结构从悬念到高潮节奏从容。但标题缺失导致格式不符，且对白密度与老林立体度不足，影响了任务遵循与场面表现。整体品质扎实，具有修改成为佳作的基础。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 80,\n  \"dimension_scores\": {\n    \"task_following\": 70,\n    \"logic_causality\": 85,\n    \"theme_depth\": 85,\n    \"character_depth\": 75,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 70,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": false,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"标题字段为空，不符合输出格式要求；其他约束均满足。\"\n  },\n  \"strengths\": [\n    \"核心悖论——以记忆换美梦，直指逃避痛苦与丧失自我之间的哲思张力。\",\n    \"开放式结局处理得克制而有力，视觉意象（药瓶、月光）强化了悬念。\",\n    \"细节描写沉稳，如钥匙握在手中却以为丢失，精准呈现记忆错位的恐怖感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"剧本开头“标题”字段\",\n      \"description\": \"标题完全缺失，不符合硬性要求的输出格式，直接违反任务约束。\",\n      \"suggestion\": \"补写一个照应主题的标题，如《梦境燃料》或《遗忘之药》。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"人物表老林部分\",\n      \"description\": \"老林动机单薄，仅一句“相信短暂快乐胜过痛苦”，缺少个人背景支撑其执念。\",\n      \"suggestion\": \"在人物表中补充老林曾因痛苦经历而转向遗忘哲学的简要前史。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情全篇\",\n      \"description\": \"对白占比偏低，多数关键场景以叙述推进，削弱人物直接互动的张力。\",\n      \"suggestion\": \"在药店对峙、电话空号等场景增加对话节奏，用对白呈现情绪冲突。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"立即为剧本添加一个凝练主题的标题。\",\n    \"丰富老林的人物前史，使他的价值观更具悲剧说服力。\",\n    \"在关键情节点增加陈默与小周、老林的对话，增强即时戏剧感。\"\n  ],\n  \"scoring_rationale\": \"剧本完整兑现了安眠药、做梦、记忆与开放式结局，哲思设定深刻，结构从悬念到高潮节奏从容。但标题缺失导致格式不符，且对白密度与老林立体度不足，影响了任务遵循与场面表现。整体品质扎实，具有修改成为佳作的基础。\"\n}"
+  }
+]

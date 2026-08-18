@@ -1,0 +1,173 @@
+[
+  {
+    "case_id": "script_014",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v53",
+    "script_path": "runs/round_153_candidate_v53_script014_rejudge_invalid2/scripts/script_014_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1275,
+      "completion_tokens": 1918,
+      "total_tokens": 3193
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足"
+      },
+      "strengths": [
+        "以机器人为媒介，将亡妻往事与儿子关爱巧妙融合，情感转折自然动人，结尾和解温暖。",
+        "分集剧情层层递进，谜团、调查、冲突、反转结构清晰，节奏控制得当。",
+        "对白细节丰富，如'碎花裙子''桂花糕'等唤起生活质感，强化记忆点。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段：调查与误导",
+          "description": "老人仅因儿子说'别总跟机器人说话，多出去走走'便误解为要送他去养老院，动机稍显单薄，缺乏更充分的铺垫。",
+          "suggestion": "增加老人对养老院的潜在恐惧或儿子之前的某些暗示，使误解更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四段：真相反转",
+          "description": "老人通过登录管理后台发现录音标注，揭示方式略显生硬，削弱情感冲击。",
+          "suggestion": "可通过儿子亲自讲述或机器人播放录音时触发更自然，例如小暖误播放留言。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表/整体",
+          "description": "儿子李建国只在电话和结尾出现，形象不够丰满，动机仅靠结尾说明。",
+          "suggestion": "增加侧面描写，如老人回忆儿子过去的行为，或通过电话对话透露更多关心细节。"
+        }
+      ],
+      "revision_advice": [
+        "强化儿子李建国的动机铺垫，提前暗示他录入往事，避免信息过于集中结尾。",
+        "优化老人怀疑儿子送养老院的心理逻辑，增加回忆或对话铺垫，使转折更合理。",
+        "考虑让真相揭示方式更富戏剧性，如误触发录音，增强情感反转的自然度。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，温情主题突出，结构清晰；逻辑合理，但儿子形象单薄与误解铺垫不足导致细节略有瑕疵；整体情感真挚，转折有效，人物与对白可圈可点。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足\"\n  },\n  \"strengths\": [\n    \"以机器人为媒介，将亡妻往事与儿子关爱巧妙融合，情感转折自然动人，结尾和解温暖。\",\n    \"分集剧情层层递进，谜团、调查、冲突、反转结构清晰，节奏控制得当。\",\n    \"对白细节丰富，如'碎花裙子''桂花糕'等唤起生活质感，强化记忆点。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段：调查与误导\",\n      \"description\": \"老人仅因儿子说'别总跟机器人说话，多出去走走'便误解为要送他去养老院，动机稍显单薄，缺乏更充分的铺垫。\",\n      \"suggestion\": \"增加老人对养老院的潜在恐惧或儿子之前的某些暗示，使误解更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段：真相反转\",\n      \"description\": \"老人通过登录管理后台发现录音标注，揭示方式略显生硬，削弱情感冲击。\",\n      \"suggestion\": \"可通过儿子亲自讲述或机器人播放录音时触发更自然，例如小暖误播放留言。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表/整体\",\n      \"description\": \"儿子李建国只在电话和结尾出现，形象不够丰满，动机仅靠结尾说明。\",\n      \"suggestion\": \"增加侧面描写，如老人回忆儿子过去的行为，或通过电话对话透露更多关心细节。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化儿子李建国的动机铺垫，提前暗示他录入往事，避免信息过于集中结尾。\",\n    \"优化老人怀疑儿子送养老院的心理逻辑，增加回忆或对话铺垫，使转折更合理。\",\n    \"考虑让真相揭示方式更富戏剧性，如误触发录音，增强情感反转的自然度。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，温情主题突出，结构清晰；逻辑合理，但儿子形象单薄与误解铺垫不足导致细节略有瑕疵；整体情感真挚，转折有效，人物与对白可圈可点。\"\n}"
+  },
+  {
+    "case_id": "script_014",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v53",
+    "script_path": "runs/round_153_candidate_v53_script014_rejudge_invalid2/scripts/script_014_beta_0p5_sample_02.md",
+    "overall_score": 91.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1765,
+      "completion_tokens": 1161,
+      "total_tokens": 2926
+    },
+    "judge": {
+      "overall_score": 91.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 92.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 88.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1050，人物3个，要素齐全，格式完整。"
+      },
+      "strengths": [
+        "情感真挚，以日记连接三代人，从冲突到和解的升华自然动人。",
+        "悬念设置巧妙，机器人说出私密往事引发追问，日记反转为父子情感铺垫。",
+        "人物立体，老王从抗拒到接纳，儿子隐含的孝心与愧疚都有细腻刻画。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集3日记部分",
+          "description": "突然插入大量日记与便利贴，信息密度略高，节奏稍显拥挤。",
+          "suggestion": "可适当分散在前文暗示，如机器人提及时穿插一两个细节，增强递进感。"
+        }
+      ],
+      "revision_advice": [
+        "可增加机器人与老王初期互动的细节，使转折更自然。",
+        "适当精简日记展示内容，避免信息过载。",
+        "结尾收束可稍延长父子对话，深化情感余韵。"
+      ],
+      "scoring_rationale": "任务遵循度高，因果清晰，主题深度足，人物立体，转折有力，结构完整，对白场景可拍性强。局部节奏稍显拥挤，整体为高质量温情短剧。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 91,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 92,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 88,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1050，人物3个，要素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"情感真挚，以日记连接三代人，从冲突到和解的升华自然动人。\",\n    \"悬念设置巧妙，机器人说出私密往事引发追问，日记反转为父子情感铺垫。\",\n    \"人物立体，老王从抗拒到接纳，儿子隐含的孝心与愧疚都有细腻刻画。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集3日记部分\",\n      \"description\": \"突然插入大量日记与便利贴，信息密度略高，节奏稍显拥挤。\",\n      \"suggestion\": \"可适当分散在前文暗示，如机器人提及时穿插一两个细节，增强递进感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可增加机器人与老王初期互动的细节，使转折更自然。\",\n    \"适当精简日记展示内容，避免信息过载。\",\n    \"结尾收束可稍延长父子对话，深化情感余韵。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，因果清晰，主题深度足，人物立体，转折有力，结构完整，对白场景可拍性强。局部节奏稍显拥挤，整体为高质量温情短剧。\"\n}"
+  },
+  {
+    "case_id": "script_014",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v53",
+    "script_path": "runs/round_153_candidate_v53_script014_rejudge_invalid2/scripts/script_014_beta_0p5_sample_03.md",
+    "overall_score": 91.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1803,
+      "completion_tokens": 2710,
+      "total_tokens": 4513
+    },
+    "judge": {
+      "overall_score": 91.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 92.0,
+        "theme_depth": 90.0,
+        "character_depth": 85.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 92.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，要素齐全，字数约1000字。"
+      },
+      "strengths": [
+        "情感反转设计巧妙，妻子与初恋重合带来意外共鸣。",
+        "对白富有画面感，如“夕阳像1987年江边”等台词具有张力。",
+        "结构完整紧凑，四段剧情层层推进，起承转合清晰。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段小光突然播放录音",
+          "description": "缺乏机器人主动播放录音的铺垫，转变略突兀。",
+          "suggestion": "在前期对白中加入小光提示“正在读取深层记忆”等细节。"
+        }
+      ],
+      "revision_advice": [
+        "可增加小光播放录音前的动作或界面提示，强化合理性。",
+        "适当丰富老人初遇往事时的内心挣扎，避免情绪转折过快。",
+        "结尾机器人的转述可更含蓄，减少直白抒情，保留余韵。"
+      ],
+      "scoring_rationale": "任务完成度高，约束全面达成，情感逻辑自洽，反转动人，人物关系清晰。细节铺垫稍弱但整体优秀。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 91,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 92,\n    \"theme_depth\": 90,\n    \"character_depth\": 85,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 92,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，要素齐全，字数约1000字。\"\n  },\n  \"strengths\": [\n    \"情感反转设计巧妙，妻子与初恋重合带来意外共鸣。\",\n    \"对白富有画面感，如“夕阳像1987年江边”等台词具有张力。\",\n    \"结构完整紧凑，四段剧情层层推进，起承转合清晰。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段小光突然播放录音\",\n      \"description\": \"缺乏机器人主动播放录音的铺垫，转变略突兀。\",\n      \"suggestion\": \"在前期对白中加入小光提示“正在读取深层记忆”等细节。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可增加小光播放录音前的动作或界面提示，强化合理性。\",\n    \"适当丰富老人初遇往事时的内心挣扎，避免情绪转折过快。\",\n    \"结尾机器人的转述可更含蓄，减少直白抒情，保留余韵。\"\n  ],\n  \"scoring_rationale\": \"任务完成度高，约束全面达成，情感逻辑自洽，反转动人，人物关系清晰。细节铺垫稍弱但整体优秀。\"\n}"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v30",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_051_candidate_v30_full20_beta05/candidate_reflective_blueprint_v30_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 20,
+  "record_count": 20,
+  "mean_quality": 78.9,
+  "mean_quality_valid_judges": 83.05263157894737,
+  "valid_judge_count": 19,
+  "invalid_judge_count": 1,
+  "production_tokens": 91112,
+  "judge_tokens": 85752,
+  "direct_baseline_tokens": 91112,
+  "penalty_weight": 2.0,
+  "utility": 78.9,
+  "by_beta": {
+    "0.5": {
+      "case_count": 20,
+      "mean_quality": 78.9,
+      "mean_quality_valid_judges": 83.05263157894737,
+      "valid_judge_count": 19,
+      "invalid_judge_count": 1,
+      "production_tokens": 91112,
+      "judge_tokens": 85752,
+      "utility": 78.9
+    }
+  },
+  "best_record": {
+    "case_id": "script_016",
+    "beta": 0.5,
+    "overall_score": 91.0,
+    "production_tokens": 2356,
+    "script_preview": "## 标题\n柜子的温度\n\n## 具体主题\n一座智能快递柜立在村口，成了老人张大爷的“敌人”，却成了孙子小军的“朋友”。一次快递丢失事件，让祖孙之间因技术隔阂产生矛盾，最终通过共同操作柜子、化解误会，双方理解彼此的需求与情感。\n\n## 人物表\n- **张大爷**：65岁，留守老人，固执、节俭，不会用智能手机，怕村里人笑话他“老糊涂”，靠种地和养鸡维持生计。\n- **小军**：17岁，张大爷孙子，暑假回村的高中生，常网购东西寄到村里，性格急躁但内心善良。\n- **王婶**：50岁，村子里的热心人，常义务帮忙收快递，知道张大爷不会用柜子却不好意思开口求助。\n- **快递员小李**：30岁，城里的快递员，每周进村一次，心直口快。\n\n## 故事大纲\n小军暑假回村，每天收到快递让张大爷心生不满，觉得孙子乱花钱、净买些没用的东西。快递柜突然改成智能模式后，张大爷因为不会取件，错把小军的包裹当废纸扔掉，引发祖孙激烈争吵。王婶发现真相后，从中调解，小军才明白爷爷并非故意，而是因为“跟不上”才害怕。最终小军手把手教爷爷用柜子，两人找回包裹里那本爷爷年轻时爱看的书，误会化解。\n\n## 分集剧情\n\n**引子："
+  },
+  "issue_histogram": {
+    "minor": 34,
+    "critical": 2,
+    "major": 3
+  }
+}

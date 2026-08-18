@@ -1,0 +1,120 @@
+[
+  {
+    "case_id": "script_039b_30ep_table_30years",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v16_role_sections_final_reconcile",
+    "script_path": "runs/long30_v17c_repair_loop_two_types/scripts/script_039b_30ep_table_30years_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 16144,
+      "completion_tokens": 2379,
+      "total_tokens": 18523
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 84.0,
+        "character_depth": 85.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 82.0,
+        "originality": 76.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": false,
+        "notes": "表面命中仅含餐桌和家庭冲突；跨越三十年、代际误解、生死离别、和解代价虽在剧情中大量体现但统计显示未命中，情节实质上已覆盖。"
+      },
+      "strengths": [
+        "餐桌作为核心道具贯穿始终，细节变化（砸痕、刻字、信物、修复）有效承载三十年家族创伤与和解，意象高度集中。",
+        "人物动机层层剥露，如母亲的沉默控制、父亲的替罪捐肾、幼子的顶罪自毁，都在不同时空形成因果闭环。",
+        "分集剧情把控精当，每集以餐桌为轴心推进代际关系、经济压力、疾病与离散，时间线与压力曲线清晰可循。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "全局",
+          "description": "必备元素统计显示跨越三十年、代际误解、生死离别、和解代价表面未命中，虽情节层面已覆盖，但关键词出现弱导致机器检测缺失。",
+          "suggestion": "在标题、主题、大纲等显要位置明确嵌入跨越三十年、代际误解、生死离别、和解代价等表述以确保硬约束完全显式匹配。"
+        },
+        {
+          "severity": "minor",
+          "location": "第20-30集",
+          "description": "结局阶段秘密集中揭露（肇事顶罪、捐肾、堕胎）节奏过于密集，部分因果联系依赖后期补叙，削弱前期铺垫的从容度。",
+          "suggestion": "在中期适当穿插细微伏笔，如第12集可增加志远对车祸的隐晦回忆或异常行为，使后期揭露更具水到渠成之感。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表",
+          "description": "周晓琳等重点人物标注为背景轴心，但其戏份及情感重量已达主要人物级别，可能引发人物数统计的模糊性。",
+          "suggestion": "在人物表中明确周晓琳等人物的功能定位（符号性人物或缺席主角），并在备注栏说明不作为常规主要人物数量统计。"
+        }
+      ],
+      "revision_advice": [
+        "在标题、具体主题与故事大纲中显式嵌入跨越三十年、代际误解、生死离别、和解代价等关键词，确保机器检测与人工判断一致。",
+        "调整第20-30集秘密揭露的呼吸节奏，将部分关键因果（如肇事逃逸）的伏笔提前分散到第10-15集，增强悬念铺陈的均衡感。",
+        "优化人物表标注体系，对周晓琳等缺席但在场感强烈的角色补充功能说明，避免因统计口径造成的不必要扣分争议。"
+      ],
+      "scoring_rationale": "严格遵循任务要求完成30集家庭心理剧，餐桌意象贯穿全篇，人物关系复杂且代际创伤线索完整。逻辑因果虽有少量后期补叙集中问题，但整体紧密；主题鲜明，人物立体，转折具冲击力且大多有铺垫。结构完整，对白与场面细节扎实。因需加强硬约束关键词显式对应及伏笔分散，整体评价为良好偏上，给予82分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 84,\n    \"character_depth\": 85,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 82,\n    \"originality\": 76\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": false,\n    \"notes\": \"表面命中仅含餐桌和家庭冲突；跨越三十年、代际误解、生死离别、和解代价虽在剧情中大量体现但统计显示未命中，情节实质上已覆盖。\"\n  },\n  \"strengths\": [\n    \"餐桌作为核心道具贯穿始终，细节变化（砸痕、刻字、信物、修复）有效承载三十年家族创伤与和解，意象高度集中。\",\n    \"人物动机层层剥露，如母亲的沉默控制、父亲的替罪捐肾、幼子的顶罪自毁，都在不同时空形成因果闭环。\",\n    \"分集剧情把控精当，每集以餐桌为轴心推进代际关系、经济压力、疾病与离散，时间线与压力曲线清晰可循。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"全局\",\n      \"description\": \"必备元素统计显示跨越三十年、代际误解、生死离别、和解代价表面未命中，虽情节层面已覆盖，但关键词出现弱导致机器检测缺失。\",\n      \"suggestion\": \"在标题、主题、大纲等显要位置明确嵌入跨越三十年、代际误解、生死离别、和解代价等表述以确保硬约束完全显式匹配。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第20-30集\",\n      \"description\": \"结局阶段秘密集中揭露（肇事顶罪、捐肾、堕胎）节奏过于密集，部分因果联系依赖后期补叙，削弱前期铺垫的从容度。\",\n      \"suggestion\": \"在中期适当穿插细微伏笔，如第12集可增加志远对车祸的隐晦回忆或异常行为，使后期揭露更具水到渠成之感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表\",\n      \"description\": \"周晓琳等重点人物标注为背景轴心，但其戏份及情感重量已达主要人物级别，可能引发人物数统计的模糊性。\",\n      \"suggestion\": \"在人物表中明确周晓琳等人物的功能定位（符号性人物或缺席主角），并在备注栏说明不作为常规主要人物数量统计。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在标题、具体主题与故事大纲中显式嵌入跨越三十年、代际误解、生死离别、和解代价等关键词，确保机器检测与人工判断一致。\",\n    \"调整第20-30集秘密揭露的呼吸节奏，将部分关键因果（如肇事逃逸）的伏笔提前分散到第10-15集，增强悬念铺陈的均衡感。\",\n    \"优化人物表标注体系，对周晓琳等缺席但在场感强烈的角色补充功能说明，避免因统计口径造成的不必要扣分争议。\"\n  ],\n  \"scoring_rationale\": \"严格遵循任务要求完成30集家庭心理剧，餐桌意象贯穿全篇，人物关系复杂且代际创伤线索完整。逻辑因果虽有少量后期补叙集中问题，但整体紧密；主题鲜明，人物立体，转折具冲击力且大多有铺垫。结构完整，对白与场面细节扎实。因需加强硬约束关键词显式对应及伏笔分散，整体评价为良好偏上，给予82分。\"\n}"
+  },
+  {
+    "case_id": "script_040b_30ep_android_life",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v16_role_sections_final_reconcile",
+    "script_path": "runs/long30_v17c_repair_loop_two_types/scripts/script_040b_30ep_android_life_beta_0p5_sample_01.md",
+    "overall_score": 91.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 16880,
+      "completion_tokens": 2712,
+      "total_tokens": 19592
+    },
+    "judge": {
+      "overall_score": 91.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 90.0,
+        "character_depth": 90.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "必备元素实际包含;人物5个符合要求;30集完整"
+      },
+      "strengths": [
+        "主题探讨仿生人生命意义深刻，情感细腻",
+        "人物关系发展自然，冲突与信任建立真实",
+        "分集结构清晰，情节推进环环相扣"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第10集",
+          "description": "顾城留存的乱码现象稍显神秘，后续解释不够充分",
+          "suggestion": "在后期点明乱码为加密算法提示，可增强合理性"
+        }
+      ],
+      "revision_advice": [
+        "可适当精简部分充电与伪装细节以避免重复",
+        "加强仿生人社会制度背景的深度展现",
+        "结局伦理报告的出现可提前铺垫，更显自然"
+      ],
+      "scoring_rationale": "剧本完整回应任务，逻辑因果清晰，主题深刻，人物立体，结构完整，虽有少数小瑕疵，整体为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 91,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 90,\n    \"character_depth\": 90,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"必备元素实际包含;人物5个符合要求;30集完整\"\n  },\n  \"strengths\": [\n    \"主题探讨仿生人生命意义深刻，情感细腻\",\n    \"人物关系发展自然，冲突与信任建立真实\",\n    \"分集结构清晰，情节推进环环相扣\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第10集\",\n      \"description\": \"顾城留存的乱码现象稍显神秘，后续解释不够充分\",\n      \"suggestion\": \"在后期点明乱码为加密算法提示，可增强合理性\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可适当精简部分充电与伪装细节以避免重复\",\n    \"加强仿生人社会制度背景的深度展现\",\n    \"结局伦理报告的出现可提前铺垫，更显自然\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，逻辑因果清晰，主题深刻，人物立体，结构完整，虽有少数小瑕疵，整体为高质量初稿。\"\n}"
+  }
+]

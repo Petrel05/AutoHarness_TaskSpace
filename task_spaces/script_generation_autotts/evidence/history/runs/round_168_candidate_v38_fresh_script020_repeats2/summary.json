@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v38",
+  "workflow_path": "workflows/history/candidate_reflective_blueprint_v38__4e7848d2.py",
+  "workflow_snapshot": "runs/round_168_candidate_v38_fresh_script020_repeats2/candidate_reflective_blueprint_v38_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 2,
+  "record_count": 2,
+  "mean_quality": 89.5,
+  "mean_quality_valid_judges": 89.5,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 7634,
+  "judge_tokens": 9026,
+  "direct_baseline_tokens": 7634,
+  "penalty_weight": 2.0,
+  "utility": 89.5,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 89.5,
+      "mean_quality_valid_judges": 89.5,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 7634,
+      "judge_tokens": 9026,
+      "utility": 89.5
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 2525,
+    "script_preview": "标题：梦忆偷窃\n\n具体主题：一款名为“梦忆”的安眠药，能让服用者做心中最渴望的美梦，但每次服药都会永久丢失一段现实记忆。故事追问：当美好回忆成为被交换的代价，人是否还能分辨真实与虚幻？\n\n人物表：林远，32岁，失意程序员，因丧妻之痛长期失眠，渴望在梦中重见妻子。李医生，50岁，神经内科主任，曾向林远明确警告“梦忆”的副作用与不可逆记忆丢失，是外部规则提供者。苏晴（梦中影像），林远亡妻，随记忆流失逐渐变得模糊、沉默，最后化为无声的轮廓。\n\n故事大纲：林远为重温与亡妻苏晴的往昔，开始服用“梦忆”。前两次服药带来甜美的梦境，代价是丢失日常记忆。第三次服药后，妻子在梦中出现缺口，同时林远发现自己的身份与生活正在瓦解。第四次服药后，妻子彻底沉默，林远在现实中被医生诊断为社会性失忆。开放结尾：林远不顾一切再次服药，只求梦中再见妻子，而现实中的他已无人记住。\n\n分集剧情：\n第一段：深夜，林远第三次失眠，从床头的药盒里取出一颗蓝色药丸。药盒上印着红色警告：“每次服药将永久丢失一段现实记忆，不可恢复。”他想起李医生严肃的脸，但思念苏晴的孤独压倒了恐惧。他吞下药丸，闭眼等待——梦境降临，阳光沙滩，苏晴在浪"
+  },
+  "issue_histogram": {
+    "minor": 5
+  }
+}

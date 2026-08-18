@@ -1,0 +1,176 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 1.0,
+    "workflow_name": "direct_baseline",
+    "script_path": "runs/round_001_baselines_real/direct_baseline/scripts/script_001_beta_1p0.md",
+    "overall_score": 55.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1467,
+      "completion_tokens": 1950,
+      "total_tokens": 3417
+    },
+    "judge": {
+      "overall_score": 55.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 40.0,
+        "theme_depth": 60.0,
+        "character_depth": 55.0,
+        "twist_suspense": 50.0,
+        "structure_completeness": 70.0,
+        "dialogue_scene": 40.0,
+        "originality": 55.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "格式齐全，字数合规，午夜、订单谜团、误导线索、合理解释均已包含。"
+      },
+      "strengths": [
+        "格式严格遵循用户要求，标题、主题、人物表、大纲、分集剧情清晰完整。",
+        "以阿尔茨海默症与遗忘中的情感维系作为核心解释，带有一定人文关怀。",
+        "误导线索层次设置（系统故障、幽灵订单、王伯行为）增强了前期悬念。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "故事大纲与第三集真相解释",
+          "description": "陈明在不知“遗忘”网名的情况下，却能在无意识中以此ID生成订单，逻辑严重断裂。",
+          "suggestion": "让陈明在追踪前偶然听到王伯念叨“遗忘”或看到旧订单记录，从而具备无意识模仿的基础。"
+        },
+        {
+          "severity": "major",
+          "location": "第三集真相揭示过程",
+          "description": "真相完全依赖陈明独自查看日志和便签，缺乏视听化铺垫与逐步发现，揭秘显得机械。",
+          "suggestion": "可通过监控回放或李浩视角，展现陈明夜间半梦游操作，使真相自然浮现。"
+        },
+        {
+          "severity": "minor",
+          "location": "全剧本对白场景",
+          "description": "通篇无具体对白，仅有叙述性描写，导致对白场面维度单薄，影响剧本可拍摄性。",
+          "suggestion": "在关键节点补充对话，如陈李争执、王伯喃喃自语，增强悬疑气氛与人物质感。"
+        }
+      ],
+      "revision_advice": [
+        "重构逻辑链：使陈明提前接触“遗忘”网名，并铺垫其困倦状态，让无意识操作顺理成章。",
+        "增加逐步揭示的细节，如收银台按键特写、陈明半睡中重复动作，避免一次性真相告白。",
+        "补写至少两处关键对白场面，提升对话氛围和人物立体感。"
+      ],
+      "scoring_rationale": "剧本格式完整、核心要素俱全，但核心谜底解释存在重大因果漏洞（无意识下单缺乏合理触发），严重削弱悬疑说服力；缺乏对白场面，叙事仅靠大纲完成，视听呈现不足。情感动机尚可，但执行粗糙，综合评定55分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 55,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 40,\n    \"theme_depth\": 60,\n    \"character_depth\": 55,\n    \"twist_suspense\": 50,\n    \"structure_completeness\": 70,\n    \"dialogue_scene\": 40,\n    \"originality\": 55\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"格式齐全，字数合规，午夜、订单谜团、误导线索、合理解释均已包含。\"\n  },\n  \"strengths\": [\n    \"格式严格遵循用户要求，标题、主题、人物表、大纲、分集剧情清晰完整。\",\n    \"以阿尔茨海默症与遗忘中的情感维系作为核心解释，带有一定人文关怀。\",\n    \"误导线索层次设置（系统故障、幽灵订单、王伯行为）增强了前期悬念。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"故事大纲与第三集真相解释\",\n      \"description\": \"陈明在不知“遗忘”网名的情况下，却能在无意识中以此ID生成订单，逻辑严重断裂。\",\n      \"suggestion\": \"让陈明在追踪前偶然听到王伯念叨“遗忘”或看到旧订单记录，从而具备无意识模仿的基础。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第三集真相揭示过程\",\n      \"description\": \"真相完全依赖陈明独自查看日志和便签，缺乏视听化铺垫与逐步发现，揭秘显得机械。\",\n      \"suggestion\": \"可通过监控回放或李浩视角，展现陈明夜间半梦游操作，使真相自然浮现。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全剧本对白场景\",\n      \"description\": \"通篇无具体对白，仅有叙述性描写，导致对白场面维度单薄，影响剧本可拍摄性。\",\n      \"suggestion\": \"在关键节点补充对话，如陈李争执、王伯喃喃自语，增强悬疑气氛与人物质感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"重构逻辑链：使陈明提前接触“遗忘”网名，并铺垫其困倦状态，让无意识操作顺理成章。\",\n    \"增加逐步揭示的细节，如收银台按键特写、陈明半睡中重复动作，避免一次性真相告白。\",\n    \"补写至少两处关键对白场面，提升对话氛围和人物立体感。\"\n  ],\n  \"scoring_rationale\": \"剧本格式完整、核心要素俱全，但核心谜底解释存在重大因果漏洞（无意识下单缺乏合理触发），严重削弱悬疑说服力；缺乏对白场面，叙事仅靠大纲完成，视听呈现不足。情感动机尚可，但执行粗糙，综合评定55分。\"\n}"
+  },
+  {
+    "case_id": "script_002",
+    "beta": 1.0,
+    "workflow_name": "direct_baseline",
+    "script_path": "runs/round_001_baselines_real/direct_baseline/scripts/script_002_beta_1p0.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1549,
+      "completion_tokens": 1391,
+      "total_tokens": 2940
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 88.0,
+        "theme_depth": 85.0,
+        "character_depth": 85.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 75.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1000字，4人物，所有要素齐全。"
+      },
+      "strengths": [
+        "反转设计铺垫充分，通过王芳发现代码自然引出真相，意外且合理。",
+        "人物动机明确，张教授的固执与李明的反抗形成有效冲突，转变可信。",
+        "结构完整，标题到分集剧情层次清晰，起承转合流畅。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "整体剧本",
+          "description": "分集剧情缺少具体对白和场景动作，可拍性较弱，呈现为故事梗概而非拍摄脚本。",
+          "suggestion": "增加关键场景的对白示例和细节，如首次冲突时的对话，强化戏剧张力。"
+        },
+        {
+          "severity": "minor",
+          "location": "主题深度",
+          "description": "主题表达较为直白，缺少情感层次，教授的心理转变略显仓促。",
+          "suggestion": "在反转后增加教授反思的具体行动或对话，深化技术伦理与教育创新的探讨。"
+        }
+      ],
+      "revision_advice": [
+        "在分集剧情中融入代表性对白，突出师生交锋的戏剧性。",
+        "细化张教授沉默后的心理活动，通过行为变化展现内心触动。",
+        "适当铺垫李明的不满情绪，如早期实验室闪过其被否定的创意片段。"
+      ],
+      "scoring_rationale": "完全满足硬约束，反转合理，人物动机清晰，结构完整；但缺乏具体对白与场景细节，可拍性不足，主题深度尚有提升空间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 88,\n    \"theme_depth\": 85,\n    \"character_depth\": 85,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 75,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1000字，4人物，所有要素齐全。\"\n  },\n  \"strengths\": [\n    \"反转设计铺垫充分，通过王芳发现代码自然引出真相，意外且合理。\",\n    \"人物动机明确，张教授的固执与李明的反抗形成有效冲突，转变可信。\",\n    \"结构完整，标题到分集剧情层次清晰，起承转合流畅。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体剧本\",\n      \"description\": \"分集剧情缺少具体对白和场景动作，可拍性较弱，呈现为故事梗概而非拍摄脚本。\",\n      \"suggestion\": \"增加关键场景的对白示例和细节，如首次冲突时的对话，强化戏剧张力。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"主题深度\",\n      \"description\": \"主题表达较为直白，缺少情感层次，教授的心理转变略显仓促。\",\n      \"suggestion\": \"在反转后增加教授反思的具体行动或对话，深化技术伦理与教育创新的探讨。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在分集剧情中融入代表性对白，突出师生交锋的戏剧性。\",\n    \"细化张教授沉默后的心理活动，通过行为变化展现内心触动。\",\n    \"适当铺垫李明的不满情绪，如早期实验室闪过其被否定的创意片段。\"\n  ],\n  \"scoring_rationale\": \"完全满足硬约束，反转合理，人物动机清晰，结构完整；但缺乏具体对白与场景细节，可拍性不足，主题深度尚有提升空间。\"\n}"
+  },
+  {
+    "case_id": "script_003",
+    "beta": 1.0,
+    "workflow_name": "direct_baseline",
+    "script_path": "runs/round_001_baselines_real/direct_baseline/scripts/script_003_beta_1p0.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1662,
+      "completion_tokens": 1760,
+      "total_tokens": 3422
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 80.0,
+        "theme_depth": 90.0,
+        "character_depth": 85.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "人物表列出3个主要角色，符合3-4人约束；母亲作为背景人物未列入主要角色。"
+      },
+      "strengths": [
+        "母亲录音揭开隐藏记忆，情感层层递进，结尾温暖有力，代际和解自然可信。",
+        "结构完整，标题、主题、人物、大纲、分集一应俱全，起承转合清晰。",
+        "场景画面感强，如父亲颤抖的手、阳光洒进窗台，适合短剧拍摄。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第一集",
+          "description": "旧手机出现陌生来电记录和未读短信，未解释来源，逻辑略显突兀。",
+          "suggestion": "可补充说明父亲近期曾取出手机充电或误触，使这些记录自然出现。"
+        }
+      ],
+      "revision_advice": [
+        "强化父亲不敢听手机录音的动机，如增加他尝试又退缩的细节，让人物更立体。",
+        "第一集可交代女儿对父亲沉默的长期积怨，使争执爆发更具张力。",
+        "可让李奶奶的介入更自然，例如通过偶然发现照片引发对话。"
+      ],
+      "scoring_rationale": "剧本紧扣代际误解与和解主题，情感真挚，结构完整，约束全部满足。人物动机基本合理，转折意外而温情。小瑕疵是旧手机来电记录未解释，影响局部逻辑。整体质量良好，可直接作为初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 80,\n    \"theme_depth\": 90,\n    \"character_depth\": 85,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"人物表列出3个主要角色，符合3-4人约束；母亲作为背景人物未列入主要角色。\"\n  },\n  \"strengths\": [\n    \"母亲录音揭开隐藏记忆，情感层层递进，结尾温暖有力，代际和解自然可信。\",\n    \"结构完整，标题、主题、人物、大纲、分集一应俱全，起承转合清晰。\",\n    \"场景画面感强，如父亲颤抖的手、阳光洒进窗台，适合短剧拍摄。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第一集\",\n      \"description\": \"旧手机出现陌生来电记录和未读短信，未解释来源，逻辑略显突兀。\",\n      \"suggestion\": \"可补充说明父亲近期曾取出手机充电或误触，使这些记录自然出现。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化父亲不敢听手机录音的动机，如增加他尝试又退缩的细节，让人物更立体。\",\n    \"第一集可交代女儿对父亲沉默的长期积怨，使争执爆发更具张力。\",\n    \"可让李奶奶的介入更自然，例如通过偶然发现照片引发对话。\"\n  ],\n  \"scoring_rationale\": \"剧本紧扣代际误解与和解主题，情感真挚，结构完整，约束全部满足。人物动机基本合理，转折意外而温情。小瑕疵是旧手机来电记录未解释，影响局部逻辑。整体质量良好，可直接作为初稿。\"\n}"
+  }
+]

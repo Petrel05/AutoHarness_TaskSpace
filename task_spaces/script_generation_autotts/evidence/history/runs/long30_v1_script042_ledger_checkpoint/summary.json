@@ -1,0 +1,55 @@
+{
+  "workflow_name": "long30_candidate_v1",
+  "workflow_path": "workflows/long30_candidate_workflow.py",
+  "workflow_snapshot": "runs/long30_v1_script042_ledger_checkpoint/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_fengxuekezhan.jsonl",
+  "prompt_snapshot": "runs/long30_v1_script042_ledger_checkpoint/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_042_30ep"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 82.0,
+  "mean_quality_valid_judges": 82.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 246149,
+  "judge_tokens": 42358,
+  "records_path": "runs/long30_v1_script042_ledger_checkpoint/records.jsonl",
+  "judge_results_path": "runs/long30_v1_script042_ledger_checkpoint/judge_results.json",
+  "scripts_path": "runs/long30_v1_script042_ledger_checkpoint/scripts",
+  "llm_checkpoint_path": "runs/long30_v1_script042_ledger_checkpoint/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v1_script042_ledger_checkpoint/reflection.md",
+  "reflection_template_path": "runs/long30_v1_script042_ledger_checkpoint/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 82.0,
+      "mean_quality_valid_judges": 82.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 246149,
+      "judge_tokens": 42358,
+      "utility": 82.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_042_30ep",
+    "beta": 0.5,
+    "overall_score": 82.0,
+    "production_tokens": 246149,
+    "script_preview": "# 标题：《雪落无声》\n\n## 具体主题\n\n风雪封路的客栈里，一封被压在桌脚的信件，牵出十年前一桩冤案的全部碎片。本剧核心探讨“罪与罚”与“救赎”的辩证关系——当真相被层层掩盖，每个人的“清白”背后都藏着无法言说的共谋。故事追问：正义是否需要所有人共同承担代价？一个人的罪孽能否通过承受报复来解脱？当雪落无声，诸般恩怨是否只能随客栈一同化为灰烬？\n\n## 人物表\n\n**沈墨言（前庆州驿驿卒，现落魄书生）**\n- **身份关系**：十年前送错致命信件致赵三娘丈夫枉死，实被上官胁迫故意延误。擅长书法仿写。与顾云鹤互为受害者与加害者——顾是当年接收文书的县衙师爷，沈的错误导致顾被冤。与林小蝶父亲冤案有直接关联。\n- **外在目标**：找到那封压在桌脚的信，优先销毁，次则篡改。若无法做到，则确保真相永不公开。\n- **内在欲望**：渴望摆脱罪孽枷锁，获得内心安宁。\n- **内在恐惧**：恐惧公开真相后遭遇报复，恐惧被所有人知晓他曾是“帮凶”。\n- **性格矛盾**：表面冷静、靠文字游戏和周旋保护自己，实则极度自卑悲观，对信任保持疑惧。习惯用自我贬低掩盖恐惧。\n- **隐瞒**：保留上官给他的密令"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 2
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

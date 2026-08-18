@@ -1,0 +1,58 @@
+{
+  "workflow_name": "long10_v16_candidate",
+  "workflow_path": "workflows/long10_candidate_workflow.py",
+  "workflow_snapshot": "runs/long10_v16_real_samples_5scripts/long10_v16_candidate_snapshot.py",
+  "stage": "full",
+  "betas": [
+    0.5
+  ],
+  "case_count": 5,
+  "repeats": 1,
+  "record_count": 5,
+  "production_tokens": 430752,
+  "by_case_beta": {
+    "script_028_10ep|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 80588,
+      "mean_production_tokens": 80588.0,
+      "min_production_tokens": 80588,
+      "max_production_tokens": 80588
+    },
+    "script_039_10ep|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 82718,
+      "mean_production_tokens": 82718.0,
+      "min_production_tokens": 82718,
+      "max_production_tokens": 82718
+    },
+    "script_040_10ep|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 75909,
+      "mean_production_tokens": 75909.0,
+      "min_production_tokens": 75909,
+      "max_production_tokens": 75909
+    },
+    "script_041_10ep|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 76796,
+      "mean_production_tokens": 76796.0,
+      "min_production_tokens": 76796,
+      "max_production_tokens": 76796
+    },
+    "script_042_10ep|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 114741,
+      "mean_production_tokens": 114741.0,
+      "min_production_tokens": 114741,
+      "max_production_tokens": 114741
+    }
+  },
+  "records_path": "runs/long10_v16_real_samples_5scripts/records.jsonl",
+  "artifacts_path": "runs/long10_v16_real_samples_5scripts/artifacts",
+  "note": "Generator-only sample; no judge score is produced."
+}

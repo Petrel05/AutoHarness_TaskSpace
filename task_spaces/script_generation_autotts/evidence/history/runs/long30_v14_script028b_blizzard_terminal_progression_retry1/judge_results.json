@@ -1,0 +1,61 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v14_terminal_progression",
+    "script_path": "runs/long30_v14_script028b_blizzard_terminal_progression_retry1/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 48712,
+      "completion_tokens": 1804,
+      "total_tokens": 50516
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 82.0,
+        "character_depth": 86.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 84.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "整体满足任务约束，第25集内容稍显单薄但未截断。"
+      },
+      "strengths": [
+        "人物群像立体，各有动机与转变，关系网络复杂且互动自然。",
+        "环境压力递进清晰，从断电、断粮到秩序崩溃，节奏控制得当。",
+        "细节丰富，场景描写具体，对白贴合人物性格，可拍性强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第25集",
+          "description": "该集篇幅较短，事件密度偏低，转折略显仓促，可能导致观感不连贯。",
+          "suggestion": "适当扩充该集冲突或情感铺垫，使其与前后集分量均衡。"
+        },
+        {
+          "severity": "minor",
+          "location": "马峰倒戈段落",
+          "description": "马峰背叛李正的动机转变过快，缺乏足够内心挣扎的铺垫。",
+          "suggestion": "增加马峰犹豫或与赵刚私下接触的细节，让倒戈更顺理成章。"
+        }
+      ],
+      "revision_advice": [
+        "强化第25集情节，可加入一个次要人物的牺牲或意外，烘托决裂氛围。",
+        "为马峰增设一段独白或回忆，解释其自私背后的生存哲学，使行为更可信。",
+        "整体对白可再精简，部分解释性台词改为动作或场景暗示，提升戏剧张力。"
+      ],
+      "scoring_rationale": "剧本完整呼应任务，人物立体，节奏把控良好，逻辑基本连贯，主题表现较佳。扣分点主要在个别转折铺垫不足及节奏微瑕，原创性中等，整体属良好水平。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 82,\n    \"character_depth\": 86,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 84,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"整体满足任务约束，第25集内容稍显单薄但未截断。\"\n  },\n  \"strengths\": [\n    \"人物群像立体，各有动机与转变，关系网络复杂且互动自然。\",\n    \"环境压力递进清晰，从断电、断粮到秩序崩溃，节奏控制得当。\",\n    \"细节丰富，场景描写具体，对白贴合人物性格，可拍性强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第25集\",\n      \"description\": \"该集篇幅较短，事件密度偏低，转折略显仓促，可能导致观感不连贯。\",\n      \"suggestion\": \"适当扩充该集冲突或情感铺垫，使其与前后集分量均衡。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"马峰倒戈段落\",\n      \"description\": \"马峰背叛李正的动机转变过快，缺乏足够内心挣扎的铺垫。\",\n      \"suggestion\": \"增加马峰犹豫或与赵刚私下接触的细节，让倒戈更顺理成章。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化第25集情节，可加入一个次要人物的牺牲或意外，烘托决裂氛围。\",\n    \"为马峰增设一段独白或回忆，解释其自私背后的生存哲学，使行为更可信。\",\n    \"整体对白可再精简，部分解释性台词改为动作或场景暗示，提升戏剧张力。\"\n  ],\n  \"scoring_rationale\": \"剧本完整呼应任务，人物立体，节奏把控良好，逻辑基本连贯，主题表现较佳。扣分点主要在个别转折铺垫不足及节奏微瑕，原创性中等，整体属良好水平。\"\n}"
+  }
+]

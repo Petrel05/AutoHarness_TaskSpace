@@ -1,0 +1,43 @@
+{
+  "workflow_name": "search_workflow_v2",
+  "workflow_path": "workflows/search_workflow.py",
+  "workflow_snapshot": "runs/search_v2_real_eval_039/search_workflow_v2_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 93.0,
+  "mean_quality_valid_judges": 93.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 3647,
+  "judge_tokens": 4289,
+  "direct_baseline_tokens": 3647,
+  "penalty_weight": 2.0,
+  "utility": 93.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 93.0,
+      "mean_quality_valid_judges": 93.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 3647,
+      "judge_tokens": 4289,
+      "utility": 93.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_039",
+    "beta": 0.5,
+    "overall_score": 93.0,
+    "production_tokens": 3647,
+    "script_preview": "标题：《最后一条鱼》\n\n具体主题：一张餐桌、一次晚餐、一个空碗——沉默是潜伏的刀锋，每一次动作都在划开无法愈合的裂痕。\n\n人物表：\n- 林敏，女，38岁，小学教师。表面平静，手指却不停摆弄餐碟边缘，用机械动作压抑内心焦虑。\n- 张城，男，40岁，工程师。目光始终落在手机屏幕上，偶尔抬眼，旋即避开。\n- 豆豆（缺席），男孩，八岁。以空碗和名字暗示，已故。\n\n故事大纲：一次晚餐，林敏不停给对面空位上的碗夹菜、摆盘，张城低头回避。林敏将丈夫最爱的鱼头夹进空碗，张城愣住，放下筷子，起身端走空碗，走进厨房打开水龙头。沉默中，流水声替代了所有对话。\n\n分集剧情：\n\n第一场 摆盘与空位  \n场景单一：客厅里的餐桌，深色木纹，三把椅子，其中一把空着。林敏来回穿梭厨房与餐桌，手指反复挪动碗碟间距，把筷子摆齐、再摆齐，指尖在桌布上压出细纹。她转身端出最后一道菜——清蒸鲈鱼。鱼身完整，鱼头朝空位。她的目光落在空碗上，停留三秒。餐桌沉默弥漫，只有碗碟碰触的细碎声响。行动：林敏调整餐具位置。冲突变化：她机械地忙碌，回避任何言语。新信息：空碗的位置对应一个缺席的人。后果：压抑感通过动作累积。\n\n第二场 沉默咀嚼 "
+  },
+  "issue_histogram": {
+    "minor": 2
+  }
+}

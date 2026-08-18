@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v48",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_134_candidate_v48_eval_020_repeats3/candidate_reflective_blueprint_v48_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 89.0,
+  "mean_quality_valid_judges": 89.0,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 7501,
+  "judge_tokens": 10040,
+  "direct_baseline_tokens": 7501,
+  "penalty_weight": 2.0,
+  "utility": 89.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 89.0,
+      "mean_quality_valid_judges": 89.0,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 7501,
+      "judge_tokens": 10040,
+      "utility": 89.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 93.0,
+    "production_tokens": 2211,
+    "script_preview": "标题：《梦忆》\n\n具体主题：一款能让你做美梦的安眠药，每次服用会偷走一段真实记忆。当美梦与现实不可兼得，你选择记住痛苦还是活在虚构的幸福里？\n\n人物表：\n1. 林晚，28岁，失眠症患者，因父亲意外去世陷入自责与悲痛，渴望梦中的重逢，却不知代价是记忆。\n2. 顾远，35岁，心理医生，林晚的主治医师，“梦忆”的研发者，因女儿死于车祸而用药物逃避，却在林晚身上看到了自己的影子。\n\n故事大纲：林晚因父亲去世失眠，顾远给她开了实验性安眠药“梦忆”，能让她梦见父亲并在梦境中完成和解。林晚沉迷于美梦，每次服药都会丢失一段记忆：先是父亲的死因细节，然后是父亲的面容，最后连自己为何失眠都忘了。当她发现顾远也在服用同款药、并得知真相时，她已经失去了最珍贵的回忆。她握着最后一颗药，站在梦境与现实的分界线上。\n\n分集剧情：\n\n第一场：失眠的夜。林晚第三次在凌晨三点惊醒，床头柜上摆着她和父亲的合影。她翻出顾远开的药盒，上面印着“梦忆——让你梦见最想见的人”。她犹豫片刻，吞下一颗药片。黑暗褪去，她置身于老家的院子，父亲正在修剪月季。父亲抬头对她笑：“晚晚，你回来了。”眼泪滑落，她扑进父亲怀里。次日清晨，林晚醒来，"
+  },
+  "issue_histogram": {
+    "minor": 5,
+    "major": 1
+  }
+}

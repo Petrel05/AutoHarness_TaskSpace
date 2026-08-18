@@ -1,0 +1,102 @@
+[
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v48",
+    "script_path": "runs/round_133_candidate_v48_mock_smoke/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1629,
+      "completion_tokens": 226,
+      "total_tokens": 1855
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 86.0,
+        "logic_causality": 80.0,
+        "theme_depth": 78.0,
+        "character_depth": 76.0,
+        "twist_suspense": 79.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 74.0,
+        "originality": 77.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "Mock evaluation only."
+      },
+      "strengths": [
+        "结构完整",
+        "主题表达清楚"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第二集",
+          "description": "人物动机还可以更具体。",
+          "suggestion": "增加一个让角色必须行动的压力点。"
+        }
+      ],
+      "revision_advice": [
+        "强化关键选择的因果链。"
+      ],
+      "scoring_rationale": "Mock judge checks format and returns a stable score."
+    },
+    "judge_raw_text": "{\"overall_score\": 82, \"dimension_scores\": {\"task_following\": 86, \"logic_causality\": 80, \"theme_depth\": 78, \"character_depth\": 76, \"twist_suspense\": 79, \"structure_completeness\": 88, \"dialogue_scene\": 74, \"originality\": 77}, \"constraint_check\": {\"format_complete\": true, \"length_ok\": true, \"required_elements_ok\": true, \"notes\": \"Mock evaluation only.\"}, \"strengths\": [\"结构完整\", \"主题表达清楚\"], \"issues\": [{\"severity\": \"minor\", \"location\": \"分集剧情第二集\", \"description\": \"人物动机还可以更具体。\", \"suggestion\": \"增加一个让角色必须行动的压力点。\"}], \"revision_advice\": [\"强化关键选择的因果链。\"], \"scoring_rationale\": \"Mock judge checks format and returns a stable score.\"}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v48",
+    "script_path": "runs/round_133_candidate_v48_mock_smoke/scripts/script_020_beta_0p5_sample_02.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1629,
+      "completion_tokens": 226,
+      "total_tokens": 1855
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 86.0,
+        "logic_causality": 80.0,
+        "theme_depth": 78.0,
+        "character_depth": 76.0,
+        "twist_suspense": 79.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 74.0,
+        "originality": 77.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "Mock evaluation only."
+      },
+      "strengths": [
+        "结构完整",
+        "主题表达清楚"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第二集",
+          "description": "人物动机还可以更具体。",
+          "suggestion": "增加一个让角色必须行动的压力点。"
+        }
+      ],
+      "revision_advice": [
+        "强化关键选择的因果链。"
+      ],
+      "scoring_rationale": "Mock judge checks format and returns a stable score."
+    },
+    "judge_raw_text": "{\"overall_score\": 82, \"dimension_scores\": {\"task_following\": 86, \"logic_causality\": 80, \"theme_depth\": 78, \"character_depth\": 76, \"twist_suspense\": 79, \"structure_completeness\": 88, \"dialogue_scene\": 74, \"originality\": 77}, \"constraint_check\": {\"format_complete\": true, \"length_ok\": true, \"required_elements_ok\": true, \"notes\": \"Mock evaluation only.\"}, \"strengths\": [\"结构完整\", \"主题表达清楚\"], \"issues\": [{\"severity\": \"minor\", \"location\": \"分集剧情第二集\", \"description\": \"人物动机还可以更具体。\", \"suggestion\": \"增加一个让角色必须行动的压力点。\"}], \"revision_advice\": [\"强化关键选择的因果链。\"], \"scoring_rationale\": \"Mock judge checks format and returns a stable score.\"}"
+  }
+]

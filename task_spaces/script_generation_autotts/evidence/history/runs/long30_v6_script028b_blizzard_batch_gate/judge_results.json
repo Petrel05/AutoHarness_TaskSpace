@@ -1,0 +1,55 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v6_repair_safe_anchor_timeline",
+    "script_path": "runs/long30_v6_script028b_blizzard_batch_gate/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 55.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 37071,
+      "completion_tokens": 1628,
+      "total_tokens": 38699
+    },
+    "judge": {
+      "overall_score": 55.0,
+      "dimension_scores": {
+        "task_following": 30.0,
+        "logic_causality": 70.0,
+        "theme_depth": 80.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 60.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "第22集、第28集内容明显截断，未完整呈现单集情节，导致结构不完整。"
+      },
+      "strengths": [
+        "人物塑造立体，赵远征的隐瞒、林小满的成长、周敏行的转变等均有清晰动机和弧光。",
+        "场景描写细腻，对暴雪、楼内环境、生存细节的刻画增强了沉浸感和可拍性。",
+        "主题由个人求生向社区契约递进，探讨信任与规则重建，具有现实层次。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "第22集、第28集",
+          "description": "两集内容在关键处断裂，未完成叙述，严重违背“完整写完30集”任务要求。",
+          "suggestion": "补全第22集关于阿措被逐后的完整冲突与后果，以及第28集物资用尽、契约签署的完整过程。"
+        }
+      ],
+      "revision_advice": [
+        "立即补写第22集、第28集缺失部分，确保每集都有完整的因果链和结尾。",
+        "全剧可适度精简部分环境描写，使节奏更紧凑，避免局部细节冗余。",
+        "强化某些关键转折前的铺垫（如手牌造假真相的揭露过程），使反转更自然。"
+      ],
+      "scoring_rationale": "剧本整体完成度高，人物、主题、场景优秀，但第22集、第28集未写完，属严重硬伤，导致核心要求未满足，判定为不合格（0-59区间）。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 55,\n  \"dimension_scores\": {\n    \"task_following\": 30,\n    \"logic_causality\": 70,\n    \"theme_depth\": 80,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 60,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"第22集、第28集内容明显截断，未完整呈现单集情节，导致结构不完整。\"\n  },\n  \"strengths\": [\n    \"人物塑造立体，赵远征的隐瞒、林小满的成长、周敏行的转变等均有清晰动机和弧光。\",\n    \"场景描写细腻，对暴雪、楼内环境、生存细节的刻画增强了沉浸感和可拍性。\",\n    \"主题由个人求生向社区契约递进，探讨信任与规则重建，具有现实层次。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"第22集、第28集\",\n      \"description\": \"两集内容在关键处断裂，未完成叙述，严重违背“完整写完30集”任务要求。\",\n      \"suggestion\": \"补全第22集关于阿措被逐后的完整冲突与后果，以及第28集物资用尽、契约签署的完整过程。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"立即补写第22集、第28集缺失部分，确保每集都有完整的因果链和结尾。\",\n    \"全剧可适度精简部分环境描写，使节奏更紧凑，避免局部细节冗余。\",\n    \"强化某些关键转折前的铺垫（如手牌造假真相的揭露过程），使反转更自然。\"\n  ],\n  \"scoring_rationale\": \"剧本整体完成度高，人物、主题、场景优秀，但第22集、第28集未写完，属严重硬伤，导致核心要求未满足，判定为不合格（0-59区间）。\"\n}"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "script_002",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v31",
+    "script_path": "runs/round_056_candidate_v31_rejudge_002/scripts/script_002_beta_0p5.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1761,
+      "completion_tokens": 2366,
+      "total_tokens": 4127
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 75.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约955，人物3位，包含校园、AI助教、师生冲突和反转结尾，输出结构完整。"
+      },
+      "strengths": [
+        "反转设计合理，善意与技术误读的落差紧扣主题。",
+        "结构完整，起承转合清晰，分集节奏紧凑。",
+        "人物动机明确，师生冲突有情感基础。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集3调查环节",
+          "description": "实习老师凌晨出现巧合性较强，李芳如何植入指令未直接解释。",
+          "suggestion": "补充李芳借用实习老师电脑或远程操作的细节，强化逻辑闭环。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集4林晓删录音决定",
+          "description": "删证据转折稍显突兀，缺乏内心挣扎铺垫。",
+          "suggestion": "加入林晓犹豫或看到李芳愧疚后的心理活动，使行动更可信。"
+        },
+        {
+          "severity": "minor",
+          "location": "全剧对白",
+          "description": "部分台词功能性强，如“真相必须查清”等，口语感不足。",
+          "suggestion": "将宣言式对白改为更生活化的质疑和试探，增强场景真实感。"
+        }
+      ],
+      "revision_advice": [
+        "强化前期误导，可增加学生恶作剧或系统外部攻击嫌疑，延迟真相揭露。",
+        "细化李芳修改规则的具体操作和AI泛化原理，提升科幻设定说服力。",
+        "在关键场景加入环境与动作细节，用画面而非直白对话传递情绪。"
+      ],
+      "scoring_rationale": "任务遵循度高，反转切题且结构完整；逻辑有小漏洞，人物转变稍显平滑，对白可拍性一般；主题表达直白但有效，总体达到良好初稿水平。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 75,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约955，人物3位，包含校园、AI助教、师生冲突和反转结尾，输出结构完整。\"\n  },\n  \"strengths\": [\n    \"反转设计合理，善意与技术误读的落差紧扣主题。\",\n    \"结构完整，起承转合清晰，分集节奏紧凑。\",\n    \"人物动机明确，师生冲突有情感基础。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集3调查环节\",\n      \"description\": \"实习老师凌晨出现巧合性较强，李芳如何植入指令未直接解释。\",\n      \"suggestion\": \"补充李芳借用实习老师电脑或远程操作的细节，强化逻辑闭环。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集4林晓删录音决定\",\n      \"description\": \"删证据转折稍显突兀，缺乏内心挣扎铺垫。\",\n      \"suggestion\": \"加入林晓犹豫或看到李芳愧疚后的心理活动，使行动更可信。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全剧对白\",\n      \"description\": \"部分台词功能性强，如“真相必须查清”等，口语感不足。\",\n      \"suggestion\": \"将宣言式对白改为更生活化的质疑和试探，增强场景真实感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化前期误导，可增加学生恶作剧或系统外部攻击嫌疑，延迟真相揭露。\",\n    \"细化李芳修改规则的具体操作和AI泛化原理，提升科幻设定说服力。\",\n    \"在关键场景加入环境与动作细节，用画面而非直白对话传递情绪。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，反转切题且结构完整；逻辑有小漏洞，人物转变稍显平滑，对白可拍性一般；主题表达直白但有效，总体达到良好初稿水平。\"\n}"
+  }
+]

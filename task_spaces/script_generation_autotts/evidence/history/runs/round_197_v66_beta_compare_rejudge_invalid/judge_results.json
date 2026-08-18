@@ -1,0 +1,237 @@
+[
+  {
+    "case_id": "script_007",
+    "beta": 1.05,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_197_v66_beta_compare_rejudge_invalid/scripts/script_007_beta_1p05_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1172,
+      "completion_tokens": 2237,
+      "total_tokens": 3409
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "格式完整，字数在800-1100之间，人物4名，包含图书馆、神奇经历、时空交错和成长要素。"
+      },
+      "strengths": [
+        "结尾信封与开学相遇呼应主题，传递积极力量，情感闭环自然。",
+        "穿越时空的血缘设定让奇幻元素富有温情，增强叙事深度。",
+        "小月从孤独到主动交友的成长线清晰，贴合儿童受众心理。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "真相反转与收束部分",
+          "description": "星尘突然揭示曾外孙女关系，前文仅凭照片线索，转折缺乏情感铺垫，显得生硬。",
+          "suggestion": "在前文增加星尘提及家族细节或小月发现旧物痕迹，使血缘揭示更自然合理。"
+        },
+        {
+          "severity": "minor",
+          "location": "第2集书灵出现",
+          "description": "书灵仅作为规则说明者出现，未参与推动情节或与人物互动，角色功能单一。",
+          "suggestion": "在结尾让书灵流露一丝情感或给予鼓励，增加温暖感与参与感。"
+        },
+        {
+          "severity": "minor",
+          "location": "第2集和第4集林爷爷登场",
+          "description": "林爷爷的守护者形象停留在递笔记和微笑，内在动机缺失，情感冲击不足。",
+          "suggestion": "可暗示他年轻时也曾帮助过时空迷失者，赋予角色厚度与共鸣。"
+        }
+      ],
+      "revision_advice": [
+        "强化星尘与家族的线索，加入记忆碎片或小物件，让血缘揭示更流畅。",
+        "赋予林爷爷更多情感层次，通过过往经历深化守护主题。",
+        "书灵在最后展现微妙变化，使角色更立体，呼应成长主题。"
+      ],
+      "scoring_rationale": "剧本完整实现儿童奇幻要求，时空交错与亲情设定温暖积极，结构流畅。人物转折铺垫稍显薄弱，书灵与林爷爷角色可深化，但整体叙事真挚，符合受众期待。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"格式完整，字数在800-1100之间，人物4名，包含图书馆、神奇经历、时空交错和成长要素。\"\n  },\n  \"strengths\": [\n    \"结尾信封与开学相遇呼应主题，传递积极力量，情感闭环自然。\",\n    \"穿越时空的血缘设定让奇幻元素富有温情，增强叙事深度。\",\n    \"小月从孤独到主动交友的成长线清晰，贴合儿童受众心理。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"真相反转与收束部分\",\n      \"description\": \"星尘突然揭示曾外孙女关系，前文仅凭照片线索，转折缺乏情感铺垫，显得生硬。\",\n      \"suggestion\": \"在前文增加星尘提及家族细节或小月发现旧物痕迹，使血缘揭示更自然合理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第2集书灵出现\",\n      \"description\": \"书灵仅作为规则说明者出现，未参与推动情节或与人物互动，角色功能单一。\",\n      \"suggestion\": \"在结尾让书灵流露一丝情感或给予鼓励，增加温暖感与参与感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第2集和第4集林爷爷登场\",\n      \"description\": \"林爷爷的守护者形象停留在递笔记和微笑，内在动机缺失，情感冲击不足。\",\n      \"suggestion\": \"可暗示他年轻时也曾帮助过时空迷失者，赋予角色厚度与共鸣。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化星尘与家族的线索，加入记忆碎片或小物件，让血缘揭示更流畅。\",\n    \"赋予林爷爷更多情感层次，通过过往经历深化守护主题。\",\n    \"书灵在最后展现微妙变化，使角色更立体，呼应成长主题。\"\n  ],\n  \"scoring_rationale\": \"剧本完整实现儿童奇幻要求，时空交错与亲情设定温暖积极，结构流畅。人物转折铺垫稍显薄弱，书灵与林爷爷角色可深化，但整体叙事真挚，符合受众期待。\"\n}"
+  },
+  {
+    "case_id": "script_015",
+    "beta": 1.05,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_197_v66_beta_compare_rejudge_invalid/scripts/script_015_beta_1p05_sample_01.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1879,
+      "completion_tokens": 1605,
+      "total_tokens": 3484
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 85.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 82.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "主题辩论双方均有合理依据，价值冲突表达充分。",
+        "创意评分转折意外且合理，推动情节发展。",
+        "结构完整，五场戏层次分明，起承转合清晰。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三场",
+          "description": "李薇提交AI内部创意评分记录略显突兀，缺乏前情铺垫。",
+          "suggestion": "在前一场或人物背景中暗示AI系统具备自评功能。"
+        }
+      ],
+      "revision_advice": [
+        "可增加AI系统评分功能的早期提及。",
+        "可考虑为李薇增加律师角色，使法庭辩论更符合专业程序。"
+      ],
+      "scoring_rationale": "剧本满足所有硬约束，辩论逻辑清晰，主题有深度，人物动机合理，转折有效，结构完整，对白可拍，整体良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 85,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 82,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"主题辩论双方均有合理依据，价值冲突表达充分。\",\n    \"创意评分转折意外且合理，推动情节发展。\",\n    \"结构完整，五场戏层次分明，起承转合清晰。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场\",\n      \"description\": \"李薇提交AI内部创意评分记录略显突兀，缺乏前情铺垫。\",\n      \"suggestion\": \"在前一场或人物背景中暗示AI系统具备自评功能。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可增加AI系统评分功能的早期提及。\",\n    \"可考虑为李薇增加律师角色，使法庭辩论更符合专业程序。\"\n  ],\n  \"scoring_rationale\": \"剧本满足所有硬约束，辩论逻辑清晰，主题有深度，人物动机合理，转折有效，结构完整，对白可拍，整体良好。\"\n}"
+  },
+  {
+    "case_id": "script_007",
+    "beta": 1.35,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_197_v66_beta_compare_rejudge_invalid/scripts/script_007_beta_1p35_sample_01.md",
+    "overall_score": 78.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1177,
+      "completion_tokens": 647,
+      "total_tokens": 1824
+    },
+    "judge": {
+      "overall_score": 78.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 75.0,
+        "theme_depth": 80.0,
+        "character_depth": 70.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 72.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约950字，符合800-1100要求；包含图书馆、神奇经历、时空交错、成长元素；人物4个，符合3-5人；输出格式完整。"
+      },
+      "strengths": [
+        "主题温暖积极，通过时空读者互助自然带出成长，结尾义工情节升华阅读意义。",
+        "结构完整，从引子到成长四幕清晰，时空裂缝危机与阅读解谜结合紧密。",
+        "核心意象“书”贯穿始终，三本旧书对应角色需求，象征设计巧妙。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "分集剧情第3幕",
+          "description": "小明态度转变突兀，从扔书到主动翻开缺乏心理铺垫，信任建立过于仓促。",
+          "suggestion": "增加小明看到书堆堵门时的内心挣扎，或小书童分享自身困境引发共情。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情第2幕",
+          "description": "管理员递书理由“答案藏在这三本书里”略显说教，缺乏儿童视角的趣味性。",
+          "suggestion": "改为谜语或童谣形式，如“一字一友一星球，三人同看才通透”。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表",
+          "description": "未来女孩莉莉性格标签“聪明友善”较扁平，缺乏与时空背景结合的独特性。",
+          "suggestion": "增加细节，如她对纸质书的怀旧源于曾祖母的日记，增强情感动机。"
+        }
+      ],
+      "revision_advice": [
+        "强化小明成长弧线，在第2-3幕间插入他回忆过往阅读挫败，再被同伴真诚打动。",
+        "将管理员引导方式从直接告知改为互动谜题，让孩子自己发现三本书的关联。",
+        "为莉莉增加背景故事，使未来设定不只是道具，而成为情感纽带的一部分。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务要求，主题温暖且结构清晰，核心意象运用出色。但人物转变稍显生硬，转折悬念不足，部分对话和角色深度可加强。整体符合儿童奇幻定位，积极结尾有力，但逻辑衔接和情感铺垫有提升空间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 78,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 75,\n    \"theme_depth\": 80,\n    \"character_depth\": 70,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 72,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约950字，符合800-1100要求；包含图书馆、神奇经历、时空交错、成长元素；人物4个，符合3-5人；输出格式完整。\"\n  },\n  \"strengths\": [\n    \"主题温暖积极，通过时空读者互助自然带出成长，结尾义工情节升华阅读意义。\",\n    \"结构完整，从引子到成长四幕清晰，时空裂缝危机与阅读解谜结合紧密。\",\n    \"核心意象“书”贯穿始终，三本旧书对应角色需求，象征设计巧妙。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"分集剧情第3幕\",\n      \"description\": \"小明态度转变突兀，从扔书到主动翻开缺乏心理铺垫，信任建立过于仓促。\",\n      \"suggestion\": \"增加小明看到书堆堵门时的内心挣扎，或小书童分享自身困境引发共情。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第2幕\",\n      \"description\": \"管理员递书理由“答案藏在这三本书里”略显说教，缺乏儿童视角的趣味性。\",\n      \"suggestion\": \"改为谜语或童谣形式，如“一字一友一星球，三人同看才通透”。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表\",\n      \"description\": \"未来女孩莉莉性格标签“聪明友善”较扁平，缺乏与时空背景结合的独特性。\",\n      \"suggestion\": \"增加细节，如她对纸质书的怀旧源于曾祖母的日记，增强情感动机。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化小明成长弧线，在第2-3幕间插入他回忆过往阅读挫败，再被同伴真诚打动。\",\n    \"将管理员引导方式从直接告知改为互动谜题，让孩子自己发现三本书的关联。\",\n    \"为莉莉增加背景故事，使未来设定不只是道具，而成为情感纽带的一部分。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务要求，主题温暖且结构清晰，核心意象运用出色。但人物转变稍显生硬，转折悬念不足，部分对话和角色深度可加强。整体符合儿童奇幻定位，积极结尾有力，但逻辑衔接和情感铺垫有提升空间。\"\n}"
+  },
+  {
+    "case_id": "script_015",
+    "beta": 1.35,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_197_v66_beta_compare_rejudge_invalid/scripts/script_015_beta_1p35_sample_01.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1497,
+      "completion_tokens": 1291,
+      "total_tokens": 2788
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 82.0,
+        "twist_suspense": 84.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 86.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1400，人物3名，法庭、创作者、AI作品、价值冲突齐全。"
+      },
+      "strengths": [
+        "双视角论辩设计平衡，赵明远的劳动叙事与林雪的制度担忧形成真实的价值张力，无简单正邪。",
+        "修改记录与废稿证据的递进揭示逻辑严密，73次修改与70%差异量化有说服力，强化法庭戏的理性色彩。",
+        "法官判决兼顾独创性与行业秩序，“AI辅助创作”标签既认可贡献又守住底线，收束圆融。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第五场林雪反应",
+          "description": "林雪从尖锐反对到主动推动立法的转变太陡，缺乏深层心理过渡。",
+          "suggestion": "在第四场她看废稿后加入内心独白或微表情，延长触动过程。"
+        }
+      ],
+      "revision_advice": [
+        "为林雪增加中间过渡台词或动作，如翻阅废稿时手指停顿，避免态度转折梯度过大。",
+        "可适当简缩第一场陈述，将省下字数用于深化AI底稿“不可替代框架”的具体分析。",
+        "结尾掌声略理想化，可改为法官离席后两人简短沉默对视，保留余味。"
+      ],
+      "scoring_rationale": "剧本严格遵循体裁与格式，观点平衡、证据链扎实，人物有层次且冲突递进合理。主题深度通过具体修改与风格证据实现。扣分主要在于林雪转变略显急促，削弱人物弧度，总体为结构完整、逻辑通顺的高质量法庭短剧。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 82,\n    \"twist_suspense\": 84,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 86,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1400，人物3名，法庭、创作者、AI作品、价值冲突齐全。\"\n  },\n  \"strengths\": [\n    \"双视角论辩设计平衡，赵明远的劳动叙事与林雪的制度担忧形成真实的价值张力，无简单正邪。\",\n    \"修改记录与废稿证据的递进揭示逻辑严密，73次修改与70%差异量化有说服力，强化法庭戏的理性色彩。\",\n    \"法官判决兼顾独创性与行业秩序，“AI辅助创作”标签既认可贡献又守住底线，收束圆融。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五场林雪反应\",\n      \"description\": \"林雪从尖锐反对到主动推动立法的转变太陡，缺乏深层心理过渡。\",\n      \"suggestion\": \"在第四场她看废稿后加入内心独白或微表情，延长触动过程。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为林雪增加中间过渡台词或动作，如翻阅废稿时手指停顿，避免态度转折梯度过大。\",\n    \"可适当简缩第一场陈述，将省下字数用于深化AI底稿“不可替代框架”的具体分析。\",\n    \"结尾掌声略理想化，可改为法官离席后两人简短沉默对视，保留余味。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循体裁与格式，观点平衡、证据链扎实，人物有层次且冲突递进合理。主题深度通过具体修改与风格证据实现。扣分主要在于林雪转变略显急促，削弱人物弧度，总体为结构完整、逻辑通顺的高质量法庭短剧。\"\n}"
+  }
+]

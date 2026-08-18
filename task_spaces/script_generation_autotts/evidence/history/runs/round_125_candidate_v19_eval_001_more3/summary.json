@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v19",
+  "workflow_path": "workflows/history/candidate_reflective_blueprint_v19__35061f77.py",
+  "workflow_snapshot": "runs/round_125_candidate_v19_eval_001_more3/candidate_reflective_blueprint_v19_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 53.0,
+  "mean_quality_valid_judges": 79.5,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 1,
+  "production_tokens": 9339,
+  "judge_tokens": 12169,
+  "direct_baseline_tokens": 9339,
+  "penalty_weight": 2.0,
+  "utility": 53.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 53.0,
+      "mean_quality_valid_judges": 79.5,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 1,
+      "production_tokens": 9339,
+      "judge_tokens": 12169,
+      "utility": 53.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 87.0,
+    "production_tokens": 2448,
+    "script_preview": "标题：午夜订单\n\n具体主题：一个被生活重压的中年便利店老板，因一笔神秘的午夜订单陷入疑云与抉择，最终发现背后是另一份无声的守护与救赎。悬疑是外壳，推动内核是理解与和解。\n\n人物表：\n- 林叔（45岁），便利店主，背负债务，为人固执且焦虑，对“不被信任”极度敏感。\n- 小陈（22岁），店员，晚上兼职，性格细腻，对顾客有天然的同情，在本剧中是林叔的耳与眼。\n- 李姐（38岁），常客，职业不明，长期深夜光顾，每次只买一瓶最便宜的矿泉水。永远裹着暗色外套。\n\n故事大纲：便利店每晚准时收到一笔神秘订单，点外卖却无人取走，导致林叔损失成本。他追查无果怀疑李姐在恶意刷单，因此与她发生冲突。小陈暗中调查后发现真相：订单是李姐为让听力障碍的女儿“自己取件训练独立”而设——她坐角落看着，女儿取错后默默取消重下。最后林叔主动将订单改成一份热包子和牛奶，放在门口，并在窗上贴纸条：“到了，安心来拿。”\n\n分集剧情：\n\n第一段：午夜订单的谜团\n时钟指向午夜十二点，便利店收银机旁的平板响起“叮咚”，一笔新订单弹出来：一份热矿泉水。林叔皱眉看着，嘴里嘀咕：“又是这个见鬼的订单，送来又不拿。”他盯着监控，画面显示一个穿"
+  },
+  "issue_histogram": {
+    "major": 3,
+    "minor": 1,
+    "critical": 1
+  }
+}

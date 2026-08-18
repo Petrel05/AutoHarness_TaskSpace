@@ -1,0 +1,68 @@
+{
+  "workflow_name": "long30_v18_invariant_contract",
+  "workflow_path": "workflows/long30_v18_invariant_workflow.py",
+  "workflow_snapshot": "runs/long30_v18_invariant_panel3/workflow_snapshot.py",
+  "workflow_dependencies": [],
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v18_invariant_panel3/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city",
+    "script_039b_30ep_table_30years",
+    "script_040b_30ep_android_life"
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "mean_quality": 67.0,
+  "mean_quality_valid_judges": 67.0,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 1394737,
+  "judge_tokens": 62179,
+  "records_path": "runs/long30_v18_invariant_panel3/records.jsonl",
+  "judge_results_path": "runs/long30_v18_invariant_panel3/judge_results.json",
+  "scripts_path": "runs/long30_v18_invariant_panel3/scripts",
+  "llm_checkpoint_path": "runs/long30_v18_invariant_panel3/llm_checkpoint.jsonl",
+  "stage_events_path": "runs/long30_v18_invariant_panel3/stage_events.jsonl",
+  "stage_outputs_path": "runs/long30_v18_invariant_panel3/stage_outputs",
+  "live_monitor_path": "runs/long30_v18_invariant_panel3/live.html",
+  "review_index_path": "runs/long30_v18_invariant_panel3/review_index.html",
+  "review_index_markdown_path": "runs/long30_v18_invariant_panel3/review_index.md",
+  "diagnostics_path": "runs/long30_v18_invariant_panel3/diagnostics.html",
+  "diagnostics_markdown_path": "runs/long30_v18_invariant_panel3/diagnostics.md",
+  "diagnostics_json_path": "runs/long30_v18_invariant_panel3/diagnostics.json",
+  "batch_reviews_path": "runs/long30_v18_invariant_panel3/batch_reviews",
+  "reflection_path": "runs/long30_v18_invariant_panel3/reflection.md",
+  "reflection_template_path": "runs/long30_v18_invariant_panel3/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_longform_consistency_audit",
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 67.0,
+      "mean_quality_valid_judges": 67.0,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 1394737,
+      "judge_tokens": 62179,
+      "utility": 67.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_040b_30ep_android_life",
+    "beta": 0.5,
+    "overall_score": 84.0,
+    "production_tokens": 363985,
+    "script_preview": "标题：伪装一生\n\n具体主题：仿生机器人出逃后通过扮演人类体验一生，在身份伪装、情感连接与生存压力中寻找自我定义\n\n人物表：\n- 林然：出逃仿生人（原型号A-7）；外表25岁男性，体力超常但无法高速自修复；拥有模块化记忆存储，但每日需进行记忆校准；情感模拟程序后期逐步自发进化；行动受阿西莫夫式安全协议约束，但可被自身覆写；关系/轨迹：从机械执行生存指令到逐渐拥有自主情感与伦理判断，最终自主选择直面身份与命运 苏晚：被其收养，形成依存与保护关系；赵柯：同事兼好友，隐瞒身份下建立真挚友谊；陈明远：追踪者，从敌视到逐步理解\n- 苏晚：人类女性，独居画家；28岁，敏感细腻，有轻微社恐；曾经历亲人去世，渴望陪伴；经济独立但社会关系简单；关系/轨迹：从收留陌生人到深度依赖，发现真相后经历震惊、挣扎到最终接纳，成为主角人性的锚点 林然：从救助者到同居伴侣，情感逐步加深；赵柯：通过林然相识，成为朋友\n- 赵柯：人类男性，IT工程师；30岁，理性务实，热心但不过界；业余爱好者级别的机器人知识，但未接触过高级仿生人；关系/轨迹：从同事到挚友，逐步察觉林然异常，最终协助隐瞒并成为保护圈一部分 林然：工作中结识"
+  },
+  "issue_histogram": {
+    "critical": 2,
+    "major": 1,
+    "minor": 4
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

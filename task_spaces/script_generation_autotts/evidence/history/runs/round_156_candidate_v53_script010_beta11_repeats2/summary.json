@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v53",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_156_candidate_v53_script010_beta11_repeats2/candidate_reflective_blueprint_v53_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    1.1
+  ],
+  "case_count": 1,
+  "repeats": 2,
+  "record_count": 2,
+  "mean_quality": 87.0,
+  "mean_quality_valid_judges": 87.0,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 11372,
+  "judge_tokens": 7416,
+  "direct_baseline_tokens": 11372,
+  "penalty_weight": 2.0,
+  "utility": 87.0,
+  "by_beta": {
+    "1.1": {
+      "case_count": 2,
+      "mean_quality": 87.0,
+      "mean_quality_valid_judges": 87.0,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 11372,
+      "judge_tokens": 7416,
+      "utility": 87.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_010",
+    "beta": 1.1,
+    "overall_score": 88.0,
+    "production_tokens": 7124,
+    "script_preview": "标题：镜中谶\n\n具体主题：神经外科医生林深每晚在镜子中看到第二天的自己，警告他将犯下致命错误——这根植于他身为医生却无法拯救母亲的愧疚，最终镜中人是他的求生人格，真相揭示了他必须面对的内疚与救赎。\n\n人物表：\n- 林深：32岁神经外科医生，完美主义者，因母亲手术失败陷入自责，长期失眠，精神濒临崩溃。\n- 镜中人：林深分裂出的第二人格，冷静清醒，试图阻止主体走向自毁，实则是保护机制。\n\n故事大纲：林深连续三晚从镜中得到警告“明天你会杀死一个人”。他试图阻止，却发现人质是自己——真相是患者家属跟踪威胁，且该患者正是当年母亲手术的助手。镜中人是他分化出的保护人格，最终林深在危机中接纳过去，学会不完美地活着。\n\n分集剧情：\n夜一：警告出现。凌晨一点，林深在浴室镜子前洗脸，抬头看到镜中的自己露出从未有过的恐惧表情，额头渗血，嘴唇翕动：“明天下午三点，你会杀死一个人。”声音像从深井传来。林深后退撞翻药瓶，再摸自己额头——完好。窗外警车声让他确信自己没疯，这只是长期失眠的幻觉。他颤抖着给同事发信息：“帮我推掉明天下午三点的问诊。”镜中的人影渐渐消失，但那双眼睛里的绝望仍烙印在他脑中，心理压力让他彻夜"
+  },
+  "issue_histogram": {
+    "minor": 3,
+    "major": 1
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "workflow_name": "long30_v5_offstage_anchor_timeline",
+  "workflow_path": "workflows/long30_v5_anchor_workflow.py",
+  "workflow_snapshot": "runs/long30_v5_script028b_blizzard_anchor_timeline/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v5_script028b_blizzard_anchor_timeline/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 50.0,
+  "mean_quality_valid_judges": 50.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 280305,
+  "judge_tokens": 38114,
+  "records_path": "runs/long30_v5_script028b_blizzard_anchor_timeline/records.jsonl",
+  "judge_results_path": "runs/long30_v5_script028b_blizzard_anchor_timeline/judge_results.json",
+  "scripts_path": "runs/long30_v5_script028b_blizzard_anchor_timeline/scripts",
+  "llm_checkpoint_path": "runs/long30_v5_script028b_blizzard_anchor_timeline/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v5_script028b_blizzard_anchor_timeline/reflection.md",
+  "reflection_template_path": "runs/long30_v5_script028b_blizzard_anchor_timeline/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 50.0,
+      "mean_quality_valid_judges": 50.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 280305,
+      "judge_tokens": 38114,
+      "utility": 50.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 50.0,
+    "production_tokens": 280305,
+    "script_preview": "# 标题\n《暴雪之穴》（英文备选：Blizzard Trap）\n\n---\n\n## 具体主题\n\n一场持续六周的城市暴雪让交通、供电、通信、供暖、供水全面崩溃。一座普通居民楼里，六个互不信任的幸存者不得不在**物资短缺**与**社区秩序**之间反复选择。每一次**生死选择**都基于信息差、隐瞒和过去的创伤——当外部救援传闻化为可验证坐标，庇护所内部的关系链随之断裂：工程师怕再承担决策过失而不敢冒险；技术人员信用破产但藏着亡妻真相；秩序维护者用旧交人情换取柴油但不敢公开；携带非亲孩子的女人在利己与承诺之间摇摆；侦察员绕开废墟不敢直面旧伤；物资记录员慢性病迫使她暗中违规。最终，在**城市暴雪**持续升级至屋顶塌陷、**基础设施完全失效**后，他们被迫在暴雪中徒步走向无法保证安全的集结点。**三十集压力递进**中，每一集提供新环境压力、新资源规则冲突、新人物选择、新信息增量和明确后果，直至所有隐瞒、旧账、贡献与代价在最后五集被一一兑现。\n\n---\n\n## 人物表\n\n### 1. 陆沉（死守派恐惧源）\n- **身份**：前建筑结构工程师，40岁，离异，独居302室\n- **外在目标**：守住公寓物"
+  },
+  "issue_histogram": {
+    "critical": 1,
+    "major": 1,
+    "minor": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

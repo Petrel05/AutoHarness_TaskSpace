@@ -1,0 +1,315 @@
+[
+  {
+    "case_id": "script_006",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v61",
+    "script_path": "runs/round_174_candidate_v61_positive_subset_rejudge_invalid/scripts/script_006_beta_0p5_sample_01.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1572,
+      "completion_tokens": 1462,
+      "total_tokens": 3034
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本长度约1350字，人物4个，必要元素齐全，格式完整。"
+      },
+      "strengths": [
+        "信封扣留的悬念与复仇寻信的开端制造强烈冲突，张力十足。",
+        "从误会对立到真相揭示的情感翻转自然，结局选择留信意境深远。",
+        "结尾用教养马、不寄信等细节传递和解，含蓄而动人。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段沈清突然出现寻信",
+          "description": "沈清何以知晓驿站有此信，动机铺垫不足，使冲突略觉生硬。",
+          "suggestion": "前段可由小李外出打听时引出沈清线索，或借驿站旧簿暗示他曾来查询。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段周总兵说出真相",
+          "description": "周总兵出现和解密时机稍显刻意，人物立场变化略快。",
+          "suggestion": "可在第一段或人物表中暗示周总兵曾劝赵伯销毁信，铺垫其矛盾心理。"
+        }
+      ],
+      "revision_advice": [
+        "增加沈清得知信件的合理过程，如旧驿簿记录或他人传言。",
+        "让周总兵在前段通过小李或赵伯提及，使真相揭露更自然。",
+        "强化赵伯守护信件的痛苦细节，如深夜独白或旧物触发回忆。"
+      ],
+      "scoring_rationale": "剧本完整遵循硬约束，故事完成度高。悬念设置与情感转折处理较好，核心误会解扣有力。但寻信动机交代不清，部分解密时机略牵强，削弱了逻辑连贯性。对白自然，场景画面感强，总体在中上水准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本长度约1350字，人物4个，必要元素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"信封扣留的悬念与复仇寻信的开端制造强烈冲突，张力十足。\",\n    \"从误会对立到真相揭示的情感翻转自然，结局选择留信意境深远。\",\n    \"结尾用教养马、不寄信等细节传递和解，含蓄而动人。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段沈清突然出现寻信\",\n      \"description\": \"沈清何以知晓驿站有此信，动机铺垫不足，使冲突略觉生硬。\",\n      \"suggestion\": \"前段可由小李外出打听时引出沈清线索，或借驿站旧簿暗示他曾来查询。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段周总兵说出真相\",\n      \"description\": \"周总兵出现和解密时机稍显刻意，人物立场变化略快。\",\n      \"suggestion\": \"可在第一段或人物表中暗示周总兵曾劝赵伯销毁信，铺垫其矛盾心理。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加沈清得知信件的合理过程，如旧驿簿记录或他人传言。\",\n    \"让周总兵在前段通过小李或赵伯提及，使真相揭露更自然。\",\n    \"强化赵伯守护信件的痛苦细节，如深夜独白或旧物触发回忆。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循硬约束，故事完成度高。悬念设置与情感转折处理较好，核心误会解扣有力。但寻信动机交代不清，部分解密时机略牵强，削弱了逻辑连贯性。对白自然，场景画面感强，总体在中上水准。\"\n}"
+  },
+  {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v61",
+    "script_path": "runs/round_174_candidate_v61_positive_subset_rejudge_invalid/scripts/script_007_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1832,
+      "completion_tokens": 608,
+      "total_tokens": 2440
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本约1000字，符合800-1100字要求；包含图书馆、神奇经历、时空交错、成长元素；人物4个，在3-5范围内；输出格式完整。"
+      },
+      "strengths": [
+        "主题温暖积极，通过错题创造奇迹的设定巧妙融合成长与连接，避免说教。",
+        "分集剧情节奏紧凑，从失败到顿悟的转折自然，结尾呼应开头，结构完整。",
+        "对白和动作描写生动，如“月亮掉进海，变成一颗糖”富有童趣，适合儿童短剧呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情二",
+          "description": "机器人从未来来却只想玩跳房子，动机略显单薄，缺乏铺垫。",
+          "suggestion": "可增加一句机器人对童年缺失的感慨，强化情感动机。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情三",
+          "description": "小明从错题螺旋到诗意跳房子的灵感转换稍显跳跃，因果铺垫不足。",
+          "suggestion": "在前文增加小明对图形敏感的细节，如他平时喜欢画对称图案。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体",
+          "description": "林爷爷作为引导者，形象较功能化，缺乏个人故事或情感层次。",
+          "suggestion": "可添加一句林爷爷的过往经历，如他也曾是迷路的孩子，增加深度。"
+        }
+      ],
+      "revision_advice": [
+        "强化机器人来访的情感动机，使其愿望更具普遍性，如渴望人类童年的温暖。",
+        "在前期埋下小明对图形或诗歌敏感的伏笔，让灵感闪现更合理。",
+        "丰富林爷爷的背景，通过简短对话暗示他守护图书馆的缘由，提升人物立体感。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务要求，主题积极，结构清晰，对白生动。但部分因果衔接和人物动机可更细腻，转折铺垫稍弱，整体质量良好，有少量改进空间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本约1000字，符合800-1100字要求；包含图书馆、神奇经历、时空交错、成长元素；人物4个，在3-5范围内；输出格式完整。\"\n  },\n  \"strengths\": [\n    \"主题温暖积极，通过错题创造奇迹的设定巧妙融合成长与连接，避免说教。\",\n    \"分集剧情节奏紧凑，从失败到顿悟的转折自然，结尾呼应开头，结构完整。\",\n    \"对白和动作描写生动，如“月亮掉进海，变成一颗糖”富有童趣，适合儿童短剧呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情二\",\n      \"description\": \"机器人从未来来却只想玩跳房子，动机略显单薄，缺乏铺垫。\",\n      \"suggestion\": \"可增加一句机器人对童年缺失的感慨，强化情感动机。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情三\",\n      \"description\": \"小明从错题螺旋到诗意跳房子的灵感转换稍显跳跃，因果铺垫不足。\",\n      \"suggestion\": \"在前文增加小明对图形敏感的细节，如他平时喜欢画对称图案。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体\",\n      \"description\": \"林爷爷作为引导者，形象较功能化，缺乏个人故事或情感层次。\",\n      \"suggestion\": \"可添加一句林爷爷的过往经历，如他也曾是迷路的孩子，增加深度。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化机器人来访的情感动机，使其愿望更具普遍性，如渴望人类童年的温暖。\",\n    \"在前期埋下小明对图形或诗歌敏感的伏笔，让灵感闪现更合理。\",\n    \"丰富林爷爷的背景，通过简短对话暗示他守护图书馆的缘由，提升人物立体感。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务要求，主题积极，结构清晰，对白生动。但部分因果衔接和人物动机可更细腻，转折铺垫稍弱，整体质量良好，有少量改进空间。\"\n}"
+  },
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v61",
+    "script_path": "runs/round_174_candidate_v61_positive_subset_rejudge_invalid/scripts/script_009_beta_0p5_sample_01.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1941,
+      "completion_tokens": 629,
+      "total_tokens": 2570
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 85.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 88.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，格式完整，字数约1000字，包含4个人物和所有必要元素。"
+      },
+      "strengths": [
+        "反转设计巧妙，李想揭露真相既意外又合理，强化了主题。",
+        "人物动机鲜明，林逸晨的偏执、雪晴的冷静、赵阳的狡黠形成鲜明对比。",
+        "对白幽默且推动情节，如“单肩太好抢”和“排名第一的才是真学霸”增添喜剧效果。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三场：学霸崩溃",
+          "description": "林逸晨的外挂被管理员检测到并作废，但未铺垫管理员的存在，略显突兀。",
+          "suggestion": "在前文简要提及图书馆系统有反外挂机制，或让雪晴暗示她举报了外挂。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四场：幕后现身",
+          "description": "李想突然现身揭露真相，但之前未充分暗示他的存在，转折稍显突然。",
+          "suggestion": "在人物表或前文中埋下伏笔，如林逸晨注意到角落有人，或雪晴提及“那个学长”。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体",
+          "description": "主题深度可加强，目前“行动胜于迷信”较直白，缺乏更细腻的情感层次。",
+          "suggestion": "通过人物内心独白或细节，展现他们对“成功”的焦虑，使主题更具共鸣。"
+        }
+      ],
+      "revision_advice": [
+        "在第二场或第三场加入管理员或反外挂系统的伏笔，使外挂作废更自然。",
+        "提前暗示李想的存在，如让其他人物提及“角落里的学长”，增强反转铺垫。",
+        "深化主题，通过林逸晨的反思或雪晴的独白，探讨努力与运气的辩证关系。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务要求，结构清晰，反转合理，对白幽默。但部分转折铺垫不足，主题深度可提升，整体质量良好，有少量改进空间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 85,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 88,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，格式完整，字数约1000字，包含4个人物和所有必要元素。\"\n  },\n  \"strengths\": [\n    \"反转设计巧妙，李想揭露真相既意外又合理，强化了主题。\",\n    \"人物动机鲜明，林逸晨的偏执、雪晴的冷静、赵阳的狡黠形成鲜明对比。\",\n    \"对白幽默且推动情节，如“单肩太好抢”和“排名第一的才是真学霸”增添喜剧效果。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场：学霸崩溃\",\n      \"description\": \"林逸晨的外挂被管理员检测到并作废，但未铺垫管理员的存在，略显突兀。\",\n      \"suggestion\": \"在前文简要提及图书馆系统有反外挂机制，或让雪晴暗示她举报了外挂。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四场：幕后现身\",\n      \"description\": \"李想突然现身揭露真相，但之前未充分暗示他的存在，转折稍显突然。\",\n      \"suggestion\": \"在人物表或前文中埋下伏笔，如林逸晨注意到角落有人，或雪晴提及“那个学长”。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体\",\n      \"description\": \"主题深度可加强，目前“行动胜于迷信”较直白，缺乏更细腻的情感层次。\",\n      \"suggestion\": \"通过人物内心独白或细节，展现他们对“成功”的焦虑，使主题更具共鸣。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在第二场或第三场加入管理员或反外挂系统的伏笔，使外挂作废更自然。\",\n    \"提前暗示李想的存在，如让其他人物提及“角落里的学长”，增强反转铺垫。\",\n    \"深化主题，通过林逸晨的反思或雪晴的独白，探讨努力与运气的辩证关系。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务要求，结构清晰，反转合理，对白幽默。但部分转折铺垫不足，主题深度可提升，整体质量良好，有少量改进空间。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v61",
+    "script_path": "runs/round_174_candidate_v61_positive_subset_rejudge_invalid/scripts/script_010_beta_0p5_sample_01.md",
+    "overall_score": 78.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1377,
+      "completion_tokens": 1438,
+      "total_tokens": 2815
+    },
+    "judge": {
+      "overall_score": 78.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 72.0,
+        "theme_depth": 70.0,
+        "character_depth": 65.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 68.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约980字，格式齐全，必需元素均覆盖。"
+      },
+      "strengths": [
+        "四段式结构紧凑，从警告到反杀节奏明快，悬念层层递进，反转结局有力。",
+        "镜子作为监视与谎言的象征物贯穿始终，心理压力通过细节逐步累积，临场感强。",
+        "人物关系清晰，林舒从被动受控到主动反击的弧光完整，主题表达直接。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第一段阳台护栏断裂",
+          "description": "预言应验未交代因果，护栏断裂是否人为无铺垫，削弱逻辑真实感。",
+          "suggestion": "在人物表或大纲中暗示陈峻提前破坏护栏，使预言成真具备合理解释。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四段剪刀划破衣服渗血",
+          "description": "血从何来未说明，可能是道具血包，但缺乏铺垫，显得突兀。",
+          "suggestion": "前段增设林舒藏血包的细节，或改成用口红伪造伤痕，保持反转合理性。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段镜中视频技术实现",
+          "description": "镜子显示预录视频的原理未解释，易让观众出戏。",
+          "suggestion": "可在书房场景补充镜子为特制显示屏，或林舒发现镜子背面的透明屏幕。"
+        }
+      ],
+      "revision_advice": [
+        "在阳台事件前加入丈夫故意动手脚的暗示，补全预言成真的因果链。",
+        "第四段反转前用一两句细节铺垫血包或伪装道具，避免血腥场面跳脱。",
+        "在镜子揭示阶段增加一句技术装置说明，增强悬疑逻辑合理性。"
+      ],
+      "scoring_rationale": "剧本严格遵循格式与约束，悬念设计和反转结构完成度较高。但核心预言成真缺乏因果支撑，关键反转道具血包无铺垫，技术设定留白，逻辑扣分。人物立体度稍平，对白场面较弱。整体悬疑感足，可修后提升。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 78,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 72,\n    \"theme_depth\": 70,\n    \"character_depth\": 65,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 68,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约980字，格式齐全，必需元素均覆盖。\"\n  },\n  \"strengths\": [\n    \"四段式结构紧凑，从警告到反杀节奏明快，悬念层层递进，反转结局有力。\",\n    \"镜子作为监视与谎言的象征物贯穿始终，心理压力通过细节逐步累积，临场感强。\",\n    \"人物关系清晰，林舒从被动受控到主动反击的弧光完整，主题表达直接。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第一段阳台护栏断裂\",\n      \"description\": \"预言应验未交代因果，护栏断裂是否人为无铺垫，削弱逻辑真实感。\",\n      \"suggestion\": \"在人物表或大纲中暗示陈峻提前破坏护栏，使预言成真具备合理解释。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段剪刀划破衣服渗血\",\n      \"description\": \"血从何来未说明，可能是道具血包，但缺乏铺垫，显得突兀。\",\n      \"suggestion\": \"前段增设林舒藏血包的细节，或改成用口红伪造伤痕，保持反转合理性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段镜中视频技术实现\",\n      \"description\": \"镜子显示预录视频的原理未解释，易让观众出戏。\",\n      \"suggestion\": \"可在书房场景补充镜子为特制显示屏，或林舒发现镜子背面的透明屏幕。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在阳台事件前加入丈夫故意动手脚的暗示，补全预言成真的因果链。\",\n    \"第四段反转前用一两句细节铺垫血包或伪装道具，避免血腥场面跳脱。\",\n    \"在镜子揭示阶段增加一句技术装置说明，增强悬疑逻辑合理性。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循格式与约束，悬念设计和反转结构完成度较高。但核心预言成真缺乏因果支撑，关键反转道具血包无铺垫，技术设定留白，逻辑扣分。人物立体度稍平，对白场面较弱。整体悬疑感足，可修后提升。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v61",
+    "script_path": "runs/round_174_candidate_v61_positive_subset_rejudge_invalid/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 91.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1959,
+      "completion_tokens": 1530,
+      "total_tokens": 3489
+    },
+    "judge": {
+      "overall_score": 91.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 92.0,
+        "character_depth": 90.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 88.0,
+        "originality": 86.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本约1400字，人物3个，必备元素齐全，开放式结局，格式完整。"
+      },
+      "strengths": [
+        "主题深刻：记忆偷窃设定巧妙叩问“遗忘与选择”，情感层次丰富，不流于说教。",
+        "人物动机真实：陈默从怀念到挣扎至告别，转变细腻，与亡妻的互动真挚动人。",
+        "结构完整，起承转合清晰，分集节奏张弛有度，开放式结局留白恰当，余味悠长。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "周医生角色动机",
+          "description": "周医生开具药物却隐瞒“选择性遗忘”真相，其动机未作解释，略显工具化。",
+          "suggestion": "可增加暗示（如科研实验、利益纠葛）使其行为更合理，哪怕一笔带过。"
+        },
+        {
+          "severity": "minor",
+          "location": "记忆抹除的物理表现",
+          "description": "字迹消失、照片褪色等视觉化处理虽具冲击力，但科学逻辑稍弱，可能削弱可信度。",
+          "suggestion": "可简单铺垫药物对脑内信号的重构机制，或强调这是主角主观体验，以保持悬疑。"
+        }
+      ],
+      "revision_advice": [
+        "为周医生角色增加一两句背景或动机说明，使其从“工具人”变为灰色人物，丰富戏剧张力。",
+        "在分集中插入简短科学注解（如神经突触修剪）来支撑记忆抹除的视觉化表现，增强逻辑自洽。",
+        "适度增加陈默内心独白，尤其在第4、5集记忆消散时的心理挣扎，强化情感共鸣。"
+      ],
+      "scoring_rationale": "任务遵循度极高，结构完整，主题深刻且人物立体。逻辑因果基本清晰，悬念转折合理但过早揭示部分设定略损意外感。加权得分91分，属优秀初稿，稍作修改即可成型。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 91,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 92,\n    \"character_depth\": 90,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 88,\n    \"originality\": 86\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本约1400字，人物3个，必备元素齐全，开放式结局，格式完整。\"\n  },\n  \"strengths\": [\n    \"主题深刻：记忆偷窃设定巧妙叩问“遗忘与选择”，情感层次丰富，不流于说教。\",\n    \"人物动机真实：陈默从怀念到挣扎至告别，转变细腻，与亡妻的互动真挚动人。\",\n    \"结构完整，起承转合清晰，分集节奏张弛有度，开放式结局留白恰当，余味悠长。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"周医生角色动机\",\n      \"description\": \"周医生开具药物却隐瞒“选择性遗忘”真相，其动机未作解释，略显工具化。\",\n      \"suggestion\": \"可增加暗示（如科研实验、利益纠葛）使其行为更合理，哪怕一笔带过。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"记忆抹除的物理表现\",\n      \"description\": \"字迹消失、照片褪色等视觉化处理虽具冲击力，但科学逻辑稍弱，可能削弱可信度。\",\n      \"suggestion\": \"可简单铺垫药物对脑内信号的重构机制，或强调这是主角主观体验，以保持悬疑。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为周医生角色增加一两句背景或动机说明，使其从“工具人”变为灰色人物，丰富戏剧张力。\",\n    \"在分集中插入简短科学注解（如神经突触修剪）来支撑记忆抹除的视觉化表现，增强逻辑自洽。\",\n    \"适度增加陈默内心独白，尤其在第4、5集记忆消散时的心理挣扎，强化情感共鸣。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度极高，结构完整，主题深刻且人物立体。逻辑因果基本清晰，悬念转折合理但过早揭示部分设定略损意外感。加权得分91分，属优秀初稿，稍作修改即可成型。\"\n}"
+  }
+]

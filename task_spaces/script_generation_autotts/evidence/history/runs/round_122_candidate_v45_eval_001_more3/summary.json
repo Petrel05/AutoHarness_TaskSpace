@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v45",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_122_candidate_v45_eval_001_more3/candidate_reflective_blueprint_v45_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 85.33333333333333,
+  "mean_quality_valid_judges": 85.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 15757,
+  "judge_tokens": 9192,
+  "direct_baseline_tokens": 15757,
+  "penalty_weight": 2.0,
+  "utility": 85.33333333333333,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 85.33333333333333,
+      "mean_quality_valid_judges": 85.33333333333333,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 15757,
+      "judge_tokens": 9192,
+      "utility": 85.33333333333333
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 92.0,
+    "production_tokens": 4809,
+    "script_preview": "标题：午夜订单\n\n具体主题：便利店夜班店员林晓在追查每日午夜神秘订单时，怀疑店长张叔监守自盗，最终发现订单背后是张叔利用系统漏洞默默救助一对流浪母女的善意骗局，他从此从自私猜疑转向理解与参与。\n\n人物表：\n- 林晓：23岁，夜班店员，母亲住院急需用钱，性格多疑但心地不坏。\n- 张叔：45岁，店长，外表冷漠内心温暖，每晚用订单漏洞给流浪母女提供食物，自费补账。\n- 流浪母亲：30岁，带着五岁女儿露宿便利店后巷，每晚从后门取走预留食物。\n\n故事大纲：林晓发现库存每天午夜少一份便当和一瓶水，订单显示有人购买却无取货记录。他怀疑张叔偷窃以转卖，调监控却只看到张叔背对镜头整理货架。林晓设局蹲守，撞见流浪母亲从后门取走袋子。张叔解释他利用系统缺陷，以“已取货”状态生成订单，实际从后门送出食物。林晓最终加入援助，午夜订单不再是谜团，而是默契的善举。\n\n分集剧情：\n\n第一场，午夜。收银机突然打印出一张订单：一份便当、一瓶水。林晓核对库存，货架上同样少了一份便当和水，但监控画面显示零点前后无人进出，订单状态却显示“已取货”。他检查后门，锁完好，地面无脚印。林晓翻看前几夜记录，发现同一定时订单每天零点准时"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 5
+  }
+}

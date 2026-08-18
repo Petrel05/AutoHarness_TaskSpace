@@ -1,0 +1,191 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v44",
+    "script_path": "runs/round_117_candidate_v44_rejudge_001_sample2/scripts/script_001_beta_0p5_sample_01.md",
+    "overall_score": 72.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1454,
+      "completion_tokens": 1738,
+      "total_tokens": 3192
+    },
+    "judge": {
+      "overall_score": 72.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 65.0,
+        "theme_depth": 70.0,
+        "character_depth": 65.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 60.0,
+        "originality": 65.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "格式完整，要素齐全，硬性约束均满足，字数约在千字左右，符合要求。"
+      },
+      "strengths": [
+        "分集结构清晰，五集起承转合完整，悬念层层递进。",
+        "多次反转设计巧妙，从误导莉莉到真凶小王，再做自我密码疏忽的揭示。",
+        "结尾余韵处理得当，信任主题贯穿始终，有情感落点。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第三集：冲突升级",
+          "description": "订单显示‘完成’但货物还在原处，与前几夜货品真实消失矛盾，逻辑断裂。",
+          "suggestion": "应明确此夜货物实际未丢失，是小王故意留下空箱伪造痕迹，或解释货品流向。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三集莉莉塞手表",
+          "description": "莉莉突然往老陈外套塞手表，缺乏动机铺垫，行为突兀。",
+          "suggestion": "前面补充老陈调查时对她造成压力，使她报复性地破坏其感情，增加情节合理性。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四集揭秘部分",
+          "description": "小王利用系统漏洞操纵订单的解释较粗浅，未交代具体技术细节，稍显牵强。",
+          "suggestion": "可在老陈查记录时简短提及漏洞原理，如离职未注销ID可远程登录，增强真实感。"
+        }
+      ],
+      "revision_advice": [
+        "统一货物流向，确保每一集消失与出现的逻辑自洽。",
+        "为莉莉行为增加心理动机，如被调查后心怀不满。",
+        "在关键反转处稍加技术铺垫，使漏洞解释更可信。"
+      ],
+      "scoring_rationale": "剧本结构完整，反转设计有新意，情感落点切题。但第三集存在明显逻辑矛盾，货品消失与留存前后冲突，人物动机铺垫不足，导致逻辑因果维度偏低，综合评定72分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 72,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 65,\n    \"theme_depth\": 70,\n    \"character_depth\": 65,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 60,\n    \"originality\": 65\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"格式完整，要素齐全，硬性约束均满足，字数约在千字左右，符合要求。\"\n  },\n  \"strengths\": [\n    \"分集结构清晰，五集起承转合完整，悬念层层递进。\",\n    \"多次反转设计巧妙，从误导莉莉到真凶小王，再做自我密码疏忽的揭示。\",\n    \"结尾余韵处理得当，信任主题贯穿始终，有情感落点。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第三集：冲突升级\",\n      \"description\": \"订单显示‘完成’但货物还在原处，与前几夜货品真实消失矛盾，逻辑断裂。\",\n      \"suggestion\": \"应明确此夜货物实际未丢失，是小王故意留下空箱伪造痕迹，或解释货品流向。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三集莉莉塞手表\",\n      \"description\": \"莉莉突然往老陈外套塞手表，缺乏动机铺垫，行为突兀。\",\n      \"suggestion\": \"前面补充老陈调查时对她造成压力，使她报复性地破坏其感情，增加情节合理性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四集揭秘部分\",\n      \"description\": \"小王利用系统漏洞操纵订单的解释较粗浅，未交代具体技术细节，稍显牵强。\",\n      \"suggestion\": \"可在老陈查记录时简短提及漏洞原理，如离职未注销ID可远程登录，增强真实感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"统一货物流向，确保每一集消失与出现的逻辑自洽。\",\n    \"为莉莉行为增加心理动机，如被调查后心怀不满。\",\n    \"在关键反转处稍加技术铺垫，使漏洞解释更可信。\"\n  ],\n  \"scoring_rationale\": \"剧本结构完整，反转设计有新意，情感落点切题。但第三集存在明显逻辑矛盾，货品消失与留存前后冲突，人物动机铺垫不足，导致逻辑因果维度偏低，综合评定72分。\"\n}"
+  },
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v44",
+    "script_path": "runs/round_117_candidate_v44_rejudge_001_sample2/scripts/script_001_beta_0p5_sample_02.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1241,
+      "completion_tokens": 2036,
+      "total_tokens": 3277
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 80.0,
+        "theme_depth": 90.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 90.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数符合约束，人物3人，午夜、订单谜团、误导线索、合理解释均已体现。"
+      },
+      "strengths": [
+        "情感反转设计精湛，将悬疑谜团与阿尔茨海默症母爱结合，结尾拥抱场景催泪有力。",
+        "结构完整紧凑，五段剧情递进清晰，从怀疑、跟踪、摄像头记录到电话揭示，节奏掌控得当。",
+        "主题深度出色，用重复订单象征记忆碎片与无声守护，便利店成为情感连接的象征空间。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "分集1对账发现牛奶饼干少两件，分集3解释订单被护士取消",
+          "description": "订单既被取消，不应出现实物损耗。剧本未说明货物为何丢失，与“未取货”前提矛盾。",
+          "suggestion": "补充店员曾按订单备货置于取货台，取消后未及时归位，被野猫叼走或误弃，形成闭环。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集2货架传来轻响与分集3野猫碰倒牛奶盒",
+          "description": "野猫碰倒货品作为误导线索，与订单生成无因果关联，削弱悬疑逻辑的严密性。",
+          "suggestion": "可改为猫钻入备货纸箱碰倒货物，或店员误将备货放错导致猫接触，使误导与订单系统相关。"
+        }
+      ],
+      "revision_advice": [
+        "建立订单-备货-取消-丢失的完整动作链，弥补货物丢失逻辑漏洞，增强谜团合理感。",
+        "丰富小刘的人物动机，加入其家庭背景或与陈姐的过往关系，使冲突更具张力。",
+        "增加养老院护士的提前伏笔，如电话未接、护士在线预约记录等，让真相揭示更自然。"
+      ],
+      "scoring_rationale": "剧本完整呈现悬疑微电影要素，午夜订单谜团与亲情主题结合深刻。情感反转有力，结构完整。主要失分在逻辑因果：货物丢失与取消订单的解释存在矛盾，野猫误导与主体谜团脱节。人物稍显单薄，但整体完成度高，原创性强。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 80,\n    \"theme_depth\": 90,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 90\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数符合约束，人物3人，午夜、订单谜团、误导线索、合理解释均已体现。\"\n  },\n  \"strengths\": [\n    \"情感反转设计精湛，将悬疑谜团与阿尔茨海默症母爱结合，结尾拥抱场景催泪有力。\",\n    \"结构完整紧凑，五段剧情递进清晰，从怀疑、跟踪、摄像头记录到电话揭示，节奏掌控得当。\",\n    \"主题深度出色，用重复订单象征记忆碎片与无声守护，便利店成为情感连接的象征空间。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"分集1对账发现牛奶饼干少两件，分集3解释订单被护士取消\",\n      \"description\": \"订单既被取消，不应出现实物损耗。剧本未说明货物为何丢失，与“未取货”前提矛盾。\",\n      \"suggestion\": \"补充店员曾按订单备货置于取货台，取消后未及时归位，被野猫叼走或误弃，形成闭环。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集2货架传来轻响与分集3野猫碰倒牛奶盒\",\n      \"description\": \"野猫碰倒货品作为误导线索，与订单生成无因果关联，削弱悬疑逻辑的严密性。\",\n      \"suggestion\": \"可改为猫钻入备货纸箱碰倒货物，或店员误将备货放错导致猫接触，使误导与订单系统相关。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"建立订单-备货-取消-丢失的完整动作链，弥补货物丢失逻辑漏洞，增强谜团合理感。\",\n    \"丰富小刘的人物动机，加入其家庭背景或与陈姐的过往关系，使冲突更具张力。\",\n    \"增加养老院护士的提前伏笔，如电话未接、护士在线预约记录等，让真相揭示更自然。\"\n  ],\n  \"scoring_rationale\": \"剧本完整呈现悬疑微电影要素，午夜订单谜团与亲情主题结合深刻。情感反转有力，结构完整。主要失分在逻辑因果：货物丢失与取消订单的解释存在矛盾，野猫误导与主体谜团脱节。人物稍显单薄，但整体完成度高，原创性强。\"\n}"
+  },
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v44",
+    "script_path": "runs/round_117_candidate_v44_rejudge_001_sample2/scripts/script_001_beta_0p5_sample_03.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1961,
+      "completion_tokens": 607,
+      "total_tokens": 2568
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 78.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 75.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "长度约1100字，符合要求；所有硬约束均满足。"
+      },
+      "strengths": [
+        "悬念设置层层递进，从订单消失到黑衣男误导，再到张伯真相，节奏紧凑。",
+        "主题聚焦失智老人对亡妻的执念，情感真挚，避免空洞说教。",
+        "结构完整，标题、主题、人物表、大纲、分集剧情清晰，起承转合流畅。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第2集",
+          "description": "小陈用塑料盒扣住白糖，次日袋子完整但钱数没变，逻辑上若无人取货，钱不应出现，细节矛盾。",
+          "suggestion": "改为小陈发现盒子被移动但货未少，或钱数增加，保持因果一致。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情第1集",
+          "description": "监控拍到模糊黑影，但后续揭示张伯行动缓慢，黑影与老人形象衔接稍显牵强。",
+          "suggestion": "在监控描述中加入‘佝偻缓慢’特征，为真相铺垫。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表",
+          "description": "王姐和黑衣男功能较单一，王姐仅提供信息，黑衣男仅作误导，可更立体。",
+          "suggestion": "让王姐有情感反应或黑衣男有意外互动，增强人物层次。"
+        }
+      ],
+      "revision_advice": [
+        "修正塑料盒实验的逻辑漏洞，确保钱货对应。",
+        "强化监控画面与老人特征的呼应，提升转折合理性。",
+        "丰富配角功能，如王姐透露张伯往事，增加情感厚度。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，逻辑基本自洽，主题有情感深度，结构清晰。但人物立体度稍弱，部分细节逻辑需打磨，对白和场面可拍性有提升空间。整体良好，少量修改后可成高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 78,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 75,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"长度约1100字，符合要求；所有硬约束均满足。\"\n  },\n  \"strengths\": [\n    \"悬念设置层层递进，从订单消失到黑衣男误导，再到张伯真相，节奏紧凑。\",\n    \"主题聚焦失智老人对亡妻的执念，情感真挚，避免空洞说教。\",\n    \"结构完整，标题、主题、人物表、大纲、分集剧情清晰，起承转合流畅。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第2集\",\n      \"description\": \"小陈用塑料盒扣住白糖，次日袋子完整但钱数没变，逻辑上若无人取货，钱不应出现，细节矛盾。\",\n      \"suggestion\": \"改为小陈发现盒子被移动但货未少，或钱数增加，保持因果一致。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第1集\",\n      \"description\": \"监控拍到模糊黑影，但后续揭示张伯行动缓慢，黑影与老人形象衔接稍显牵强。\",\n      \"suggestion\": \"在监控描述中加入‘佝偻缓慢’特征，为真相铺垫。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表\",\n      \"description\": \"王姐和黑衣男功能较单一，王姐仅提供信息，黑衣男仅作误导，可更立体。\",\n      \"suggestion\": \"让王姐有情感反应或黑衣男有意外互动，增强人物层次。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"修正塑料盒实验的逻辑漏洞，确保钱货对应。\",\n    \"强化监控画面与老人特征的呼应，提升转折合理性。\",\n    \"丰富配角功能，如王姐透露张伯往事，增加情感厚度。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，逻辑基本自洽，主题有情感深度，结构清晰。但人物立体度稍弱，部分细节逻辑需打磨，对白和场面可拍性有提升空间。整体良好，少量修改后可成高质量初稿。\"\n}"
+  }
+]

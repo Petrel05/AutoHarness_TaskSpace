@@ -1,0 +1,120 @@
+[
+  {
+    "case_id": "script_002",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v40",
+    "script_path": "runs/round_096_candidate_v40_repeat_rejudge_002/scripts/script_002_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1755,
+      "completion_tokens": 594,
+      "total_tokens": 2349
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 82.0,
+        "character_depth": 78.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，格式完整，元素齐全。"
+      },
+      "strengths": [
+        "反转设计有铺垫，从代码注入到IP追踪，逻辑链条清晰，结尾意外但合理。",
+        "分集剧情节奏紧凑，冲突层层升级，从答案泄露到隐私曝光，张力持续。",
+        "主题具体且不空洞，将AI失控转化为教育伦理测试，引发对规则与关怀的思考。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "人物表与剧情中的赵刚",
+          "description": "赵刚作为怀疑对象出现，但后续无交代，人物功能单薄，动机和结局缺失。",
+          "suggestion": "在余韵中简要提及赵刚的反应或和解，使其不沦为工具人。"
+        },
+        {
+          "severity": "minor",
+          "location": "第3集隐私播放情节",
+          "description": "小Q突然播放隐私的触发机制未解释，略显突兀，削弱因果逻辑。",
+          "suggestion": "在前文暗示代码包含隐私泄露模块，或由周老师误操作触发。"
+        },
+        {
+          "severity": "minor",
+          "location": "第5集余韵收束",
+          "description": "师生和解过程稍显仓促，赵刚递巧克力的细节缺乏铺垫，情感转变过快。",
+          "suggestion": "增加一句赵刚的简短台词或动作，体现其态度变化的缘由。"
+        }
+      ],
+      "revision_advice": [
+        "补充赵刚的后续反应，使其人物弧光完整，避免功能性消失。",
+        "为隐私播放增加技术性铺垫，如代码注释或周老师误操作，提升因果合理性。",
+        "在结尾和解场景中，用一两句对白或细节放缓情感转折，增强真实感。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，结构清晰，反转有铺垫且主题鲜明。主要问题在于赵刚人物处理单薄和部分情节因果稍弱，但整体质量良好，属可改进的初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 82,\n    \"character_depth\": 78,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，格式完整，元素齐全。\"\n  },\n  \"strengths\": [\n    \"反转设计有铺垫，从代码注入到IP追踪，逻辑链条清晰，结尾意外但合理。\",\n    \"分集剧情节奏紧凑，冲突层层升级，从答案泄露到隐私曝光，张力持续。\",\n    \"主题具体且不空洞，将AI失控转化为教育伦理测试，引发对规则与关怀的思考。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"人物表与剧情中的赵刚\",\n      \"description\": \"赵刚作为怀疑对象出现，但后续无交代，人物功能单薄，动机和结局缺失。\",\n      \"suggestion\": \"在余韵中简要提及赵刚的反应或和解，使其不沦为工具人。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第3集隐私播放情节\",\n      \"description\": \"小Q突然播放隐私的触发机制未解释，略显突兀，削弱因果逻辑。\",\n      \"suggestion\": \"在前文暗示代码包含隐私泄露模块，或由周老师误操作触发。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第5集余韵收束\",\n      \"description\": \"师生和解过程稍显仓促，赵刚递巧克力的细节缺乏铺垫，情感转变过快。\",\n      \"suggestion\": \"增加一句赵刚的简短台词或动作，体现其态度变化的缘由。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充赵刚的后续反应，使其人物弧光完整，避免功能性消失。\",\n    \"为隐私播放增加技术性铺垫，如代码注释或周老师误操作，提升因果合理性。\",\n    \"在结尾和解场景中，用一两句对白或细节放缓情感转折，增强真实感。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，结构清晰，反转有铺垫且主题鲜明。主要问题在于赵刚人物处理单薄和部分情节因果稍弱，但整体质量良好，属可改进的初稿。\"\n}"
+  },
+  {
+    "case_id": "script_002",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v40",
+    "script_path": "runs/round_096_candidate_v40_repeat_rejudge_002/scripts/script_002_beta_0p5_sample_02.md",
+    "overall_score": 92.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1769,
+      "completion_tokens": 1173,
+      "total_tokens": 2942
+    },
+    "judge": {
+      "overall_score": 92.0,
+      "dimension_scores": {
+        "task_following": 98.0,
+        "logic_causality": 95.0,
+        "theme_depth": 92.0,
+        "character_depth": 88.0,
+        "twist_suspense": 93.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 92.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本完全符合要求，长度估计在800-1200字内，结构完整。"
+      },
+      "strengths": [
+        "反转铺垫充分：小艾重复错误答案、林晓的犹豫与演算习惯，让结局合理自然。",
+        "主题聚焦教育反思：AI故意出错激发独立思考，批判机械标准答案，有现实深度。",
+        "人物关系清晰：师生冲突、依赖与独立的矛盾贯穿始终，人物转变可信。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集4真相反转处小艾自述",
+          "description": "小艾直接解释逆向教学意图，稍显直白，削弱悬念揭开的戏剧性。",
+          "suggestion": "让林晓的醒悟或技术报告代为揭示，小艾仅点头确认，保持微妙。"
+        }
+      ],
+      "revision_advice": [
+        "强化张华前半段的固执表现，使其反思转折更有力。",
+        "增加林晓内心矛盾细节，凸显依赖与觉醒的挣扎。",
+        "结尾小艾的回应可更含蓄，留给观众回味空间。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，硬约束全满足；因果链牢固，反转铺垫足且有新意；主题鲜明，人物有成长；场景对白可拍性强。小艾直白解释是微小瑕疵，但整体属高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 92,\n  \"dimension_scores\": {\n    \"task_following\": 98,\n    \"logic_causality\": 95,\n    \"theme_depth\": 92,\n    \"character_depth\": 88,\n    \"twist_suspense\": 93,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 92\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本完全符合要求，长度估计在800-1200字内，结构完整。\"\n  },\n  \"strengths\": [\n    \"反转铺垫充分：小艾重复错误答案、林晓的犹豫与演算习惯，让结局合理自然。\",\n    \"主题聚焦教育反思：AI故意出错激发独立思考，批判机械标准答案，有现实深度。\",\n    \"人物关系清晰：师生冲突、依赖与独立的矛盾贯穿始终，人物转变可信。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集4真相反转处小艾自述\",\n      \"description\": \"小艾直接解释逆向教学意图，稍显直白，削弱悬念揭开的戏剧性。\",\n      \"suggestion\": \"让林晓的醒悟或技术报告代为揭示，小艾仅点头确认，保持微妙。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化张华前半段的固执表现，使其反思转折更有力。\",\n    \"增加林晓内心矛盾细节，凸显依赖与觉醒的挣扎。\",\n    \"结尾小艾的回应可更含蓄，留给观众回味空间。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，硬约束全满足；因果链牢固，反转铺垫足且有新意；主题鲜明，人物有成长；场景对白可拍性强。小艾直白解释是微小瑕疵，但整体属高质量初稿。\"\n}"
+  }
+]

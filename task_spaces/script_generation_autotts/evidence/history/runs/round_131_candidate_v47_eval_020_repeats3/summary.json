@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v47",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_131_candidate_v47_eval_020_repeats3/candidate_reflective_blueprint_v47_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 89.66666666666667,
+  "mean_quality_valid_judges": 89.66666666666667,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 18197,
+  "judge_tokens": 12778,
+  "direct_baseline_tokens": 18197,
+  "penalty_weight": 2.0,
+  "utility": 89.66666666666667,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 89.66666666666667,
+      "mean_quality_valid_judges": 89.66666666666667,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 18197,
+      "judge_tokens": 12778,
+      "utility": 89.66666666666667
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 91.0,
+    "production_tokens": 10778,
+    "script_preview": "标题\n记忆药丸\n\n具体主题\n当记忆成为可交易的商品，遗忘是否等同于救赎？每一次美梦都以失去一段真实为代价，最终选择面对痛苦还是沉溺虚幻，成了存在的核心拷问。\n\n人物表\n- **林夕**：28岁，失眠患者，因失恋痛苦而寻求遗忘，渴望通过药物重获快乐，却逐渐失去自我。\n- **陈明**：48岁，神经科医生，药物“梦忆”的研发者，因妻子车祸离世而研发此药自救，出于善意却隐瞒了不可控的副作用。\n\n故事大纲\n林夕服用新型安眠药“梦忆”，每次梦见最渴望的场景，醒来后丢失一段近期记忆。起初她以为只是清除不愉快，直到忘记母亲生日和父亲面容，才惊觉代价。追查医生后得知，陈明因丧妻研发此药，但药物无法精确选择删除内容。林夕面临抉择：继续服药逃避现实，还是停药承受痛苦。结局开放。\n\n分集剧情\n\n**1. 初次梦境与遗忘起始**\n深夜，林夕在公寓从白色药盒中取出一片药丸，凝视片刻后吞下。梦境里，分手半年的男友在樱花树下拥抱她，温柔地说“我们重新开始”。天亮醒来，她嘴角含笑，却发觉手机相册中昨天与闺蜜聚餐的照片完全陌生——她不记得去过那家餐厅。看着镜中自己，她安慰自己：“只是睡太好了，一些小事自然记不清。”\n\n"
+  },
+  "issue_histogram": {
+    "minor": 7
+  }
+}

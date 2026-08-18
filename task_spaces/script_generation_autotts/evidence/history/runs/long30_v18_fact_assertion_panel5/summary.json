@@ -1,0 +1,70 @@
+{
+  "workflow_name": "long30_v18_invariant_fact_assertion",
+  "workflow_path": "workflows/long30_v18_invariant_workflow.py",
+  "workflow_snapshot": "runs/long30_v18_fact_assertion_panel5/workflow_snapshot.py",
+  "workflow_dependencies": [],
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v18_fact_assertion_panel5/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city",
+    "script_039b_30ep_table_30years",
+    "script_040b_30ep_android_life",
+    "script_041b_30ep_old_case_archive",
+    "script_042b_30ep_youth_esports_team"
+  ],
+  "case_count": 5,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 65.0,
+  "mean_quality_valid_judges": 65.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 470068,
+  "judge_tokens": 19667,
+  "records_path": "runs/long30_v18_fact_assertion_panel5/records.jsonl",
+  "judge_results_path": "runs/long30_v18_fact_assertion_panel5/judge_results.json",
+  "scripts_path": "runs/long30_v18_fact_assertion_panel5/scripts",
+  "llm_checkpoint_path": "runs/long30_v18_fact_assertion_panel5/llm_checkpoint.jsonl",
+  "stage_events_path": "runs/long30_v18_fact_assertion_panel5/stage_events.jsonl",
+  "stage_outputs_path": "runs/long30_v18_fact_assertion_panel5/stage_outputs",
+  "live_monitor_path": "runs/long30_v18_fact_assertion_panel5/live.html",
+  "review_index_path": "runs/long30_v18_fact_assertion_panel5/review_index.html",
+  "review_index_markdown_path": "runs/long30_v18_fact_assertion_panel5/review_index.md",
+  "diagnostics_path": "runs/long30_v18_fact_assertion_panel5/diagnostics.html",
+  "diagnostics_markdown_path": "runs/long30_v18_fact_assertion_panel5/diagnostics.md",
+  "diagnostics_json_path": "runs/long30_v18_fact_assertion_panel5/diagnostics.json",
+  "batch_reviews_path": "runs/long30_v18_fact_assertion_panel5/batch_reviews",
+  "reflection_path": "runs/long30_v18_fact_assertion_panel5/reflection.md",
+  "reflection_template_path": "runs/long30_v18_fact_assertion_panel5/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_longform_consistency_audit_v2",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 65.0,
+      "mean_quality_valid_judges": 65.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 470068,
+      "judge_tokens": 19667,
+      "utility": 65.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 65.0,
+    "production_tokens": 470068,
+    "script_preview": "标题：冰封三十日\n\n具体主题：极端暴雪下城市生存的秩序崩塌与人性抉择\n\n人物表：\n- 陈烈：前消防员，38岁，体力与野外生存技能突出；冷静果断，习惯承担危险任务，但内心有创伤（曾未救出火灾中的妻子）；关系/轨迹：从自我封闭到重新成为群体的保护者，最终学会信任他人 与苏晚形成救援搭档；与赵同舟曾因救援理念冲突\n- 苏晚：社区诊所医生，32岁，具备基础医疗与急救能力；理性坚韧，面对伤病保持专业，但对大规模伤亡有愧疚感；关系/轨迹：从独善其身到主动建立医疗互助网络，接受资源分配中的道德代价 与陈烈形成救援搭档；照顾刘雯的儿子\n- 林建国：退休工程师，65岁，熟悉建筑供暖与电力系统；固执守旧，重视公共设施遗产，能维修发电机和管道；关系/轨迹：从被动的留守者变为社区基础设施维护的核心 指导周宇学习维修；与陈烈共同维护避难所电力\n- 赵同舟：便利店店主，45岁，有少量物资储备和社区人脉；精明务实，优先保护自己家人，警惕外来者；关系/轨迹：经历信任瓦解与重建，最终分享储备并参与集体管理 与陈烈因物资分配产生摩擦；因女儿生病与苏晚建立联系\n- 周宇：大学体育生，22岁，体魄强健但缺乏社会经验；善良冲动"
+  },
+  "issue_histogram": {
+    "critical": 1,
+    "major": 1,
+    "minor": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

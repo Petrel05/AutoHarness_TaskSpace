@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v69",
+    "script_path": "runs/round_182_v69_script001_pair_check/scripts/script_001_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1912,
+      "completion_tokens": 2713,
+      "total_tokens": 4625
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 88.0,
+        "character_depth": 82.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 70.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约904，符合要求；午夜、订单谜团、误导线索、合理解释均已包含。"
+      },
+      "strengths": [
+        "悬念铺设巧妙，误导刘叔的线索自然，反转意外又贴合主题。",
+        "情感真挚，从误会到关怀的转变温暖人心，主题深度足够。",
+        "结构完整，起承转合清晰，节奏紧凑无冗余。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "全文",
+          "description": "分集剧情以概述为主，缺少具体对话和动作细节，可拍性较弱。",
+          "suggestion": "补充关键词句如对峙时的语气、眼神等，增强画面感。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三、四段",
+          "description": "刘叔对两年订单不知情说服力不足，转折略显生硬。",
+          "suggestion": "前置刘叔不熟悉App或订单由子女代设等细节。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表及第五段",
+          "description": "小敏角色功能性较强，缺乏独立行动与弧光。",
+          "suggestion": "可让她通过帮助陈杰展现性格，而非仅提供线索。"
+        }
+      ],
+      "revision_advice": [
+        "强化对白与场景细节描写，提升微电影拍摄可行性。",
+        "为刘叔不知情提供更合理的铺垫，如手机静音或老人机。",
+        "让配角小敏的行动更主动，赋予其更鲜明的性格特点。"
+      ],
+      "scoring_rationale": "任务完成度高，结构完整，情节逻辑与悬念设置良好，主题温暖。主要不足在画面呈现和对白细节，以及配角立体度稍弱，整体属良好偏上，可作初稿修改使用。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 88,\n    \"character_depth\": 82,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 70,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约904，符合要求；午夜、订单谜团、误导线索、合理解释均已包含。\"\n  },\n  \"strengths\": [\n    \"悬念铺设巧妙，误导刘叔的线索自然，反转意外又贴合主题。\",\n    \"情感真挚，从误会到关怀的转变温暖人心，主题深度足够。\",\n    \"结构完整，起承转合清晰，节奏紧凑无冗余。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全文\",\n      \"description\": \"分集剧情以概述为主，缺少具体对话和动作细节，可拍性较弱。\",\n      \"suggestion\": \"补充关键词句如对峙时的语气、眼神等，增强画面感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三、四段\",\n      \"description\": \"刘叔对两年订单不知情说服力不足，转折略显生硬。\",\n      \"suggestion\": \"前置刘叔不熟悉App或订单由子女代设等细节。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表及第五段\",\n      \"description\": \"小敏角色功能性较强，缺乏独立行动与弧光。\",\n      \"suggestion\": \"可让她通过帮助陈杰展现性格，而非仅提供线索。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化对白与场景细节描写，提升微电影拍摄可行性。\",\n    \"为刘叔不知情提供更合理的铺垫，如手机静音或老人机。\",\n    \"让配角小敏的行动更主动，赋予其更鲜明的性格特点。\"\n  ],\n  \"scoring_rationale\": \"任务完成度高，结构完整，情节逻辑与悬念设置良好，主题温暖。主要不足在画面呈现和对白细节，以及配角立体度稍弱，整体属良好偏上，可作初稿修改使用。\"\n}"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "workflow_name": "long30_v14_terminal_progression",
+  "workflow_path": "workflows/long30_v14_terminal_progression_workflow.py",
+  "workflow_snapshot": "runs/long30_v14_script028b_blizzard_terminal_progression/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v14_script028b_blizzard_terminal_progression/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 0.0,
+  "mean_quality_valid_judges": 0.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 0,
+  "judge_tokens": 1683,
+  "records_path": "runs/long30_v14_script028b_blizzard_terminal_progression/records.jsonl",
+  "judge_results_path": "runs/long30_v14_script028b_blizzard_terminal_progression/judge_results.json",
+  "scripts_path": "runs/long30_v14_script028b_blizzard_terminal_progression/scripts",
+  "llm_checkpoint_path": "runs/long30_v14_script028b_blizzard_terminal_progression/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v14_script028b_blizzard_terminal_progression/reflection.md",
+  "reflection_template_path": "runs/long30_v14_script028b_blizzard_terminal_progression/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 0.0,
+      "mean_quality_valid_judges": 0.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 0,
+      "judge_tokens": 1683,
+      "utility": 0.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 0.0,
+    "production_tokens": 0,
+    "script_preview": ""
+  },
+  "issue_histogram": {
+    "critical": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

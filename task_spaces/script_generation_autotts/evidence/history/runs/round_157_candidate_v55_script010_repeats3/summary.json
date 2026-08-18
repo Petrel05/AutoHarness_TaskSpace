@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v55",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_157_candidate_v55_script010_repeats3/candidate_reflective_blueprint_v55_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 83.0,
+  "mean_quality_valid_judges": 83.0,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 17151,
+  "judge_tokens": 9210,
+  "direct_baseline_tokens": 17151,
+  "penalty_weight": 2.0,
+  "utility": 83.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 83.0,
+      "mean_quality_valid_judges": 83.0,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 17151,
+      "judge_tokens": 9210,
+      "utility": 83.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "overall_score": 86.0,
+    "production_tokens": 3719,
+    "script_preview": "标题：《镜中人》\n\n具体主题：镜中未来的警告引发主角对自我命运的挣扎，真相却是自我分裂的恐怖循环。\n\n人物表：\n- 阿杰：28岁程序员，童年被父亲严格掌控，成年后对失控极度恐惧，每晚从镜中获得未来警告。\n- 镜中人：自称来自明天的阿杰，实为阿杰分裂出的控制型人格，靠警告维持存在感。\n\n故事大纲：阿杰连续三晚从镜中获知次日灾难并成功规避，第四晚警告消失，现实却以更诡异方式应验。他质问镜中人，发现对方是压抑的恐惧化身，所有灾难是他无意识制造的巧合。第六晚他砸碎镜子，镜中人出现在身后，说出“我即是你”，真相揭晓。\n\n分集剧情：\n\n第一段：深夜，阿杰对着浴室镜子刷牙，镜中突然浮现自己的倒影，但表情扭曲，嘴唇翕动：“明天别走中山路。”阿杰惊恐后退，镜中人重复警告后消失。次日，阿杰故意绕开中山路，却看到新闻：中山路早高峰发生连环车祸，三死五伤。他颤抖着在笔记本上写下：“警告：中山路车祸。”笔迹颤抖，与镜中人警告时的语调一致。心理压力开始累积，他反复查看镜中，渴望再次看到警告。\n\n第二段：第二晚，镜中人再次出现：“下午三点别去公司。”阿杰请假在家，却接到同事电话——公司因电线老化起火，下午三点火势最"
+  },
+  "issue_histogram": {
+    "major": 3,
+    "minor": 3
+  }
+}

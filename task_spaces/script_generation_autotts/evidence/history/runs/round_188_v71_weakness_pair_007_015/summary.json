@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v71",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_188_v71_weakness_pair_007_015/candidate_reflective_blueprint_v71_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 2,
+  "mean_quality": 83.0,
+  "mean_quality_valid_judges": 83.0,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 12592,
+  "judge_tokens": 8501,
+  "direct_baseline_tokens": 12592,
+  "penalty_weight": 2.0,
+  "utility": 83.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 83.0,
+      "mean_quality_valid_judges": 83.0,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 12592,
+      "judge_tokens": 8501,
+      "utility": 83.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_015",
+    "beta": 0.5,
+    "overall_score": 84.0,
+    "production_tokens": 10259,
+    "script_preview": "标题：晨曦之权\n\n具体主题：AI生成作品署名权争议，探讨人类独创与机器贡献的边界。\n\n人物表：\n陈志远：画家，用AI生成《晨曦》后精修数十轮，坚信艺术灵魂来自人的选择，视署名权为创作生命。他花两个月反复重绘画中每一处细节。\n王倩：AI公司CEO，推动创作民主化，认为AI应获共同署名，担忧判例扼杀技术赋能普通人的权利。她需要一个公正的边界来保护数百万用户的合法权益。\n林正：法官，严谨理性，意识到技术与法律的严重滞后，力求在个案中找到平衡支点。他有十年知识产权审判经验，但第一次面对AI作品。\n\n故事大纲：陈志远使用AI工具生成画作《晨曦》并大幅修改后获奖。王倩起诉要求AI共同署名，双方围绕AI参与程度和独创性激烈辩论。法官林正发现陈志远修改已达独立作品标准，但用户协议对署名权界定模糊。最终判决署名权归陈志远，须标注“AI辅助创作”。庭外两人和解，着手联手推动行业规范。\n\n分集剧情：\n\n第一段：法庭开庭，陈志远站在证人席上，右手握着一叠打印稿。他陈述自己用AI生成粗糙草图，再花两周逐笔手绘修改色彩与细节。他指着展示板上的画作强调：“每一道光的角度、每一抹阴影的浓淡，都是我的艺术直觉。”王倩站"
+  },
+  "issue_histogram": {
+    "minor": 4,
+    "major": 1
+  }
+}

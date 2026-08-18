@@ -1,0 +1,55 @@
+{
+  "workflow_name": "long30_v7_semantic_closure_anchor_timeline",
+  "workflow_path": "workflows/long30_v7_semantic_closure_workflow.py",
+  "workflow_snapshot": "runs/long30_v7_script028b_blizzard_semantic_closure/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v7_script028b_blizzard_semantic_closure/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 84.0,
+  "mean_quality_valid_judges": 84.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 297681,
+  "judge_tokens": 40615,
+  "records_path": "runs/long30_v7_script028b_blizzard_semantic_closure/records.jsonl",
+  "judge_results_path": "runs/long30_v7_script028b_blizzard_semantic_closure/judge_results.json",
+  "scripts_path": "runs/long30_v7_script028b_blizzard_semantic_closure/scripts",
+  "llm_checkpoint_path": "runs/long30_v7_script028b_blizzard_semantic_closure/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v7_script028b_blizzard_semantic_closure/reflection.md",
+  "reflection_template_path": "runs/long30_v7_script028b_blizzard_semantic_closure/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 84.0,
+      "mean_quality_valid_judges": 84.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 297681,
+      "judge_tokens": 40615,
+      "utility": 84.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 84.0,
+    "production_tokens": 297681,
+    "script_preview": "# 标题\n《冰城封雪》\n\n# 具体主题\n\n一场持续数十日的极端暴雪将北方工业城市彻底封冻，市政供水、供电、供暖、通信在冰层下逐一断裂。从一栋不起眼的老公寓楼开始，五名被困者——水资源记录员、管道工、物业保洁、退休医保工作者、语文教师——被迫从陌生人变成轮流决策的临时共同体。城市暴雪不是背景，而是每集压紧的生存空间；基础设施失效不只是故障，而是检验人与人之间信任的低温阈；物资短缺逼迫出“先帮助者获水”却暗中偏心的社区秩序；每一次生死选择都在井口、地下通道、楼层交换站留下不可逆的代价。三十集压力递进从路面全白到井底冰结，从记录本上一行私用余量到气井流量被砍半，从十一桶交换协议到水管出口冻死一人，最终指向一个朴素却残酷的命题：人与自然交手的固定路线，会锁死出路。\n\n# 人物表\n\n**林杉** | 28岁 | 供水公司临时工，与程磊、苏迟、方姐同楼\n- 外在目标：精确记录每日可用水量，维护公平分配\n- 内在欲望：渴望成为专业水务系统重建者，用数据说话\n- 性格矛盾：中立记录者被迫选边，因数据过细被同行质疑“你在替谁记”\n- 隐瞒：记录本第五页左下方有一行私用余量（每日预留180ml）未上报，初"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

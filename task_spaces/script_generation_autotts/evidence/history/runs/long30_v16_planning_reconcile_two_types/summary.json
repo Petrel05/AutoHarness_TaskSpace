@@ -1,0 +1,53 @@
+{
+  "workflow_name": "long30_v16_role_sections_final_reconcile",
+  "workflow_path": "workflows/long30_v16_role_sections_final_reconcile_workflow.py",
+  "workflow_snapshot": "runs/long30_v16_planning_reconcile_two_types/workflow_snapshot.py",
+  "workflow_dependencies": [
+    {
+      "attribute": "_contract_engine",
+      "workflow_name": "long30_v17_planning_contract",
+      "source_path": "/Users/apple/Desktop/code/summer2026/ScripTTS_auto/workflows/long30_v17_contract_workflow.py",
+      "snapshot_path": "runs/long30_v16_planning_reconcile_two_types/workflow_dependencies/contract_engine__long30_v17_contract_workflow.py"
+    }
+  ],
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v16_planning_reconcile_two_types/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_039b_30ep_table_30years",
+    "script_040b_30ep_android_life"
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 0,
+  "mean_quality": 0.0,
+  "mean_quality_valid_judges": 0.0,
+  "valid_judge_count": 0,
+  "invalid_judge_count": 0,
+  "production_tokens": 0,
+  "judge_tokens": 0,
+  "records_path": "runs/long30_v16_planning_reconcile_two_types/records.jsonl",
+  "judge_results_path": "runs/long30_v16_planning_reconcile_two_types/judge_results.json",
+  "scripts_path": "runs/long30_v16_planning_reconcile_two_types/scripts",
+  "llm_checkpoint_path": "runs/long30_v16_planning_reconcile_two_types/llm_checkpoint.jsonl",
+  "stage_events_path": "runs/long30_v16_planning_reconcile_two_types/stage_events.jsonl",
+  "stage_outputs_path": "runs/long30_v16_planning_reconcile_two_types/stage_outputs",
+  "live_monitor_path": "runs/long30_v16_planning_reconcile_two_types/live.html",
+  "review_index_path": "runs/long30_v16_planning_reconcile_two_types/review_index.html",
+  "review_index_markdown_path": "runs/long30_v16_planning_reconcile_two_types/review_index.md",
+  "diagnostics_path": "runs/long30_v16_planning_reconcile_two_types/diagnostics.html",
+  "diagnostics_markdown_path": "runs/long30_v16_planning_reconcile_two_types/diagnostics.md",
+  "diagnostics_json_path": "runs/long30_v16_planning_reconcile_two_types/diagnostics.json",
+  "batch_reviews_path": "runs/long30_v16_planning_reconcile_two_types/batch_reviews",
+  "reflection_path": "runs/long30_v16_planning_reconcile_two_types/reflection.md",
+  "reflection_template_path": "runs/long30_v16_planning_reconcile_two_types/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {},
+  "best_record": null,
+  "issue_histogram": {},
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

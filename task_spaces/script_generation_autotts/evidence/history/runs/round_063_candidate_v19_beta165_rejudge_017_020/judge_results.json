@@ -1,0 +1,124 @@
+[
+  {
+    "case_id": "script_017",
+    "beta": 1.65,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_063_candidate_v19_beta165_rejudge_017_020/scripts/script_017_beta_1p65.md",
+    "overall_score": 78.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1287,
+      "completion_tokens": 3112,
+      "total_tokens": 4399
+    },
+    "judge": {
+      "overall_score": 78.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 70.0,
+        "theme_depth": 65.0,
+        "character_depth": 70.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约840，接近900下限，勉强满足长度要求。"
+      },
+      "strengths": [
+        "喜剧节奏紧凑，每次循环的荒诞灾难（蓝屏乱码、数据变表情）制造强笑点。",
+        "主角成长弧清晰，从逃避到睡衣坦白的转折有情感冲击力。",
+        "对话鲜活，如周老师“删掉致谢就干净了？”犀利点题。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "病毒触发循环设定",
+          "description": "“时光倒流.exe”触发时间循环缺乏喜剧逻辑支撑，显得随意。",
+          "suggestion": "可改为学校查重系统bug或导师设置的考验程序，增加合理性。"
+        },
+        {
+          "severity": "major",
+          "location": "导师每次都知晓循环",
+          "description": "周老师总能点出核心问题并最终终止循环，未解释其认知来源，使转折显突兀。",
+          "suggestion": "添加暗示导师同样被困或暗中观察多轮的细节，增强可信度。"
+        },
+        {
+          "severity": "minor",
+          "location": "循环终结方式",
+          "description": "导师大笑后直接终止循环，缺乏过渡和具体动作，显得仓促。",
+          "suggestion": "可描写她点击电脑程序或陈默内心顿悟瞬间，让破局更有仪式感。"
+        }
+      ],
+      "revision_advice": [
+        "强化循环机制，用答辩系统bug等合理设定替代病毒恶搞。",
+        "充实导师背景，增加她保留部分记忆或旁观者的线索。",
+        "第三段让陈默主动察觉规律，而非被动受导师点破，凸显成长主动性。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，喜剧性与成长主题结合紧密。但循环触发与导师认知缺乏解释，逻辑因果稍弱；主题深度和人物层次有提升空间。总体为合格的时间循环喜剧，创意和对话表现优秀。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 78,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 70,\n    \"theme_depth\": 65,\n    \"character_depth\": 70,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约840，接近900下限，勉强满足长度要求。\"\n  },\n  \"strengths\": [\n    \"喜剧节奏紧凑，每次循环的荒诞灾难（蓝屏乱码、数据变表情）制造强笑点。\",\n    \"主角成长弧清晰，从逃避到睡衣坦白的转折有情感冲击力。\",\n    \"对话鲜活，如周老师“删掉致谢就干净了？”犀利点题。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"病毒触发循环设定\",\n      \"description\": \"“时光倒流.exe”触发时间循环缺乏喜剧逻辑支撑，显得随意。\",\n      \"suggestion\": \"可改为学校查重系统bug或导师设置的考验程序，增加合理性。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"导师每次都知晓循环\",\n      \"description\": \"周老师总能点出核心问题并最终终止循环，未解释其认知来源，使转折显突兀。\",\n      \"suggestion\": \"添加暗示导师同样被困或暗中观察多轮的细节，增强可信度。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"循环终结方式\",\n      \"description\": \"导师大笑后直接终止循环，缺乏过渡和具体动作，显得仓促。\",\n      \"suggestion\": \"可描写她点击电脑程序或陈默内心顿悟瞬间，让破局更有仪式感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化循环机制，用答辩系统bug等合理设定替代病毒恶搞。\",\n    \"充实导师背景，增加她保留部分记忆或旁观者的线索。\",\n    \"第三段让陈默主动察觉规律，而非被动受导师点破，凸显成长主动性。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，喜剧性与成长主题结合紧密。但循环触发与导师认知缺乏解释，逻辑因果稍弱；主题深度和人物层次有提升空间。总体为合格的时间循环喜剧，创意和对话表现优秀。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 1.65,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_063_candidate_v19_beta165_rejudge_017_020/scripts/script_020_beta_1p65.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2039,
+      "completion_tokens": 1692,
+      "total_tokens": 3731
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 82.0,
+        "theme_depth": 85.0,
+        "character_depth": 82.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均已满足，结构、元素、长度合规。"
+      },
+      "strengths": [
+        "开放式结局余味悠长，将记忆剥离与身份认同的哲思贯穿始终，引人深思。",
+        "人物动机层层揭示，妻子暗线强化情感厚度，使记忆交换的代价更具震撼力。",
+        "场景画面感强，梦境与现实交错，通过道具和细节（药、日记、信）搭建悬念递进。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "妻子获取夜曲的环节",
+          "description": "妻子偷走药物仅用一句话交代，缺乏获取动机、时机的铺垫，稍显突兀。",
+          "suggestion": "增加妻子见到或接触药物的场景，如她曾来实验室，或通过他人获得。"
+        },
+        {
+          "severity": "minor",
+          "location": "记忆丢失规则",
+          "description": "记忆缺失内容不一致：有时丢失具体事件（求婚），有时忘记名字，规则模糊。",
+          "suggestion": "设定统一机制，如先丢失情感记忆再丢失事实记忆，或明确随机性。"
+        }
+      ],
+      "revision_advice": [
+        "为妻子偷药行为添加铺垫，例如她曾是陆的同事或通过邮件发现研究，使行为合理。",
+        "统一记忆剥夺的规则与表现，避免随意切换丢失类型，增强设定可信度。",
+        "可在前期埋下妻子遗留更多线索，分散解谜点，避免第三场信息过载。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，主题深刻且结构清晰，人物有层次，开放式结局出色。记忆规则和部分因果细节尚可打磨，但不影响整体质量。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 82,\n    \"theme_depth\": 85,\n    \"character_depth\": 82,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均已满足，结构、元素、长度合规。\"\n  },\n  \"strengths\": [\n    \"开放式结局余味悠长，将记忆剥离与身份认同的哲思贯穿始终，引人深思。\",\n    \"人物动机层层揭示，妻子暗线强化情感厚度，使记忆交换的代价更具震撼力。\",\n    \"场景画面感强，梦境与现实交错，通过道具和细节（药、日记、信）搭建悬念递进。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"妻子获取夜曲的环节\",\n      \"description\": \"妻子偷走药物仅用一句话交代，缺乏获取动机、时机的铺垫，稍显突兀。\",\n      \"suggestion\": \"增加妻子见到或接触药物的场景，如她曾来实验室，或通过他人获得。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"记忆丢失规则\",\n      \"description\": \"记忆缺失内容不一致：有时丢失具体事件（求婚），有时忘记名字，规则模糊。\",\n      \"suggestion\": \"设定统一机制，如先丢失情感记忆再丢失事实记忆，或明确随机性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为妻子偷药行为添加铺垫，例如她曾是陆的同事或通过邮件发现研究，使行为合理。\",\n    \"统一记忆剥夺的规则与表现，避免随意切换丢失类型，增强设定可信度。\",\n    \"可在前期埋下妻子遗留更多线索，分散解谜点，避免第三场信息过载。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，主题深刻且结构清晰，人物有层次，开放式结局出色。记忆规则和部分因果细节尚可打磨，但不影响整体质量。\"\n}"
+  }
+]

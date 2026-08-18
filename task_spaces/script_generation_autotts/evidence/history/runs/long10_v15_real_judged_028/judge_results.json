@@ -1,0 +1,55 @@
+[
+  {
+    "case_id": "script_028_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v15_candidate",
+    "script_path": "runs/long10_v15_real_judged_028/scripts/script_028_10ep_beta_0p5_sample_01.md",
+    "overall_score": 92.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 9906,
+      "completion_tokens": 1448,
+      "total_tokens": 11354
+    },
+    "judge": {
+      "overall_score": 92.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 92.0,
+        "character_depth": 95.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 92.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "结尾疑似截断，但核心元素均已呈现。"
+      },
+      "strengths": [
+        "人物塑造极为立体，每人都有隐瞒、动机与转变弧线，冲突层层递进。",
+        "对白张力十足，第6集电话揭露与第9集接生场景极具戏剧冲击力。",
+        "压力递进设计精密，氧气计算、宫缩计时与机械事故交织，悬念持续升级。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第10集结尾",
+          "description": "剧本在赵林手掌按压处突然中断，缺少救援完成与人物收束的完整描写。",
+          "suggestion": "补全救援后对话、陈静自首及赵林决心考执照的收尾场景，确保结构闭环。"
+        }
+      ],
+      "revision_advice": [
+        "补全第10集结尾，明确展示所有人物走出电梯后的关键动作与情感落点。",
+        "可微调氧气计算细节，确保12分钟与后续婴儿耗氧修正的数值衔接更严密。",
+        "部分集数场景描述可稍精简，避免过度依赖手机闪光灯作为唯一光源的重复描写。"
+      ],
+      "scoring_rationale": "任务遵循度高，人物立体、冲突递进、悬念合理，对白与场面可拍性强。主题救赎与信任表达深刻，结构完整仅结尾微瑕。整体为高质量初稿，综合得分92。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 92,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 92,\n    \"character_depth\": 95,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 92,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"结尾疑似截断，但核心元素均已呈现。\"\n  },\n  \"strengths\": [\n    \"人物塑造极为立体，每人都有隐瞒、动机与转变弧线，冲突层层递进。\",\n    \"对白张力十足，第6集电话揭露与第9集接生场景极具戏剧冲击力。\",\n    \"压力递进设计精密，氧气计算、宫缩计时与机械事故交织，悬念持续升级。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第10集结尾\",\n      \"description\": \"剧本在赵林手掌按压处突然中断，缺少救援完成与人物收束的完整描写。\",\n      \"suggestion\": \"补全救援后对话、陈静自首及赵林决心考执照的收尾场景，确保结构闭环。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补全第10集结尾，明确展示所有人物走出电梯后的关键动作与情感落点。\",\n    \"可微调氧气计算细节，确保12分钟与后续婴儿耗氧修正的数值衔接更严密。\",\n    \"部分集数场景描述可稍精简，避免过度依赖手机闪光灯作为唯一光源的重复描写。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，人物立体、冲突递进、悬念合理，对白与场面可拍性强。主题救赎与信任表达深刻，结构完整仅结尾微瑕。整体为高质量初稿，综合得分92。\"\n}"
+  }
+]

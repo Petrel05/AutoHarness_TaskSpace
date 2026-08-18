@@ -1,0 +1,34 @@
+{
+  "workflow_name": "search_real_v3",
+  "workflow_path": "workflows/search_workflow.py",
+  "workflow_snapshot": "runs/panel2_search_real_v3_samples_039_040/search_real_v3_snapshot.py",
+  "stage": "full",
+  "betas": [
+    0.5
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 2,
+  "production_tokens": 12966,
+  "by_case_beta": {
+    "script_039|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 8276,
+      "mean_production_tokens": 8276.0,
+      "min_production_tokens": 8276,
+      "max_production_tokens": 8276
+    },
+    "script_040|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 4690,
+      "mean_production_tokens": 4690.0,
+      "min_production_tokens": 4690,
+      "max_production_tokens": 4690
+    }
+  },
+  "records_path": "runs/panel2_search_real_v3_samples_039_040/records.jsonl",
+  "artifacts_path": "runs/panel2_search_real_v3_samples_039_040/artifacts",
+  "note": "Generator-only sample; no judge score is produced."
+}

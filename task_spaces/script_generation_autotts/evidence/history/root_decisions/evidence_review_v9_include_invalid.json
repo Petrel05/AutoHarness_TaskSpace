@@ -1,0 +1,398 @@
+{
+  "records_path": "runs/search_real_v9_real_panel5/records.jsonl",
+  "workflow_names": [
+    "search_real_v9"
+  ],
+  "record_count": 5,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 2,
+  "include_invalid": true,
+  "min_case_support": 2,
+  "families": [
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 4,
+      "case_count": 3,
+      "case_ids": [
+        "script_021",
+        "script_037",
+        "script_040"
+      ],
+      "severity_counts": {
+        "minor": 3,
+        "major": 1
+      },
+      "severity_weight": 5,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_021",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第三场老陈讲述经历",
+          "description": "老陈的背景故事集中交代，情感转折略快，林越的触动稍显突兀。",
+          "suggestion": "在老陈讲述前增加林越的质疑或互动细节，铺垫情绪，使反转更扎实。"
+        },
+        {
+          "case_id": "script_037",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "第一至第三场逻辑链",
+          "description": "传感器阈值误调为何能绕过独立校验报警，未交代，易质疑系统容错性。",
+          "suggestion": "补充一句站规或技术限制，使两传感器一致报警规则更合理，或说明为何阈值可被单人轻易改动。"
+        },
+        {
+          "case_id": "script_037",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第四场林牧回忆",
+          "description": "林牧过往经历仅用一句话交代，情感转折稍显突兀，削弱抉择重量。",
+          "suggestion": "在前文简短铺垫林牧的幸存者内疚，比如看向旧照片或手部伤疤，让独白更自然。"
+        },
+        {
+          "case_id": "script_040",
+          "score": 82.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情4结尾",
+          "description": "助手声明不睡则重新锁定所有社交，与刚调整的白名单规则矛盾，削弱新规有效性。",
+          "suggestion": "可改为提醒主人睡眠但不再强制拒绝白名单联系人，保留例外优先级。"
+        }
+      ]
+    },
+    {
+      "family": "judge_format_failure",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_028",
+        "script_039"
+      ],
+      "severity_counts": {
+        "critical": 2
+      },
+      "severity_weight": 6,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_028",
+          "score": 0.0,
+          "judge_valid_json": false,
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: No JSON object found | compact_plain_json: No JSON object found",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        },
+        {
+          "case_id": "script_039",
+          "score": 0.0,
+          "judge_valid_json": false,
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: No JSON object found | compact_plain_json: No JSON object found",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ]
+    },
+    {
+      "family": "turn_pacing",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_021",
+        "script_037"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_021",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第三场老陈讲述经历",
+          "description": "老陈的背景故事集中交代，情感转折略快，林越的触动稍显突兀。",
+          "suggestion": "在老陈讲述前增加林越的质疑或互动细节，铺垫情绪，使反转更扎实。"
+        },
+        {
+          "case_id": "script_037",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第四场林牧回忆",
+          "description": "林牧过往经历仅用一句话交代，情感转折稍显突兀，削弱抉择重量。",
+          "suggestion": "在前文简短铺垫林牧的幸存者内疚，比如看向旧照片或手部伤疤，让独白更自然。"
+        }
+      ]
+    },
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_021",
+        "script_037"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_021",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第三场老陈讲述经历",
+          "description": "老陈的背景故事集中交代，情感转折略快，林越的触动稍显突兀。",
+          "suggestion": "在老陈讲述前增加林越的质疑或互动细节，铺垫情绪，使反转更扎实。"
+        },
+        {
+          "case_id": "script_037",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第四场林牧回忆",
+          "description": "林牧过往经历仅用一句话交代，情感转折稍显突兀，削弱抉择重量。",
+          "suggestion": "在前文简短铺垫林牧的幸存者内疚，比如看向旧照片或手部伤疤，让独白更自然。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_037",
+        "script_040"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_037",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "结尾",
+          "description": "张磊进入气闸后无后续，开放式结局稍显仓促，主题升华不足。",
+          "suggestion": "可增加一句画面描述或一个细微动作，收束情绪，强化“彼此买单”的悲剧性。"
+        },
+        {
+          "case_id": "script_040",
+          "score": 82.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情4结尾",
+          "description": "助手声明不睡则重新锁定所有社交，与刚调整的白名单规则矛盾，削弱新规有效性。",
+          "suggestion": "可改为提醒主人睡眠但不再强制拒绝白名单联系人，保留例外优先级。"
+        }
+      ]
+    }
+  ],
+  "mechanism_candidates": [
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 4,
+      "case_count": 3,
+      "case_ids": [
+        "script_021",
+        "script_037",
+        "script_040"
+      ],
+      "severity_counts": {
+        "minor": 3,
+        "major": 1
+      },
+      "severity_weight": 5,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_021",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第三场老陈讲述经历",
+          "description": "老陈的背景故事集中交代，情感转折略快，林越的触动稍显突兀。",
+          "suggestion": "在老陈讲述前增加林越的质疑或互动细节，铺垫情绪，使反转更扎实。"
+        },
+        {
+          "case_id": "script_037",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "第一至第三场逻辑链",
+          "description": "传感器阈值误调为何能绕过独立校验报警，未交代，易质疑系统容错性。",
+          "suggestion": "补充一句站规或技术限制，使两传感器一致报警规则更合理，或说明为何阈值可被单人轻易改动。"
+        },
+        {
+          "case_id": "script_037",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第四场林牧回忆",
+          "description": "林牧过往经历仅用一句话交代，情感转折稍显突兀，削弱抉择重量。",
+          "suggestion": "在前文简短铺垫林牧的幸存者内疚，比如看向旧照片或手部伤疤，让独白更自然。"
+        },
+        {
+          "case_id": "script_040",
+          "score": 82.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情4结尾",
+          "description": "助手声明不睡则重新锁定所有社交，与刚调整的白名单规则矛盾，削弱新规有效性。",
+          "suggestion": "可改为提醒主人睡眠但不再强制拒绝白名单联系人，保留例外优先级。"
+        }
+      ]
+    },
+    {
+      "family": "turn_pacing",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_021",
+        "script_037"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_021",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第三场老陈讲述经历",
+          "description": "老陈的背景故事集中交代，情感转折略快，林越的触动稍显突兀。",
+          "suggestion": "在老陈讲述前增加林越的质疑或互动细节，铺垫情绪，使反转更扎实。"
+        },
+        {
+          "case_id": "script_037",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第四场林牧回忆",
+          "description": "林牧过往经历仅用一句话交代，情感转折稍显突兀，削弱抉择重量。",
+          "suggestion": "在前文简短铺垫林牧的幸存者内疚，比如看向旧照片或手部伤疤，让独白更自然。"
+        }
+      ]
+    },
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_021",
+        "script_037"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_021",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第三场老陈讲述经历",
+          "description": "老陈的背景故事集中交代，情感转折略快，林越的触动稍显突兀。",
+          "suggestion": "在老陈讲述前增加林越的质疑或互动细节，铺垫情绪，使反转更扎实。"
+        },
+        {
+          "case_id": "script_037",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第四场林牧回忆",
+          "description": "林牧过往经历仅用一句话交代，情感转折稍显突兀，削弱抉择重量。",
+          "suggestion": "在前文简短铺垫林牧的幸存者内疚，比如看向旧照片或手部伤疤，让独白更自然。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_037",
+        "script_040"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_037",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "结尾",
+          "description": "张磊进入气闸后无后续，开放式结局稍显仓促，主题升华不足。",
+          "suggestion": "可增加一句画面描述或一个细微动作，收束情绪，强化“彼此买单”的悲剧性。"
+        },
+        {
+          "case_id": "script_040",
+          "score": 82.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情4结尾",
+          "description": "助手声明不睡则重新锁定所有社交，与刚调整的白名单规则矛盾，削弱新规有效性。",
+          "suggestion": "可改为提醒主人睡眠但不再强制拒绝白名单联系人，保留例外优先级。"
+        }
+      ]
+    }
+  ],
+  "evaluation_infrastructure_candidates": [
+    {
+      "family": "judge_format_failure",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_028",
+        "script_039"
+      ],
+      "severity_counts": {
+        "critical": 2
+      },
+      "severity_weight": 6,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_028",
+          "score": 0.0,
+          "judge_valid_json": false,
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: No JSON object found | compact_plain_json: No JSON object found",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        },
+        {
+          "case_id": "script_039",
+          "score": 0.0,
+          "judge_valid_json": false,
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: No JSON object found | compact_plain_json: No JSON object found",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ]
+    }
+  ],
+  "single_case_observations": []
+}

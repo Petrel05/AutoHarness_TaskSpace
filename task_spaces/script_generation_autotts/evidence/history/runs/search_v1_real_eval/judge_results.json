@@ -1,0 +1,120 @@
+[
+  {
+    "case_id": "script_028",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v1",
+    "script_path": "runs/search_v1_real_eval/scripts/script_028_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1979,
+      "completion_tokens": 655,
+      "total_tokens": 2634
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 82.0,
+        "character_depth": 85.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 84.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，格式完整，字数约1200字。"
+      },
+      "strengths": [
+        "人物设定与技能紧密结合，如老赵的维修经验、林珊的高跟鞋，使合作脱险过程具体可信。",
+        "鸡蛋作为贯穿道具，从碎裂到最后一个完整，象征希望与脆弱生命，细节动人。",
+        "分集剧情节奏紧凑，从冲突到坠落、和解再到合作，情绪转折自然有力。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第三场坠落与和解",
+          "description": "电梯因踢门坠落，但此前老赵已判断备用发电机报废，坠落原因未明确关联，因果稍显跳跃。",
+          "suggestion": "可补充一句“老旧制动器因震动松脱”，将踢门与坠落直接挂钩，增强逻辑链。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四场逆向杠杆",
+          "description": "老赵旧伤复发倒下后，服钙片迅速恢复并完成撬门，转折略显仓促，削弱紧张感。",
+          "suggestion": "增加王姐或阿坤短暂接手杠杆的细节，让老赵恢复过程更有层次，避免“钙片即愈”的简化。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五场爬出井道",
+          "description": "消防员恰好巡查到14层，巧合感较强，稍削弱自救努力的独立性。",
+          "suggestion": "可改为四人爬出后自行发现消防通道或听到远处救援声，保留希望但减少机械降神感。"
+        }
+      ],
+      "revision_advice": [
+        "强化坠落因果：在踢门后加入制动器异响或老赵的即时解释，使灾难升级更合理。",
+        "丰富杠杆段落：让其他人物短暂接手工具，展现轮流协作，避免老赵个人英雄化。",
+        "调整结局巧合：让四人主动发出求救信号或利用井道结构到达安全层，提升自救完成度。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务要求，结构清晰，人物动机与冲突扎实，鸡蛋意象出彩。主要扣分在坠落因果稍弱、杠杆恢复略急和结局巧合，但整体逻辑通顺，情感真实，属良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 82,\n    \"character_depth\": 85,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 84,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，格式完整，字数约1200字。\"\n  },\n  \"strengths\": [\n    \"人物设定与技能紧密结合，如老赵的维修经验、林珊的高跟鞋，使合作脱险过程具体可信。\",\n    \"鸡蛋作为贯穿道具，从碎裂到最后一个完整，象征希望与脆弱生命，细节动人。\",\n    \"分集剧情节奏紧凑，从冲突到坠落、和解再到合作，情绪转折自然有力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第三场坠落与和解\",\n      \"description\": \"电梯因踢门坠落，但此前老赵已判断备用发电机报废，坠落原因未明确关联，因果稍显跳跃。\",\n      \"suggestion\": \"可补充一句“老旧制动器因震动松脱”，将踢门与坠落直接挂钩，增强逻辑链。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四场逆向杠杆\",\n      \"description\": \"老赵旧伤复发倒下后，服钙片迅速恢复并完成撬门，转折略显仓促，削弱紧张感。\",\n      \"suggestion\": \"增加王姐或阿坤短暂接手杠杆的细节，让老赵恢复过程更有层次，避免“钙片即愈”的简化。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五场爬出井道\",\n      \"description\": \"消防员恰好巡查到14层，巧合感较强，稍削弱自救努力的独立性。\",\n      \"suggestion\": \"可改为四人爬出后自行发现消防通道或听到远处救援声，保留希望但减少机械降神感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化坠落因果：在踢门后加入制动器异响或老赵的即时解释，使灾难升级更合理。\",\n    \"丰富杠杆段落：让其他人物短暂接手工具，展现轮流协作，避免老赵个人英雄化。\",\n    \"调整结局巧合：让四人主动发出求救信号或利用井道结构到达安全层，提升自救完成度。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务要求，结构清晰，人物动机与冲突扎实，鸡蛋意象出彩。主要扣分在坠落因果稍弱、杠杆恢复略急和结局巧合，但整体逻辑通顺，情感真实，属良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_039",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v1",
+    "script_path": "runs/search_v1_real_eval/scripts/script_039_beta_0p5_sample_01.md",
+    "overall_score": 55.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1109,
+      "completion_tokens": 3489,
+      "total_tokens": 4598
+    },
+    "judge": {
+      "overall_score": 55.0,
+      "dimension_scores": {
+        "task_following": 50.0,
+        "logic_causality": 90.0,
+        "theme_depth": 90.0,
+        "character_depth": 90.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 90.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "剧本总字数约590字，未达到800-1100字的硬性要求。"
+      },
+      "strengths": [
+        "婚戒、葱花、手机等细节无声推进背叛与决裂，意象精练。",
+        "单一餐桌场景保持极简压迫感，心理张力通过动作细腻呈现。",
+        "结尾戒指沉入汤碗的留白，完成关系转折，余味深刻。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "整个剧本",
+          "description": "总字数约590字，远低于800-1100字硬约束，导致任务严重不达标。",
+          "suggestion": "必须扩充场景细节、内心反应和环境描写，使总字数达到要求。"
+        }
+      ],
+      "revision_advice": [
+        "增加餐前准备与离席后的空镜细节，扩展至800字以上。",
+        "加入更多环境声响（钟表、呼吸）强化沉默的压迫感。",
+        "深化小雨的微动作与心理，使三人张力更具层次。"
+      ],
+      "scoring_rationale": "剧本以极简细节表现关系裂痕，主题和人物刻画出色，但字数仅590余字，严重违反800-1100字的硬约束，任务遵循度大幅降低，综合评分55。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 55,\n  \"dimension_scores\": {\n    \"task_following\": 50,\n    \"logic_causality\": 90,\n    \"theme_depth\": 90,\n    \"character_depth\": 90,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 90,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本总字数约590字，未达到800-1100字的硬性要求。\"\n  },\n  \"strengths\": [\n    \"婚戒、葱花、手机等细节无声推进背叛与决裂，意象精练。\",\n    \"单一餐桌场景保持极简压迫感，心理张力通过动作细腻呈现。\",\n    \"结尾戒指沉入汤碗的留白，完成关系转折，余味深刻。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"整个剧本\",\n      \"description\": \"总字数约590字，远低于800-1100字硬约束，导致任务严重不达标。\",\n      \"suggestion\": \"必须扩充场景细节、内心反应和环境描写，使总字数达到要求。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加餐前准备与离席后的空镜细节，扩展至800字以上。\",\n    \"加入更多环境声响（钟表、呼吸）强化沉默的压迫感。\",\n    \"深化小雨的微动作与心理，使三人张力更具层次。\"\n  ],\n  \"scoring_rationale\": \"剧本以极简细节表现关系裂痕，主题和人物刻画出色，但字数仅590余字，严重违反800-1100字的硬约束，任务遵循度大幅降低，综合评分55。\"\n}"
+  }
+]

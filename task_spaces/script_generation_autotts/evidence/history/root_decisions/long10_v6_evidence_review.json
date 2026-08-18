@@ -1,0 +1,248 @@
+{
+  "records_path": "runs/long10_v6_real_panel3_retry/records.jsonl",
+  "workflow_names": [
+    "long10_v6"
+  ],
+  "record_count": 3,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "include_invalid": false,
+  "min_case_support": 2,
+  "families": [
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 3,
+      "case_count": 2,
+      "case_ids": [
+        "script_028_10ep",
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 3
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第3集",
+          "description": "工具包内列出螺丝刀，但前文已用螺丝刀撬开箱子，逻辑有重复。",
+          "suggestion": "统一工具包内容，避免物件重复出现。"
+        },
+        {
+          "case_id": "script_028_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第9集",
+          "description": "刹车释放后电梯升至15楼，动力来源未明确，可能让读者困惑。",
+          "suggestion": "增加一句利用备用电源复位导致的短暂上升，或改为电梯滑落。"
+        },
+        {
+          "case_id": "script_039_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第1集药瓶",
+          "description": "药瓶字迹模糊，后续直接揭示为抗癌药，辨识逻辑稍牵强。",
+          "suggestion": "可增加后期辨认环节，或让字迹部分可辨。"
+        }
+      ]
+    },
+    {
+      "family": "length_constraint",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 68.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "整体长度",
+          "description": "剧本总中文字符数1969，低于要求的2200-4200，未满足核心长度约束。",
+          "suggestion": "适当扩充场景细节或增加1-2个误会桥段，使总字符数达标。"
+        }
+      ]
+    },
+    {
+      "family": "other",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6集",
+          "description": "赵磊仅通过信息引入，缺乏直接互动，略显功能化。",
+          "suggestion": "可安排赵磊在幕间短暂出场，强化其旁观者视角。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第1集药瓶",
+          "description": "药瓶字迹模糊，后续直接揭示为抗癌药，辨识逻辑稍牵强。",
+          "suggestion": "可增加后期辨认环节，或让字迹部分可辨。"
+        }
+      ]
+    }
+  ],
+  "mechanism_candidates": [
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 3,
+      "case_count": 2,
+      "case_ids": [
+        "script_028_10ep",
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 3
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第3集",
+          "description": "工具包内列出螺丝刀，但前文已用螺丝刀撬开箱子，逻辑有重复。",
+          "suggestion": "统一工具包内容，避免物件重复出现。"
+        },
+        {
+          "case_id": "script_028_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第9集",
+          "description": "刹车释放后电梯升至15楼，动力来源未明确，可能让读者困惑。",
+          "suggestion": "增加一句利用备用电源复位导致的短暂上升，或改为电梯滑落。"
+        },
+        {
+          "case_id": "script_039_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第1集药瓶",
+          "description": "药瓶字迹模糊，后续直接揭示为抗癌药，辨识逻辑稍牵强。",
+          "suggestion": "可增加后期辨认环节，或让字迹部分可辨。"
+        }
+      ]
+    }
+  ],
+  "evaluation_infrastructure_candidates": [],
+  "single_case_observations": [
+    {
+      "family": "length_constraint",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 68.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "整体长度",
+          "description": "剧本总中文字符数1969，低于要求的2200-4200，未满足核心长度约束。",
+          "suggestion": "适当扩充场景细节或增加1-2个误会桥段，使总字符数达标。"
+        }
+      ]
+    },
+    {
+      "family": "other",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6集",
+          "description": "赵磊仅通过信息引入，缺乏直接互动，略显功能化。",
+          "suggestion": "可安排赵磊在幕间短暂出场，强化其旁观者视角。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第1集药瓶",
+          "description": "药瓶字迹模糊，后续直接揭示为抗癌药，辨识逻辑稍牵强。",
+          "suggestion": "可增加后期辨认环节，或让字迹部分可辨。"
+        }
+      ]
+    }
+  ]
+}

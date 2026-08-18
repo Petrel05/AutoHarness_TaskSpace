@@ -1,0 +1,578 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_001_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_002",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_002_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_003_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_004",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_004_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_005",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_005_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_006",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_006_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_007_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_008",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_008_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_009_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_010_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_011",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_011_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_012",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_012_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_013",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_013_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_014",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_014_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_015",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_015_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_016",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_016_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_019_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_027_candidate_v19_remaining18_newapi_beta05/scripts/script_020_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}} | compact_plain_json: LLM HTTP 400: {\"error\":{\"message\":\"You passed in model=deepseek-v4-pro. There are no healthy deployments for this modelError happened to model=deepseek-v4-pro\",\"type\":null,\"param\":null,\"code\":\"400\"}}",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  }
+]

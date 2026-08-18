@@ -1,0 +1,223 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_contract",
+    "script_path": "runs/long30_v18_invariant_panel3/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 78.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 17557,
+      "completion_tokens": 2063,
+      "total_tokens": 19620
+    },
+    "judge": {
+      "overall_score": 78.0,
+      "dimension_scores": {
+        "task_following": 75.0,
+        "logic_causality": 74.0,
+        "theme_depth": 80.0,
+        "character_depth": 72.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": false,
+        "notes": "剧本具备标题、具体主题、人物表、故事大纲、分集剧情；但必需元素“基础设施失效”“物资短缺”“生死选择”“三十集压力递进”未完全满足，部分仅间接体现。"
+      },
+      "longform_consistency_audit": {
+        "narrative_scale_consistency": "minor",
+        "event_role_consistency": "major",
+        "relationship_phase_consistency": "minor",
+        "notes": "主线不变量基本兑现，但角色终局落点出现承诺死亡却尾段显示存活的矛盾（陈朗、周敏、赵大军、刘念）。人物数量统计为11名（含背景轴心），但主要人物实为7人，符合5-8人要求。部分不变量（如苏芮传递关键信息牺牲）执行完成度较高，但关系链存在漂移。"
+      },
+      "strengths": [
+        "环境描写与压力铺陈扎实，暴雪、积雪深度、室内外温度等细节持续递进，营造出强烈末日氛围。",
+        "人物群像塑造丰富，赵大军的牺牲、周敏的医护担当、刘念的成长线均具感染力。",
+        "多线悬念设置合理、回收完整，如老张账本、李建国遗言、军车假救援等线索层层推进。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "角色终局（陈朗、周敏、赵大军、刘念）",
+          "description": "人物表中陈朗、周敏、赵大军被标记为死亡，但全剧叙事尾段他们仍存活行动。终局承诺与正文事实直接矛盾，破坏逻辑因果与人物弧线。",
+          "suggestion": "修正人物表中的‘死亡’状态至‘未知/幸存’，或增加死亡场景并明确交代，确保人物终局与正文一致。"
+        },
+        {
+          "severity": "major",
+          "location": "必备元素表面命中不全",
+          "description": "‘基础设施失效’‘物资短缺’在剧情中存在但未被明确作为关键转折点，‘生死选择’未形成独立的重大抉择节点，‘三十集压力递进’无阶段性指标。",
+          "suggestion": "在分集中标记出基础设施崩溃的关键集数（如供水、供电、通信失联），将物资短缺量化为具体数值，生死选择需有明确的二选一情节。"
+        },
+        {
+          "severity": "minor",
+          "location": "第28-30集节奏",
+          "description": "后三集从无线电设备构建到发出求救信号加速，小北开口、周敏见女儿名单等情感高潮收束不充分。",
+          "suggestion": "适当扩充结尾段落，为周敏母女线索、小北情感成长、刘念画册交接等细节增写回应场景，使收束更具层次。"
+        }
+      ],
+      "revision_advice": [
+        "修复人物终局一致性，清除角色死亡与存活状态的矛盾信息，增强逻辑可信度。",
+        "明确呈现“基础设施失效”“物资短缺”等必需元素的量化阶段及集体生死选择，使压力曲线更清晰。",
+        "调整最后三集节奏，为情感线索与结局预留充分时长，提升收尾力量。"
+      ],
+      "scoring_rationale": "剧本结构完整、氛围逼真、悬念设置较为出色；但角色终局数据矛盾属严重剧本事故，必备要素部分缺失影响任务遵循和逻辑因果。整体观感良好，限于较多矛盾与缺失项，放于78-80分段。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 78,\n  \"dimension_scores\": {\n    \"task_following\": 75,\n    \"logic_causality\": 74,\n    \"theme_depth\": 80,\n    \"character_depth\": 72,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": false,\n    \"notes\": \"剧本具备标题、具体主题、人物表、故事大纲、分集剧情；但必需元素“基础设施失效”“物资短缺”“生死选择”“三十集压力递进”未完全满足，部分仅间接体现。\"\n  },\n  \"longform_consistency_audit\": {\n    \"narrative_scale_consistency\": \"minor\",\n    \"event_role_consistency\": \"major\",\n    \"relationship_phase_consistency\": \"minor\",\n    \"notes\": \"主线不变量基本兑现，但角色终局落点出现承诺死亡却尾段显示存活的矛盾（陈朗、周敏、赵大军、刘念）。人物数量统计为11名（含背景轴心），但主要人物实为7人，符合5-8人要求。部分不变量（如苏芮传递关键信息牺牲）执行完成度较高，但关系链存在漂移。\"\n  },\n  \"strengths\": [\n    \"环境描写与压力铺陈扎实，暴雪、积雪深度、室内外温度等细节持续递进，营造出强烈末日氛围。\",\n    \"人物群像塑造丰富，赵大军的牺牲、周敏的医护担当、刘念的成长线均具感染力。\",\n    \"多线悬念设置合理、回收完整，如老张账本、李建国遗言、军车假救援等线索层层推进。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"角色终局（陈朗、周敏、赵大军、刘念）\",\n      \"description\": \"人物表中陈朗、周敏、赵大军被标记为死亡，但全剧叙事尾段他们仍存活行动。终局承诺与正文事实直接矛盾，破坏逻辑因果与人物弧线。\",\n      \"suggestion\": \"修正人物表中的‘死亡’状态至‘未知/幸存’，或增加死亡场景并明确交代，确保人物终局与正文一致。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"必备元素表面命中不全\",\n      \"description\": \"‘基础设施失效’‘物资短缺’在剧情中存在但未被明确作为关键转折点，‘生死选择’未形成独立的重大抉择节点，‘三十集压力递进’无阶段性指标。\",\n      \"suggestion\": \"在分集中标记出基础设施崩溃的关键集数（如供水、供电、通信失联），将物资短缺量化为具体数值，生死选择需有明确的二选一情节。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第28-30集节奏\",\n      \"description\": \"后三集从无线电设备构建到发出求救信号加速，小北开口、周敏见女儿名单等情感高潮收束不充分。\",\n      \"suggestion\": \"适当扩充结尾段落，为周敏母女线索、小北情感成长、刘念画册交接等细节增写回应场景，使收束更具层次。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"修复人物终局一致性，清除角色死亡与存活状态的矛盾信息，增强逻辑可信度。\",\n    \"明确呈现“基础设施失效”“物资短缺”等必需元素的量化阶段及集体生死选择，使压力曲线更清晰。\",\n    \"调整最后三集节奏，为情感线索与结局预留充分时长，提升收尾力量。\"\n  ],\n  \"scoring_rationale\": \"剧本结构完整、氛围逼真、悬念设置较为出色；但角色终局数据矛盾属严重剧本事故，必备要素部分缺失影响任务遵循和逻辑因果。整体观感良好，限于较多矛盾与缺失项，放于78-80分段。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_invariant_panel3/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_invariant_panel3/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_invariant_panel3/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_invariant_panel3/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_bible_final.json"
+    }
+  },
+  {
+    "case_id": "script_039b_30ep_table_30years",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_contract",
+    "script_path": "runs/long30_v18_invariant_panel3/scripts/script_039b_30ep_table_30years_beta_0p5_sample_01.md",
+    "overall_score": 39.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 18706,
+      "completion_tokens": 2965,
+      "total_tokens": 21671
+    },
+    "judge": {
+      "overall_score": 39.0,
+      "dimension_scores": {
+        "task_following": 20.0,
+        "logic_causality": 55.0,
+        "theme_depth": 40.0,
+        "character_depth": 45.0,
+        "twist_suspense": 40.0,
+        "structure_completeness": 30.0,
+        "dialogue_scene": 25.0,
+        "originality": 40.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "检测集数仅4集，后26集为概要，未满足30集完整剧情长度要求。"
+      },
+      "longform_consistency_audit": {
+        "contract_body_consistency": "major",
+        "narrative_scale_consistency": "major",
+        "event_role_consistency": "minor",
+        "relationship_phase_consistency": "minor",
+        "notes": "正文仅详细展开前4集，后26集简略，未完成承诺的三十年完整叙事尺度。"
+      },
+      "strengths": [
+        "以一张餐桌为核心意象贯穿三十年，物象与情感结合紧密，象征手法统一。",
+        "前4集场景描写细腻，对白与动作细节有效传递家庭压抑氛围。",
+        "人物关系设定完整，代际创伤与秘密逐步揭开的布局具备心理深度。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "分集剧情整体",
+          "description": "剧本仅详细写出前4集，第5集起均为故事大纲式概要，未满足用户‘完整写完第1集至第30集’的核心要求。",
+          "suggestion": "将后26集扩展为独立完整剧情，每集需包含场景、对白、时间推进和餐桌细节变化。"
+        }
+      ],
+      "revision_advice": [
+        "将每集扩展至充分篇幅，确保所有关键事件都有完整场景与对白支撑。",
+        "保持前4集的细节密度，后26集避免仅用叙述概括，代以具体动作和对话推进。",
+        "强化每集时间标识与餐桌物理状态变化，让三十年跨度有可见的物证累积。"
+      ],
+      "scoring_rationale": "分集剧情严重未完成，后26集仅为概要，导致任务遵循、结构完整性、可拍性等维度大幅失分，总分落入不合格区间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 39,\n  \"dimension_scores\": {\n    \"task_following\": 20,\n    \"logic_causality\": 55,\n    \"theme_depth\": 40,\n    \"character_depth\": 45,\n    \"twist_suspense\": 40,\n    \"structure_completeness\": 30,\n    \"dialogue_scene\": 25,\n    \"originality\": 40\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"检测集数仅4集，后26集为概要，未满足30集完整剧情长度要求。\"\n  },\n  \"longform_consistency_audit\": {\n    \"contract_body_consistency\": \"major\",\n    \"narrative_scale_consistency\": \"major\",\n    \"event_role_consistency\": \"minor\",\n    \"relationship_phase_consistency\": \"minor\",\n    \"notes\": \"正文仅详细展开前4集，后26集简略，未完成承诺的三十年完整叙事尺度。\"\n  },\n  \"strengths\": [\n    \"以一张餐桌为核心意象贯穿三十年，物象与情感结合紧密，象征手法统一。\",\n    \"前4集场景描写细腻，对白与动作细节有效传递家庭压抑氛围。\",\n    \"人物关系设定完整，代际创伤与秘密逐步揭开的布局具备心理深度。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"剧本仅详细写出前4集，第5集起均为故事大纲式概要，未满足用户‘完整写完第1集至第30集’的核心要求。\",\n      \"suggestion\": \"将后26集扩展为独立完整剧情，每集需包含场景、对白、时间推进和餐桌细节变化。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"将每集扩展至充分篇幅，确保所有关键事件都有完整场景与对白支撑。\",\n    \"保持前4集的细节密度，后26集避免仅用叙述概括，代以具体动作和对话推进。\",\n    \"强化每集时间标识与餐桌物理状态变化，让三十年跨度有可见的物证累积。\"\n  ],\n  \"scoring_rationale\": \"分集剧情严重未完成，后26集仅为概要，导致任务遵循、结构完整性、可拍性等维度大幅失分，总分落入不合格区间。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_invariant_panel3/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_invariant_panel3/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_invariant_panel3/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_invariant_panel3/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_canon_bible_final.json"
+    }
+  },
+  {
+    "case_id": "script_040b_30ep_android_life",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_contract",
+    "script_path": "runs/long30_v18_invariant_panel3/scripts/script_040b_30ep_android_life_beta_0p5_sample_01.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 18284,
+      "completion_tokens": 2604,
+      "total_tokens": 20888
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 88.0,
+        "logic_causality": 82.0,
+        "theme_depth": 84.0,
+        "character_depth": 82.0,
+        "twist_suspense": 83.0,
+        "structure_completeness": 87.0,
+        "dialogue_scene": 83.0,
+        "originality": 81.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "人物数5符合4-7；必备元素虽表面未全部命中，但内容涵盖追踪压力和一生选择。"
+      },
+      "longform_consistency_audit": {
+        "contract_body_consistency": "minor",
+        "narrative_scale_consistency": "pass",
+        "event_role_consistency": "pass",
+        "relationship_phase_consistency": "pass",
+        "notes": "23天窗口期与后期一周时限存在轻微时间线矛盾，但不影响主线。"
+      },
+      "strengths": [
+        "人物塑造立体，林然的成长弧清晰，从机械执行到自主意识转变细腻。",
+        "世界观设定扎实，仿生人规则、社会制度、追踪系统前后一致且细节丰富。",
+        "情感描写深刻，通过记忆校准、外部笔记等设定展现身份焦虑与存在思考。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第21集与第27集",
+          "description": "陈明远给出的23天窗口期与后续一周时限存在时间线冲突，影响部分情节的严谨性。",
+          "suggestion": "统一时间线，或增加过渡说明23天已过大部分，剩余一周。"
+        },
+        {
+          "severity": "minor",
+          "location": "第25集苏晚接受林然身份",
+          "description": "苏晚从发现真相到主动接纳的转变稍显仓促，缺乏足够的心理挣扎描写。",
+          "suggestion": "增加1-2场戏表现苏晚的内心矛盾与逐步理解的过程。"
+        },
+        {
+          "severity": "minor",
+          "location": "第16-17集小七行为",
+          "description": "小七的疯狂和挑衅追踪者的动机铺垫不足，略显功能性角色。",
+          "suggestion": "补充小七逃亡经历或记忆碎片，使其极端行为更有说服力。"
+        }
+      ],
+      "revision_advice": [
+        "梳理陈明远给予的时间承诺，确保23天窗口期与倒数一周的逻辑连贯。",
+        "强化苏晚发现真相后的情感层次，用具体行动和回忆展现其从震惊到接纳的渐变。",
+        "丰富小七的背景故事，解释其精神崩溃的根源，使其成为更立体的镜像角色。"
+      ],
+      "scoring_rationale": "剧本完整呼应任务要求，世界观与情感逻辑扎实，人物弧光清晰，但存在轻微时间线矛盾和个别角色转变陡峭问题，整体属良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 88,\n    \"logic_causality\": 82,\n    \"theme_depth\": 84,\n    \"character_depth\": 82,\n    \"twist_suspense\": 83,\n    \"structure_completeness\": 87,\n    \"dialogue_scene\": 83,\n    \"originality\": 81\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"人物数5符合4-7；必备元素虽表面未全部命中，但内容涵盖追踪压力和一生选择。\"\n  },\n  \"longform_consistency_audit\": {\n    \"contract_body_consistency\": \"minor\",\n    \"narrative_scale_consistency\": \"pass\",\n    \"event_role_consistency\": \"pass\",\n    \"relationship_phase_consistency\": \"pass\",\n    \"notes\": \"23天窗口期与后期一周时限存在轻微时间线矛盾，但不影响主线。\"\n  },\n  \"strengths\": [\n    \"人物塑造立体，林然的成长弧清晰，从机械执行到自主意识转变细腻。\",\n    \"世界观设定扎实，仿生人规则、社会制度、追踪系统前后一致且细节丰富。\",\n    \"情感描写深刻，通过记忆校准、外部笔记等设定展现身份焦虑与存在思考。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第21集与第27集\",\n      \"description\": \"陈明远给出的23天窗口期与后续一周时限存在时间线冲突，影响部分情节的严谨性。\",\n      \"suggestion\": \"统一时间线，或增加过渡说明23天已过大部分，剩余一周。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第25集苏晚接受林然身份\",\n      \"description\": \"苏晚从发现真相到主动接纳的转变稍显仓促，缺乏足够的心理挣扎描写。\",\n      \"suggestion\": \"增加1-2场戏表现苏晚的内心矛盾与逐步理解的过程。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第16-17集小七行为\",\n      \"description\": \"小七的疯狂和挑衅追踪者的动机铺垫不足，略显功能性角色。\",\n      \"suggestion\": \"补充小七逃亡经历或记忆碎片，使其极端行为更有说服力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"梳理陈明远给予的时间承诺，确保23天窗口期与倒数一周的逻辑连贯。\",\n    \"强化苏晚发现真相后的情感层次，用具体行动和回忆展现其从震惊到接纳的渐变。\",\n    \"丰富小七的背景故事，解释其精神崩溃的根源，使其成为更立体的镜像角色。\"\n  ],\n  \"scoring_rationale\": \"剧本完整呼应任务要求，世界观与情感逻辑扎实，人物弧光清晰，但存在轻微时间线矛盾和个别角色转变陡峭问题，整体属良好初稿。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_invariant_panel3/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_invariant_panel3/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_invariant_panel3/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_invariant_panel3/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_canon_bible_final.json"
+    }
+  }
+]

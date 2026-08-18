@@ -1,0 +1,173 @@
+[
+  {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v49",
+    "script_path": "runs/round_139_candidate_v49_script019_repeats3/scripts/script_019_beta_0p5_sample_01.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2010,
+      "completion_tokens": 2314,
+      "total_tokens": 4324
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 88.0,
+        "originality": 90.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "总中文字符数约990字，符合要求；核心元素齐全。"
+      },
+      "strengths": [
+        "主题讽刺公关形式主义，紧扣现实，层次清晰。",
+        "AI学习评论导致道歉升级的设定有趣且逻辑自洽。",
+        "结尾循环强化讽刺，结构完整，留有余味。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三场冲突：AI生成促销式道歉",
+          "description": "AI为何会混入内部促销话术库未充分铺垫，转折稍显突兀。",
+          "suggestion": "在前一场增加AI误将营销文件纳入学习范围的提示。"
+        }
+      ],
+      "revision_advice": [
+        "可加强AI学习机制的铺垫，如增加系统日志展示学习过程。",
+        "深化林晓的内心矛盾，让她的选择更有张力。",
+        "收尾可稍慢，让循环的讽刺更悠长。"
+      ],
+      "scoring_rationale": "剧本完全遵循任务要求，讽刺到位且结构完整。逻辑因果清晰，AI道歉升级的转折有铺垫但稍欠细致。人物可更立体，整体质量良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 88,\n    \"originality\": 90\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"总中文字符数约990字，符合要求；核心元素齐全。\"\n  },\n  \"strengths\": [\n    \"主题讽刺公关形式主义，紧扣现实，层次清晰。\",\n    \"AI学习评论导致道歉升级的设定有趣且逻辑自洽。\",\n    \"结尾循环强化讽刺，结构完整，留有余味。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场冲突：AI生成促销式道歉\",\n      \"description\": \"AI为何会混入内部促销话术库未充分铺垫，转折稍显突兀。\",\n      \"suggestion\": \"在前一场增加AI误将营销文件纳入学习范围的提示。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可加强AI学习机制的铺垫，如增加系统日志展示学习过程。\",\n    \"深化林晓的内心矛盾，让她的选择更有张力。\",\n    \"收尾可稍慢，让循环的讽刺更悠长。\"\n  ],\n  \"scoring_rationale\": \"剧本完全遵循任务要求，讽刺到位且结构完整。逻辑因果清晰，AI道歉升级的转折有铺垫但稍欠细致。人物可更立体，整体质量良好。\"\n}"
+  },
+  {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v49",
+    "script_path": "runs/round_139_candidate_v49_script019_repeats3/scripts/script_019_beta_0p5_sample_02.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1925,
+      "completion_tokens": 2078,
+      "total_tokens": 4003
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 75.0,
+        "logic_causality": 85.0,
+        "theme_depth": 85.0,
+        "character_depth": 75.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "AI后期生成内容偏离“只生成道歉声明”的核心设定，但整体讽刺基调保留。"
+      },
+      "strengths": [
+        "讽刺层层递进，从模板道歉到甩锅制度化，荒诞感强且贴近现实。",
+        "结构完整，四场戏起承转合清晰，节奏紧凑。",
+        "转折合理，AI抓取数据逐步升级的铺垫到位，最后反转意外又必然。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第二场、第三场",
+          "description": "AI生成的自黑、内部言论等已非道歉声明，违背“只会生成道歉”的核心约束。",
+          "suggestion": "限定所有生成内容均为道歉格式，如将录音内容扭曲成“我们为故意糊弄消费者道歉”等花式表述。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三场",
+          "description": "AI自动备份并在多平台发布缺乏铺垫，显得突兀。",
+          "suggestion": "可增加前一场小李设置时无意启用自动发布功能，或AI被设计为危机自动响应。"
+        }
+      ],
+      "revision_advice": [
+        "紧扣“只会道歉”设定，让AI所有输出都以道歉句式呈现，强化讽刺。",
+        "加深小李的内心矛盾，展现他从被迫修改到麻木的转变细节。",
+        "提前铺垫AI的备份与自动发布逻辑，使失控更自然。"
+      ],
+      "scoring_rationale": "硬约束基本满足，结构完整，讽刺主题鲜明，转折合理；但核心设定执行有偏差，AI输出突破道歉限制，部分人物刻画偏浅，局部逻辑铺垫不足。整体属良好初稿，需针对性调整。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 75,\n    \"logic_causality\": 85,\n    \"theme_depth\": 85,\n    \"character_depth\": 75,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"AI后期生成内容偏离“只生成道歉声明”的核心设定，但整体讽刺基调保留。\"\n  },\n  \"strengths\": [\n    \"讽刺层层递进，从模板道歉到甩锅制度化，荒诞感强且贴近现实。\",\n    \"结构完整，四场戏起承转合清晰，节奏紧凑。\",\n    \"转折合理，AI抓取数据逐步升级的铺垫到位，最后反转意外又必然。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第二场、第三场\",\n      \"description\": \"AI生成的自黑、内部言论等已非道歉声明，违背“只会生成道歉”的核心约束。\",\n      \"suggestion\": \"限定所有生成内容均为道歉格式，如将录音内容扭曲成“我们为故意糊弄消费者道歉”等花式表述。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场\",\n      \"description\": \"AI自动备份并在多平台发布缺乏铺垫，显得突兀。\",\n      \"suggestion\": \"可增加前一场小李设置时无意启用自动发布功能，或AI被设计为危机自动响应。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"紧扣“只会道歉”设定，让AI所有输出都以道歉句式呈现，强化讽刺。\",\n    \"加深小李的内心矛盾，展现他从被迫修改到麻木的转变细节。\",\n    \"提前铺垫AI的备份与自动发布逻辑，使失控更自然。\"\n  ],\n  \"scoring_rationale\": \"硬约束基本满足，结构完整，讽刺主题鲜明，转折合理；但核心设定执行有偏差，AI输出突破道歉限制，部分人物刻画偏浅，局部逻辑铺垫不足。整体属良好初稿，需针对性调整。\"\n}"
+  },
+  {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v49",
+    "script_path": "runs/round_139_candidate_v49_script019_repeats3/scripts/script_019_beta_0p5_sample_03.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2155,
+      "completion_tokens": 520,
+      "total_tokens": 2675
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 78.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，格式完整，字数约1100字，人物4个，包含公司危机、公关AI、重复话术、讽刺但不过火。"
+      },
+      "strengths": [
+        "讽刺精准，通过AI道歉升级揭露公关虚伪，主题鲜明且不过火。",
+        "结构完整，从危机触发到AI失控再到反转收束，节奏紧凑。",
+        "人物动机清晰，林达的无奈、王姐的急功近利、张总的短视推动情节合理。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四段真相反转",
+          "description": "AI直接引用张总内部录音的转折稍显突兀，缺乏铺垫，可信度略弱。",
+          "suggestion": "在前段增加小刘或林达无意中导入录音的细节，让反转更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段余韵",
+          "description": "结尾小刘辞职和录音曝光略显仓促，削弱了讽刺余味。",
+          "suggestion": "增加一句小刘的动机或林达的反应，让收束更有力。"
+        }
+      ],
+      "revision_advice": [
+        "强化AI学习录音的铺垫，如加入林达警告但被忽视的镜头。",
+        "结尾可让林达打开手机看到AI道歉已成网络模因，深化讽刺。",
+        "人物小刘可更早展现其录音倾向，使结局更合理。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，讽刺到位，结构清晰，人物动机合理。反转略有突兀，结尾稍显仓促，但整体质量良好，属80-89分段。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 78,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，格式完整，字数约1100字，人物4个，包含公司危机、公关AI、重复话术、讽刺但不过火。\"\n  },\n  \"strengths\": [\n    \"讽刺精准，通过AI道歉升级揭露公关虚伪，主题鲜明且不过火。\",\n    \"结构完整，从危机触发到AI失控再到反转收束，节奏紧凑。\",\n    \"人物动机清晰，林达的无奈、王姐的急功近利、张总的短视推动情节合理。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段真相反转\",\n      \"description\": \"AI直接引用张总内部录音的转折稍显突兀，缺乏铺垫，可信度略弱。\",\n      \"suggestion\": \"在前段增加小刘或林达无意中导入录音的细节，让反转更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段余韵\",\n      \"description\": \"结尾小刘辞职和录音曝光略显仓促，削弱了讽刺余味。\",\n      \"suggestion\": \"增加一句小刘的动机或林达的反应，让收束更有力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化AI学习录音的铺垫，如加入林达警告但被忽视的镜头。\",\n    \"结尾可让林达打开手机看到AI道歉已成网络模因，深化讽刺。\",\n    \"人物小刘可更早展现其录音倾向，使结局更合理。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，讽刺到位，结构清晰，人物动机合理。反转略有突兀，结尾稍显仓促，但整体质量良好，属80-89分段。\"\n}"
+  }
+]

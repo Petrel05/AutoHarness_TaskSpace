@@ -1,0 +1,12 @@
+{
+  "source_records": "runs/round_186_v66_stratified5_003_007_011_015_018/records.jsonl",
+  "record_count": 5,
+  "mean_quality": 85.2,
+  "mean_quality_valid_judges": 85.2,
+  "valid_judge_count": 5,
+  "invalid_judge_count": 0,
+  "production_tokens": 29419,
+  "judge_tokens": 19400,
+  "records_path": "runs/round_187_v66_stratified5_rejudge_invalid/records.jsonl",
+  "judge_results_path": "runs/round_187_v66_stratified5_rejudge_invalid/judge_results.json"
+}

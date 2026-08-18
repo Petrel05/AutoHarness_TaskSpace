@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v73",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_199_v73_short_repair_probe_003_007_015/candidate_reflective_blueprint_v73_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "mean_quality": 85.33333333333333,
+  "mean_quality_valid_judges": 85.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 15134,
+  "judge_tokens": 9552,
+  "direct_baseline_tokens": 15134,
+  "penalty_weight": 2.0,
+  "utility": 85.33333333333333,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 85.33333333333333,
+      "mean_quality_valid_judges": 85.33333333333333,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 15134,
+      "judge_tokens": 9552,
+      "utility": 85.33333333333333
+    }
+  },
+  "best_record": {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "overall_score": 89.0,
+    "production_tokens": 4610,
+    "script_preview": "标题  \n《时光书店的友谊》\n\n具体主题  \n一个8岁女孩在图书馆经历时空穿越，帮助古代男孩回家，从而学会勇敢交友、收获成长。\n\n人物表  \n- 小晴：8岁，内向孤独，父母工作忙，渴望朋友，常常独自在图书馆角落看书。  \n- 陈爷爷：图书馆管理员，守护一本能连接时空的旧书，温和智慧，暗中观察和引导小晴。  \n- 小宁：宋代男孩，约8岁，因贪玩与家人走散，误入时空裂缝来到现代图书馆，想回家。\n\n故事大纲  \n小晴在图书馆角落发现一本发光的旧书，好奇翻开，瞬间被带入宋代热闹的街市。她遇到迷路哭泣的小宁，两人用糖果和贴纸建立信任，一起寻找回家的路。陈爷爷突然现身，解释书只回应真心愿望。小晴闭眼许愿，书发出金光，小宁消失前塞给她一只竹蜻蜓。几天后，小晴在书中发现小宁的信，受到鼓励，主动向同学分享故事，在现实中交到好朋友。\n\n分集剧情  \n第一段：小晴坐在图书馆角落，周围空无一人。她发现书架上有一本封面闪着微光的旧书，书名模糊却吸引人。她轻轻翻开，书页突然发出强光，周围书架和桌椅瞬间消失，取而代之的是青石板路、挂满灯笼的街市和穿着古装的人群。小晴吓得捂住嘴，但好奇心驱动她往前走。她看到一个和她年"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 8
+  }
+}

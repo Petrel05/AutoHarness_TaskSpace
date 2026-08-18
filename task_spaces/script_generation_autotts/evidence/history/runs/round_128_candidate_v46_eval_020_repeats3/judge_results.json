@@ -1,0 +1,179 @@
+[
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v46",
+    "script_path": "runs/round_128_candidate_v46_eval_020_repeats3/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2095,
+      "completion_tokens": 2738,
+      "total_tokens": 4833
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 90.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 80.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1200字，满足要求；所有必需元素均已包含。"
+      },
+      "strengths": [
+        "设定巧妙，用记忆交换美梦的核心矛盾直指逃避痛苦的代价，哲思意味强。",
+        "开放式结局设计合理，留给观众对记忆与遗忘的思考，悬念保持到底。",
+        "情感刻画细腻，陆远的内心挣扎通过具体场景和对话自然呈现，有代入感。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段苏然出示药物报告",
+          "description": "苏然作为心理咨询师轻易获得未公开药物副作用报告，缺乏解释。",
+          "suggestion": "可加入一句她通过医疗系统内部渠道获取，或借助黑客朋友，增加合理性。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段记忆丢失机制",
+          "description": "药物“选择性删除与梦境相关记忆”的规则不够清晰，为何删除煮面技巧而非其他？",
+          "suggestion": "补充说明药物随机删除与梦中互动相关的随机现实记忆，增强科幻逻辑自洽。"
+        }
+      ],
+      "revision_advice": [
+        "强化苏然的动机与调查能力，可赋予她自身与记忆相关的经历，让角色更立体。",
+        "可微调分集节奏，在第四段增加对记忆消逝的多感官描写，提升情绪积累。",
+        "最后结局画面可加入一个象征性物品（如药片溶解）的隐喻，增强视觉冲击力。"
+      ],
+      "scoring_rationale": "剧本完全遵循任务要求，设定有哲思，结构完整，结局开放且合理。人物动机清晰，情感有层次。微瑕在于部分科幻细节解释不足，角色苏然略显工具化，但对整体质量影响不大，属于良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 90,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 80,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1200字，满足要求；所有必需元素均已包含。\"\n  },\n  \"strengths\": [\n    \"设定巧妙，用记忆交换美梦的核心矛盾直指逃避痛苦的代价，哲思意味强。\",\n    \"开放式结局设计合理，留给观众对记忆与遗忘的思考，悬念保持到底。\",\n    \"情感刻画细腻，陆远的内心挣扎通过具体场景和对话自然呈现，有代入感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段苏然出示药物报告\",\n      \"description\": \"苏然作为心理咨询师轻易获得未公开药物副作用报告，缺乏解释。\",\n      \"suggestion\": \"可加入一句她通过医疗系统内部渠道获取，或借助黑客朋友，增加合理性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段记忆丢失机制\",\n      \"description\": \"药物“选择性删除与梦境相关记忆”的规则不够清晰，为何删除煮面技巧而非其他？\",\n      \"suggestion\": \"补充说明药物随机删除与梦中互动相关的随机现实记忆，增强科幻逻辑自洽。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化苏然的动机与调查能力，可赋予她自身与记忆相关的经历，让角色更立体。\",\n    \"可微调分集节奏，在第四段增加对记忆消逝的多感官描写，提升情绪积累。\",\n    \"最后结局画面可加入一个象征性物品（如药片溶解）的隐喻，增强视觉冲击力。\"\n  ],\n  \"scoring_rationale\": \"剧本完全遵循任务要求，设定有哲思，结构完整，结局开放且合理。人物动机清晰，情感有层次。微瑕在于部分科幻细节解释不足，角色苏然略显工具化，但对整体质量影响不大，属于良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v46",
+    "script_path": "runs/round_128_candidate_v46_eval_020_repeats3/scripts/script_020_beta_0p5_sample_02.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1979,
+      "completion_tokens": 2260,
+      "total_tokens": 4239
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 88.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1360字，所有硬约束满足。"
+      },
+      "strengths": [
+        "主题深刻，用记忆换取虚幻温暖的哲思贯穿始终，情感真实不空泛。",
+        "开放式结局处理巧妙，方晨的沉默与药片、照片的意象并列，余味悠长。",
+        "人物关系张力充足，林佑的痴迷与方晨的理性冲突层层递进，逻辑可信。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三场至第五场",
+          "description": "林佑从摔碎药瓶到再次伸手的转变略显急促，内心挣扎的层次不足。",
+          "suggestion": "可在第四场加入林佑对梦境依赖的独白或日记，展现其矛盾心理的累积。"
+        }
+      ],
+      "revision_advice": [
+        "丰富戒断反应时的心理描写，如幻觉、渴望与恐惧的交织。",
+        "强化方晨最后的内心矛盾，用更多细节体现他尊重与担忧的拉扯。",
+        "各次记忆丢失的严重性可设计更自然的递进，避免跳跃感。"
+      ],
+      "scoring_rationale": "剧本完整涵盖所有要求，科幻设定与情感主题结合紧密，人物动机清晰，因果链条合理。开放式结局加深哲思，对白与场景可拍性强。局部转折略显仓促，但整体质量优秀，可直接作为初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 88,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1360字，所有硬约束满足。\"\n  },\n  \"strengths\": [\n    \"主题深刻，用记忆换取虚幻温暖的哲思贯穿始终，情感真实不空泛。\",\n    \"开放式结局处理巧妙，方晨的沉默与药片、照片的意象并列，余味悠长。\",\n    \"人物关系张力充足，林佑的痴迷与方晨的理性冲突层层递进，逻辑可信。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场至第五场\",\n      \"description\": \"林佑从摔碎药瓶到再次伸手的转变略显急促，内心挣扎的层次不足。\",\n      \"suggestion\": \"可在第四场加入林佑对梦境依赖的独白或日记，展现其矛盾心理的累积。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"丰富戒断反应时的心理描写，如幻觉、渴望与恐惧的交织。\",\n    \"强化方晨最后的内心矛盾，用更多细节体现他尊重与担忧的拉扯。\",\n    \"各次记忆丢失的严重性可设计更自然的递进，避免跳跃感。\"\n  ],\n  \"scoring_rationale\": \"剧本完整涵盖所有要求，科幻设定与情感主题结合紧密，人物动机清晰，因果链条合理。开放式结局加深哲思，对白与场景可拍性强。局部转折略显仓促，但整体质量优秀，可直接作为初稿。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v46",
+    "script_path": "runs/round_128_candidate_v46_eval_020_repeats3/scripts/script_020_beta_0p5_sample_03.md",
+    "overall_score": 80.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1358,
+      "completion_tokens": 2929,
+      "total_tokens": 4287
+    },
+    "judge": {
+      "overall_score": 80.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 75.0,
+        "character_depth": 72.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 75.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "「以遗忘交换美梦」设定直击逃避与真实的哲学困境，情感张力饱满。",
+        "开放式结局放弃作答，将伦理抉择留给读者，余韵悠长，诗意留白。",
+        "双主角镜像结构：陈默丧妻、林医生丧女，共同囚于药物，悲剧相互照亮。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第四段开头「陈默翻找自己被遗忘前的日记」",
+          "description": "日记突然揭露林医生女儿昏迷，缺乏前期伏笔，显得像机械降神。",
+          "suggestion": "前文可让陈默偶然看到林医生药箱里的儿科病历，或交谈中提及医院，自然埋下线索。"
+        },
+        {
+          "severity": "minor",
+          "location": "第二段中「陈默问林医生……陈默信了，又服下一片」",
+          "description": "陈默仅因医生一句「正常现象」便无视药瓶警示，决断过于轻易，削弱合理性。",
+          "suggestion": "可让陈默半信半疑但受美梦诱惑自我说服，表现内心拉扯，增强真实感。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段林医生坦白「每颗药都会抹掉一段你关于她的记忆」",
+          "description": "林医生承认得过于直接，缺乏情绪缓冲，角色转变略显工具化。",
+          "suggestion": "先让林医生回避或否认，再在崩溃中爆发式坦白，增加戏剧张力与悲剧层次。"
+        }
+      ],
+      "revision_advice": [
+        "在前两段增设林医生女儿线索（照片、处方等），让日记反转有迹可循。",
+        "加强陈默记忆流失的渐进式描写，如日常细节的断层感逐渐加重。",
+        "深化林医生动机与负罪感，使结局对峙更具情感重量。"
+      ],
+      "scoring_rationale": "剧本严格遵循任务格式与硬约束，篇幅掌控得当。记忆换梦的设定哲思鲜明，双人悲剧结构动人，开放式结局余味深刻。但日记反转铺垫不足，部分情节信服力弱，人物刻画有工具化痕迹，原创性可再提升。整体完成度良好，情感真挚。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 80,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 75,\n    \"character_depth\": 72,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 75,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"「以遗忘交换美梦」设定直击逃避与真实的哲学困境，情感张力饱满。\",\n    \"开放式结局放弃作答，将伦理抉择留给读者，余韵悠长，诗意留白。\",\n    \"双主角镜像结构：陈默丧妻、林医生丧女，共同囚于药物，悲剧相互照亮。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第四段开头「陈默翻找自己被遗忘前的日记」\",\n      \"description\": \"日记突然揭露林医生女儿昏迷，缺乏前期伏笔，显得像机械降神。\",\n      \"suggestion\": \"前文可让陈默偶然看到林医生药箱里的儿科病历，或交谈中提及医院，自然埋下线索。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段中「陈默问林医生……陈默信了，又服下一片」\",\n      \"description\": \"陈默仅因医生一句「正常现象」便无视药瓶警示，决断过于轻易，削弱合理性。\",\n      \"suggestion\": \"可让陈默半信半疑但受美梦诱惑自我说服，表现内心拉扯，增强真实感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段林医生坦白「每颗药都会抹掉一段你关于她的记忆」\",\n      \"description\": \"林医生承认得过于直接，缺乏情绪缓冲，角色转变略显工具化。\",\n      \"suggestion\": \"先让林医生回避或否认，再在崩溃中爆发式坦白，增加戏剧张力与悲剧层次。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在前两段增设林医生女儿线索（照片、处方等），让日记反转有迹可循。\",\n    \"加强陈默记忆流失的渐进式描写，如日常细节的断层感逐渐加重。\",\n    \"深化林医生动机与负罪感，使结局对峙更具情感重量。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循任务格式与硬约束，篇幅掌控得当。记忆换梦的设定哲思鲜明，双人悲剧结构动人，开放式结局余味深刻。但日记反转铺垫不足，部分情节信服力弱，人物刻画有工具化痕迹，原创性可再提升。整体完成度良好，情感真挚。\"\n}"
+  }
+]

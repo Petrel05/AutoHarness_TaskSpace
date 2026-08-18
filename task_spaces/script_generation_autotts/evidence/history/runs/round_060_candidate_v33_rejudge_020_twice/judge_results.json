@@ -1,0 +1,118 @@
+[
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v33",
+    "script_path": "runs/round_060_candidate_v33_rejudge_020_twice/scripts/script_020_beta_0p5.md",
+    "overall_score": 91.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1983,
+      "completion_tokens": 1601,
+      "total_tokens": 3584
+    },
+    "judge": {
+      "overall_score": 91.0,
+      "dimension_scores": {
+        "task_following": 100.0,
+        "logic_causality": 85.0,
+        "theme_depth": 92.0,
+        "character_depth": 90.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 92.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束满足，开放式结局到位。"
+      },
+      "strengths": [
+        "主题深刻且引发伦理思考：用遗忘换取幸福，直面记忆与情感的悖论。",
+        "人物动机复杂，周远的道德困境与林知意的两难选择形成强烈张力。",
+        "开放式结局余味悠长，药瓶与数据卡的意象留下丰富解读空间。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "周远情感线",
+          "description": "周远对林知意的深爱缺乏前史铺垫，显得突兀。",
+          "suggestion": "在前置情节中埋下暗示，如二人过往交集或周远的单恋细节。"
+        },
+        {
+          "severity": "minor",
+          "location": "记忆提取原理",
+          "description": "药物“记忆印迹提取”与“写入”机制未充分解释，稍显含糊。",
+          "suggestion": "通过对话或笔记简要补充科学假设，增强设定可信度。"
+        }
+      ],
+      "revision_advice": [
+        "强化周远爱上林知意的动机，例如增加闪回或对话暗示其暗恋历程。",
+        "细化记忆提取与造梦的技术逻辑，避免纯概念化，提升科幻坚实感。",
+        "在结局处强化数据卡与药瓶的象征呼应，让余韵更绵长。"
+      ],
+      "scoring_rationale": "任务遵循完美；主题深刻、人物立体、结构完整；转折合理且结局开放有力。轻微瑕疵在情感铺垫和设定透明度，但整体已达高质量初稿水准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 91,\n  \"dimension_scores\": {\n    \"task_following\": 100,\n    \"logic_causality\": 85,\n    \"theme_depth\": 92,\n    \"character_depth\": 90,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 92,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束满足，开放式结局到位。\"\n  },\n  \"strengths\": [\n    \"主题深刻且引发伦理思考：用遗忘换取幸福，直面记忆与情感的悖论。\",\n    \"人物动机复杂，周远的道德困境与林知意的两难选择形成强烈张力。\",\n    \"开放式结局余味悠长，药瓶与数据卡的意象留下丰富解读空间。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"周远情感线\",\n      \"description\": \"周远对林知意的深爱缺乏前史铺垫，显得突兀。\",\n      \"suggestion\": \"在前置情节中埋下暗示，如二人过往交集或周远的单恋细节。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"记忆提取原理\",\n      \"description\": \"药物“记忆印迹提取”与“写入”机制未充分解释，稍显含糊。\",\n      \"suggestion\": \"通过对话或笔记简要补充科学假设，增强设定可信度。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化周远爱上林知意的动机，例如增加闪回或对话暗示其暗恋历程。\",\n    \"细化记忆提取与造梦的技术逻辑，避免纯概念化，提升科幻坚实感。\",\n    \"在结局处强化数据卡与药瓶的象征呼应，让余韵更绵长。\"\n  ],\n  \"scoring_rationale\": \"任务遵循完美；主题深刻、人物立体、结构完整；转折合理且结局开放有力。轻微瑕疵在情感铺垫和设定透明度，但整体已达高质量初稿水准。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v33",
+    "script_path": "runs/round_060_candidate_v33_rejudge_020_twice/scripts/script_020_beta_0p5.md",
+    "overall_score": 91.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2057,
+      "completion_tokens": 2431,
+      "total_tokens": 4488
+    },
+    "judge": {
+      "overall_score": 91.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 92.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 92.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 92.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "总字数约1565，超出1500上限，轻微违背硬约束。"
+      },
+      "strengths": [
+        "主题紧扣“偷记忆”伦理困境，哲思性强，开放式结局余味悠长。",
+        "人物动机清晰，三人关系形成完整因果链，冲突逐步升级。",
+        "反转意外且合理，利用记忆复制替代逻辑，悬疑铺陈到位。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "全局字数",
+          "description": "总字数约1565，超出用户限制的1500字，可稍加压缩。",
+          "suggestion": "精简人物表或部分场景描写，控制字数在1500以内。"
+        },
+        {
+          "severity": "minor",
+          "location": "真相反转段落",
+          "description": "陈明使用低电量电极读取并复制记忆的机制过于简略，可能引发流程疑惑。",
+          "suggestion": "补充一两句解释原始药丸如何获得病人记忆、复制后如何制成新药。"
+        }
+      ],
+      "revision_advice": [
+        "压缩人物表或过渡描述，确保总字数严格落在1000-1500区间。",
+        "微调记忆复制环节，明确陈明获取原始记忆与制药流程，增强科幻可信度。",
+        "结尾银杏树藏记忆的设定稍抽象，可变为更脚踏实地的符号化处理。"
+      ],
+      "scoring_rationale": "剧本完成度高，哲思与科幻融合自然，因果严密，转折有力；细微硬约束与机制解释可优化，整体为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 91,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 92,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 92,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 92\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"总字数约1565，超出1500上限，轻微违背硬约束。\"\n  },\n  \"strengths\": [\n    \"主题紧扣“偷记忆”伦理困境，哲思性强，开放式结局余味悠长。\",\n    \"人物动机清晰，三人关系形成完整因果链，冲突逐步升级。\",\n    \"反转意外且合理，利用记忆复制替代逻辑，悬疑铺陈到位。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全局字数\",\n      \"description\": \"总字数约1565，超出用户限制的1500字，可稍加压缩。\",\n      \"suggestion\": \"精简人物表或部分场景描写，控制字数在1500以内。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"真相反转段落\",\n      \"description\": \"陈明使用低电量电极读取并复制记忆的机制过于简略，可能引发流程疑惑。\",\n      \"suggestion\": \"补充一两句解释原始药丸如何获得病人记忆、复制后如何制成新药。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"压缩人物表或过渡描述，确保总字数严格落在1000-1500区间。\",\n    \"微调记忆复制环节，明确陈明获取原始记忆与制药流程，增强科幻可信度。\",\n    \"结尾银杏树藏记忆的设定稍抽象，可变为更脚踏实地的符号化处理。\"\n  ],\n  \"scoring_rationale\": \"剧本完成度高，哲思与科幻融合自然，因果严密，转折有力；细微硬约束与机制解释可优化，整体为高质量初稿。\"\n}"
+  }
+]

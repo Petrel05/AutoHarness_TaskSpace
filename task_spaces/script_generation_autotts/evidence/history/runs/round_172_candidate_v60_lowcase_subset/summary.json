@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v60",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_172_candidate_v60_lowcase_subset/candidate_reflective_blueprint_v60_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 7,
+  "repeats": 1,
+  "record_count": 7,
+  "mean_quality": 80.28571428571429,
+  "mean_quality_valid_judges": 80.28571428571429,
+  "valid_judge_count": 7,
+  "invalid_judge_count": 0,
+  "production_tokens": 33623,
+  "judge_tokens": 22829,
+  "direct_baseline_tokens": 33623,
+  "penalty_weight": 2.0,
+  "utility": 80.28571428571429,
+  "by_beta": {
+    "0.5": {
+      "case_count": 7,
+      "mean_quality": 80.28571428571429,
+      "mean_quality_valid_judges": 80.28571428571429,
+      "valid_judge_count": 7,
+      "invalid_judge_count": 0,
+      "production_tokens": 33623,
+      "judge_tokens": 22829,
+      "utility": 80.28571428571429
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 88.0,
+    "production_tokens": 6163,
+    "script_preview": "标题\n盗梦安眠药\n\n具体主题\n一款能实现美梦的安眠药，每次服用却会永久夺走一段现实记忆。当主角在虚幻幸福与真实痛苦之间选择，他发现了记忆与梦境的残酷交易——只有遗忘，才能拥抱完美。\n\n人物表\n李默，35岁，程序员，因女儿罕见基因病和妻子车祸离世而严重失眠，渴望在梦中重聚家人。张哲，40岁，神经科医生，李默的大学好友，研制了“忆梦”安眠药，但出于友情隐瞒了不可逆的记忆代价。\n\n故事大纲\n李默在失眠中接受张哲的试验药，第一次服药后梦见妻子和康复的女儿，醒来却忘记前一晚的行程。第二次服药后梦境更清晰，但手机里女儿的医疗照片被删除。张哲紧急坦白：每次服药会清除一段现实记忆来构建梦境，继续下去将完全丧失现实认知。李默面临抉择——停药面对痛苦现实，或继续服药活在完美梦境中。最终他服下最后一颗药，彻底遗忘现实，在梦中与家人永远团聚。\n\n分集剧情\n深夜病房走廊灯光惨白，李默捏着女儿的化验单，手指发紧——上面写着“罕见基因病变，治愈率极低”。张哲走进，递给他一粒乳白色药片：“新药‘忆梦’，能让大脑生成最渴望的梦境，先试一片。”李默回家后服下第一颗，意识陷入昏沉。梦中五岁的小美在花园里奔跑，妻子坐在藤椅上"
+  },
+  "issue_histogram": {
+    "critical": 1,
+    "major": 4,
+    "minor": 13
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "workflow_name": "long30_v14_terminal_progression",
+  "workflow_path": "workflows/long30_v14_terminal_progression_workflow.py",
+  "workflow_snapshot": "runs/long30_v14_script028b_blizzard_terminal_progression_retry1/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v14_script028b_blizzard_terminal_progression_retry1/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 84.0,
+  "mean_quality_valid_judges": 84.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 407753,
+  "judge_tokens": 50516,
+  "records_path": "runs/long30_v14_script028b_blizzard_terminal_progression_retry1/records.jsonl",
+  "judge_results_path": "runs/long30_v14_script028b_blizzard_terminal_progression_retry1/judge_results.json",
+  "scripts_path": "runs/long30_v14_script028b_blizzard_terminal_progression_retry1/scripts",
+  "llm_checkpoint_path": "runs/long30_v14_script028b_blizzard_terminal_progression_retry1/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v14_script028b_blizzard_terminal_progression_retry1/reflection.md",
+  "reflection_template_path": "runs/long30_v14_script028b_blizzard_terminal_progression_retry1/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 84.0,
+      "mean_quality_valid_judges": 84.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 407753,
+      "judge_tokens": 50516,
+      "utility": 84.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 84.0,
+    "production_tokens": 407753,
+    "script_preview": "# 标题\n《暴雪六十天》\n\n# 具体主题\n一场持续六十天的**城市暴雪**让北方盆地城市陷入瘫痪——**基础设施失效**（交通、供电、通信、供暖系统先后崩溃）、**物资短缺**在第三周见底。一百四十名被困者在大型超市庇护所内经历了**社区秩序**从建立到分裂、从等待救援到被迫迁徙的**三十集压力递进**式生存演替。这不是一个英雄故事，而是一群普通人在资源紧缩、信任崩塌和**生死选择**贯穿始终的困境下做出各自选择的故事：有人用权威掩盖真相，有人用技术私藏后路，有人用沉默守护旧伤，也有人用逃离寻找希望。\n\n# 人物表\n\n**李正（42岁）** – 前区应急办副主任，暴雪后自封庇护所总务长。**身份**：在应急系统工作十二年，熟悉行政管理却从未真正面对过真实灾害。**与他人的关系**：与陈敏有职业旧怨——他曾在医疗事故调查中压下陈敏的有利材料，使其职业生涯受损；与赵刚曾是上下级，赵刚退役后被他招募入社区工作，后因赵刚举报其物资管理问题而结仇；与林杨有过执法冲突——他之前以违规停车为由罚款林杨多笔，林杨记恨。**外在目标**：维持庇护所内部秩序直到救援到达，防止物资耗尽引发群体暴力。**内在"
+  },
+  "issue_histogram": {
+    "minor": 2
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

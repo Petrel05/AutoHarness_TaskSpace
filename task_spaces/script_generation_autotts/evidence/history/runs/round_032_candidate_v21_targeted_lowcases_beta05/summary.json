@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v21",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_032_candidate_v21_targeted_lowcases_beta05/candidate_reflective_blueprint_v21_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 4,
+  "record_count": 4,
+  "mean_quality": 85.0,
+  "mean_quality_valid_judges": 85.0,
+  "valid_judge_count": 4,
+  "invalid_judge_count": 0,
+  "production_tokens": 20313,
+  "judge_tokens": 23198,
+  "direct_baseline_tokens": 20313,
+  "penalty_weight": 2.0,
+  "utility": 85.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 4,
+      "mean_quality": 85.0,
+      "mean_quality_valid_judges": 85.0,
+      "valid_judge_count": 4,
+      "invalid_judge_count": 0,
+      "production_tokens": 20313,
+      "judge_tokens": 23198,
+      "utility": 85.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 87.0,
+    "production_tokens": 2394,
+    "script_preview": "标题：《梦忆囚徒》\n\n具体主题：以安眠药“梦忆”为媒介，探讨记忆与幸福的代价——当美梦需要用真实记忆来交换，人是否愿意沦为自我的窃贼？\n\n人物表：\n- 林远：28岁，程序员，失眠三年，渴望用美梦填补现实空虚，逐渐依赖“梦忆”药丸。\n- 陈博士：45岁，神经药理学专家，“梦忆”发明者，认为记忆是痛苦根源，相信遗忘才能幸福，出于善意却造成困境。\n\n故事大纲：林远为缓解失眠，服用神秘安眠药“梦忆”，每次都能做极致美梦，但醒来发现近期记忆片段丢失。他追踪到陈博士，得知药物原理——用记忆碎片编织梦境。林远停药后失眠复发，工作崩溃；他再次找陈博士索药，却在最后一刻发现陈博士已失去全部记忆，成为药物实验的牺牲品。最终，林远手握药瓶，面对选择：服药延续美梦但彻底遗忘现实，还是承受记忆与痛苦。\n\n分集剧情：\n1. 林远凌晨三点还在敲代码，失眠逼疯他。朋友递来一粒白色药片：“梦忆，吃了能梦见你最想要的生活。”他将信将疑咽下，瞬间坠入梦境——阳光、海滩、女友小敏的笑容。醒来后他精神百倍，却完全想不起昨天跟客户开的会议内容。他以为只是副作用，没在意。（场景：深夜公寓；行动：服药入梦；冲突：记忆缺失初显；因果："
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 6
+  }
+}

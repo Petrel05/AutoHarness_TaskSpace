@@ -1,0 +1,120 @@
+[
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v42",
+    "script_path": "runs/round_107_candidate_v42_repeat_rejudge_009/scripts/script_009_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1797,
+      "completion_tokens": 2613,
+      "total_tokens": 4410
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 88.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 88.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "赵云管理员权限来历未交代，略显突然；食堂阿姨留位铺垫不足。"
+      },
+      "strengths": [
+        "程序抢座与校园生活结合，科技感带来新鲜喜剧效果。",
+        "对白机智幽默，动作描写具体，适合短剧拍摄。",
+        "结局反转意外合理，点明系统荒诞主题。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第4集赵云揭穿时",
+          "description": "赵云自称用管理员权限查询系统，但未说明其如何获得权限，略显突兀。",
+          "suggestion": "可提前交代赵云是图书馆勤工助学学生或有相关技术背景。"
+        },
+        {
+          "severity": "minor",
+          "location": "第5集食堂结尾",
+          "description": "食堂阿姨留位虽有趣，但前期无任何铺垫，转折稍显随意。",
+          "suggestion": "在前几集插入赵云与阿姨互动或提到阿姨的伏笔。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体人物弧光",
+          "description": "人物从争斗到放弃的过程缺乏明显心理变化，层次略浅。",
+          "suggestion": "为王明或李想增加一句反思性对白，体现成长。"
+        }
+      ],
+      "revision_advice": [
+        "补充赵云管理员权限的来源，如他是图书馆系统管理员或技术高手。",
+        "在前段剧情埋伏食堂阿姨与赵云的熟悉关系，让结尾更自然。",
+        "为王明或李想添加从固执到释然的心路转变，深化主题。"
+      ],
+      "scoring_rationale": "完整遵循任务，情节因果清晰，反转有铺垫且主题带讽刺，对白幽默可拍性强；人物深度稍弱，个别转折细节不足，但整体为良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 88,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 88,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"赵云管理员权限来历未交代，略显突然；食堂阿姨留位铺垫不足。\"\n  },\n  \"strengths\": [\n    \"程序抢座与校园生活结合，科技感带来新鲜喜剧效果。\",\n    \"对白机智幽默，动作描写具体，适合短剧拍摄。\",\n    \"结局反转意外合理，点明系统荒诞主题。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第4集赵云揭穿时\",\n      \"description\": \"赵云自称用管理员权限查询系统，但未说明其如何获得权限，略显突兀。\",\n      \"suggestion\": \"可提前交代赵云是图书馆勤工助学学生或有相关技术背景。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第5集食堂结尾\",\n      \"description\": \"食堂阿姨留位虽有趣，但前期无任何铺垫，转折稍显随意。\",\n      \"suggestion\": \"在前几集插入赵云与阿姨互动或提到阿姨的伏笔。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体人物弧光\",\n      \"description\": \"人物从争斗到放弃的过程缺乏明显心理变化，层次略浅。\",\n      \"suggestion\": \"为王明或李想增加一句反思性对白，体现成长。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充赵云管理员权限的来源，如他是图书馆系统管理员或技术高手。\",\n    \"在前段剧情埋伏食堂阿姨与赵云的熟悉关系，让结尾更自然。\",\n    \"为王明或李想添加从固执到释然的心路转变，深化主题。\"\n  ],\n  \"scoring_rationale\": \"完整遵循任务，情节因果清晰，反转有铺垫且主题带讽刺，对白幽默可拍性强；人物深度稍弱，个别转折细节不足，但整体为良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v42",
+    "script_path": "runs/round_107_candidate_v42_repeat_rejudge_009/scripts/script_009_beta_0p5_sample_02.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1855,
+      "completion_tokens": 2243,
+      "total_tokens": 4098
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 88.0,
+        "theme_depth": 82.0,
+        "character_depth": 84.0,
+        "twist_suspense": 86.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 88.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均已满足，长度约900字，要素齐全，格式完整。"
+      },
+      "strengths": [
+        "对白幽默且符合人物性格，如赵阳的吐槽“低估了渔民家庭出身”增添喜剧效果。",
+        "情节从APP到无人机到凌晨堵截，冲突层层递进，节奏紧凑。",
+        "结局从敌对到合作转折自然，共享主题积极且不突兀。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三段门卫大爷出场",
+          "description": "大爷出场制止争吵稍显功能化，缺乏铺垫，转折略有生硬感。",
+          "suggestion": "可在前文提及大爷常在清晨巡查，或增加一个打哈欠、被吵醒的细节。"
+        }
+      ],
+      "revision_advice": [
+        "微调门卫大爷出场，增加铺垫使转折更圆融。",
+        "无人机段落可补充更多滑稽细节，如操控失误等，增强画面感。",
+        "结尾四人互动可稍延长，强化共享氛围。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务要求，因果关系清晰，对白生动，结构完整。反转自然且主题积极，但个别细节如门卫出场可更圆融，整体属良好喜剧初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 88,\n    \"theme_depth\": 82,\n    \"character_depth\": 84,\n    \"twist_suspense\": 86,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 88,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均已满足，长度约900字，要素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"对白幽默且符合人物性格，如赵阳的吐槽“低估了渔民家庭出身”增添喜剧效果。\",\n    \"情节从APP到无人机到凌晨堵截，冲突层层递进，节奏紧凑。\",\n    \"结局从敌对到合作转折自然，共享主题积极且不突兀。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段门卫大爷出场\",\n      \"description\": \"大爷出场制止争吵稍显功能化，缺乏铺垫，转折略有生硬感。\",\n      \"suggestion\": \"可在前文提及大爷常在清晨巡查，或增加一个打哈欠、被吵醒的细节。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"微调门卫大爷出场，增加铺垫使转折更圆融。\",\n    \"无人机段落可补充更多滑稽细节，如操控失误等，增强画面感。\",\n    \"结尾四人互动可稍延长，强化共享氛围。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务要求，因果关系清晰，对白生动，结构完整。反转自然且主题积极，但个别细节如门卫出场可更圆融，整体属良好喜剧初稿。\"\n}"
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "case_id": "script_039",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v2",
+    "script_path": "runs/search_v2_real_eval_039/scripts/script_039_beta_0p5_sample_01.md",
+    "overall_score": 93.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1952,
+      "completion_tokens": 2337,
+      "total_tokens": 4289
+    },
+    "judge": {
+      "overall_score": 93.0,
+      "dimension_scores": {
+        "task_following": 98.0,
+        "logic_causality": 95.0,
+        "theme_depth": 95.0,
+        "character_depth": 90.0,
+        "twist_suspense": 92.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 90.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "人物表中豆豆缺席但满足2-3人要求，全文1046字符合长度，四必需元素完整呈现。"
+      },
+      "strengths": [
+        "以摆盘、夹鱼头等极简动作与细节，精准传达人物压抑情绪与关系裂痕，视觉感强。",
+        "空碗与鱼头象征巧妙，将缺席的孩子化为沉默核心，增强情感冲击与主题深度。",
+        "结尾以流水声替代对话完成关系转折，余味悠长，避免爆发式冲突，处理高级。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三场 鱼头与凝视",
+          "description": "张城从放下筷子到眼眶微红的情绪转换仅用‘闭眼’‘再睁眼’刻画，稍显跳跃。",
+          "suggestion": "在放下筷子后增加一个短暂停顿或手指轻颤的动作，让情绪递进更可信。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情多处",
+          "description": "如‘机械地忙碌’‘回避任何言语’等同义描述在不同场次重复，可进一步提炼。",
+          "suggestion": "区分各场动作侧重点，如第一场突出布置，第二场突出夹菜犹豫，避免雷同。"
+        }
+      ],
+      "revision_advice": [
+        "张城情绪爆发点可铺垫更细，如增加一次深呼吸或避开视线后喉结滚动的细节。",
+        "分集剧情描写可减少阐释性语句，如‘无法收回的冲刷’改为纯粹动作叙事，保持极简。"
+      ],
+      "scoring_rationale": "剧本精准回应任务，以极简动作与细节构建心理张力，主题深刻而克制，关系转折通过空碗与流水声完成，逻辑清晰，结构完整，虽有局部情绪转换可微调，但整体已达高质量初稿水平。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 93,\n  \"dimension_scores\": {\n    \"task_following\": 98,\n    \"logic_causality\": 95,\n    \"theme_depth\": 95,\n    \"character_depth\": 90,\n    \"twist_suspense\": 92,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 90\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"人物表中豆豆缺席但满足2-3人要求，全文1046字符合长度，四必需元素完整呈现。\"\n  },\n  \"strengths\": [\n    \"以摆盘、夹鱼头等极简动作与细节，精准传达人物压抑情绪与关系裂痕，视觉感强。\",\n    \"空碗与鱼头象征巧妙，将缺席的孩子化为沉默核心，增强情感冲击与主题深度。\",\n    \"结尾以流水声替代对话完成关系转折，余味悠长，避免爆发式冲突，处理高级。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场 鱼头与凝视\",\n      \"description\": \"张城从放下筷子到眼眶微红的情绪转换仅用‘闭眼’‘再睁眼’刻画，稍显跳跃。\",\n      \"suggestion\": \"在放下筷子后增加一个短暂停顿或手指轻颤的动作，让情绪递进更可信。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情多处\",\n      \"description\": \"如‘机械地忙碌’‘回避任何言语’等同义描述在不同场次重复，可进一步提炼。\",\n      \"suggestion\": \"区分各场动作侧重点，如第一场突出布置，第二场突出夹菜犹豫，避免雷同。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"张城情绪爆发点可铺垫更细，如增加一次深呼吸或避开视线后喉结滚动的细节。\",\n    \"分集剧情描写可减少阐释性语句，如‘无法收回的冲刷’改为纯粹动作叙事，保持极简。\"\n  ],\n  \"scoring_rationale\": \"剧本精准回应任务，以极简动作与细节构建心理张力，主题深刻而克制，关系转折通过空碗与流水声完成，逻辑清晰，结构完整，虽有局部情绪转换可微调，但整体已达高质量初稿水平。\"\n}"
+  }
+]

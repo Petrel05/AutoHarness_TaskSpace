@@ -1,0 +1,46 @@
+candidate:
+  id: "long30_v19_adaptive_verifier"
+  parent_candidate: "long30_v18_invariant_fact_assertion"
+  task_spec_version: "imported-2026-07-12"
+  workflow_snapshot: "runtime/workflows/long30_v19_adaptive_verifier_workflow.py"
+  status: rejected
+
+hypothesis:
+  problem_statement: "v18 verifier and repair prompts dominate production-token cost."
+  proposed_mechanism: "Route batches between compact/light and full semantic verification, with capped state packets and repair budget."
+  expected_effect: "Lower verifier/repair tokens without reducing dramatic quality or violating the artifact contract."
+  falsification_condition: "Reject if canonical hard constraints fail, light-state extraction is unreliable, architecture audit fails, or cost remains unacceptable."
+  applicability_assumptions: ["risk can be inferred from general batch state", "compact verifier JSON remains reliable"]
+
+workflow:
+  inputs: ["v18 state", "current batch", "risk route"]
+  state_contracts: ["compact verifier packet", "full continuity artifacts"]
+  operators: [light_verify, full_verify, local_repair]
+  scheduler: ["first/every-fourth/terminal/high-risk full verify", "other batches light verify"]
+  validators: ["canonical output contract", "semantic verifier", "mechanism audit"]
+  repair_policy: "At most two repairs per batch and six per run, followed by verification."
+  budget_policy: "Adaptive scheduling intended to reduce v18 production tokens."
+
+experiment:
+  evidence_level: "real_diagnostic"
+  cases: ["script_040b_30ep_android_life"]
+  evaluator_version: "script_rubric_v1_with_longform_consistency_audit_v2"
+  model_configuration: "See immutable run record."
+  success_conditions: ["canonical hard constraints pass", "quality non-worse", "material cost reduction", "architecture audit passes"]
+  failure_conditions: ["missing required sections", "empty/invalid compact deltas", "cost_focus or chain audit failure"]
+  expected_cost: "Lower than v18 same-case 479807 production tokens."
+
+mechanism_audit:
+  state_populated: true
+  state_passed_forward: true
+  affects_decision_or_artifact: true
+  evidence_paths: ["evidence/runs/long30_v19_android_adaptive_verifier/diagnostics.json", "evidence/runs/long30_v19_android_adaptive_verifier/reflection.md"]
+
+result:
+  run_ids: ["long30_v19_android_adaptive_verifier"]
+  quality_summary: "Android 68; seven creative dimensions were strong but task/structure collapsed from missing canonical sections."
+  constraint_summary: "Failed required title/theme/cast/outline canonical artifact contract."
+  cost_summary: "402526 production tokens, 16.1% below v18 same-case, but still high."
+  validity_summary: "Valid judge; batch_chain_observability failed and cost_focus warned."
+  decision: "reject"
+  rationale: "A cheaper candidate that violates a hard output contract is a rejected tradeoff, not a promotion."

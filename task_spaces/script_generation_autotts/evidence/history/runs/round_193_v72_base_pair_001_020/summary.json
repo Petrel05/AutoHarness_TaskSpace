@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v72",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_193_v72_base_pair_001_020/candidate_reflective_blueprint_v72_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 2,
+  "mean_quality": 40.0,
+  "mean_quality_valid_judges": 80.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 1,
+  "production_tokens": 7768,
+  "judge_tokens": 8127,
+  "direct_baseline_tokens": 7768,
+  "penalty_weight": 2.0,
+  "utility": 40.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 40.0,
+      "mean_quality_valid_judges": 80.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 1,
+      "production_tokens": 7768,
+      "judge_tokens": 8127,
+      "utility": 40.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 80.0,
+    "production_tokens": 4984,
+    "script_preview": "标题：午夜订单之谜\n\n具体主题：便利店的午夜匿名订单背后，隐藏着一个孤独老人对逝去妻子的思念，以及年轻店员在追查过程中对人性与关怀的重新认识。\n\n人物表：\n- 小陈：23岁，便利店夜班店员，急需用钱，性格执拗，对神秘订单充满好奇，最终选择用陪伴化解谜团。\n- 老周：65岁，社区独居老人，阿尔茨海默症早期，每晚梦游下单，动机是重现与亡妻的约定，内心渴望被记起。\n- 李姐：40岁，便利店店长，严厉务实，怀疑竞争对手捣乱，提供误导线索，后期转变态度。\n\n故事大纲：小陈发现每天午夜订单总是一盒牛奶，监控只拍到模糊身影。李姐推测是隔壁便利店恶作剧，小陈却从老周口袋找到相似小票。跟踪老周后发现他梦游下单，实因思念亡妻。小陈没有揭穿，而是每晚提前放牛奶并附纸条，帮助老周完成仪式。订单停止后，小陈主动调班陪伴，老人症状缓解，谜团化作温情。\n\n分集剧情：\n1. 午夜钟声刚过，便利店自动收银机突然打印出订单：一盒纯牛奶。小陈皱眉翻看监控，画面中一个穿旧外套的身影背对镜头，迅速取货离开。他抱怨：“又来了，连续一周，每次只买这个。”李姐从办公室探出头：“别管了，可能是隔壁便利店故意捣乱，提升业绩。”小陈不信，"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 2,
+    "critical": 1
+  }
+}

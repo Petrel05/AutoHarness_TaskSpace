@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v42",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_112_candidate_v42_full20_beta05/candidate_reflective_blueprint_v42_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 20,
+  "record_count": 20,
+  "mean_quality": 79.25,
+  "mean_quality_valid_judges": 79.25,
+  "valid_judge_count": 20,
+  "invalid_judge_count": 0,
+  "production_tokens": 80783,
+  "judge_tokens": 69547,
+  "direct_baseline_tokens": 80783,
+  "penalty_weight": 2.0,
+  "utility": 79.25,
+  "by_beta": {
+    "0.5": {
+      "case_count": 20,
+      "mean_quality": 79.25,
+      "mean_quality_valid_judges": 79.25,
+      "valid_judge_count": 20,
+      "invalid_judge_count": 0,
+      "production_tokens": 80783,
+      "judge_tokens": 69547,
+      "utility": 79.25
+    }
+  },
+  "best_record": {
+    "case_id": "script_005",
+    "beta": 0.5,
+    "overall_score": 92.0,
+    "production_tokens": 1709,
+    "script_preview": "# 标题：夜归\n\n## 具体主题\n\n深夜，一位为生计奔波的货车司机在疲劳中忽视预警，被车载系统两次干预后，终于意识到自己离危险只有一秒钟。故事不煽情，用行动和沉默呈现疲劳驾驶的真实代价与系统作用。\n\n## 人物表\n\n- **赵明**：38岁，货车司机，独力抚养儿子，长期跑夜间长途，性格固执但爱家。\n- **系统语音**：车载ADAS预警系统的电子女声，冷静、无情绪。\n- **交警（客串）**：深夜巡逻，出现于结尾，冷静询问。\n\n## 故事大纲\n\n赵明为赶在儿子生日前回家，连续驾驶14小时未休息。深夜高速上，疲劳预警系统两次提示，他选择忽略。后在弯道处因打瞌睡偏离车道，系统自动紧急制动并报警，车辆停于隔离带前。交警赶到，赵明后怕，终究选择在服务区停车休息，天亮后平安到家。\n\n## 分集剧情\n\n**第一场·凌晨的困意**\n\n车内，赵明单手扶方向盘，另一手揉太阳穴。仪表盘显示凌晨2:17，导航提示“您已连续驾驶4小时”。系统语音响起：“疲劳驾驶预警，建议立即停车休息。”赵明看了眼副驾的生日蛋糕盒，低声：“快了，还有40公里。”他拧开水瓶喝了一口，却没有停车。\n\n**第二场·第二次警告**\n\n"
+  },
+  "issue_histogram": {
+    "major": 8,
+    "minor": 34,
+    "critical": 1
+  }
+}

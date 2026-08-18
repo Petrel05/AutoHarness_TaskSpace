@@ -1,0 +1,44 @@
+{
+  "workflow_name": "search_workflow_v5",
+  "workflow_path": "workflows/search_workflow.py",
+  "workflow_snapshot": "runs/search_v5_real_final_eval/search_workflow_v5_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "mean_quality": 84.0,
+  "mean_quality_valid_judges": 84.0,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 14358,
+  "judge_tokens": 11356,
+  "direct_baseline_tokens": 14358,
+  "penalty_weight": 2.0,
+  "utility": 84.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 84.0,
+      "mean_quality_valid_judges": 84.0,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 14358,
+      "judge_tokens": 11356,
+      "utility": 84.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_039",
+    "beta": 0.5,
+    "overall_score": 92.0,
+    "production_tokens": 4459,
+    "script_preview": "标题：纸巾飞机\n\n具体主题：在单一场景的餐桌沉默中，纸巾叠成的飞机承载了父亲未兑现的承诺与儿子的愧疚，用微动作与停顿暗示关系可能的转折。\n\n人物表：\n- 父亲：老李，约60岁，退休工人，近期咳嗽频繁，对儿子心存愧疚但固执沉默。\n- 儿子：小明，约30岁，公司职员，为父亲的健康状况焦虑，因童年承诺的落空而耿耿于怀。\n\n故事大纲：父子二人在一张老式餐桌前相对无言，桌上菜肴未动。小明因父亲持续咳嗽而紧张，反复折搓纸巾，最终叠成飞机。父亲落筷时发出声响，飞机飞出桌面坠地。父亲咳嗽停顿，却未拾起飞机。儿子在长久的静默中弯腰捡起飞机，放在父亲碗旁，父亲用颤抖的手触碰飞机，两人在无声中完成一次试探性的和解。\n\n分集剧情：\n1. 儿子叠纸巾：餐桌沉默中，墙上的老钟滴答声填满空气。小明盯着父亲颤抖的右手，耳边是父亲间歇的咳嗽声——每一声都让他喉结上下滚动。他感到喉咙发紧，眼神避开父亲，伸手抽了张纸巾，手指在纸面反复对折，折痕越来越深，直到纸巾边缘起毛。这个外部刺激——父亲又一阵干咳——引发他身体紧绷，后背离开椅背。他停顿两秒，最终选择放弃擦拭桌面油渍，转而将纸巾对角压平，叠成锐利的飞机形状，机头被他捏得"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 5
+  }
+}

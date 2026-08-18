@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_028",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v4",
+    "script_path": "runs/search_v4_real_eval_028/scripts/script_028_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2159,
+      "completion_tokens": 1891,
+      "total_tokens": 4050
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 92.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 82.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "结构完整紧凑，四场戏起承转合清晰，节奏明快。",
+        "人物设定各有代表性和功能分工，从冲突到合作转变自然。",
+        "科技细节（监控备用电源、低压接线）增强可信度，推进合理。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "整体人物冲突",
+          "description": "露露与王局的冲突迅速化解，缺乏更深层次价值观碰撞，人物转变略显单薄。",
+          "suggestion": "可增加两人关于“指挥权”或“责任”的进一步争论，展现不同身份对危机的认知差异。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三场接线",
+          "description": "发现备用电源并成功接线过于顺利，缺乏技术障碍或风险评估，削弱了紧张感。",
+          "suggestion": "设置短线烧断、接口不匹配等小挫折，或让阿强/小文短暂犹豫，增加决策压力。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四场结尾",
+          "description": "结尾救援信号出现稍显巧合，削弱了结尾的自救成就感。",
+          "suggestion": "可加入角色主动发出信号（如敲击、用摄像头闪烁）引来救援，更体现合作结果。"
+        }
+      ],
+      "revision_advice": [
+        "深化人物背景，如王局的退休落差、露露的直播压力，让冲突更有根源。",
+        "在技术自救环节加入二次危险或心理博弈，提升悬念和紧张度。",
+        "结尾强化“合作自救”后的主动求援，使脱险更完整有力。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务约束，结构清晰，逻辑顺畅，主题鲜明。人物有基本区分但深度稍欠，转折平淡，对白偏直陈。综合加权得分86分，属良好初稿，可局部调整以提升张力。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 92,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 82,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"结构完整紧凑，四场戏起承转合清晰，节奏明快。\",\n    \"人物设定各有代表性和功能分工，从冲突到合作转变自然。\",\n    \"科技细节（监控备用电源、低压接线）增强可信度，推进合理。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体人物冲突\",\n      \"description\": \"露露与王局的冲突迅速化解，缺乏更深层次价值观碰撞，人物转变略显单薄。\",\n      \"suggestion\": \"可增加两人关于“指挥权”或“责任”的进一步争论，展现不同身份对危机的认知差异。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场接线\",\n      \"description\": \"发现备用电源并成功接线过于顺利，缺乏技术障碍或风险评估，削弱了紧张感。\",\n      \"suggestion\": \"设置短线烧断、接口不匹配等小挫折，或让阿强/小文短暂犹豫，增加决策压力。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四场结尾\",\n      \"description\": \"结尾救援信号出现稍显巧合，削弱了结尾的自救成就感。\",\n      \"suggestion\": \"可加入角色主动发出信号（如敲击、用摄像头闪烁）引来救援，更体现合作结果。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"深化人物背景，如王局的退休落差、露露的直播压力，让冲突更有根源。\",\n    \"在技术自救环节加入二次危险或心理博弈，提升悬念和紧张度。\",\n    \"结尾强化“合作自救”后的主动求援，使脱险更完整有力。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务约束，结构清晰，逻辑顺畅，主题鲜明。人物有基本区分但深度稍欠，转折平淡，对白偏直陈。综合加权得分86分，属良好初稿，可局部调整以提升张力。\"\n}"
+  }
+]

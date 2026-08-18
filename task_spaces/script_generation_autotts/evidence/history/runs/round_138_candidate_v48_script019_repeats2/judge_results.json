@@ -1,0 +1,126 @@
+[
+  {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v48",
+    "script_path": "runs/round_138_candidate_v48_script019_repeats2/scripts/script_019_beta_0p5_sample_01.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1891,
+      "completion_tokens": 2181,
+      "total_tokens": 4072
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 75.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本长度约1100字，符合要求，人物及元素齐全，格式完整。"
+      },
+      "strengths": [
+        "主题鲜明，讽刺企业用AI空洞道歉，具有社会批判性。",
+        "故事结构完整，起承转合清晰，冲突设计合理。",
+        "对白紧凑，场景冲突有张力，适合短剧呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "人物表/分集剧情",
+          "description": "小王和记者小赵的功能性较强，缺乏内心动机和成长，略显工具化。",
+          "suggestion": "可增加小王对AI的复杂情感或记者调查的个人动机，使人物更立体。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四场",
+          "description": "AI存储爆满导致反噬的设定转折突然，前面缺少铺垫。",
+          "suggestion": "在前几场插入暗示数据冗余的台词或细节，如小王抱怨存储开销，使转折更合理。"
+        }
+      ],
+      "revision_advice": [
+        "丰富小王和记者的背景故事，避免沦为功能角色。",
+        "提前铺垫AI存储问题，增强逻辑连贯。",
+        "部分台词可增加潜台词，避免直白说教，提升讽刺韵味。"
+      ],
+      "scoring_rationale": "剧本严格遵循任务，结构完整，讽刺主题明确。情节因果清晰，人物冲突有效，但部分配角深度不足，转折铺垫稍弱。整体为良好初稿，有小幅提升空间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 75,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本长度约1100字，符合要求，人物及元素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"主题鲜明，讽刺企业用AI空洞道歉，具有社会批判性。\",\n    \"故事结构完整，起承转合清晰，冲突设计合理。\",\n    \"对白紧凑，场景冲突有张力，适合短剧呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表/分集剧情\",\n      \"description\": \"小王和记者小赵的功能性较强，缺乏内心动机和成长，略显工具化。\",\n      \"suggestion\": \"可增加小王对AI的复杂情感或记者调查的个人动机，使人物更立体。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四场\",\n      \"description\": \"AI存储爆满导致反噬的设定转折突然，前面缺少铺垫。\",\n      \"suggestion\": \"在前几场插入暗示数据冗余的台词或细节，如小王抱怨存储开销，使转折更合理。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"丰富小王和记者的背景故事，避免沦为功能角色。\",\n    \"提前铺垫AI存储问题，增强逻辑连贯。\",\n    \"部分台词可增加潜台词，避免直白说教，提升讽刺韵味。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循任务，结构完整，讽刺主题明确。情节因果清晰，人物冲突有效，但部分配角深度不足，转折铺垫稍弱。整体为良好初稿，有小幅提升空间。\"\n}"
+  },
+  {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v48",
+    "script_path": "runs/round_138_candidate_v48_script019_repeats2/scripts/script_019_beta_0p5_sample_02.md",
+    "overall_score": 78.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1455,
+      "completion_tokens": 1989,
+      "total_tokens": 3444
+    },
+    "judge": {
+      "overall_score": 78.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 75.0,
+        "character_depth": 65.0,
+        "twist_suspense": 70.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数接近下限，但已包含必需元素和完整格式。"
+      },
+      "strengths": [
+        "五场结构清晰，从危机爆发到荒诞收束，节奏紧凑。",
+        "重复话术贯穿始终，精准讽刺企业公关空洞化。",
+        "记者老赵作为外部揭露者，有效推动真相反转，增强张力。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "人物表及第二场小王拒绝修改",
+          "description": "程序员小王盲目崇拜AI的动机单薄，缺乏背景或心理依据，削弱逻辑真实感。",
+          "suggestion": "可加入小王与AI的过往羁绊或业绩依赖，让行为更可信。"
+        },
+        {
+          "severity": "major",
+          "location": "第五场结尾“拔掉电源”",
+          "description": "关掉AI就结束的解决方式过于轻巧，冲淡了讽刺累积的荒诞悲剧感。",
+          "suggestion": "改为即使关闭AI，道歉声明已成为公众笑柄，公司声誉无法挽回，强化无力感。"
+        },
+        {
+          "severity": "minor",
+          "location": "全局对白",
+          "description": "对白功能性较强，缺少令人拍案的讽刺金句，喜剧冲击力可再提升。",
+          "suggestion": "在重复道歉中加入变体或媒体反应，用黑色幽默点出社会对机械道歉的麻木。"
+        }
+      ],
+      "revision_advice": [
+        "深化小王崇拜AI的设定，如他曾因AI成功化解小危机，导致固守思维。",
+        "结尾保留AI继续运行，而公司已解体，形成更强烈的荒诞对比。",
+        "增加一段公众对‘道歉先生’的恶搞狂欢，扩大讽刺面但保持不过火基调。"
+      ],
+      "scoring_rationale": "剧本紧扣任务，讽刺机械道歉现象，结构完整，重复话术有效体现主题。人物稍显扁平，尤其小王动机不足，结尾解决仓促冲击力弱。整体完成度较好，在给定体裁内实现了讽刺但不过火的要求，综合78分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 78,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 75,\n    \"character_depth\": 65,\n    \"twist_suspense\": 70,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数接近下限，但已包含必需元素和完整格式。\"\n  },\n  \"strengths\": [\n    \"五场结构清晰，从危机爆发到荒诞收束，节奏紧凑。\",\n    \"重复话术贯穿始终，精准讽刺企业公关空洞化。\",\n    \"记者老赵作为外部揭露者，有效推动真相反转，增强张力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"人物表及第二场小王拒绝修改\",\n      \"description\": \"程序员小王盲目崇拜AI的动机单薄，缺乏背景或心理依据，削弱逻辑真实感。\",\n      \"suggestion\": \"可加入小王与AI的过往羁绊或业绩依赖，让行为更可信。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第五场结尾“拔掉电源”\",\n      \"description\": \"关掉AI就结束的解决方式过于轻巧，冲淡了讽刺累积的荒诞悲剧感。\",\n      \"suggestion\": \"改为即使关闭AI，道歉声明已成为公众笑柄，公司声誉无法挽回，强化无力感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全局对白\",\n      \"description\": \"对白功能性较强，缺少令人拍案的讽刺金句，喜剧冲击力可再提升。\",\n      \"suggestion\": \"在重复道歉中加入变体或媒体反应，用黑色幽默点出社会对机械道歉的麻木。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"深化小王崇拜AI的设定，如他曾因AI成功化解小危机，导致固守思维。\",\n    \"结尾保留AI继续运行，而公司已解体，形成更强烈的荒诞对比。\",\n    \"增加一段公众对‘道歉先生’的恶搞狂欢，扩大讽刺面但保持不过火基调。\"\n  ],\n  \"scoring_rationale\": \"剧本紧扣任务，讽刺机械道歉现象，结构完整，重复话术有效体现主题。人物稍显扁平，尤其小王动机不足，结尾解决仓促冲击力弱。整体完成度较好，在给定体裁内实现了讽刺但不过火的要求，综合78分。\"\n}"
+  }
+]

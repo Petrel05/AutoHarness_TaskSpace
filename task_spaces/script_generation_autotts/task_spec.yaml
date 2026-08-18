@@ -1,0 +1,115 @@
+schema_version: "0.1"
+task_space:
+  id: "script_generation_autotts_long30"
+  name: "Evidence-backed 30-episode script workflow discovery"
+  description: |
+    Discover and validate a reusable generation workflow that transforms a
+    Chinese-language 30-episode script brief into a complete canonical script,
+    while preserving long-range facts, obligations, character outcomes, local
+    episode closure, and bounded resource use. Workflow mechanisms must be
+    learned from cross-case evidence rather than topic-specific prompt tuning.
+  owner: "Petrel05"
+  status: researching
+
+delivery:
+  artifact:
+    type: "text"
+    format: "canonical Chinese screenplay with title, theme, cast, outline, and 30 scene-form episodes"
+    language: "zh-CN"
+  input_contract:
+    description: "A structured or natural-language story brief with genre, theme, main cast constraints, episode count, and semantic required elements."
+    sources:
+      - "runtime/prompts_30ep_capacity_panel.jsonl"
+      - "runtime/prompts_30ep_cross_type_panel.jsonl"
+  output_contract:
+    description: "One canonical script plus machine-readable trace, checkpoint, usage, local diagnostics, and fixed-rubric judge result."
+    required_sections: [title, theme, main_cast, story_outline, episode_1_through_30]
+    hard_constraints:
+      - "Exactly 30 episode headings in canonical output."
+      - "No empty, ultra-short, truncated, meta-preface, or mid-sentence episode body."
+      - "Required elements are satisfied semantically, not by keyword repetition."
+      - "Main-cast limits exclude clearly separated background anchors."
+      - "Workflow-level hard failures remain unjudged generation failures."
+      - "Final production workflow does not call the external quality judge."
+    local_checks:
+      - "episode heading/count and per-episode closure"
+      - "canonical section presence"
+      - "checkpoint purpose ordering"
+      - "mechanism audit and repair re-verification"
+
+quality:
+  objective: "Maximize valid judged script quality and long-range consistency subject to hard constraints and an acceptable token/cost profile."
+  rubric:
+    version: "script_rubric_v1"
+    dimensions: [task_following, logic_causality, theme, character, suspense_twist, structure, dialogue_scene, originality]
+    evaluator_protocol: "Frozen script_rubric_v1 plus versioned long-form protocol statistics; invalid JSON is evaluator infrastructure evidence, not a zero score."
+  unacceptable_failures:
+    - "missing canonical sections or fewer/more than 30 episodes"
+    - "unresolved hard planning conflict"
+    - "contradicted locked outcome or global invariant"
+    - "empty generation judged as quality evidence"
+    - "topic/case/character hardcoding used as a semantic gate"
+    - "promotion based only on mock, generator-only, or one-case evidence"
+  human_review:
+    required_for_promotion: true
+    reviewer: "task-space owner"
+    review_protocol: "Review workflow diff before every real run; for promotion inspect scripts, raw traces, checkpoints, cost, judge validity, mechanism audit, counterexamples, and cross-case continuity."
+
+evaluation:
+  diagnostic_cases:
+    - "script_040b_30ep_android_life"
+    - "script_028b_30ep_blizzard_city"
+  promotion_panel:
+    - "script_028b_30ep_blizzard_city"
+    - "script_039b_30ep_table_30years"
+    - "script_040b_30ep_android_life"
+    - "script_041b_30ep_old_case_archive"
+    - "script_042b_30ep_youth_esports_team"
+  panel_lock_policy: "Keep this five-type panel fixed for v18/v20 follow-up comparisons. A panel, evaluator, model, or budget change creates a separately versioned comparison line."
+  comparison_policy: "Candidates are comparable only when task cases, evaluator version, model configuration, and relevant budget policy are compatible. Report-only historical numbers never substitute for raw paired records."
+
+resources:
+  models:
+    generator: "OpenAI-compatible endpoint; exact model configuration must be stored per run"
+    evaluator: "OpenAI-compatible stronger judge using script_rubric_v1; exact model stored per run"
+  per_run:
+    max_total_tokens: 700000
+    max_wall_clock_seconds: null
+    max_model_calls: null
+  campaign:
+    max_real_runs: null
+    max_total_tokens: null
+    max_wall_clock_seconds: null
+    max_monetary_cost: null
+  real_run_approval: "Explicit owner approval after each candidate workflow update; imported approval does not authorize new runs."
+
+environment:
+  allowed_tools: [python3, local_filesystem, openai_compatible_generation_api, github]
+  allowed_data: [task_prompts, generated_scripts, structured_workflow_state, evaluator_outputs]
+  prohibited_actions: [commit_env_or_api_keys, hidden_judge_in_production_workflow, silent_rubric_change, overwrite_append_only_evidence]
+  privacy_and_safety_constraints:
+    - "API keys remain in local environment or process memory and never enter artifacts."
+    - "Audit shared runs for secret leakage before publication."
+
+search:
+  available_primitives: [input_normalization, state_representation, planning, generation, state_transfer, validation, selection, bounded_repair, assembly]
+  forbidden_mechanisms:
+    - "case-id, concrete-character, setting, or topic keyword semantic gates"
+    - "unverified prompt-only changes represented as workflow learning"
+    - "unbounded full-script repair"
+  mechanism_audit_required: true
+  candidate_limit_per_round: 3
+
+assumptions:
+  - "Two-episode batching is an evidence-backed candidate parameter for this task space, not a generic Auto-Harness default."
+  - "The imported runs are immutable evidence; new experiments write new run directories."
+  - "Monetary cost and wall-clock duration remain unknown where raw artifacts did not record them."
+open_questions:
+  - "What explicit token/cost threshold should replace the qualitative cost_focus gate?"
+  - "Which exact generator and judge model versions should be locked for the next comparable five-case panel?"
+  - "Should human continuity review use a formal checklist and blinded pairwise comparison?"
+approval:
+  task_spec_approved_by: null
+  task_spec_approved_at: null
+  real_budget_approved_by: null
+  real_budget_approved_at: null

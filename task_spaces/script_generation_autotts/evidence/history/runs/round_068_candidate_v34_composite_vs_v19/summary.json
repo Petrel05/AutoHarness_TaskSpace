@@ -1,0 +1,37 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v34_composite",
+  "composite": true,
+  "replaced_case_ids": [
+    "script_002",
+    "script_009"
+  ],
+  "case_count": 20,
+  "mean_quality": 86.7,
+  "production_tokens": 73463,
+  "judge_tokens": 93349,
+  "score_by_case": {
+    "script_001": 82.0,
+    "script_002": 88.0,
+    "script_003": 92.0,
+    "script_004": 87.0,
+    "script_005": 88.0,
+    "script_006": 85.0,
+    "script_007": 87.0,
+    "script_008": 85.0,
+    "script_009": 87.0,
+    "script_010": 92.0,
+    "script_011": 85.0,
+    "script_012": 85.0,
+    "script_013": 87.0,
+    "script_014": 92.0,
+    "script_015": 90.0,
+    "script_016": 87.0,
+    "script_017": 78.0,
+    "script_018": 83.0,
+    "script_019": 90.0,
+    "script_020": 84.0
+  },
+  "records_path": "runs/round_068_candidate_v34_composite_vs_v19/records.jsonl",
+  "summary_path": "runs/round_068_candidate_v34_composite_vs_v19/summary.json",
+  "caveat": "Composite estimate: not a fresh full20 run; non-target cases reuse v19 records because v34 code path is unchanged for them."
+}

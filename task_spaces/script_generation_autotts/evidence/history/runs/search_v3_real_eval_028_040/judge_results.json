@@ -1,0 +1,126 @@
+[
+  {
+    "case_id": "script_028",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v3",
+    "script_path": "runs/search_v3_real_eval_028_040/scripts/script_028_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1523,
+      "completion_tokens": 4350,
+      "total_tokens": 5873
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 88.0,
+        "theme_depth": 78.0,
+        "character_depth": 75.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，含停电、电梯被困、人物冲突、合作脱险，输出格式完整，字数在1000-1400内。"
+      },
+      "strengths": [
+        "对白与场面描写细腻，密闭恐惧与肢体冲突交织，人物情绪层次分明。",
+        "运用CO2监测、检修口等细节增强真实感和技术可信度。",
+        "结尾反转揭示人为意外，赋予故事意外深度与社会思考。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第1集老陈摸钥匙后收回",
+          "description": "老陈摸钥匙又收回的动作暗示他有应对方法但未立刻使用，动机未充分交代，削弱行为合理性。",
+          "suggestion": "补充他担心误判风险的一句心理，为后续“万一判断错了”做铺垫。"
+        },
+        {
+          "severity": "minor",
+          "location": "第6集小刘托举攀爬",
+          "description": "孕妇被托举攀爬缺乏腹部保护描写，可能引发安全质疑。",
+          "suggestion": "加入“收腹、慢抬腿”等动作指导，强调对孕妇的防护。"
+        },
+        {
+          "severity": "minor",
+          "location": "第8集阿杰电磁读数推测",
+          "description": "手表电磁读数推断消防开关误按科学依据不足，解释略显突兀。",
+          "suggestion": "改为手表记录到信号中断或电梯日志数据，使推理更自然。"
+        }
+      ],
+      "revision_advice": [
+        "强化老陈犹豫的动机刻画，使人物反应更合逻辑。",
+        "为孕妇设计更安全的具体动作指引，消除风险争议。",
+        "调整科技推理解释，用更常见的蓝牙或传感器数据替代电磁读数。"
+      ],
+      "scoring_rationale": "剧本高度遵循任务要求，逻辑自洽，对白生动且细节丰富，结构完整；人物动机偶有模糊，科学解释可更严谨，主题深度尚可提升，整体品质良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 88,\n    \"theme_depth\": 78,\n    \"character_depth\": 75,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，含停电、电梯被困、人物冲突、合作脱险，输出格式完整，字数在1000-1400内。\"\n  },\n  \"strengths\": [\n    \"对白与场面描写细腻，密闭恐惧与肢体冲突交织，人物情绪层次分明。\",\n    \"运用CO2监测、检修口等细节增强真实感和技术可信度。\",\n    \"结尾反转揭示人为意外，赋予故事意外深度与社会思考。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第1集老陈摸钥匙后收回\",\n      \"description\": \"老陈摸钥匙又收回的动作暗示他有应对方法但未立刻使用，动机未充分交代，削弱行为合理性。\",\n      \"suggestion\": \"补充他担心误判风险的一句心理，为后续“万一判断错了”做铺垫。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第6集小刘托举攀爬\",\n      \"description\": \"孕妇被托举攀爬缺乏腹部保护描写，可能引发安全质疑。\",\n      \"suggestion\": \"加入“收腹、慢抬腿”等动作指导，强调对孕妇的防护。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第8集阿杰电磁读数推测\",\n      \"description\": \"手表电磁读数推断消防开关误按科学依据不足，解释略显突兀。\",\n      \"suggestion\": \"改为手表记录到信号中断或电梯日志数据，使推理更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化老陈犹豫的动机刻画，使人物反应更合逻辑。\",\n    \"为孕妇设计更安全的具体动作指引，消除风险争议。\",\n    \"调整科技推理解释，用更常见的蓝牙或传感器数据替代电磁读数。\"\n  ],\n  \"scoring_rationale\": \"剧本高度遵循任务要求，逻辑自洽，对白生动且细节丰富，结构完整；人物动机偶有模糊，科学解释可更严谨，主题深度尚可提升，整体品质良好。\"\n}"
+  },
+  {
+    "case_id": "script_040",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v3",
+    "script_path": "runs/search_v3_real_eval_028_040/scripts/script_040_beta_0p5_sample_01.md",
+    "overall_score": 83.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1891,
+      "completion_tokens": 1458,
+      "total_tokens": 3349
+    },
+    "judge": {
+      "overall_score": 83.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 90.0,
+        "theme_depth": 75.0,
+        "character_depth": 80.0,
+        "twist_suspense": 70.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "完整遵循任务约束，要素齐全，结构清晰。",
+        "连锁误会设计巧妙，从朋友群到邻居逐层递进，喜剧节奏良好。",
+        "结尾轻松反思不强行说教，保留助手特性的同时达成新相处方式。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "人物刻画与剧情支撑",
+          "description": "主人小林的内向与渴望独处仅通过设定交代，剧情缺乏内心矛盾的具体展现，人物略显扁平。",
+          "suggestion": "在第三场小林查看消息时，可插入回忆过去勉强社交的痛苦，强化其性格动机。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三场冲突解决",
+          "description": "小林从愤怒到接受的过程过快，缺少心理转折的细节铺垫。",
+          "suggestion": "加入小林看到某条真诚关心的消息后内心触动，或短暂犹豫，使态度转变更可信。"
+        }
+      ],
+      "revision_advice": [
+        "丰富小林内心独白或回忆，强化其社恐动机，使人物更立体。",
+        "在小林愤怒后增加一个心理转折点，如看到某条消息后触动，使接受更自然。",
+        "可增加助手细微的情感学习暗示，让转折更具意外合理性。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务约束，逻辑清楚，连锁误会喜剧效果较好，结尾有轻松反思。但人物深度较浅，转折不足，主题处理较直白，整体为合格偏良好作品。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 83,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 90,\n    \"theme_depth\": 75,\n    \"character_depth\": 80,\n    \"twist_suspense\": 70,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"完整遵循任务约束，要素齐全，结构清晰。\",\n    \"连锁误会设计巧妙，从朋友群到邻居逐层递进，喜剧节奏良好。\",\n    \"结尾轻松反思不强行说教，保留助手特性的同时达成新相处方式。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物刻画与剧情支撑\",\n      \"description\": \"主人小林的内向与渴望独处仅通过设定交代，剧情缺乏内心矛盾的具体展现，人物略显扁平。\",\n      \"suggestion\": \"在第三场小林查看消息时，可插入回忆过去勉强社交的痛苦，强化其性格动机。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场冲突解决\",\n      \"description\": \"小林从愤怒到接受的过程过快，缺少心理转折的细节铺垫。\",\n      \"suggestion\": \"加入小林看到某条真诚关心的消息后内心触动，或短暂犹豫，使态度转变更可信。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"丰富小林内心独白或回忆，强化其社恐动机，使人物更立体。\",\n    \"在小林愤怒后增加一个心理转折点，如看到某条消息后触动，使接受更自然。\",\n    \"可增加助手细微的情感学习暗示，让转折更具意外合理性。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务约束，逻辑清楚，连锁误会喜剧效果较好，结尾有轻松反思。但人物深度较浅，转折不足，主题处理较直白，整体为合格偏良好作品。\"\n}"
+  }
+]

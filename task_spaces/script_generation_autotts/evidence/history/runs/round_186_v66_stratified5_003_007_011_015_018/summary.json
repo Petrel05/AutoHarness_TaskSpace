@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v66",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_186_v66_stratified5_003_007_011_015_018/candidate_reflective_blueprint_v66_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 5,
+  "repeats": 1,
+  "record_count": 5,
+  "mean_quality": 51.8,
+  "mean_quality_valid_judges": 86.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 2,
+  "production_tokens": 29419,
+  "judge_tokens": 19342,
+  "direct_baseline_tokens": 29419,
+  "penalty_weight": 2.0,
+  "utility": 51.8,
+  "by_beta": {
+    "0.5": {
+      "case_count": 5,
+      "mean_quality": 51.8,
+      "mean_quality_valid_judges": 86.33333333333333,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 2,
+      "production_tokens": 29419,
+      "judge_tokens": 19342,
+      "utility": 51.8
+    }
+  },
+  "best_record": {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "overall_score": 92.0,
+    "production_tokens": 6047,
+    "script_preview": "标题：《妈妈的手机》\n\n具体主题：一部旧手机里藏着妻子留给丈夫和儿子的最后影像，父子因误解爆发冲突，最终在奶奶的引导下发现隐藏记忆，达成和解。\n\n人物表：\n- 小明：17岁高中生，思念亡母，深夜偷看母亲旧手机里的视频，内心脆弱但倔强。\n- 老李：小明父亲，丧妻后刻意回避悲伤，误解儿子沉迷手机，性格严厉固执。\n- 李奶奶：老李母亲，知晓手机秘密，暗中引导父子直面伤痛，温和而智慧。\n\n故事大纲：母亲去世后，老李绝口不提她，小明用母亲旧手机看视频被老李发现，手机摔碎后引发激烈争吵。奶奶告诉老李手机里有妻子留给他的视频，密码是他生日。老李打开看到妻子嘱咐，悔恨落泪，最终与儿子重归于好。\n\n分集剧情：\n1. 深夜，小明躲在被窝里，旧手机屏幕微弱照亮他含泪的脸。他低声说“妈，你还好吗？”突然门被推开，老李看见亮光，大步上前扯开被子，一把夺过手机：“半夜三更还玩游戏！”小明急喊“那是妈妈的手机！”老李愣了一瞬，却更愤怒：“她走了你还折腾这个？整天就知道玩！”把手机狠狠摔在地上，屏幕碎裂一角，骂了一句“再发现就没收”。小明蜷缩在床角，抱着碎裂的手机无声哭泣，心里对父亲的怨恨更深一层。\n\n2. 第二天早"
+  },
+  "issue_histogram": {
+    "minor": 7,
+    "critical": 2,
+    "major": 1
+  }
+}

@@ -1,0 +1,88 @@
+[
+  {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v72",
+    "script_path": "runs/round_189_v72_scene_quality_pair_007_015/scripts/script_007_beta_0p5_sample_01.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 1361,
+      "completion_tokens": 3000,
+      "total_tokens": 4361
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: Unbalanced JSON object | compact_plain_json: Unbalanced JSON object",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 76,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 75,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1009字，角色4人，必需元素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"结尾以星光和善意相连，积极温暖，清晰点明成长主题。\",\n    \"唐朝小书童与未来探险家的对比富有童趣，激发儿童想象。\",\n    \"小文与朋友们的对话自然朴实，符合角色年龄，场面生动。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"人物表小星描述“百年后”与第三段台词“从三百年来”\",\n      \"description\": \"时间设定前后矛盾，人物表写百年后，正文说三百年，造成混乱。\",\n      \"suggestion\": \"将人物表改为“三百年后的小探险家”或修正台词为百年后。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段小文从默写突然转向争论版本差异\",\n      \"description\": \"转折缺少内心铺垫"
+  },
+  {
+    "case_id": "script_015",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v72",
+    "script_path": "runs/round_189_v72_scene_quality_pair_007_015/scripts/script_015_beta_0p5_sample_01.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1957,
+      "completion_tokens": 1998,
+      "total_tokens": 3955
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 100.0,
+        "logic_causality": 88.0,
+        "theme_depth": 88.0,
+        "character_depth": 88.0,
+        "twist_suspense": 86.0,
+        "structure_completeness": 92.0,
+        "dialogue_scene": 88.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "无硬约束违反。"
+      },
+      "strengths": [
+        "主题争议呈现平衡，双方观点均有道理，价值冲突鲜明。",
+        "证据链递进清晰，从风格相似到权重证据层层深入。",
+        "对白兼具法律严谨与艺术激情，场景画面感强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第五场判决后对话",
+          "description": "结尾转折稍显仓促，人物反应可更丰富。",
+          "suggestion": "可增加林晓与陈启明庭后短暂交锋细节，深化情绪层次。"
+        }
+      ],
+      "revision_advice": [
+        "可深化林晓创作心路，增强观众共情。",
+        "加入更多技术细节，使AI训练过程更可信。",
+        "结尾可暗示未来立法或行业变化，扩大格局。"
+      ],
+      "scoring_rationale": "剧本完整扣题，辩论层次分明，逻辑因果严密，人物动机明确，结尾留白有余味，个别处情感转折可更细腻。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 100,\n    \"logic_causality\": 88,\n    \"theme_depth\": 88,\n    \"character_depth\": 88,\n    \"twist_suspense\": 86,\n    \"structure_completeness\": 92,\n    \"dialogue_scene\": 88,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"无硬约束违反。\"\n  },\n  \"strengths\": [\n    \"主题争议呈现平衡，双方观点均有道理，价值冲突鲜明。\",\n    \"证据链递进清晰，从风格相似到权重证据层层深入。\",\n    \"对白兼具法律严谨与艺术激情，场景画面感强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五场判决后对话\",\n      \"description\": \"结尾转折稍显仓促，人物反应可更丰富。\",\n      \"suggestion\": \"可增加林晓与陈启明庭后短暂交锋细节，深化情绪层次。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可深化林晓创作心路，增强观众共情。\",\n    \"加入更多技术细节，使AI训练过程更可信。\",\n    \"结尾可暗示未来立法或行业变化，扩大格局。\"\n  ],\n  \"scoring_rationale\": \"剧本完整扣题，辩论层次分明，逻辑因果严密，人物动机明确，结尾留白有余味，个别处情感转折可更细腻。\"\n}"
+  }
+]

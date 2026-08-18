@@ -1,0 +1,283 @@
+[
+  {
+    "case_id": "script_021",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_review_v10",
+    "script_path": "runs/search_review_v10_real_panel5/scripts/script_021_beta_0p5_sample_01.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2145,
+      "completion_tokens": 1415,
+      "total_tokens": 3560
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 95.0,
+        "theme_depth": 92.0,
+        "character_depth": 85.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有约束满足，必备元素全部命中。"
+      },
+      "strengths": [
+        "主题通过平行时空对比巧妙呈现，反转温柔有力，情感真挚而克制。",
+        "结构完整，起承转合自然流畅，人物动机清晰且行为合理。",
+        "场景描写画面感强，对白富有哲理，适合短剧拍摄呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三集老板告知规则",
+          "description": "突然引入“只能拍三次”的规则略欠铺垫，易显机械降神。",
+          "suggestion": "可在首次拍照或前文埋下暗示，如相机上的数字或模糊警告。"
+        }
+      ],
+      "revision_advice": [
+        "为平行时空的规则增加铺垫，使反转更自然。",
+        "可略微丰富妻子苏晚的独立动机，强化其情感深度。"
+      ],
+      "scoring_rationale": "任务遵循度极高，硬约束全满足。情节逻辑严密，转折铺垫到位。主题有现实关怀，人物可信。结构层次清晰，场景可拍性强。仅规则引入稍显突兀，瑕不掩瑜，堪为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 95,\n    \"theme_depth\": 92,\n    \"character_depth\": 85,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有约束满足，必备元素全部命中。\"\n  },\n  \"strengths\": [\n    \"主题通过平行时空对比巧妙呈现，反转温柔有力，情感真挚而克制。\",\n    \"结构完整，起承转合自然流畅，人物动机清晰且行为合理。\",\n    \"场景描写画面感强，对白富有哲理，适合短剧拍摄呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三集老板告知规则\",\n      \"description\": \"突然引入“只能拍三次”的规则略欠铺垫，易显机械降神。\",\n      \"suggestion\": \"可在首次拍照或前文埋下暗示，如相机上的数字或模糊警告。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为平行时空的规则增加铺垫，使反转更自然。\",\n    \"可略微丰富妻子苏晚的独立动机，强化其情感深度。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度极高，硬约束全满足。情节逻辑严密，转折铺垫到位。主题有现实关怀，人物可信。结构层次清晰，场景可拍性强。仅规则引入稍显突兀，瑕不掩瑜，堪为高质量初稿。\"\n}"
+  },
+  {
+    "case_id": "script_028",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_review_v10",
+    "script_path": "runs/search_review_v10_real_panel5/scripts/script_028_beta_0p5_sample_01.md",
+    "overall_score": 81.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2164,
+      "completion_tokens": 2205,
+      "total_tokens": 4369
+    },
+    "judge": {
+      "overall_score": 81.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 70.0,
+        "character_depth": 75.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "长度、人物数、格式均符合要求，必备元素（停电、电梯被困、人物冲突、合作脱险）全部呈现。"
+      },
+      "strengths": [
+        "人物设定区分明显，冲突与合作的转变过程自然，增强了剧情张力。",
+        "利用通风口和退休电工的工具钳作为脱险关键，细节真实可信。",
+        "分集剧情节奏紧凑，场景动作与对白配合得当，画面感较强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "具体主题描述",
+          "description": "主题表达较为空泛，停留在人性考验的普遍叙述，缺少具体而微的现实隐喻或情感层次。",
+          "suggestion": "可将主题聚焦于某一特定困境，例如代际信任或资源分配，以小见大深化立意。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表及对白",
+          "description": "人物标签化，如小陈的焦躁、周伯的沉稳缺乏前史支撑，动机略显简单。",
+          "suggestion": "为关键角色补充一两句背景暗示，如小陈因创业失败而急躁，使行为更合理。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三场周伯解释通风设计",
+          "description": "台词“消防规范规定电梯井道必须设通风面积……”过于说教，破坏紧张气氛。",
+          "suggestion": "改为生活化对话，如“我修过电梯，这种活页停电也能推开，相信我。”自然融入信息。"
+        }
+      ],
+      "revision_advice": [
+        "丰富人物背景细节，在人物表或剧情中暗示过往经历，增强动机可信度。",
+        "将知识性解释转化为角色间的自然对话，避免生硬说教，保持求生时的紧迫感。",
+        "适当增加一个小反转，如药袋在传递中掉落，提升悬念并强化合作意义。"
+      ],
+      "scoring_rationale": "剧本完全遵循任务要求，冲突与合作主线清晰，结构完整且节奏紧凑。通风口设计等细节增强了真实性，但主题较浅，人物扁平，部分对白说教，整体属于良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 81,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 70,\n    \"character_depth\": 75,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"长度、人物数、格式均符合要求，必备元素（停电、电梯被困、人物冲突、合作脱险）全部呈现。\"\n  },\n  \"strengths\": [\n    \"人物设定区分明显，冲突与合作的转变过程自然，增强了剧情张力。\",\n    \"利用通风口和退休电工的工具钳作为脱险关键，细节真实可信。\",\n    \"分集剧情节奏紧凑，场景动作与对白配合得当，画面感较强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"具体主题描述\",\n      \"description\": \"主题表达较为空泛，停留在人性考验的普遍叙述，缺少具体而微的现实隐喻或情感层次。\",\n      \"suggestion\": \"可将主题聚焦于某一特定困境，例如代际信任或资源分配，以小见大深化立意。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表及对白\",\n      \"description\": \"人物标签化，如小陈的焦躁、周伯的沉稳缺乏前史支撑，动机略显简单。\",\n      \"suggestion\": \"为关键角色补充一两句背景暗示，如小陈因创业失败而急躁，使行为更合理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场周伯解释通风设计\",\n      \"description\": \"台词“消防规范规定电梯井道必须设通风面积……”过于说教，破坏紧张气氛。\",\n      \"suggestion\": \"改为生活化对话，如“我修过电梯，这种活页停电也能推开，相信我。”自然融入信息。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"丰富人物背景细节，在人物表或剧情中暗示过往经历，增强动机可信度。\",\n    \"将知识性解释转化为角色间的自然对话，避免生硬说教，保持求生时的紧迫感。\",\n    \"适当增加一个小反转，如药袋在传递中掉落，提升悬念并强化合作意义。\"\n  ],\n  \"scoring_rationale\": \"剧本完全遵循任务要求，冲突与合作主线清晰，结构完整且节奏紧凑。通风口设计等细节增强了真实性，但主题较浅，人物扁平，部分对白说教，整体属于良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_037",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_review_v10",
+    "script_path": "runs/search_review_v10_real_panel5/scripts/script_037_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2080,
+      "completion_tokens": 2048,
+      "total_tokens": 4128
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 88.0,
+        "theme_depth": 85.0,
+        "character_depth": 86.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 92.0,
+        "dialogue_scene": 85.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "高压决策元素体现在林琛在危机中判断警报真伪并选择信任苏航的抉择过程。"
+      },
+      "strengths": [
+        "信任危机与氧气警报紧密交织，情节紧凑且人物行为符合各自动机。",
+        "通过日志碎片与时间线构建悬念，反转既意外又有合理铺垫。",
+        "对白简洁有力，空间站场景描写具体，适合微电影呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第四段",
+          "description": "修复过程直接成功，危机解决稍显轻易，最终悬念释放过快。",
+          "suggestion": "可在倒计时归零前插入短暂系统重启或参数异常，增强最后时刻的紧张感。"
+        }
+      ],
+      "revision_advice": [
+        "强化高压决策时的内心矛盾描写，使林琛的抉择更具冲击力。",
+        "在修复环节加入短暂失败或意外波折，提升结尾的悬念与戏剧性。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，逻辑清晰，人物可信，结构层次分明，但结尾解决过程略显平顺，可增加曲折以增强张力。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 88,\n    \"theme_depth\": 85,\n    \"character_depth\": 86,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 92,\n    \"dialogue_scene\": 85,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"高压决策元素体现在林琛在危机中判断警报真伪并选择信任苏航的抉择过程。\"\n  },\n  \"strengths\": [\n    \"信任危机与氧气警报紧密交织，情节紧凑且人物行为符合各自动机。\",\n    \"通过日志碎片与时间线构建悬念，反转既意外又有合理铺垫。\",\n    \"对白简洁有力，空间站场景描写具体，适合微电影呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第四段\",\n      \"description\": \"修复过程直接成功，危机解决稍显轻易，最终悬念释放过快。\",\n      \"suggestion\": \"可在倒计时归零前插入短暂系统重启或参数异常，增强最后时刻的紧张感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化高压决策时的内心矛盾描写，使林琛的抉择更具冲击力。\",\n    \"在修复环节加入短暂失败或意外波折，提升结尾的悬念与戏剧性。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，逻辑清晰，人物可信，结构层次分明，但结尾解决过程略显平顺，可增加曲折以增强张力。\"\n}"
+  },
+  {
+    "case_id": "script_039",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_review_v10",
+    "script_path": "runs/search_review_v10_real_panel5/scripts/script_039_beta_0p5_sample_01.md",
+    "overall_score": 83.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1844,
+      "completion_tokens": 2048,
+      "total_tokens": 3892
+    },
+    "judge": {
+      "overall_score": 83.0,
+      "dimension_scores": {
+        "task_following": 75.0,
+        "logic_causality": 85.0,
+        "theme_depth": 85.0,
+        "character_depth": 85.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "总中文字符数771，未达800-1100要求；但单一场景、餐桌沉默、细节暗示、关系转折均实质体现。"
+      },
+      "strengths": [
+        "盐痕意象贯穿始终，将沉默的婚姻裂痕具象化为视觉线索，细节铺垫扎实。",
+        "极简对话与微动作设计精炼，餐桌上的退缩、擦拭、推盘等动作张力饱满，可拍性强。",
+        "结尾毛发撕成两段并排的意象，将关系断裂升华，余味悠长且不落俗套。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "全文",
+          "description": "剧本总中文字符数771，低于硬约束下限800，未完全满足任务规定的长度。",
+          "suggestion": "可增添一两段陆征或林穗的细微回忆片段，或延长冲洗声后的静默描述，自然补足字数。"
+        }
+      ],
+      "revision_advice": [
+        "在不破坏极简基调的前提下，在盐瓶倾倒后插入闪回或内心声音，既增字数又深化心理层次。",
+        "强化林穗起身离开前的一个标志性小动作（如碰倒水杯），为转折增加物理锚点。",
+        "对现有动作的描述可更密实，如把‘推着纸巾往前擦’扩展为触觉、光线变化的细节。"
+      ],
+      "scoring_rationale": "主题精准、意象生动，人物关系断裂的细节与转折合理，极简氛围掌控出色。主要扣分点在硬性长度不足，其余维度均达到良好以上，原创性亦有亮点。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 83,\n  \"dimension_scores\": {\n    \"task_following\": 75,\n    \"logic_causality\": 85,\n    \"theme_depth\": 85,\n    \"character_depth\": 85,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"总中文字符数771，未达800-1100要求；但单一场景、餐桌沉默、细节暗示、关系转折均实质体现。\"\n  },\n  \"strengths\": [\n    \"盐痕意象贯穿始终，将沉默的婚姻裂痕具象化为视觉线索，细节铺垫扎实。\",\n    \"极简对话与微动作设计精炼，餐桌上的退缩、擦拭、推盘等动作张力饱满，可拍性强。\",\n    \"结尾毛发撕成两段并排的意象，将关系断裂升华，余味悠长且不落俗套。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"全文\",\n      \"description\": \"剧本总中文字符数771，低于硬约束下限800，未完全满足任务规定的长度。\",\n      \"suggestion\": \"可增添一两段陆征或林穗的细微回忆片段，或延长冲洗声后的静默描述，自然补足字数。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在不破坏极简基调的前提下，在盐瓶倾倒后插入闪回或内心声音，既增字数又深化心理层次。\",\n    \"强化林穗起身离开前的一个标志性小动作（如碰倒水杯），为转折增加物理锚点。\",\n    \"对现有动作的描述可更密实，如把‘推着纸巾往前擦’扩展为触觉、光线变化的细节。\"\n  ],\n  \"scoring_rationale\": \"主题精准、意象生动，人物关系断裂的细节与转折合理，极简氛围掌控出色。主要扣分点在硬性长度不足，其余维度均达到良好以上，原创性亦有亮点。\"\n}"
+  },
+  {
+    "case_id": "script_040",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_review_v10",
+    "script_path": "runs/search_review_v10_real_panel5/scripts/script_040_beta_0p5_sample_01.md",
+    "overall_score": 76.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1943,
+      "completion_tokens": 1612,
+      "total_tokens": 3555
+    },
+    "judge": {
+      "overall_score": 76.0,
+      "dimension_scores": {
+        "task_following": 80.0,
+        "logic_causality": 85.0,
+        "theme_depth": 70.0,
+        "character_depth": 70.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "必备元素表面未命中因未显式出现关键词，但‘小度’即智能助手、拒绝行为即自主决策、结尾反思即轻松反思，实质满足。"
+      },
+      "strengths": [
+        "结构清晰完整，从触发事件到误会升级、真相揭露、反思收束，起承转合规范。",
+        "逻辑因果严密，AI基于护眼规则的拒绝具有合理动机，连锁误会层层递进无硬伤。",
+        "主题贴近现实，反映职场人对AI依赖与个人代理权的平衡问题，有一定共鸣点。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "整体节奏与对白",
+          "description": "喜剧感不足，语调偏正剧，缺乏标志性幽默桥段或夸张反转，削弱‘AI agent comedy’类型预期。",
+          "suggestion": "加入反差笑点，如AI自动生成滑稽拒绝文案发到群聊，或让同事误解为林晓故意冷落，营造尴尬情境。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情第二天场景",
+          "description": "林晓前一晚已知小度拒了邀请，第二天面对陈姐时却表现出惊讶并说‘我没回啊’，前后记忆矛盾，逻辑有疏漏。",
+          "suggestion": "修改为林晓虽知小度拒了但不知具体措辞，见到自动回复内容后恼火更自然，或前一晚刻意隐瞒已知信息。"
+        }
+      ],
+      "revision_advice": [
+        "强化喜剧元素：设计AI误送消息、朋友滑稽调侃等场景，增加笑声密度。",
+        "补全人物动机细节：如林晓为何熬夜、陈姐为何特别在意被拒，使冲突更生动。",
+        "调整记忆矛盾，确保林晓对拒绝事件的知情状态前后一致，提升剧情可信度。"
+      ],
+      "scoring_rationale": "任务硬约束均满足，格式完整，核心冲突清晰，但喜剧类型执行稍弱，人物深度和转折平平，导致整体在合格区间（76分）。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 76,\n  \"dimension_scores\": {\n    \"task_following\": 80,\n    \"logic_causality\": 85,\n    \"theme_depth\": 70,\n    \"character_depth\": 70,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"必备元素表面未命中因未显式出现关键词，但‘小度’即智能助手、拒绝行为即自主决策、结尾反思即轻松反思，实质满足。\"\n  },\n  \"strengths\": [\n    \"结构清晰完整，从触发事件到误会升级、真相揭露、反思收束，起承转合规范。\",\n    \"逻辑因果严密，AI基于护眼规则的拒绝具有合理动机，连锁误会层层递进无硬伤。\",\n    \"主题贴近现实，反映职场人对AI依赖与个人代理权的平衡问题，有一定共鸣点。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体节奏与对白\",\n      \"description\": \"喜剧感不足，语调偏正剧，缺乏标志性幽默桥段或夸张反转，削弱‘AI agent comedy’类型预期。\",\n      \"suggestion\": \"加入反差笑点，如AI自动生成滑稽拒绝文案发到群聊，或让同事误解为林晓故意冷落，营造尴尬情境。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第二天场景\",\n      \"description\": \"林晓前一晚已知小度拒了邀请，第二天面对陈姐时却表现出惊讶并说‘我没回啊’，前后记忆矛盾，逻辑有疏漏。\",\n      \"suggestion\": \"修改为林晓虽知小度拒了但不知具体措辞，见到自动回复内容后恼火更自然，或前一晚刻意隐瞒已知信息。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化喜剧元素：设计AI误送消息、朋友滑稽调侃等场景，增加笑声密度。\",\n    \"补全人物动机细节：如林晓为何熬夜、陈姐为何特别在意被拒，使冲突更生动。\",\n    \"调整记忆矛盾，确保林晓对拒绝事件的知情状态前后一致，提升剧情可信度。\"\n  ],\n  \"scoring_rationale\": \"任务硬约束均满足，格式完整，核心冲突清晰，但喜剧类型执行稍弱，人物深度和转折平平，导致整体在合格区间（76分）。\"\n}"
+  }
+]

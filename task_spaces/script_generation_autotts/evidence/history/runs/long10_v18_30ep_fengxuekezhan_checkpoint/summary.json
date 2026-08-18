@@ -1,0 +1,7 @@
+{
+  "workflow_name": "long10_v18_30_trial",
+  "case_count": 1,
+  "success_count": 1,
+  "production_tokens": 243048,
+  "artifacts_path": "runs/long10_v18_30ep_fengxuekezhan_checkpoint/artifacts"
+}

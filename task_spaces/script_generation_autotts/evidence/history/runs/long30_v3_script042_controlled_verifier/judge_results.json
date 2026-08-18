@@ -1,0 +1,51 @@
+[
+  {
+    "case_id": "script_042_30ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v3_controlled_obligation_ledger",
+    "script_path": "runs/long30_v3_script042_controlled_verifier/scripts/script_042_30ep_beta_0p5_sample_01.md",
+    "overall_score": 0.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1318,
+      "completion_tokens": 498,
+      "total_tokens": 1816
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {
+        "task_following": 0.0,
+        "logic_causality": 0.0,
+        "theme_depth": 0.0,
+        "character_depth": 0.0,
+        "twist_suspense": 0.0,
+        "structure_completeness": 0.0,
+        "dialogue_scene": 0.0,
+        "originality": 0.0
+      },
+      "constraint_check": {
+        "format_complete": false,
+        "length_ok": false,
+        "required_elements_ok": false,
+        "notes": "未提供任何剧本内容，所有硬约束均未满足。"
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "整份提交",
+          "description": "待评价剧本为空，无任何文本。任务要求30集内容、标题、人物表等完全缺失。",
+          "suggestion": "请按要求创作完整剧本后重新提交，确保包含标题、主题、人物表、大纲和每集剧情。"
+        }
+      ],
+      "revision_advice": [
+        "提供完整的30集剧本内容，满足12000-60000中文字符总数。",
+        "必须包含所有硬性要求元素：古代客栈、压在桌脚的信、身份误会等。",
+        "按照输出格式补全标题、具体主题、人物表、故事大纲和分集剧情。"
+      ],
+      "scoring_rationale": "提交为空，无任何可评价的剧本内容，视为完全未完成任务，所有维度得分为0，总分0分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 0,\n  \"dimension_scores\": {\n    \"task_following\": 0,\n    \"logic_causality\": 0,\n    \"theme_depth\": 0,\n    \"character_depth\": 0,\n    \"twist_suspense\": 0,\n    \"structure_completeness\": 0,\n    \"dialogue_scene\": 0,\n    \"originality\": 0\n  },\n  \"constraint_check\": {\n    \"format_complete\": false,\n    \"length_ok\": false,\n    \"required_elements_ok\": false,\n    \"notes\": \"未提供任何剧本内容，所有硬约束均未满足。\"\n  },\n  \"strengths\": [],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"整份提交\",\n      \"description\": \"待评价剧本为空，无任何文本。任务要求30集内容、标题、人物表等完全缺失。\",\n      \"suggestion\": \"请按要求创作完整剧本后重新提交，确保包含标题、主题、人物表、大纲和每集剧情。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"提供完整的30集剧本内容，满足12000-60000中文字符总数。\",\n    \"必须包含所有硬性要求元素：古代客栈、压在桌脚的信、身份误会等。\",\n    \"按照输出格式补全标题、具体主题、人物表、故事大纲和分集剧情。\"\n  ],\n  \"scoring_rationale\": \"提交为空，无任何可评价的剧本内容，视为完全未完成任务，所有维度得分为0，总分0分。\"\n}"
+  }
+]

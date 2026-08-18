@@ -1,0 +1,162 @@
+{
+  "records_path": "runs/long10_v3_real_gate_039/records.jsonl",
+  "workflow_names": [
+    "long10_v3"
+  ],
+  "record_count": 1,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "include_invalid": false,
+  "min_case_support": 1,
+  "families": [
+    {
+      "family": "character_depth",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "人物表与分集",
+          "description": "姐姐的婚姻失败仅作为背景提及，未在餐桌互动中充分展现其影响。",
+          "suggestion": "增加姐姐离婚与父死秘密的关联细节，如她偶尔提及丈夫像父亲一样冷漠。"
+        }
+      ]
+    },
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第9集",
+          "description": "姐姐突然拿出妹妹的旧日记，缺少铺垫，使转折稍显生硬。",
+          "suggestion": "在第8集母亲叙述时，加入姐姐翻找包的动作暗示她带来了日记。"
+        }
+      ]
+    },
+    {
+      "family": "other",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6集至第7集",
+          "description": "碗碎后下一集餐桌已恢复，时间跳跃稍显急促，缺少过渡衔接。",
+          "suggestion": "可在第7集开头用一句环境描述暗示时间流逝，如“桌面已擦净，新摆的碗筷仍带水渍”。"
+        }
+      ]
+    }
+  ],
+  "mechanism_candidates": [
+    {
+      "family": "character_depth",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "人物表与分集",
+          "description": "姐姐的婚姻失败仅作为背景提及，未在餐桌互动中充分展现其影响。",
+          "suggestion": "增加姐姐离婚与父死秘密的关联细节，如她偶尔提及丈夫像父亲一样冷漠。"
+        }
+      ]
+    },
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第9集",
+          "description": "姐姐突然拿出妹妹的旧日记，缺少铺垫，使转折稍显生硬。",
+          "suggestion": "在第8集母亲叙述时，加入姐姐翻找包的动作暗示她带来了日记。"
+        }
+      ]
+    }
+  ],
+  "evaluation_infrastructure_candidates": [],
+  "single_case_observations": [
+    {
+      "family": "other",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6集至第7集",
+          "description": "碗碎后下一集餐桌已恢复，时间跳跃稍显急促，缺少过渡衔接。",
+          "suggestion": "可在第7集开头用一句环境描述暗示时间流逝，如“桌面已擦净，新摆的碗筷仍带水渍”。"
+        }
+      ]
+    }
+  ]
+}

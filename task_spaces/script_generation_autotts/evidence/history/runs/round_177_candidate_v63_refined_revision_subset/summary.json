@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v63",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_177_candidate_v63_refined_revision_subset/candidate_reflective_blueprint_v63_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "mean_quality": 84.33333333333333,
+  "mean_quality_valid_judges": 84.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 20395,
+  "judge_tokens": 9303,
+  "direct_baseline_tokens": 20395,
+  "penalty_weight": 2.0,
+  "utility": 84.33333333333333,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 84.33333333333333,
+      "mean_quality_valid_judges": 84.33333333333333,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 20395,
+      "judge_tokens": 9303,
+      "utility": 84.33333333333333
+    }
+  },
+  "best_record": {
+    "case_id": "script_004",
+    "beta": 0.5,
+    "overall_score": 89.0,
+    "production_tokens": 6659,
+    "script_preview": "# 标题：打卡迷局\n\n## 具体主题\n一家互联网创业公司启用AI人脸打卡系统后，老好人小林被系统时间误差误判迟到，又被新来的刻薄总监当作代打卡者。误会在办公室蔓延升级，最终被监控录像澄清，变成全员哈哈大笑的职场喜剧。\n\n## 人物表\n- **林小北**：25岁，运维组老实员工，热心但怕争执，因系统时间快了3分钟被冤枉\n- **赵总监**：38岁，新上任运营总监，雷厉风行、注重规矩，患有轻微社恐\n- **周姐**：34岁，行政主管，人脉广、爱看热闹，暗中调查打卡事件\n- **王磊**：28岁，销售骨干，嘴贫爱耍小聪明，和小林长得极像\n\n## 故事大纲\n赵总监发现打卡报表显示林小北迟到1分钟，当众批评他代打卡。林小北解释系统时间有误被驳回。周姐调查时怀疑王磊盗用账号，误会持续升级。最后监控显示：小林08:58到达，但打卡机快3分钟显示09:01，AI又误把王磊工牌照片识别成小林。大家拍“撞脸合照”收场。\n\n## 分集剧情\n\n**一、谜团出现·办公室风波**\n办公室。赵总监盯着屏幕皱眉：“林小北，打卡报表显示你迟到1分钟，但签到时间是09:01，你解释一下。”林小北放下泡面跑过去：“总监，我"
+  },
+  "issue_histogram": {
+    "minor": 4,
+    "major": 3
+  }
+}

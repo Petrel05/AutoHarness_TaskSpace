@@ -1,0 +1,112 @@
+[
+  {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_025_candidate_v19_targeted_beta05/scripts/script_017_beta_0p5.md",
+    "overall_score": 92.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1914,
+      "completion_tokens": 2543,
+      "total_tokens": 4457
+    },
+    "judge": {
+      "overall_score": 92.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 92.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 92.0,
+        "originality": 90.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "主题鲜明，成长线清晰，从完美主义到自信表达的转变自然，避免说教。",
+        "喜剧冲突丰富，每次循环意外设计巧妙，猫咬U盘、打印机卡纸等细节生动。",
+        "对白生活化且有趣，人物形象鲜明，王小明焦虑、李雷毒舌的对比制造出张力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段猫的归属表述",
+          "description": "人物表仅王小明与李雷，但正文出现“室友的猫”，身份不明，可能造成混淆。",
+          "suggestion": "将“室友的猫”改为“李雷养的猫”，使归属明确，保持人物关系一致。"
+        }
+      ],
+      "revision_advice": [
+        "明确猫的归属，统一为李雷的猫，避免观众对角色关系疑惑。",
+        "第四段可增加王小明尝试即兴演讲的小细节，为最终自信答辩做更具体的铺垫。",
+        "循环触发机制可稍作铺垫，如蓝屏时屏幕闪出23:00倒计时，让时间循环启动更直观。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务约束，结构清晰，主题鲜明，喜剧元素丰富，人物生动，逻辑因果合理。细节上猫的归属表述模糊，但不影响整体质量，属minor问题。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 92,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 92,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 92,\n    \"originality\": 90\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"主题鲜明，成长线清晰，从完美主义到自信表达的转变自然，避免说教。\",\n    \"喜剧冲突丰富，每次循环意外设计巧妙，猫咬U盘、打印机卡纸等细节生动。\",\n    \"对白生活化且有趣，人物形象鲜明，王小明焦虑、李雷毒舌的对比制造出张力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段猫的归属表述\",\n      \"description\": \"人物表仅王小明与李雷，但正文出现“室友的猫”，身份不明，可能造成混淆。\",\n      \"suggestion\": \"将“室友的猫”改为“李雷养的猫”，使归属明确，保持人物关系一致。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"明确猫的归属，统一为李雷的猫，避免观众对角色关系疑惑。\",\n    \"第四段可增加王小明尝试即兴演讲的小细节，为最终自信答辩做更具体的铺垫。\",\n    \"循环触发机制可稍作铺垫，如蓝屏时屏幕闪出23:00倒计时，让时间循环启动更直观。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务约束，结构清晰，主题鲜明，喜剧元素丰富，人物生动，逻辑因果合理。细节上猫的归属表述模糊，但不影响整体质量，属minor问题。\"\n}"
+  },
+  {
+    "case_id": "script_018",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_025_candidate_v19_targeted_beta05/scripts/script_018_beta_0p5.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1838,
+      "completion_tokens": 3130,
+      "total_tokens": 4968
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 94.0,
+        "logic_causality": 90.0,
+        "theme_depth": 82.0,
+        "character_depth": 80.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均已满足，字数符合要求。"
+      },
+      "strengths": [
+        "反转铺垫自然：林晓随手夹页的细节在前文埋下伏笔，最终揭示时意外又合理。",
+        "误导线索设计巧妙：王老师的目击提供了具体特征，增强悬念，同时解释为误记不显生硬。",
+        "结构完整清晰：标题、主题、人物表、大纲到分集剧情层层递进，适合短剧拍摄。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第一集",
+          "description": "林晓“量了量封底厚度”判断少一页，现实中单页厚度差异极微，人工难察觉，轻微影响可信度。",
+          "suggestion": "改为发现页码不连续或翻页时有撕扯手感，更合理。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情第五集",
+          "description": "王老师认错本子颜色但没有解释具体原因，人物表“习惯留意学生动向”未在剧情中体现。",
+          "suggestion": "增加一句王老师自嘲老花眼，并让他在剧情中展现留意学生行动。"
+        }
+      ],
+      "revision_advice": [
+        "强化林晓发现缺页的合理性，用页码跳跃或笔迹日期断层代替厚度判断。",
+        "统一本子颜色线索，可让王老师解释误记原因，增加生活感。",
+        "丰富王老师行动线，让他在实验室巡查中无意提供关键信息。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，反转合理，但局部细节可信度稍弱，人物略显扁平，主题深度一般。整体为良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 94,\n    \"logic_causality\": 90,\n    \"theme_depth\": 82,\n    \"character_depth\": 80,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均已满足，字数符合要求。\"\n  },\n  \"strengths\": [\n    \"反转铺垫自然：林晓随手夹页的细节在前文埋下伏笔，最终揭示时意外又合理。\",\n    \"误导线索设计巧妙：王老师的目击提供了具体特征，增强悬念，同时解释为误记不显生硬。\",\n    \"结构完整清晰：标题、主题、人物表、大纲到分集剧情层层递进，适合短剧拍摄。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第一集\",\n      \"description\": \"林晓“量了量封底厚度”判断少一页，现实中单页厚度差异极微，人工难察觉，轻微影响可信度。\",\n      \"suggestion\": \"改为发现页码不连续或翻页时有撕扯手感，更合理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第五集\",\n      \"description\": \"王老师认错本子颜色但没有解释具体原因，人物表“习惯留意学生动向”未在剧情中体现。\",\n      \"suggestion\": \"增加一句王老师自嘲老花眼，并让他在剧情中展现留意学生行动。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化林晓发现缺页的合理性，用页码跳跃或笔迹日期断层代替厚度判断。\",\n    \"统一本子颜色线索，可让王老师解释误记原因，增加生活感。\",\n    \"丰富王老师行动线，让他在实验室巡查中无意提供关键信息。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，反转合理，但局部细节可信度稍弱，人物略显扁平，主题深度一般。整体为良好初稿。\"\n}"
+  }
+]

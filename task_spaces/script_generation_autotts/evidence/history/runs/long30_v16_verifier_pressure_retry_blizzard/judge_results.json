@@ -1,0 +1,60 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v16_role_sections_final_reconcile",
+    "script_path": "runs/long30_v16_verifier_pressure_retry_blizzard/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 15.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3345,
+      "completion_tokens": 777,
+      "total_tokens": 4122
+    },
+    "judge": {
+      "overall_score": 15.0,
+      "dimension_scores": {
+        "task_following": 0.0,
+        "logic_causality": 0.0,
+        "theme_depth": 0.0,
+        "character_depth": 10.0,
+        "twist_suspense": 0.0,
+        "structure_completeness": 20.0,
+        "dialogue_scene": 0.0,
+        "originality": 10.0
+      },
+      "constraint_check": {
+        "format_complete": false,
+        "length_ok": false,
+        "required_elements_ok": false,
+        "notes": "分集剧情完全空白，无实际剧集内容；30集压力递进和生死选择未在剧情中兑现。"
+      },
+      "strengths": [
+        "人物表设定详细，包含背景轴心与关系轨迹，体现一定构思。",
+        "故事大纲有完整的世界观与压力曲线设计，具备潜在戏剧张力。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "分集剧情",
+          "description": "分集剧情完全缺失，未提供任何30集的实际内容。",
+          "suggestion": "必须逐集完成第1至第30集的完整剧情写作。"
+        },
+        {
+          "severity": "major",
+          "location": "整体",
+          "description": "必备元素“生死选择”与“三十集压力递进”未在剧情中展现。",
+          "suggestion": "在分集剧情中切实体现每集压力变化和关键抉择。"
+        }
+      ],
+      "revision_advice": [
+        "优先补全30集分集剧情，确保每集有明确环境、冲突、选择与后果。",
+        "将大纲中的压力曲线和世界设定细化到具体集数中，避免空概念。",
+        "人物表可进一步精简主要人物至5-8人，背景轴心单独说明。"
+      ],
+      "scoring_rationale": "分集剧情完全空白，任务核心要求未满足，导致任务遵循、逻辑因果等维度无法评分；仅人物设定与大纲有少许亮点，整体不合格。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 15,\n  \"dimension_scores\": {\n    \"task_following\": 0,\n    \"logic_causality\": 0,\n    \"theme_depth\": 0,\n    \"character_depth\": 10,\n    \"twist_suspense\": 0,\n    \"structure_completeness\": 20,\n    \"dialogue_scene\": 0,\n    \"originality\": 10\n  },\n  \"constraint_check\": {\n    \"format_complete\": false,\n    \"length_ok\": false,\n    \"required_elements_ok\": false,\n    \"notes\": \"分集剧情完全空白，无实际剧集内容；30集压力递进和生死选择未在剧情中兑现。\"\n  },\n  \"strengths\": [\n    \"人物表设定详细，包含背景轴心与关系轨迹，体现一定构思。\",\n    \"故事大纲有完整的世界观与压力曲线设计，具备潜在戏剧张力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"分集剧情\",\n      \"description\": \"分集剧情完全缺失，未提供任何30集的实际内容。\",\n      \"suggestion\": \"必须逐集完成第1至第30集的完整剧情写作。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"整体\",\n      \"description\": \"必备元素“生死选择”与“三十集压力递进”未在剧情中展现。\",\n      \"suggestion\": \"在分集剧情中切实体现每集压力变化和关键抉择。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"优先补全30集分集剧情，确保每集有明确环境、冲突、选择与后果。\",\n    \"将大纲中的压力曲线和世界设定细化到具体集数中，避免空概念。\",\n    \"人物表可进一步精简主要人物至5-8人，背景轴心单独说明。\"\n  ],\n  \"scoring_rationale\": \"分集剧情完全空白，任务核心要求未满足，导致任务遵循、逻辑因果等维度无法评分；仅人物设定与大纲有少许亮点，整体不合格。\"\n}"
+  }
+]

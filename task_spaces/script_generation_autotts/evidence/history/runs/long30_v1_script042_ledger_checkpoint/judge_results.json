@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_042_30ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_candidate_v1",
+    "script_path": "runs/long30_v1_script042_ledger_checkpoint/scripts/script_042_30ep_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 41702,
+      "completion_tokens": 656,
+      "total_tokens": 42358
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 80.0,
+        "theme_depth": 82.0,
+        "character_depth": 84.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": false,
+        "notes": "必备元素'古代客栈'、'身份误会'、'职责与私情'未在表面明确命中，但剧情中有所体现。"
+      },
+      "strengths": [
+        "人物动机与转变轨迹清晰，沈墨言、赵三娘等角色弧光完整，内心矛盾刻画细腻。",
+        "结构完整，五幕式大纲与30集分集剧情层次分明，起承转合到位。",
+        "主题聚焦罪与罚、救赎与承担，通过多人共谋与最终选择深化了道德探讨。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "必备元素表面命中",
+          "description": "用户要求的'古代客栈'、'身份误会'、'职责与私情'未在剧本中明确标注或突出体现。",
+          "suggestion": "在标题、主题或人物表中直接点明'古代客栈'背景，强化林小蝶女扮男装的身份误会，并明确点出职责与私情的冲突。"
+        },
+        {
+          "severity": "minor",
+          "location": "第21-22集",
+          "description": "真信被墨污染导致关键证据损毁，转折略显刻意，依赖巧合。",
+          "suggestion": "可增加铺垫，如之前暗示墨碗位置不稳或人物情绪激动易碰倒，使意外更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "第29-30集",
+          "description": "结局部分人物归宿交代较简略，顾云鹤、赵三娘离去略显仓促。",
+          "suggestion": "为次要人物增加一两句内心独白或动作细节，使告别更具情感重量。"
+        }
+      ],
+      "revision_advice": [
+        "在人物表或主题中明确点出'古代客栈'背景及'身份误会'、'职责与私情'冲突。",
+        "调整第21集墨污信件的触发方式，增加前序细节铺垫，减少巧合感。",
+        "丰富第29-30集次要人物的退场描写，用细节动作或环境呼应强化情感收束。"
+      ],
+      "scoring_rationale": "剧本整体完成度高，人物立体、结构完整、主题深刻，但必备元素表面命中不足，部分转折依赖巧合，结局收束稍显仓促，故评为良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 80,\n    \"theme_depth\": 82,\n    \"character_depth\": 84,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": false,\n    \"notes\": \"必备元素'古代客栈'、'身份误会'、'职责与私情'未在表面明确命中，但剧情中有所体现。\"\n  },\n  \"strengths\": [\n    \"人物动机与转变轨迹清晰，沈墨言、赵三娘等角色弧光完整，内心矛盾刻画细腻。\",\n    \"结构完整，五幕式大纲与30集分集剧情层次分明，起承转合到位。\",\n    \"主题聚焦罪与罚、救赎与承担，通过多人共谋与最终选择深化了道德探讨。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"必备元素表面命中\",\n      \"description\": \"用户要求的'古代客栈'、'身份误会'、'职责与私情'未在剧本中明确标注或突出体现。\",\n      \"suggestion\": \"在标题、主题或人物表中直接点明'古代客栈'背景，强化林小蝶女扮男装的身份误会，并明确点出职责与私情的冲突。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第21-22集\",\n      \"description\": \"真信被墨污染导致关键证据损毁，转折略显刻意，依赖巧合。\",\n      \"suggestion\": \"可增加铺垫，如之前暗示墨碗位置不稳或人物情绪激动易碰倒，使意外更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第29-30集\",\n      \"description\": \"结局部分人物归宿交代较简略，顾云鹤、赵三娘离去略显仓促。\",\n      \"suggestion\": \"为次要人物增加一两句内心独白或动作细节，使告别更具情感重量。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在人物表或主题中明确点出'古代客栈'背景及'身份误会'、'职责与私情'冲突。\",\n    \"调整第21集墨污信件的触发方式，增加前序细节铺垫，减少巧合感。\",\n    \"丰富第29-30集次要人物的退场描写，用细节动作或环境呼应强化情感收束。\"\n  ],\n  \"scoring_rationale\": \"剧本整体完成度高，人物立体、结构完整、主题深刻，但必备元素表面命中不足，部分转折依赖巧合，结局收束稍显仓促，故评为良好。\"\n}"
+  }
+]

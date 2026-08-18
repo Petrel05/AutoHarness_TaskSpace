@@ -1,0 +1,185 @@
+[
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v47",
+    "script_path": "runs/round_131_candidate_v47_eval_020_repeats3/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2030,
+      "completion_tokens": 2515,
+      "total_tokens": 4545
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 85.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1200，包含所有元素，开放式结局明确。"
+      },
+      "strengths": [
+        "设定巧妙，用记忆交换美梦的科幻概念新颖且富有哲学意味。",
+        "结构完整，起承转合清晰，分集剧情推进自然，冲突层层升级。",
+        "开放式结局留白精彩，雪夜碾碎药片与脚印延伸的设计极具影像感。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三场病历内容",
+          "description": "病历直接写明“记忆删除范围：三年内亲密关系细节”略显机械，削弱悬念。",
+          "suggestion": "改为苏晚通过实验记录推断遗忘规律，保持发现过程的自然与细腻。"
+        },
+        {
+          "severity": "minor",
+          "location": "江医生人物刻画",
+          "description": "江医生“记忆是折磨”的动机在剧中未充分展现，稍显工具化。",
+          "suggestion": "可稍加台词或细节暗示其个人经历，使人物信念更有说服力。"
+        }
+      ],
+      "revision_advice": [
+        "强化江医生背景，增加简短对话或道具暗示其创伤。",
+        "优化病历信息的揭示方式，通过苏晚推理而非直接呈现。",
+        "第四场林远犹豫时，可插入一段闪回记忆碎片，增强情感张力。"
+      ],
+      "scoring_rationale": "整体符合哲思科幻体裁，硬约束全部满足。因果链清晰，主题有层次，结局有力。人物稍可深化，个别细节略直白，但瑕不掩瑜。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 85,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1200，包含所有元素，开放式结局明确。\"\n  },\n  \"strengths\": [\n    \"设定巧妙，用记忆交换美梦的科幻概念新颖且富有哲学意味。\",\n    \"结构完整，起承转合清晰，分集剧情推进自然，冲突层层升级。\",\n    \"开放式结局留白精彩，雪夜碾碎药片与脚印延伸的设计极具影像感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场病历内容\",\n      \"description\": \"病历直接写明“记忆删除范围：三年内亲密关系细节”略显机械，削弱悬念。\",\n      \"suggestion\": \"改为苏晚通过实验记录推断遗忘规律，保持发现过程的自然与细腻。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"江医生人物刻画\",\n      \"description\": \"江医生“记忆是折磨”的动机在剧中未充分展现，稍显工具化。\",\n      \"suggestion\": \"可稍加台词或细节暗示其个人经历，使人物信念更有说服力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化江医生背景，增加简短对话或道具暗示其创伤。\",\n    \"优化病历信息的揭示方式，通过苏晚推理而非直接呈现。\",\n    \"第四场林远犹豫时，可插入一段闪回记忆碎片，增强情感张力。\"\n  ],\n  \"scoring_rationale\": \"整体符合哲思科幻体裁，硬约束全部满足。因果链清晰，主题有层次，结局有力。人物稍可深化，个别细节略直白，但瑕不掩瑜。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v47",
+    "script_path": "runs/round_131_candidate_v47_eval_020_repeats3/scripts/script_020_beta_0p5_sample_02.md",
+    "overall_score": 91.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1882,
+      "completion_tokens": 2643,
+      "total_tokens": 4525
+    },
+    "judge": {
+      "overall_score": 91.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 92.0,
+        "character_depth": 90.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 88.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "格式完整，长度适中，所有必要元素均已包含。"
+      },
+      "strengths": [
+        "主题深刻，将记忆商品化与存在救赎结合，引发伦理思考。",
+        "悬念设计巧妙，从遗忘小事到忘记至亲，层层递进，转折合理。",
+        "开放式结局留白得当，强化哲学追问，增强观众参与感。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情-2",
+          "description": "林夕接受医生解释过程仓促，缺乏足够心理挣扎，降低可信度。",
+          "suggestion": "增加细节，如反复阅读药盒说明并质问医生，犹豫后勉强接受。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情-4",
+          "description": "医生自白部分过于直白，像解释剧情，缺乏潜台词和情感层次。",
+          "suggestion": "让陈明在痛苦中缓慢透露，穿插闪回或停顿，增强感染力。"
+        }
+      ],
+      "revision_advice": [
+        "增强关键场景的对白张力，尤其是冲突对话，可加入更多潜台词。",
+        "在发现父亲照片等情绪高潮点，增加外部环境描写烘托内心冲击。",
+        "结局可增加细微暗示，如药瓶或日记本细节，让开放结局更具回味。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务约束，逻辑清晰，主题深刻且贯穿始终，人物动机充分，悬念推进有力。对白表现力稍弱，但整体结构完整，开放式结局契合哲思科幻定位。综合得分91。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 91,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 92,\n    \"character_depth\": 90,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 88\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"格式完整，长度适中，所有必要元素均已包含。\"\n  },\n  \"strengths\": [\n    \"主题深刻，将记忆商品化与存在救赎结合，引发伦理思考。\",\n    \"悬念设计巧妙，从遗忘小事到忘记至亲，层层递进，转折合理。\",\n    \"开放式结局留白得当，强化哲学追问，增强观众参与感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情-2\",\n      \"description\": \"林夕接受医生解释过程仓促，缺乏足够心理挣扎，降低可信度。\",\n      \"suggestion\": \"增加细节，如反复阅读药盒说明并质问医生，犹豫后勉强接受。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情-4\",\n      \"description\": \"医生自白部分过于直白，像解释剧情，缺乏潜台词和情感层次。\",\n      \"suggestion\": \"让陈明在痛苦中缓慢透露，穿插闪回或停顿，增强感染力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增强关键场景的对白张力，尤其是冲突对话，可加入更多潜台词。\",\n    \"在发现父亲照片等情绪高潮点，增加外部环境描写烘托内心冲击。\",\n    \"结局可增加细微暗示，如药瓶或日记本细节，让开放结局更具回味。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务约束，逻辑清晰，主题深刻且贯穿始终，人物动机充分，悬念推进有力。对白表现力稍弱，但整体结构完整，开放式结局契合哲思科幻定位。综合得分91。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v47",
+    "script_path": "runs/round_131_candidate_v47_eval_020_repeats3/scripts/script_020_beta_0p5_sample_03.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1981,
+      "completion_tokens": 1727,
+      "total_tokens": 3708
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 85.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 92.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "情节紧凑，从细微遗忘到彻底失忆，层层递进彰显代价。",
+        "人物动机真实可信，林悦的逃避与周扬的挽救形成强烈情感张力。",
+        "开放式结局余味悠长，激发对记忆、真实与自我存在的深层思考。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "全剧记忆丢失机制",
+          "description": "记忆丢失的规律不明：有时忘记琐事，有时忘记关键事件，缺少一致逻辑。",
+          "suggestion": "可设定每次服药随机丢失一段连续时长的记忆，或优先丢失近期记忆。"
+        },
+        {
+          "severity": "minor",
+          "location": "结局林悦的行为",
+          "description": "林悦忘记丈夫后仍能识别药片并倒出，其认知残留未解释，逻辑稍弱。",
+          "suggestion": "可设计她保留对药片功能的肌肉记忆，或通过环境线索触发习惯动作。"
+        },
+        {
+          "severity": "minor",
+          "location": "世界观交代",
+          "description": "药物来源、社会接受度等背景缺失，削弱科幻现实感。",
+          "suggestion": "用一两句旁白或对话点明该药已引发社会争议，增加真实感。"
+        }
+      ],
+      "revision_advice": [
+        "明确记忆丢失的规律，增强科幻设定的严谨性。",
+        "在结局加入林悦对环境的细微困惑，强化茫然失忆状态。",
+        "丰富药物成瘾的生理描写，如戒断反应，深化悲剧色彩。"
+      ],
+      "scoring_rationale": "作品完全遵循硬约束，主题深刻，人物动机清晰，开放式结局有力；记忆丢失机制和背景细节可更严谨，整体属良好高质初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 85,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 92,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"情节紧凑，从细微遗忘到彻底失忆，层层递进彰显代价。\",\n    \"人物动机真实可信，林悦的逃避与周扬的挽救形成强烈情感张力。\",\n    \"开放式结局余味悠长，激发对记忆、真实与自我存在的深层思考。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全剧记忆丢失机制\",\n      \"description\": \"记忆丢失的规律不明：有时忘记琐事，有时忘记关键事件，缺少一致逻辑。\",\n      \"suggestion\": \"可设定每次服药随机丢失一段连续时长的记忆，或优先丢失近期记忆。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"结局林悦的行为\",\n      \"description\": \"林悦忘记丈夫后仍能识别药片并倒出，其认知残留未解释，逻辑稍弱。\",\n      \"suggestion\": \"可设计她保留对药片功能的肌肉记忆，或通过环境线索触发习惯动作。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"世界观交代\",\n      \"description\": \"药物来源、社会接受度等背景缺失，削弱科幻现实感。\",\n      \"suggestion\": \"用一两句旁白或对话点明该药已引发社会争议，增加真实感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"明确记忆丢失的规律，增强科幻设定的严谨性。\",\n    \"在结局加入林悦对环境的细微困惑，强化茫然失忆状态。\",\n    \"丰富药物成瘾的生理描写，如戒断反应，深化悲剧色彩。\"\n  ],\n  \"scoring_rationale\": \"作品完全遵循硬约束，主题深刻，人物动机清晰，开放式结局有力；记忆丢失机制和背景细节可更严谨，整体属良好高质初稿。\"\n}"
+  }
+]

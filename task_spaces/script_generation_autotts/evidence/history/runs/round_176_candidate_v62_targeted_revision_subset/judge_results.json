@@ -1,0 +1,226 @@
+[
+  {
+    "case_id": "script_004",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v62",
+    "script_path": "runs/round_176_candidate_v62_targeted_revision_subset/scripts/script_004_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1635,
+      "completion_tokens": 2887,
+      "total_tokens": 4522
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 70.0,
+        "theme_depth": 75.0,
+        "character_depth": 75.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "第二段系统显示08:01与第三段监控中打卡机显示09:01矛盾，破坏逻辑一致性。"
+      },
+      "strengths": [
+        "人物对白鲜活，冲突从打卡异常层层升级到信任危机，节奏紧凑。",
+        "反转设置于技术细节，真相揭晓自然有力，轻松结尾温暖幽默。",
+        "结构完整，五段剧情环环相扣，职场元素真实，喜剧感十足。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "第二段与第三段打卡机时间显示",
+          "description": "第二段系统显示08:01，第三段监控画面打卡机电子钟却显示09:01，前后矛盾，逻辑断裂。",
+          "suggestion": "统一为打卡机本地时间正确，监控画面中打卡机应显示08:01；或解释监控时间戳误，屏幕显示正常。"
+        }
+      ],
+      "revision_advice": [
+        "修正打卡机与监控内显示时间的矛盾，确保时空逻辑自洽。",
+        "可补充时区设置如何影响打卡机/监控的时间源，增强技术细节说服力。",
+        "刘工角色可增加起初误判数据的细微伏笔，使后续打脸更合理。"
+      ],
+      "scoring_rationale": "剧本完整契合格式、元素与长度要求，职场喜剧基调鲜明。人物虽略标签化但对白生动，结构清晰。主要减分在于打卡时间显示逻辑前后抵触，造成关键情节漏洞，影响可信度；其余维度表现良好，整体尚需微调即可成型。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 70,\n    \"theme_depth\": 75,\n    \"character_depth\": 75,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"第二段系统显示08:01与第三段监控中打卡机显示09:01矛盾，破坏逻辑一致性。\"\n  },\n  \"strengths\": [\n    \"人物对白鲜活，冲突从打卡异常层层升级到信任危机，节奏紧凑。\",\n    \"反转设置于技术细节，真相揭晓自然有力，轻松结尾温暖幽默。\",\n    \"结构完整，五段剧情环环相扣，职场元素真实，喜剧感十足。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"第二段与第三段打卡机时间显示\",\n      \"description\": \"第二段系统显示08:01，第三段监控画面打卡机电子钟却显示09:01，前后矛盾，逻辑断裂。\",\n      \"suggestion\": \"统一为打卡机本地时间正确，监控画面中打卡机应显示08:01；或解释监控时间戳误，屏幕显示正常。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"修正打卡机与监控内显示时间的矛盾，确保时空逻辑自洽。\",\n    \"可补充时区设置如何影响打卡机/监控的时间源，增强技术细节说服力。\",\n    \"刘工角色可增加起初误判数据的细微伏笔，使后续打脸更合理。\"\n  ],\n  \"scoring_rationale\": \"剧本完整契合格式、元素与长度要求，职场喜剧基调鲜明。人物虽略标签化但对白生动，结构清晰。主要减分在于打卡时间显示逻辑前后抵触，造成关键情节漏洞，影响可信度；其余维度表现良好，整体尚需微调即可成型。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v62",
+    "script_path": "runs/round_176_candidate_v62_targeted_revision_subset/scripts/script_010_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1458,
+      "completion_tokens": 2347,
+      "total_tokens": 3805
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 96.0,
+        "logic_causality": 79.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 92.0,
+        "dialogue_scene": 70.0,
+        "originality": 76.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1100，符合900-1300；含镜子、悬疑、心理压力、真假反转；输出格式完整。"
+      },
+      "strengths": [
+        "结构规范，严格遵循用户要求的五个输出部分，情节递进清晰。",
+        "反转设计有据可循，通过药物、监控与换脸技术将超自然预言拉回人为阴谋，逻辑闭环基本成立。",
+        "主题明确聚焦心理陷阱，结尾余韵留白，强化了“人心会说谎”的悬疑气质。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第一段：首晚镜中警告",
+          "description": "未交代主角当晚是否已服用被替换的安眠药，导致镜中警告出现时机与药物作用脱节。",
+          "suggestion": "在第一段开头加入主角睡前吃药的细节，或设定警告出现在服药后深度催眠时段。"
+        },
+        {
+          "severity": "minor",
+          "location": "第二段：电线被重新装回",
+          "description": "主角拔除电线后次日复原，却仅怀疑梦游而未立即查监控，行为略显被动。",
+          "suggestion": "可让她尝试查阅监控，但被苏蔓提前删除或遮挡，增加角色应对，维持合理性。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表与第四段",
+          "description": "苏蔓的嫉妒动机停留在晋升竞争，缺乏更深层心理描绘，削弱人物立体度。",
+          "suggestion": "在人物表或闪回中补充苏蔓与林楠的过往纠葛，如学术资源争夺或情感竞争，丰富行为逻辑。"
+        }
+      ],
+      "revision_advice": [
+        "修补首晚警告的逻辑链，统一药物生效时间与镜中现象出现的前提。",
+        "增加主角主动调查监控的段落，即使失败也能强化其警觉性与情节合理性。",
+        "为苏蔓增添一段心理独白或简短背景，让反派动机更复杂，提升主题深度。"
+      ],
+      "scoring_rationale": "剧本完整遵循格式与硬约束，核心反转将超自然预言归因于药物与科技，构思巧妙。但首晚警告的因果衔接存在明显断层，苏蔓动机较为扁平，削弱了心理悬疑的精密感。结构工整、节奏得当，整体完成度良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 96,\n    \"logic_causality\": 79,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 92,\n    \"dialogue_scene\": 70,\n    \"originality\": 76\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1100，符合900-1300；含镜子、悬疑、心理压力、真假反转；输出格式完整。\"\n  },\n  \"strengths\": [\n    \"结构规范，严格遵循用户要求的五个输出部分，情节递进清晰。\",\n    \"反转设计有据可循，通过药物、监控与换脸技术将超自然预言拉回人为阴谋，逻辑闭环基本成立。\",\n    \"主题明确聚焦心理陷阱，结尾余韵留白，强化了“人心会说谎”的悬疑气质。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第一段：首晚镜中警告\",\n      \"description\": \"未交代主角当晚是否已服用被替换的安眠药，导致镜中警告出现时机与药物作用脱节。\",\n      \"suggestion\": \"在第一段开头加入主角睡前吃药的细节，或设定警告出现在服药后深度催眠时段。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段：电线被重新装回\",\n      \"description\": \"主角拔除电线后次日复原，却仅怀疑梦游而未立即查监控，行为略显被动。\",\n      \"suggestion\": \"可让她尝试查阅监控，但被苏蔓提前删除或遮挡，增加角色应对，维持合理性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表与第四段\",\n      \"description\": \"苏蔓的嫉妒动机停留在晋升竞争，缺乏更深层心理描绘，削弱人物立体度。\",\n      \"suggestion\": \"在人物表或闪回中补充苏蔓与林楠的过往纠葛，如学术资源争夺或情感竞争，丰富行为逻辑。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"修补首晚警告的逻辑链，统一药物生效时间与镜中现象出现的前提。\",\n    \"增加主角主动调查监控的段落，即使失败也能强化其警觉性与情节合理性。\",\n    \"为苏蔓增添一段心理独白或简短背景，让反派动机更复杂，提升主题深度。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循格式与硬约束，核心反转将超自然预言归因于药物与科技，构思巧妙。但首晚警告的因果衔接存在明显断层，苏蔓动机较为扁平，削弱了心理悬疑的精密感。结构工整、节奏得当，整体完成度良好。\"\n}"
+  },
+  {
+    "case_id": "script_014",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v62",
+    "script_path": "runs/round_176_candidate_v62_targeted_revision_subset/scripts/script_014_beta_0p5_sample_01.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1900,
+      "completion_tokens": 2289,
+      "total_tokens": 4189
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 88.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "全文约950字，在900-1300范围内，人物3位，要素齐全。"
+      },
+      "strengths": [
+        "情感真挚动人，结尾看海场景有效升华主题。",
+        "反转设置合理，妻子的存储卡解释自然，呼应前文对话。",
+        "人物关系清晰，女儿从怀疑到理解的变化真实可信。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "故事大纲与分集推进",
+          "description": "妻子预置存储卡的设定转折虽合理，但铺垫稍显不足，易被猜到。",
+          "suggestion": "可在前期增加机器人异常行为的细节，如偶尔播放特定音乐或提及无关紧要的旧物。"
+        }
+      ],
+      "revision_advice": [
+        "增加前期铺垫，让小念的异常更隐晦，提升悬念。",
+        "女儿林悦的反对情绪可再多一层日常关怀，避免功能化。",
+        "对白可适当加入方言或老年用语，增强人物辨识度。"
+      ],
+      "scoring_rationale": "任务要求全部满足，结构完整，情感饱满；因果链清晰，反转有铺垫但可更细腻；主题温馨不空洞，人物动机明确，对白具画面感，整体已达高质量初稿水准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 88,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"全文约950字，在900-1300范围内，人物3位，要素齐全。\"\n  },\n  \"strengths\": [\n    \"情感真挚动人，结尾看海场景有效升华主题。\",\n    \"反转设置合理，妻子的存储卡解释自然，呼应前文对话。\",\n    \"人物关系清晰，女儿从怀疑到理解的变化真实可信。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"故事大纲与分集推进\",\n      \"description\": \"妻子预置存储卡的设定转折虽合理，但铺垫稍显不足，易被猜到。\",\n      \"suggestion\": \"可在前期增加机器人异常行为的细节，如偶尔播放特定音乐或提及无关紧要的旧物。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加前期铺垫，让小念的异常更隐晦，提升悬念。\",\n    \"女儿林悦的反对情绪可再多一层日常关怀，避免功能化。\",\n    \"对白可适当加入方言或老年用语，增强人物辨识度。\"\n  ],\n  \"scoring_rationale\": \"任务要求全部满足，结构完整，情感饱满；因果链清晰，反转有铺垫但可更细腻；主题温馨不空洞，人物动机明确，对白具画面感，整体已达高质量初稿水准。\"\n}"
+  },
+  {
+    "case_id": "script_015",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v62",
+    "script_path": "runs/round_176_candidate_v62_targeted_revision_subset/scripts/script_015_beta_0p5_sample_01.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1859,
+      "completion_tokens": 1835,
+      "total_tokens": 3694
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 88.0,
+        "theme_depth": 86.0,
+        "character_depth": 84.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 84.0,
+        "originality": 88.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "分集剧情中出现未列入人物表的辅助角色，但核心人物符合要求。"
+      },
+      "strengths": [
+        "双方论点均衡有据，避免简单善恶对立，真实呈现署权争议的复杂性。",
+        "借助数字水印、训练日志等具体技术细节推动逻辑，增强专业可信度。",
+        "结尾转向共建透明标注系统，提供建设性方案，深化主题而非空论。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "人物表",
+          "description": "分集剧情中反复出现的“林墨律师”和“技术鉴定员”未列入人物表，影响选角和排练准备。",
+          "suggestion": "在人物表中增加“林墨律师”和“技术鉴定员”，或设立“法庭职员”通用角色。"
+        }
+      ],
+      "revision_advice": [
+        "人物表补充律师、鉴定员等必要辅助角色，确保制作环节完整。",
+        "林墨的部分台词如“艺术不会死”稍显口号化，可改为更个性化的表达。",
+        "可增加林墨创作《数字曙光》时的情感细节，让人物选择更动人。"
+      ],
+      "scoring_rationale": "剧本完整回应用户要求，硬约束均满足。法庭辩论逻辑清晰，证据链条扎实，主题挖掘深入。人物动机明确，但辅助角色未列全属小瑕疵。对话有一定张力，部分台词可进一步提炼。整体质量良好，可作为初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 88,\n    \"theme_depth\": 86,\n    \"character_depth\": 84,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 84,\n    \"originality\": 88\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"分集剧情中出现未列入人物表的辅助角色，但核心人物符合要求。\"\n  },\n  \"strengths\": [\n    \"双方论点均衡有据，避免简单善恶对立，真实呈现署权争议的复杂性。\",\n    \"借助数字水印、训练日志等具体技术细节推动逻辑，增强专业可信度。\",\n    \"结尾转向共建透明标注系统，提供建设性方案，深化主题而非空论。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表\",\n      \"description\": \"分集剧情中反复出现的“林墨律师”和“技术鉴定员”未列入人物表，影响选角和排练准备。\",\n      \"suggestion\": \"在人物表中增加“林墨律师”和“技术鉴定员”，或设立“法庭职员”通用角色。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"人物表补充律师、鉴定员等必要辅助角色，确保制作环节完整。\",\n    \"林墨的部分台词如“艺术不会死”稍显口号化，可改为更个性化的表达。\",\n    \"可增加林墨创作《数字曙光》时的情感细节，让人物选择更动人。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应用户要求，硬约束均满足。法庭辩论逻辑清晰，证据链条扎实，主题挖掘深入。人物动机明确，但辅助角色未列全属小瑕疵。对话有一定张力，部分台词可进一步提炼。整体质量良好，可作为初稿。\"\n}"
+  }
+]

@@ -1,0 +1,394 @@
+{
+  "records_path": "runs/long10_v1_real_panel3/records.jsonl",
+  "workflow_names": [
+    "long10_v1"
+  ],
+  "record_count": 3,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "include_invalid": false,
+  "min_case_support": 2,
+  "families": [
+    {
+      "family": "length_constraint",
+      "issue_count": 3,
+      "case_count": 3,
+      "case_ids": [
+        "script_028_10ep",
+        "script_039_10ep",
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "critical": 3
+      },
+      "severity_weight": 9,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 55.0,
+          "judge_valid_json": true,
+          "severity": "critical",
+          "location": "全剧本",
+          "description": "总字数2297严重低于最低字数要求3400，无法达到短剧的篇幅和细节充分度。",
+          "suggestion": "需大幅扩展场景描写、人物对话和心理活动，使每集达到220-320字符。"
+        },
+        {
+          "case_id": "script_039_10ep",
+          "score": 58.0,
+          "judge_valid_json": true,
+          "severity": "critical",
+          "location": "整体长度",
+          "description": "总中文字符2052，远低于要求的2800-3800；分集平均155字符，未达180-260。",
+          "suggestion": "大幅扩充场景细节、心理活动与微动作描写，确保每集剧情长度达标，总字数符合硬约束。"
+        },
+        {
+          "case_id": "script_040_10ep",
+          "score": 59.0,
+          "judge_valid_json": true,
+          "severity": "critical",
+          "location": "全篇",
+          "description": "剧本总字符数2481，远低于3200-4400字要求，剧情过于简略，缺乏细节和场景展开。",
+          "suggestion": "大规模扩充每集篇幅，增加场景描写、对话、心理活动及喜剧桥段，至少增加1000-2000字。"
+        }
+      ]
+    },
+    {
+      "family": "scene_voice_genre_fit",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 55.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "分集剧情",
+          "description": "部分集数内容过简，如第5集、第8集对白和行动刻画不够，削弱场面张力。",
+          "suggestion": "增补角色互动细节和环境描写，强化密闭空间下的紧张感和角色反应。"
+        }
+      ]
+    },
+    {
+      "family": "turn_pacing",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 59.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "分集剧情",
+          "description": "每集冲突解决较快，缺乏层层递进的悬念和人物内心转变描写，反思略仓促。",
+          "suggestion": "强化每集的误会升级过程，增加陈稻的挣扎和他人的反应，使反思更有铺垫。"
+        }
+      ]
+    },
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 59.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "分集剧情",
+          "description": "每集冲突解决较快，缺乏层层递进的悬念和人物内心转变描写，反思略仓促。",
+          "suggestion": "强化每集的误会升级过程，增加陈稻的挣扎和他人的反应，使反思更有铺垫。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 59.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "分集剧情",
+          "description": "每集冲突解决较快，缺乏层层递进的悬念和人物内心转变描写，反思略仓促。",
+          "suggestion": "强化每集的误会升级过程，增加陈稻的挣扎和他人的反应，使反思更有铺垫。"
+        }
+      ]
+    },
+    {
+      "family": "character_depth",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 59.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "分集剧情",
+          "description": "每集冲突解决较快，缺乏层层递进的悬念和人物内心转变描写，反思略仓促。",
+          "suggestion": "强化每集的误会升级过程，增加陈稻的挣扎和他人的反应，使反思更有铺垫。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 59.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "分集剧情",
+          "description": "每集冲突解决较快，缺乏层层递进的悬念和人物内心转变描写，反思略仓促。",
+          "suggestion": "强化每集的误会升级过程，增加陈稻的挣扎和他人的反应，使反思更有铺垫。"
+        }
+      ]
+    }
+  ],
+  "mechanism_candidates": [
+    {
+      "family": "length_constraint",
+      "issue_count": 3,
+      "case_count": 3,
+      "case_ids": [
+        "script_028_10ep",
+        "script_039_10ep",
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "critical": 3
+      },
+      "severity_weight": 9,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 55.0,
+          "judge_valid_json": true,
+          "severity": "critical",
+          "location": "全剧本",
+          "description": "总字数2297严重低于最低字数要求3400，无法达到短剧的篇幅和细节充分度。",
+          "suggestion": "需大幅扩展场景描写、人物对话和心理活动，使每集达到220-320字符。"
+        },
+        {
+          "case_id": "script_039_10ep",
+          "score": 58.0,
+          "judge_valid_json": true,
+          "severity": "critical",
+          "location": "整体长度",
+          "description": "总中文字符2052，远低于要求的2800-3800；分集平均155字符，未达180-260。",
+          "suggestion": "大幅扩充场景细节、心理活动与微动作描写，确保每集剧情长度达标，总字数符合硬约束。"
+        },
+        {
+          "case_id": "script_040_10ep",
+          "score": 59.0,
+          "judge_valid_json": true,
+          "severity": "critical",
+          "location": "全篇",
+          "description": "剧本总字符数2481，远低于3200-4400字要求，剧情过于简略，缺乏细节和场景展开。",
+          "suggestion": "大规模扩充每集篇幅，增加场景描写、对话、心理活动及喜剧桥段，至少增加1000-2000字。"
+        }
+      ]
+    }
+  ],
+  "evaluation_infrastructure_candidates": [],
+  "single_case_observations": [
+    {
+      "family": "scene_voice_genre_fit",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 55.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "分集剧情",
+          "description": "部分集数内容过简，如第5集、第8集对白和行动刻画不够，削弱场面张力。",
+          "suggestion": "增补角色互动细节和环境描写，强化密闭空间下的紧张感和角色反应。"
+        }
+      ]
+    },
+    {
+      "family": "turn_pacing",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 59.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "分集剧情",
+          "description": "每集冲突解决较快，缺乏层层递进的悬念和人物内心转变描写，反思略仓促。",
+          "suggestion": "强化每集的误会升级过程，增加陈稻的挣扎和他人的反应，使反思更有铺垫。"
+        }
+      ]
+    },
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 59.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "分集剧情",
+          "description": "每集冲突解决较快，缺乏层层递进的悬念和人物内心转变描写，反思略仓促。",
+          "suggestion": "强化每集的误会升级过程，增加陈稻的挣扎和他人的反应，使反思更有铺垫。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 59.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "分集剧情",
+          "description": "每集冲突解决较快，缺乏层层递进的悬念和人物内心转变描写，反思略仓促。",
+          "suggestion": "强化每集的误会升级过程，增加陈稻的挣扎和他人的反应，使反思更有铺垫。"
+        }
+      ]
+    },
+    {
+      "family": "character_depth",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 59.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "分集剧情",
+          "description": "每集冲突解决较快，缺乏层层递进的悬念和人物内心转变描写，反思略仓促。",
+          "suggestion": "强化每集的误会升级过程，增加陈稻的挣扎和他人的反应，使反思更有铺垫。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 59.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "分集剧情",
+          "description": "每集冲突解决较快，缺乏层层递进的悬念和人物内心转变描写，反思略仓促。",
+          "suggestion": "强化每集的误会升级过程，增加陈稻的挣扎和他人的反应，使反思更有铺垫。"
+        }
+      ]
+    }
+  ]
+}

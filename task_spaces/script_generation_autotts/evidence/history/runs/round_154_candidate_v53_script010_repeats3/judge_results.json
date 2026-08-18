@@ -1,0 +1,179 @@
+[
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v53",
+    "script_path": "runs/round_154_candidate_v53_script010_repeats3/scripts/script_010_beta_0p5_sample_01.md",
+    "overall_score": 75.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1813,
+      "completion_tokens": 2024,
+      "total_tokens": 3837
+    },
+    "judge": {
+      "overall_score": 75.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 65.0,
+        "theme_depth": 70.0,
+        "character_depth": 75.0,
+        "twist_suspense": 70.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 75.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，字数约980字，人物2人，元素齐全。"
+      },
+      "strengths": [
+        "分集结构清晰，起承转合完整，严格遵循了输出格式要求。",
+        "反转设计有巧思，通过心理暗示将真假反转落在人物内心弱点上。",
+        "场景描写具备画面感，镜中异象的重复有效营造心理悬疑氛围。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第一段预言成真与第四段反转的矛盾",
+          "description": "第一段镜子警告让主角躲过燃气泄漏，但反转揭示警告是赵铭植入的暗示，暗示无法精准预言客观意外，因果断裂。",
+          "suggestion": "将燃气泄漏改为赵铭蓄意制造或林深记忆扭曲，使预言不成立，或删去该段，让所有警告均不指向真实事件。"
+        },
+        {
+          "severity": "major",
+          "location": "具体主题与结局的背离",
+          "description": "主题概括为内心扭曲投射，但结局是外部陷害，导致主题深度不统一，削弱反转说服力。",
+          "suggestion": "统一为外部陷害，主题改为‘信任危机下的认知扭曲’，或改为纯粹内心幻觉以匹配原主题。"
+        }
+      ],
+      "revision_advice": [
+        "重梳逻辑链，让所有镜像警告都不应验为真实事件，否则与反转矛盾。",
+        "明确主题核心是内心投射还是他人陷害，并全程紧扣，避免表述混淆。",
+        "增加赵铭植入暗示的前期铺垫，如林深治疗中的细节，让反转更可回溯。"
+      ],
+      "scoring_rationale": "格式、元素和结构完整，悬疑感建立较好。但核心反转与前置预言存在严重因果矛盾，主题表述前后不一，影响整体可信度与深度。人物行为偶有跳跃，但基本动机成立。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 75,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 65,\n    \"theme_depth\": 70,\n    \"character_depth\": 75,\n    \"twist_suspense\": 70,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 75,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，字数约980字，人物2人，元素齐全。\"\n  },\n  \"strengths\": [\n    \"分集结构清晰，起承转合完整，严格遵循了输出格式要求。\",\n    \"反转设计有巧思，通过心理暗示将真假反转落在人物内心弱点上。\",\n    \"场景描写具备画面感，镜中异象的重复有效营造心理悬疑氛围。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第一段预言成真与第四段反转的矛盾\",\n      \"description\": \"第一段镜子警告让主角躲过燃气泄漏，但反转揭示警告是赵铭植入的暗示，暗示无法精准预言客观意外，因果断裂。\",\n      \"suggestion\": \"将燃气泄漏改为赵铭蓄意制造或林深记忆扭曲，使预言不成立，或删去该段，让所有警告均不指向真实事件。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"具体主题与结局的背离\",\n      \"description\": \"主题概括为内心扭曲投射，但结局是外部陷害，导致主题深度不统一，削弱反转说服力。\",\n      \"suggestion\": \"统一为外部陷害，主题改为‘信任危机下的认知扭曲’，或改为纯粹内心幻觉以匹配原主题。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"重梳逻辑链，让所有镜像警告都不应验为真实事件，否则与反转矛盾。\",\n    \"明确主题核心是内心投射还是他人陷害，并全程紧扣，避免表述混淆。\",\n    \"增加赵铭植入暗示的前期铺垫，如林深治疗中的细节，让反转更可回溯。\"\n  ],\n  \"scoring_rationale\": \"格式、元素和结构完整，悬疑感建立较好。但核心反转与前置预言存在严重因果矛盾，主题表述前后不一，影响整体可信度与深度。人物行为偶有跳跃，但基本动机成立。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v53",
+    "script_path": "runs/round_154_candidate_v53_script010_repeats3/scripts/script_010_beta_0p5_sample_02.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1869,
+      "completion_tokens": 1462,
+      "total_tokens": 3331
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 85.0,
+        "character_depth": 82.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "真假反转设计巧妙，将心理悬疑与自我分裂主题紧密结合，层次丰富。",
+        "人物动机清晰，林越与苏晴的双重博弈制造了持续的张力。",
+        "分集推进紧凑，场景描写细腻，适合微短剧拍摄。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第四段结尾苏晴的反转解释",
+          "description": "苏晴突然指出警告是林越内心投影，但前文缺乏足够铺垫，导致逻辑跳跃。",
+          "suggestion": "前期增加林越独白或梦境，暗示其自我怀疑，使反转更自然。"
+        }
+      ],
+      "revision_advice": [
+        "在第二段林越住院时加入内心独白，体现她对自身状态的质疑。",
+        "明确苏晴的投影装置如何与林越的潜意识互动，增强逻辑性。",
+        "精简第五段心理描写，强化林越面对自我的视觉化动作。"
+      ],
+      "scoring_rationale": "剧本严格遵循任务要求，主题深刻，人物立体，反转可成立但解释略显突兀，整体为良好初稿，修改后可提升。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 85,\n    \"character_depth\": 82,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"真假反转设计巧妙，将心理悬疑与自我分裂主题紧密结合，层次丰富。\",\n    \"人物动机清晰，林越与苏晴的双重博弈制造了持续的张力。\",\n    \"分集推进紧凑，场景描写细腻，适合微短剧拍摄。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第四段结尾苏晴的反转解释\",\n      \"description\": \"苏晴突然指出警告是林越内心投影，但前文缺乏足够铺垫，导致逻辑跳跃。\",\n      \"suggestion\": \"前期增加林越独白或梦境，暗示其自我怀疑，使反转更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在第二段林越住院时加入内心独白，体现她对自身状态的质疑。\",\n    \"明确苏晴的投影装置如何与林越的潜意识互动，增强逻辑性。\",\n    \"精简第五段心理描写，强化林越面对自我的视觉化动作。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循任务要求，主题深刻，人物立体，反转可成立但解释略显突兀，整体为良好初稿，修改后可提升。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v53",
+    "script_path": "runs/round_154_candidate_v53_script010_repeats3/scripts/script_010_beta_0p5_sample_03.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1783,
+      "completion_tokens": 2487,
+      "total_tokens": 4270
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 82.0,
+        "theme_depth": 78.0,
+        "character_depth": 78.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 78.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数1115，人物3，必备元素齐全，格式完整。"
+      },
+      "strengths": [
+        "镜子预言的核心设定具有新鲜感，真假反转伏笔合理且意外。",
+        "结构层次清晰，起承转合完整，悬疑逐步升级。",
+        "结尾余韵强化心理悬疑，开放结局耐人寻味。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "真相反转部分",
+          "description": "小美每晚假扮镜中警告的作案手段缺乏解释，易导致逻辑跳跃。",
+          "suggestion": "增加小美进入林晚家的合理路径或心理暗示的铺垫，使反转更可信。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表与剧情",
+          "description": "人物动机浅层，如陈志明债务和‘保护家庭’的具体表现不足。",
+          "suggestion": "通过回忆或独白展现债务压力和人物内心矛盾，丰富立体度。"
+        },
+        {
+          "severity": "minor",
+          "location": "全剧",
+          "description": "叙述为主，缺乏关键场景的具体对白和动作细节，可拍性受限。",
+          "suggestion": "在餐厅对峙等场景中加入张力的对白和视觉化动作描写。"
+        }
+      ],
+      "revision_advice": [
+        "补充小美假扮警告的具体手段，增强逻辑因果。",
+        "深化人物背景和内心冲突，提升主题和情感层次。",
+        "添加关键场景的对白和细节描写，增强微电影可拍性。"
+      ],
+      "scoring_rationale": "整体良好，核心设定有趣，结构完整，反转有铺垫但作案过程解释不足，人物深度可拍性稍弱，加权评分84。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 82,\n    \"theme_depth\": 78,\n    \"character_depth\": 78,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 78,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数1115，人物3，必备元素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"镜子预言的核心设定具有新鲜感，真假反转伏笔合理且意外。\",\n    \"结构层次清晰，起承转合完整，悬疑逐步升级。\",\n    \"结尾余韵强化心理悬疑，开放结局耐人寻味。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"真相反转部分\",\n      \"description\": \"小美每晚假扮镜中警告的作案手段缺乏解释，易导致逻辑跳跃。\",\n      \"suggestion\": \"增加小美进入林晚家的合理路径或心理暗示的铺垫，使反转更可信。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表与剧情\",\n      \"description\": \"人物动机浅层，如陈志明债务和‘保护家庭’的具体表现不足。\",\n      \"suggestion\": \"通过回忆或独白展现债务压力和人物内心矛盾，丰富立体度。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全剧\",\n      \"description\": \"叙述为主，缺乏关键场景的具体对白和动作细节，可拍性受限。\",\n      \"suggestion\": \"在餐厅对峙等场景中加入张力的对白和视觉化动作描写。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充小美假扮警告的具体手段，增强逻辑因果。\",\n    \"深化人物背景和内心冲突，提升主题和情感层次。\",\n    \"添加关键场景的对白和细节描写，增强微电影可拍性。\"\n  ],\n  \"scoring_rationale\": \"整体良好，核心设定有趣，结构完整，反转有铺垫但作案过程解释不足，人物深度可拍性稍弱，加权评分84。\"\n}"
+  }
+]

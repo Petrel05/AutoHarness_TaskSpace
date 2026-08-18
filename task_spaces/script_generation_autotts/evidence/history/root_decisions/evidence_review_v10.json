@@ -1,0 +1,430 @@
+{
+  "records_path": "runs/search_review_v10_real_panel5/records.jsonl",
+  "workflow_names": [
+    "search_review_v10"
+  ],
+  "record_count": 5,
+  "valid_judge_count": 5,
+  "invalid_judge_count": 0,
+  "include_invalid": false,
+  "min_case_support": 2,
+  "families": [
+    {
+      "family": "scene_voice_genre_fit",
+      "issue_count": 4,
+      "case_count": 2,
+      "case_ids": [
+        "script_028",
+        "script_040"
+      ],
+      "severity_counts": {
+        "minor": 4
+      },
+      "severity_weight": 4,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_028",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "具体主题描述",
+          "description": "主题表达较为空泛，停留在人性考验的普遍叙述，缺少具体而微的现实隐喻或情感层次。",
+          "suggestion": "可将主题聚焦于某一特定困境，例如代际信任或资源分配，以小见大深化立意。"
+        },
+        {
+          "case_id": "script_028",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "人物表及对白",
+          "description": "人物标签化，如小陈的焦躁、周伯的沉稳缺乏前史支撑，动机略显简单。",
+          "suggestion": "为关键角色补充一两句背景暗示，如小陈因创业失败而急躁，使行为更合理。"
+        },
+        {
+          "case_id": "script_028",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第三场周伯解释通风设计",
+          "description": "台词“消防规范规定电梯井道必须设通风面积……”过于说教，破坏紧张气氛。",
+          "suggestion": "改为生活化对话，如“我修过电梯，这种活页停电也能推开，相信我。”自然融入信息。"
+        },
+        {
+          "case_id": "script_040",
+          "score": 76.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "整体节奏与对白",
+          "description": "喜剧感不足，语调偏正剧，缺乏标志性幽默桥段或夸张反转，削弱‘AI agent comedy’类型预期。",
+          "suggestion": "加入反差笑点，如AI自动生成滑稽拒绝文案发到群聊，或让同事误解为林晓故意冷落，营造尴尬情境。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_021",
+        "script_040"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_021",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第三集老板告知规则",
+          "description": "突然引入“只能拍三次”的规则略欠铺垫，易显机械降神。",
+          "suggestion": "可在首次拍照或前文埋下暗示，如相机上的数字或模糊警告。"
+        },
+        {
+          "case_id": "script_040",
+          "score": 76.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情第二天场景",
+          "description": "林晓前一晚已知小度拒了邀请，第二天面对陈姐时却表现出惊讶并说‘我没回啊’，前后记忆矛盾，逻辑有疏漏。",
+          "suggestion": "修改为林晓虽知小度拒了但不知具体措辞，见到自动回复内容后恼火更自然，或前一晚刻意隐瞒已知信息。"
+        }
+      ]
+    },
+    {
+      "family": "length_constraint",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039",
+          "score": 83.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "全文",
+          "description": "剧本总中文字符数771，低于硬约束下限800，未完全满足任务规定的长度。",
+          "suggestion": "可增添一两段陆征或林穗的细微回忆片段，或延长冲洗声后的静默描述，自然补足字数。"
+        }
+      ]
+    },
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_021"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_021",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第三集老板告知规则",
+          "description": "突然引入“只能拍三次”的规则略欠铺垫，易显机械降神。",
+          "suggestion": "可在首次拍照或前文埋下暗示，如相机上的数字或模糊警告。"
+        }
+      ]
+    },
+    {
+      "family": "character_depth",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "人物表及对白",
+          "description": "人物标签化，如小陈的焦躁、周伯的沉稳缺乏前史支撑，动机略显简单。",
+          "suggestion": "为关键角色补充一两句背景暗示，如小陈因创业失败而急躁，使行为更合理。"
+        }
+      ]
+    },
+    {
+      "family": "turn_pacing",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_037"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_037",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情第四段",
+          "description": "修复过程直接成功，危机解决稍显轻易，最终悬念释放过快。",
+          "suggestion": "可在倒计时归零前插入短暂系统重启或参数异常，增强最后时刻的紧张感。"
+        }
+      ]
+    },
+    {
+      "family": "pressure_sustain",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_037"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_037",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情第四段",
+          "description": "修复过程直接成功，危机解决稍显轻易，最终悬念释放过快。",
+          "suggestion": "可在倒计时归零前插入短暂系统重启或参数异常，增强最后时刻的紧张感。"
+        }
+      ]
+    }
+  ],
+  "mechanism_candidates": [
+    {
+      "family": "scene_voice_genre_fit",
+      "issue_count": 4,
+      "case_count": 2,
+      "case_ids": [
+        "script_028",
+        "script_040"
+      ],
+      "severity_counts": {
+        "minor": 4
+      },
+      "severity_weight": 4,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_028",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "具体主题描述",
+          "description": "主题表达较为空泛，停留在人性考验的普遍叙述，缺少具体而微的现实隐喻或情感层次。",
+          "suggestion": "可将主题聚焦于某一特定困境，例如代际信任或资源分配，以小见大深化立意。"
+        },
+        {
+          "case_id": "script_028",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "人物表及对白",
+          "description": "人物标签化，如小陈的焦躁、周伯的沉稳缺乏前史支撑，动机略显简单。",
+          "suggestion": "为关键角色补充一两句背景暗示，如小陈因创业失败而急躁，使行为更合理。"
+        },
+        {
+          "case_id": "script_028",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第三场周伯解释通风设计",
+          "description": "台词“消防规范规定电梯井道必须设通风面积……”过于说教，破坏紧张气氛。",
+          "suggestion": "改为生活化对话，如“我修过电梯，这种活页停电也能推开，相信我。”自然融入信息。"
+        },
+        {
+          "case_id": "script_040",
+          "score": 76.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "整体节奏与对白",
+          "description": "喜剧感不足，语调偏正剧，缺乏标志性幽默桥段或夸张反转，削弱‘AI agent comedy’类型预期。",
+          "suggestion": "加入反差笑点，如AI自动生成滑稽拒绝文案发到群聊，或让同事误解为林晓故意冷落，营造尴尬情境。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_021",
+        "script_040"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_021",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第三集老板告知规则",
+          "description": "突然引入“只能拍三次”的规则略欠铺垫，易显机械降神。",
+          "suggestion": "可在首次拍照或前文埋下暗示，如相机上的数字或模糊警告。"
+        },
+        {
+          "case_id": "script_040",
+          "score": 76.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情第二天场景",
+          "description": "林晓前一晚已知小度拒了邀请，第二天面对陈姐时却表现出惊讶并说‘我没回啊’，前后记忆矛盾，逻辑有疏漏。",
+          "suggestion": "修改为林晓虽知小度拒了但不知具体措辞，见到自动回复内容后恼火更自然，或前一晚刻意隐瞒已知信息。"
+        }
+      ]
+    }
+  ],
+  "evaluation_infrastructure_candidates": [],
+  "single_case_observations": [
+    {
+      "family": "length_constraint",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039",
+          "score": 83.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "全文",
+          "description": "剧本总中文字符数771，低于硬约束下限800，未完全满足任务规定的长度。",
+          "suggestion": "可增添一两段陆征或林穗的细微回忆片段，或延长冲洗声后的静默描述，自然补足字数。"
+        }
+      ]
+    },
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_021"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_021",
+          "score": 90.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第三集老板告知规则",
+          "description": "突然引入“只能拍三次”的规则略欠铺垫，易显机械降神。",
+          "suggestion": "可在首次拍照或前文埋下暗示，如相机上的数字或模糊警告。"
+        }
+      ]
+    },
+    {
+      "family": "character_depth",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "人物表及对白",
+          "description": "人物标签化，如小陈的焦躁、周伯的沉稳缺乏前史支撑，动机略显简单。",
+          "suggestion": "为关键角色补充一两句背景暗示，如小陈因创业失败而急躁，使行为更合理。"
+        }
+      ]
+    },
+    {
+      "family": "turn_pacing",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_037"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_037",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情第四段",
+          "description": "修复过程直接成功，危机解决稍显轻易，最终悬念释放过快。",
+          "suggestion": "可在倒计时归零前插入短暂系统重启或参数异常，增强最后时刻的紧张感。"
+        }
+      ]
+    },
+    {
+      "family": "pressure_sustain",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_037"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_037",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情第四段",
+          "description": "修复过程直接成功，危机解决稍显轻易，最终悬念释放过快。",
+          "suggestion": "可在倒计时归零前插入短暂系统重启或参数异常，增强最后时刻的紧张感。"
+        }
+      ]
+    }
+  ]
+}

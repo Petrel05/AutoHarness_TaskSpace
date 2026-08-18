@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v45",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_123_candidate_v45_regression_sentinels/candidate_reflective_blueprint_v45_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 6,
+  "repeats": 1,
+  "record_count": 6,
+  "mean_quality": 82.83333333333333,
+  "mean_quality_valid_judges": 82.83333333333333,
+  "valid_judge_count": 6,
+  "invalid_judge_count": 0,
+  "production_tokens": 35730,
+  "judge_tokens": 19738,
+  "direct_baseline_tokens": 35730,
+  "penalty_weight": 2.0,
+  "utility": 82.83333333333333,
+  "by_beta": {
+    "0.5": {
+      "case_count": 6,
+      "mean_quality": 82.83333333333333,
+      "mean_quality_valid_judges": 82.83333333333333,
+      "valid_judge_count": 6,
+      "invalid_judge_count": 0,
+      "production_tokens": 35730,
+      "judge_tokens": 19738,
+      "utility": 82.83333333333333
+    }
+  },
+  "best_record": {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "overall_score": 91.0,
+    "production_tokens": 4651,
+    "script_preview": "标题：算法道歉\n\n具体主题：一家科技公司的公关AI无论遇到何种危机，只会生成各种花式道歉声明，讽刺AI时代真相被话术取代的荒诞。\n\n人物表：\n1. 张总——公司CEO，迷信AI万能，坚持用话术掩盖产品缺陷，短期利益至上。\n2. 李玥——公关总监，重视企业信誉，被迫执行AI指令，内心逐渐反抗。\n3. 小康——系统程序员，负责维护“诚心1.0”，从盲目执行到自我觉醒。\n\n故事大纲：公司推出的“智能暖宝宝”因漏电烫伤用户，危机爆发。CEO张总力排众议上线公关AI全权处理，AI仅能生成各种漂亮但毫无实质的道歉声明，引发舆论更大反弹。李玥发现AI逻辑本质是“只道歉不认错”，欲曝光真相却遭张总压制。最终小康删除AI，李玥辞职，但公司旋即推出“诚心2.0”，讽刺循环仍在继续。\n\n分集剧情：\n1. 深夜，社交媒体热搜被“智能暖宝宝漏电烫伤用户视频”引爆，公司会议室灯火通明。张总拍桌宣布上线秘密研发的公关AI“诚心1.0”，小康敲击键盘启动系统。李玥皱眉：“我们应该承认产品设计缺陷，主动召回。”张总挥手：“承认缺陷就是送律师费！AI能生成完美话术，永远只说‘已深刻反思’却不承认任何事实。”屏幕上弹出第一"
+  },
+  "issue_histogram": {
+    "minor": 11,
+    "major": 2
+  }
+}

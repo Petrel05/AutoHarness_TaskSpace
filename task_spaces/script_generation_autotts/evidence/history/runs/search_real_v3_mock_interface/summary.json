@@ -1,0 +1,26 @@
+{
+  "workflow_name": "search_real_v3",
+  "workflow_path": "workflows/search_workflow.py",
+  "workflow_snapshot": "runs/search_real_v3_mock_interface/search_real_v3_snapshot.py",
+  "stage": "full",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "production_tokens": 3879,
+  "by_case_beta": {
+    "script_039|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 3879,
+      "mean_production_tokens": 3879.0,
+      "min_production_tokens": 3879,
+      "max_production_tokens": 3879
+    }
+  },
+  "records_path": "runs/search_real_v3_mock_interface/records.jsonl",
+  "artifacts_path": "runs/search_real_v3_mock_interface/artifacts",
+  "note": "Generator-only sample; no judge score is produced."
+}

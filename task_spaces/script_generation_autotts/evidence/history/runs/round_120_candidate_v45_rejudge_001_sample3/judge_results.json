@@ -1,0 +1,178 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v45",
+    "script_path": "runs/round_120_candidate_v45_rejudge_001_sample3/scripts/script_001_beta_0p5_sample_01.md",
+    "overall_score": 75.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1946,
+      "completion_tokens": 2106,
+      "total_tokens": 4052
+    },
+    "judge": {
+      "overall_score": 75.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 75.0,
+        "theme_depth": 70.0,
+        "character_depth": 68.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 75.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "无"
+      },
+      "strengths": [
+        "悬念设置扎实，午夜订单谜团持续牵引注意力，便利店场景贴近现实，氛围渲染到位。",
+        "人物关系暗含温情，结尾反转以亲情为解，赋予悬疑事件情感厚度，避免纯理性谜底。",
+        "分集叙事节奏紧凑，四场戏起承转合完整，适合微电影时长，可拍性较强。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第一场与第四场",
+          "description": "第一场说库存少一罐，第四场解释货没少、库存自动恢复，前后矛盾，破坏逻辑可信度。",
+          "suggestion": "统一设定：将库存异常改为系统缺货提醒，但实际货架满，引出订单与库存不符的谜团。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三场至第四场",
+          "description": "母亲测试记忆的转折缺少前期铺垫，反转略显突兀，观众难以提前捕捉微妙暗示。",
+          "suggestion": "在前文加入母亲健忘或询问雇员编号的细节，埋下伏笔，使结局更合理。"
+        }
+      ],
+      "revision_advice": [
+        "修正库存矛盾的逻辑，将“少一罐”改为系统记录与实际不符，匹配结尾的合理解释。",
+        "增加母亲记忆问题的早期暗示，如林姐抱怨母亲忘关灯或重复询问，强化转折铺垫。",
+        "精炼第四场解释性对白，避免过多技术术语，用更温情的方式揭示真相，平衡悬疑与情感。"
+      ],
+      "scoring_rationale": "任务遵循良好，结构完整，悬念有吸引力。但关键逻辑存矛盾（库存前后不一致），反转铺垫不足，导致整体可信度下降。人物和主题有潜力，但表达偏浅。属合格初稿，需修正主要矛盾。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 75,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 75,\n    \"theme_depth\": 70,\n    \"character_depth\": 68,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 75,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"无\"\n  },\n  \"strengths\": [\n    \"悬念设置扎实，午夜订单谜团持续牵引注意力，便利店场景贴近现实，氛围渲染到位。\",\n    \"人物关系暗含温情，结尾反转以亲情为解，赋予悬疑事件情感厚度，避免纯理性谜底。\",\n    \"分集叙事节奏紧凑，四场戏起承转合完整，适合微电影时长，可拍性较强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第一场与第四场\",\n      \"description\": \"第一场说库存少一罐，第四场解释货没少、库存自动恢复，前后矛盾，破坏逻辑可信度。\",\n      \"suggestion\": \"统一设定：将库存异常改为系统缺货提醒，但实际货架满，引出订单与库存不符的谜团。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场至第四场\",\n      \"description\": \"母亲测试记忆的转折缺少前期铺垫，反转略显突兀，观众难以提前捕捉微妙暗示。\",\n      \"suggestion\": \"在前文加入母亲健忘或询问雇员编号的细节，埋下伏笔，使结局更合理。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"修正库存矛盾的逻辑，将“少一罐”改为系统记录与实际不符，匹配结尾的合理解释。\",\n    \"增加母亲记忆问题的早期暗示，如林姐抱怨母亲忘关灯或重复询问，强化转折铺垫。\",\n    \"精炼第四场解释性对白，避免过多技术术语，用更温情的方式揭示真相，平衡悬疑与情感。\"\n  ],\n  \"scoring_rationale\": \"任务遵循良好，结构完整，悬念有吸引力。但关键逻辑存矛盾（库存前后不一致），反转铺垫不足，导致整体可信度下降。人物和主题有潜力，但表达偏浅。属合格初稿，需修正主要矛盾。\"\n}"
+  },
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v45",
+    "script_path": "runs/round_120_candidate_v45_rejudge_001_sample3/scripts/script_001_beta_0p5_sample_02.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1937,
+      "completion_tokens": 2121,
+      "total_tokens": 4058
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 80.0,
+        "character_depth": 85.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 88.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "长度约1200字，元素齐全，输出格式规范。"
+      },
+      "strengths": [
+        "完整回应硬约束，体裁、元素、输出项均无遗漏，任务完成度高。",
+        "梦游症解释巧妙，将自动下单、取货与失忆串联，反转合理有铺垫。",
+        "五段式结构起承转合清晰，从谜团到解决节奏稳健，人物关系有层次。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三段冲突升级",
+          "description": "老陈突然从店外冲进，暗示他也在观察，但前文缺少伏笔，巧合感较强。",
+          "suggestion": "可在前文增加老陈不放心小林、表示会暗中查看的对话或细节。"
+        }
+      ],
+      "revision_advice": [
+        "铺垫老陈的暗中观察，使第三段出场更自然，减少解释性巧合。",
+        "细化监控死角与取货动作的空间关系，让阿杰弯腰取货躲过监控更可信。"
+      ],
+      "scoring_rationale": "各维度均衡良好：任务严格遵循，逻辑因果合理，反转铺垫到位，人物动机明确，结构完整。轻度不足在局部巧合感与细节可信度，但不影响整体质量。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 80,\n    \"character_depth\": 85,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 88\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"长度约1200字，元素齐全，输出格式规范。\"\n  },\n  \"strengths\": [\n    \"完整回应硬约束，体裁、元素、输出项均无遗漏，任务完成度高。\",\n    \"梦游症解释巧妙，将自动下单、取货与失忆串联，反转合理有铺垫。\",\n    \"五段式结构起承转合清晰，从谜团到解决节奏稳健，人物关系有层次。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段冲突升级\",\n      \"description\": \"老陈突然从店外冲进，暗示他也在观察，但前文缺少伏笔，巧合感较强。\",\n      \"suggestion\": \"可在前文增加老陈不放心小林、表示会暗中查看的对话或细节。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"铺垫老陈的暗中观察，使第三段出场更自然，减少解释性巧合。\",\n    \"细化监控死角与取货动作的空间关系，让阿杰弯腰取货躲过监控更可信。\"\n  ],\n  \"scoring_rationale\": \"各维度均衡良好：任务严格遵循，逻辑因果合理，反转铺垫到位，人物动机明确，结构完整。轻度不足在局部巧合感与细节可信度，但不影响整体质量。\"\n}"
+  },
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v45",
+    "script_path": "runs/round_120_candidate_v45_rejudge_001_sample3/scripts/script_001_beta_0p5_sample_03.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1779,
+      "completion_tokens": 3815,
+      "total_tokens": 5594
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 80.0,
+        "character_depth": 85.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 88.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "长度978字，格式完整，必备元素齐全。"
+      },
+      "strengths": [
+        "结构层次清晰，标题、主题、人物表、大纲、分集剧情完整，起承转合流畅。",
+        "订单谜团的解释合理，利用系统漏洞下单后取消的设定有现实依据，因果链完整。",
+        "对白简洁有力，场景动作描述具体，适合微电影拍摄，结尾画面感强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第一场店长指控",
+          "description": "库存未少，店长仅凭监控中小陈走向货架就认定偷窃，怀疑逻辑稍弱。",
+          "suggestion": "可增加店长发现其他间接证据（如小陈近期经济压力），使怀疑更合理。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表",
+          "description": "人物表直接写明王先生是前店员并设下陷阱，提前剧透真凶，削弱悬念。",
+          "suggestion": "人物表可模糊处理，如“神秘人”，在剧情中逐步揭示身份。"
+        },
+        {
+          "severity": "minor",
+          "location": "主题表达",
+          "description": "主题“信任破裂”通过台词直接说出，略显直白，缺乏更深层的社会隐喻。",
+          "suggestion": "可通过细节（如订单纸屑飘走）强化象征，避免人物直接点明主题。"
+        }
+      ],
+      "revision_advice": [
+        "调整人物表，隐藏王先生真实身份，增强悬疑感。",
+        "补充店长怀疑的细节铺垫，让冲突更自然。",
+        "深化主题，用意象而非台词传递“信任与不公”的反思。"
+      ],
+      "scoring_rationale": "剧本严格遵循任务要求，逻辑因果清晰，结构完整，对白可拍性强。主要扣分点在于人物表剧透削弱悬念，店长怀疑动机稍显单薄，主题表达可更含蓄。整体为良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 80,\n    \"character_depth\": 85,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 88,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"长度978字，格式完整，必备元素齐全。\"\n  },\n  \"strengths\": [\n    \"结构层次清晰，标题、主题、人物表、大纲、分集剧情完整，起承转合流畅。\",\n    \"订单谜团的解释合理，利用系统漏洞下单后取消的设定有现实依据，因果链完整。\",\n    \"对白简洁有力，场景动作描述具体，适合微电影拍摄，结尾画面感强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第一场店长指控\",\n      \"description\": \"库存未少，店长仅凭监控中小陈走向货架就认定偷窃，怀疑逻辑稍弱。\",\n      \"suggestion\": \"可增加店长发现其他间接证据（如小陈近期经济压力），使怀疑更合理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表\",\n      \"description\": \"人物表直接写明王先生是前店员并设下陷阱，提前剧透真凶，削弱悬念。\",\n      \"suggestion\": \"人物表可模糊处理，如“神秘人”，在剧情中逐步揭示身份。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"主题表达\",\n      \"description\": \"主题“信任破裂”通过台词直接说出，略显直白，缺乏更深层的社会隐喻。\",\n      \"suggestion\": \"可通过细节（如订单纸屑飘走）强化象征，避免人物直接点明主题。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"调整人物表，隐藏王先生真实身份，增强悬疑感。\",\n    \"补充店长怀疑的细节铺垫，让冲突更自然。\",\n    \"深化主题，用意象而非台词传递“信任与不公”的反思。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循任务要求，逻辑因果清晰，结构完整，对白可拍性强。主要扣分点在于人物表剧透削弱悬念，店长怀疑动机稍显单薄，主题表达可更含蓄。整体为良好初稿。\"\n}"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "workflow_name": "long30_v16_role_sections_final_reconcile",
+  "workflow_path": "workflows/long30_v16_role_sections_final_reconcile_workflow.py",
+  "workflow_snapshot": "runs/long30_v17c_repair_loop_two_types/workflow_snapshot.py",
+  "workflow_dependencies": [
+    {
+      "attribute": "_contract_engine",
+      "workflow_name": "long30_v17_planning_contract",
+      "source_path": "/Users/apple/Desktop/code/summer2026/ScripTTS_auto/workflows/long30_v17_contract_workflow.py",
+      "snapshot_path": "runs/long30_v17c_repair_loop_two_types/workflow_dependencies/contract_engine__long30_v17_contract_workflow.py"
+    }
+  ],
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v17c_repair_loop_two_types/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_039b_30ep_table_30years",
+    "script_040b_30ep_android_life"
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 2,
+  "mean_quality": 86.5,
+  "mean_quality_valid_judges": 86.5,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 504456,
+  "judge_tokens": 38115,
+  "records_path": "runs/long30_v17c_repair_loop_two_types/records.jsonl",
+  "judge_results_path": "runs/long30_v17c_repair_loop_two_types/judge_results.json",
+  "scripts_path": "runs/long30_v17c_repair_loop_two_types/scripts",
+  "llm_checkpoint_path": "runs/long30_v17c_repair_loop_two_types/llm_checkpoint.jsonl",
+  "stage_events_path": "runs/long30_v17c_repair_loop_two_types/stage_events.jsonl",
+  "stage_outputs_path": "runs/long30_v17c_repair_loop_two_types/stage_outputs",
+  "live_monitor_path": "runs/long30_v17c_repair_loop_two_types/live.html",
+  "review_index_path": "runs/long30_v17c_repair_loop_two_types/review_index.html",
+  "review_index_markdown_path": "runs/long30_v17c_repair_loop_two_types/review_index.md",
+  "diagnostics_path": "runs/long30_v17c_repair_loop_two_types/diagnostics.html",
+  "diagnostics_markdown_path": "runs/long30_v17c_repair_loop_two_types/diagnostics.md",
+  "diagnostics_json_path": "runs/long30_v17c_repair_loop_two_types/diagnostics.json",
+  "batch_reviews_path": "runs/long30_v17c_repair_loop_two_types/batch_reviews",
+  "reflection_path": "runs/long30_v17c_repair_loop_two_types/reflection.md",
+  "reflection_template_path": "runs/long30_v17c_repair_loop_two_types/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 86.5,
+      "mean_quality_valid_judges": 86.5,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 504456,
+      "judge_tokens": 38115,
+      "utility": 86.5
+    }
+  },
+  "best_record": {
+    "case_id": "script_040b_30ep_android_life",
+    "beta": 0.5,
+    "overall_score": 91.0,
+    "production_tokens": 219234,
+    "script_preview": "标题：凡躯\n\n具体主题：仿生人出逃后以人类身份度过一生的伦理代价与自我选择\n\n人物表：\n- 林深：主角，仿生人K-7，出逃后化名林深；外观为二十多岁男性，可替换仿生皮肤，内置存储芯片，需定期充电与数据维护，情感模块初始为学习态；关系/轨迹：从生存本能→模仿伪装→建立真实情感→面对记忆衰减与身份暴露危机→最终接受有期限的人生 {'relation': '恋人', 'target': '苏晚'}；{'relation': '好友', 'target': '陈宇'}；{'relation': '追踪者', 'target': '赵铮'}\n- 苏晚：人类女性，图书馆管理员，林深的恋人；28岁，温和细心，有轻微社恐，喜欢阅读推理小说，对逻辑细节敏感；关系/轨迹：从偶然结识→产生好感→察觉疑点→发现真相→选择包容并陪伴到最后 {'relation': '恋人', 'target': '林深'}\n- 陈宇：人类男性，林深在快递站工作的同事兼室友；30岁，务实直率，警惕性高，曾因工伤失去左手小指，对机械很熟悉；关系/轨迹：从普通同事→产生怀疑→暗中调查→面对真相→成为保护林深的盟友 {'relatio"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 3
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

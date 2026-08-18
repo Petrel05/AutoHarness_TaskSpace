@@ -1,0 +1,12 @@
+{
+  "source_records": "runs/panel5_search_v1_samples_complete/records.jsonl",
+  "record_count": 5,
+  "mean_quality": 81.8,
+  "mean_quality_valid_judges": 81.8,
+  "valid_judge_count": 5,
+  "invalid_judge_count": 0,
+  "production_tokens": 75963,
+  "judge_tokens": 15913,
+  "records_path": "runs/panel5_search_v1_judged/records.jsonl",
+  "judge_results_path": "runs/panel5_search_v1_judged/judge_results.json"
+}

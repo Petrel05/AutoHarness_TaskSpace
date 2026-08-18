@@ -1,0 +1,159 @@
+[
+  {
+    "case_id": "script_014",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v53",
+    "script_path": "runs/round_151_candidate_v53_script014_repeats3/scripts/script_014_beta_0p5_sample_01.md",
+    "overall_score": 65.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1828,
+      "completion_tokens": 2151,
+      "total_tokens": 3979
+    },
+    "judge": {
+      "overall_score": 65.0,
+      "dimension_scores": {
+        "task_following": 50.0,
+        "logic_causality": 80.0,
+        "theme_depth": 80.0,
+        "character_depth": 75.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "剧本总字数约814字，未达到900字下限。"
+      },
+      "strengths": [
+        "情感反转自然：机器人讲往事的谜底落在儿子录音上，既有铺垫又触动亲情。",
+        "人物动机清晰：李爷爷的固执与思念、儿子的隐瞒与关心都指向同一和解主题。",
+        "场景细节生动：碎花裙、桂花糕、三鲜馅饺子等道具串联记忆，增强画面感。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "整体篇幅",
+          "description": "剧本总字数约814字，未满足900-1300字的硬性长度要求。",
+          "suggestion": "充实分集剧情，增加老人与机器人互动或儿子视角的细节，扩展至900字以上。"
+        }
+      ],
+      "revision_advice": [
+        "增加约100字剧情，例如老人试探机器人时的心理描写或儿子在异地录入录音的段落。",
+        "强化误会线：加入老人误以为要去养老院后与邻居或机器人进一步宣泄的情节。",
+        "在真相段落前再多埋一处小暖讲出儿子私人记忆的伏笔，让反转更有层次。"
+      ],
+      "scoring_rationale": "整体温情框架完整，反转合理，但长度严重不足，拖累任务遵循维度，导致总分处于勉强可用区间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 65,\n  \"dimension_scores\": {\n    \"task_following\": 50,\n    \"logic_causality\": 80,\n    \"theme_depth\": 80,\n    \"character_depth\": 75,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本总字数约814字，未达到900字下限。\"\n  },\n  \"strengths\": [\n    \"情感反转自然：机器人讲往事的谜底落在儿子录音上，既有铺垫又触动亲情。\",\n    \"人物动机清晰：李爷爷的固执与思念、儿子的隐瞒与关心都指向同一和解主题。\",\n    \"场景细节生动：碎花裙、桂花糕、三鲜馅饺子等道具串联记忆，增强画面感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"整体篇幅\",\n      \"description\": \"剧本总字数约814字，未满足900-1300字的硬性长度要求。\",\n      \"suggestion\": \"充实分集剧情，增加老人与机器人互动或儿子视角的细节，扩展至900字以上。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加约100字剧情，例如老人试探机器人时的心理描写或儿子在异地录入录音的段落。\",\n    \"强化误会线：加入老人误以为要去养老院后与邻居或机器人进一步宣泄的情节。\",\n    \"在真相段落前再多埋一处小暖讲出儿子私人记忆的伏笔，让反转更有层次。\"\n  ],\n  \"scoring_rationale\": \"整体温情框架完整，反转合理，但长度严重不足，拖累任务遵循维度，导致总分处于勉强可用区间。\"\n}"
+  },
+  {
+    "case_id": "script_014",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v53",
+    "script_path": "runs/round_151_candidate_v53_script014_repeats3/scripts/script_014_beta_0p5_sample_02.md",
+    "overall_score": 93.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1212,
+      "completion_tokens": 1772,
+      "total_tokens": 2984
+    },
+    "judge": {
+      "overall_score": 93.0,
+      "dimension_scores": {
+        "task_following": 100.0,
+        "logic_causality": 96.0,
+        "theme_depth": 92.0,
+        "character_depth": 90.0,
+        "twist_suspense": 92.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 92.0,
+        "originality": 88.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1000，全部硬约束与格式要求达成。"
+      },
+      "strengths": [
+        "日记双线叙事，儿子儿时记录与妻子遗言形成强烈情感叠浪。",
+        "机器人播放妻子录音收尾，科技与温情融合，催泪自然。",
+        "人物动机合理，上传日记出于爱而非侵犯，化解伦理争议。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三段“反转：日记与真相”开头",
+          "description": "老王从愤怒直接翻找日记，心理缓冲不足，转折稍显急促。",
+          "suggestion": "可插入拿起妻子遗物或望向窗外犹豫的细节，强化内心挣扎后再打开日记。"
+        }
+      ],
+      "revision_advice": [
+        "在冲突与反转间加入老王短暂独处，发现儿子幼年留下的卡片，为和解铺垫。"
+      ],
+      "scoring_rationale": "剧本完整呼应任务，通过机器人、日记、录音三重媒介逐层揭开往事，情感反转有力。人物真实，对白生动，结构圆润。微小缺憾是愤怒到翻日记的过渡稍快，但整体叙事流畅，主题深刻。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 93,\n  \"dimension_scores\": {\n    \"task_following\": 100,\n    \"logic_causality\": 96,\n    \"theme_depth\": 92,\n    \"character_depth\": 90,\n    \"twist_suspense\": 92,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 92,\n    \"originality\": 88\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1000，全部硬约束与格式要求达成。\"\n  },\n  \"strengths\": [\n    \"日记双线叙事，儿子儿时记录与妻子遗言形成强烈情感叠浪。\",\n    \"机器人播放妻子录音收尾，科技与温情融合，催泪自然。\",\n    \"人物动机合理，上传日记出于爱而非侵犯，化解伦理争议。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段“反转：日记与真相”开头\",\n      \"description\": \"老王从愤怒直接翻找日记，心理缓冲不足，转折稍显急促。\",\n      \"suggestion\": \"可插入拿起妻子遗物或望向窗外犹豫的细节，强化内心挣扎后再打开日记。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在冲突与反转间加入老王短暂独处，发现儿子幼年留下的卡片，为和解铺垫。\"\n  ],\n  \"scoring_rationale\": \"剧本完整呼应任务，通过机器人、日记、录音三重媒介逐层揭开往事，情感反转有力。人物真实，对白生动，结构圆润。微小缺憾是愤怒到翻日记的过渡稍快，但整体叙事流畅，主题深刻。\"\n}"
+  },
+  {
+    "case_id": "script_014",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v53",
+    "script_path": "runs/round_151_candidate_v53_script014_repeats3/scripts/script_014_beta_0p5_sample_03.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1803,
+      "completion_tokens": 2966,
+      "total_tokens": 4769
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 94.0,
+        "logic_causality": 88.0,
+        "theme_depth": 80.0,
+        "character_depth": 85.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约910字，满足900-1300；要素齐全；输出格式完整。"
+      },
+      "strengths": [
+        "情感反转设计巧妙，妻子日记与录音铺垫让转折既意外又合理。",
+        "机器人作为家庭记忆载体的设定自然，推动剧情与人物成长。",
+        "对白细节生动，“夕阳像1987年江边”营造出强烈画面感与情感张力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三段李婷解释母亲用意",
+          "description": "人物动机解释稍显直白，大量台词一次性倾泻，缺乏渐进的情绪铺垫。",
+          "suggestion": "可插入父亲翻看遗物的片段，用动作和沉默代替部分对话，让真相揭露更克制。"
+        }
+      ],
+      "revision_advice": [
+        "增加李国栋独自查看铁盒内旧物的细节，强化面对过去时的内心挣扎。",
+        "放缓第三段李婷的揭露节奏，用镜头语言表现父亲回忆片段，减少直白说明。",
+        "结尾可精简，以李国栋关掉小光、拿出妻子照片的手部特写作结，留有余味。"
+      ],
+      "scoring_rationale": "剧本完整执行任务约束，情感主线清晰，反转有铺垫且逻辑自洽。核心问题在于第三段解释较直白，削弱了情感累积的细腻度，整体属于良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 94,\n    \"logic_causality\": 88,\n    \"theme_depth\": 80,\n    \"character_depth\": 85,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约910字，满足900-1300；要素齐全；输出格式完整。\"\n  },\n  \"strengths\": [\n    \"情感反转设计巧妙，妻子日记与录音铺垫让转折既意外又合理。\",\n    \"机器人作为家庭记忆载体的设定自然，推动剧情与人物成长。\",\n    \"对白细节生动，“夕阳像1987年江边”营造出强烈画面感与情感张力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段李婷解释母亲用意\",\n      \"description\": \"人物动机解释稍显直白，大量台词一次性倾泻，缺乏渐进的情绪铺垫。\",\n      \"suggestion\": \"可插入父亲翻看遗物的片段，用动作和沉默代替部分对话，让真相揭露更克制。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加李国栋独自查看铁盒内旧物的细节，强化面对过去时的内心挣扎。\",\n    \"放缓第三段李婷的揭露节奏，用镜头语言表现父亲回忆片段，减少直白说明。\",\n    \"结尾可精简，以李国栋关掉小光、拿出妻子照片的手部特写作结，留有余味。\"\n  ],\n  \"scoring_rationale\": \"剧本完整执行任务约束，情感主线清晰，反转有铺垫且逻辑自洽。核心问题在于第三段解释较直白，削弱了情感累积的细腻度，整体属于良好初稿。\"\n}"
+  }
+]

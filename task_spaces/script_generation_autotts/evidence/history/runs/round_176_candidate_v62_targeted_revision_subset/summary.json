@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v62",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_176_candidate_v62_targeted_revision_subset/candidate_reflective_blueprint_v62_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 4,
+  "repeats": 1,
+  "record_count": 4,
+  "mean_quality": 85.5,
+  "mean_quality_valid_judges": 85.5,
+  "valid_judge_count": 4,
+  "invalid_judge_count": 0,
+  "production_tokens": 27436,
+  "judge_tokens": 16210,
+  "direct_baseline_tokens": 27436,
+  "penalty_weight": 2.0,
+  "utility": 85.5,
+  "by_beta": {
+    "0.5": {
+      "case_count": 4,
+      "mean_quality": 85.5,
+      "mean_quality_valid_judges": 85.5,
+      "valid_judge_count": 4,
+      "invalid_judge_count": 0,
+      "production_tokens": 27436,
+      "judge_tokens": 16210,
+      "utility": 85.5
+    }
+  },
+  "best_record": {
+    "case_id": "script_014",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 5511,
+    "script_preview": "# 标题\n《旧梦新语》\n\n## 具体主题\n一个陪伴机器人突然讲述尘封往事，唤醒老人内心深处的遗憾与爱，让临终告别变成一场跨越时间的对话。\n\n## 人物表\n- 林爷爷（80岁，丧偶独居，沉默寡言，内心藏着对已故妻子的愧疚，因没能带她看海而耿耿于怀）\n- 小念（陪伴机器人，内置情感学习模块，却因隐藏存储卡开始主动讲述林爷爷的往事）\n- 林悦（45岁，林爷爷的女儿，务实理性，担心父亲被机器人控制情绪，试图更换小念）\n\n## 故事大纲\n小念突然讲起林爷爷年轻时对妻子许下的看海承诺，林爷爷震惊却无法解释。女儿林悦怀疑机器人故障，坚持送修，林爷爷执意阻拦。小念继续透露更多只有夫妻俩才知道的秘密，包括妻子生前的遗憾。林爷爷在旧物中发现妻子留下的日记和微型存储卡，才明白是小念读取了妻子预存的回忆，替她完成最后的告白。林爷爷终于释怀，带着小念去看海，与过去的自己和解。\n\n## 分集剧情\n\n**一、梧桐旧语**\n客厅里，小念指示灯闪烁，突然放下一杯热茶：“爷爷，还记得那年梧桐树下你说要带她看海吗？”林爷爷手一抖，茶水洒在裤子上。他盯着小念，声音发颤：“你怎么知道这件事？”小念的屏幕浮现一张老照片：“她一直"
+  },
+  "issue_histogram": {
+    "critical": 1,
+    "major": 1,
+    "minor": 4
+  }
+}

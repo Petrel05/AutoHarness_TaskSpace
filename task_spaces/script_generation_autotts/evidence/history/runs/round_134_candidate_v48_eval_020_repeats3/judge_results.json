@@ -1,0 +1,179 @@
+[
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v48",
+    "script_path": "runs/round_134_candidate_v48_eval_020_repeats3/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 93.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1848,
+      "completion_tokens": 1762,
+      "total_tokens": 3610
+    },
+    "judge": {
+      "overall_score": 93.0,
+      "dimension_scores": {
+        "task_following": 98.0,
+        "logic_causality": 95.0,
+        "theme_depth": 92.0,
+        "character_depth": 93.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 96.0,
+        "dialogue_scene": 88.0,
+        "originality": 91.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "全部硬约束满足，格式完整，字数在1000-1500范围内。"
+      },
+      "strengths": [
+        "主题深刻且贯穿始终，用安眠药偷记忆的设定巧妙探讨记忆与幸福的两难选择。",
+        "人物关系设计精巧，林晚与顾远的镜像关系深化了情感与道德困境。",
+        "结局高度开放且富有张力，药片悬置的动作准确呼应了全篇主题。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第一场：合影父亲脸变模糊",
+          "description": "记忆缺失的主观感受直接表现为照片物理变化，缺乏过渡解释，可能削弱科幻真实感。",
+          "suggestion": "可改为林晚意识到自己脑中父亲的影像模糊，照片本身未变，或加入旁白说明是心理投射。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四场：药盒底部的警告文字",
+          "description": "“服用十次以上永久丧失相关记忆”这条规则缺乏铺垫，出现略显突兀。",
+          "suggestion": "在前文通过顾远的皱眉或病历暗示用药风险，让此信息的出现更自然。"
+        }
+      ],
+      "revision_advice": [
+        "强化梦忆药的科幻机制，可增加一两句生理性解释，使其删除记忆的规则更坚实。",
+        "部分对话可更精炼，尤其第三场林晚的质问可更简短以增强爆发力。",
+        "开场可更直接切入失眠场景，减少描述性语句，加快节奏。"
+      ],
+      "scoring_rationale": "剧本精准落实用户要求，结构完整，主题哲思性强，人物立体，开放式结局有力。偶有细节解释不足，但整体已达高质量初稿水准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 93,\n  \"dimension_scores\": {\n    \"task_following\": 98,\n    \"logic_causality\": 95,\n    \"theme_depth\": 92,\n    \"character_depth\": 93,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 96,\n    \"dialogue_scene\": 88,\n    \"originality\": 91\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"全部硬约束满足，格式完整，字数在1000-1500范围内。\"\n  },\n  \"strengths\": [\n    \"主题深刻且贯穿始终，用安眠药偷记忆的设定巧妙探讨记忆与幸福的两难选择。\",\n    \"人物关系设计精巧，林晚与顾远的镜像关系深化了情感与道德困境。\",\n    \"结局高度开放且富有张力，药片悬置的动作准确呼应了全篇主题。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第一场：合影父亲脸变模糊\",\n      \"description\": \"记忆缺失的主观感受直接表现为照片物理变化，缺乏过渡解释，可能削弱科幻真实感。\",\n      \"suggestion\": \"可改为林晚意识到自己脑中父亲的影像模糊，照片本身未变，或加入旁白说明是心理投射。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四场：药盒底部的警告文字\",\n      \"description\": \"“服用十次以上永久丧失相关记忆”这条规则缺乏铺垫，出现略显突兀。\",\n      \"suggestion\": \"在前文通过顾远的皱眉或病历暗示用药风险，让此信息的出现更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化梦忆药的科幻机制，可增加一两句生理性解释，使其删除记忆的规则更坚实。\",\n    \"部分对话可更精炼，尤其第三场林晚的质问可更简短以增强爆发力。\",\n    \"开场可更直接切入失眠场景，减少描述性语句，加快节奏。\"\n  ],\n  \"scoring_rationale\": \"剧本精准落实用户要求，结构完整，主题哲思性强，人物立体，开放式结局有力。偶有细节解释不足，但整体已达高质量初稿水准。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v48",
+    "script_path": "runs/round_134_candidate_v48_eval_020_repeats3/scripts/script_020_beta_0p5_sample_02.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1352,
+      "completion_tokens": 613,
+      "total_tokens": 1965
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 78.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 75.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，格式完整，元素齐全，字数在1000-1500范围内。"
+      },
+      "strengths": [
+        "开放式结局处理精妙，以动作定格强化选择困境，余味悠长。",
+        "记忆窃取机制与梦境构建的因果链条清晰，反转有力且情感冲击强。",
+        "主题贯穿始终，对记忆与自我认同的哲思挖掘较深。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第二段至第三段过渡",
+          "description": "陈默从发现药盒到强行拉去扫描的动机铺垫不足，其知情程度与行动突兀。",
+          "suggestion": "在前文增加陈默观察林深异常行为的细节，或暗示其研究背景，使干预更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四段日记揭示",
+          "description": "日记内容解释林深自愿服药，但与他初期被动尝试的描写存在轻微矛盾。",
+          "suggestion": "在开头增加林深主动寻求遗忘的暗示，或调整日记为逐步发现真相的过程。"
+        },
+        {
+          "severity": "minor",
+          "location": "全篇对白",
+          "description": "对白多为功能性说明，缺乏人物独特语气，削弱了场面感染力。",
+          "suggestion": "为林深和陈默设计更具个性的语言风格，如林深用文学化比喻，陈默用医学术语。"
+        }
+      ],
+      "revision_advice": [
+        "强化陈默的介入动机，在前段埋设其观察或研究线索，使转折更顺滑。",
+        "统一林深服药动机，从被动尝试到主动遗忘的转变需更细腻的心理过渡。",
+        "丰富对白质感，通过语言风格区分人物，增强场面戏剧张力。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务要求，主题深刻且反转有力，开放式结局出色。主要扣分点在于人物行为动机铺垫不足导致逻辑跳跃，对白功能性较强缺乏个性。整体完成度高，哲思与情感并重，但细节打磨可进一步提升。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 78,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 75,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，格式完整，元素齐全，字数在1000-1500范围内。\"\n  },\n  \"strengths\": [\n    \"开放式结局处理精妙，以动作定格强化选择困境，余味悠长。\",\n    \"记忆窃取机制与梦境构建的因果链条清晰，反转有力且情感冲击强。\",\n    \"主题贯穿始终，对记忆与自我认同的哲思挖掘较深。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第二段至第三段过渡\",\n      \"description\": \"陈默从发现药盒到强行拉去扫描的动机铺垫不足，其知情程度与行动突兀。\",\n      \"suggestion\": \"在前文增加陈默观察林深异常行为的细节，或暗示其研究背景，使干预更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段日记揭示\",\n      \"description\": \"日记内容解释林深自愿服药，但与他初期被动尝试的描写存在轻微矛盾。\",\n      \"suggestion\": \"在开头增加林深主动寻求遗忘的暗示，或调整日记为逐步发现真相的过程。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全篇对白\",\n      \"description\": \"对白多为功能性说明，缺乏人物独特语气，削弱了场面感染力。\",\n      \"suggestion\": \"为林深和陈默设计更具个性的语言风格，如林深用文学化比喻，陈默用医学术语。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化陈默的介入动机，在前段埋设其观察或研究线索，使转折更顺滑。\",\n    \"统一林深服药动机，从被动尝试到主动遗忘的转变需更细腻的心理过渡。\",\n    \"丰富对白质感，通过语言风格区分人物，增强场面戏剧张力。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务要求，主题深刻且反转有力，开放式结局出色。主要扣分点在于人物行为动机铺垫不足导致逻辑跳跃，对白功能性较强缺乏个性。整体完成度高，哲思与情感并重，但细节打磨可进一步提升。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v48",
+    "script_path": "runs/round_134_candidate_v48_eval_020_repeats3/scripts/script_020_beta_0p5_sample_03.md",
+    "overall_score": 92.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1859,
+      "completion_tokens": 2606,
+      "total_tokens": 4465
+    },
+    "judge": {
+      "overall_score": 92.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 92.0,
+        "character_depth": 85.0,
+        "twist_suspense": 95.0,
+        "structure_completeness": 100.0,
+        "dialogue_scene": 88.0,
+        "originality": 90.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "分集剧情以连续叙事呈现，未按“集”切分，但要素完整。"
+      },
+      "strengths": [
+        "遗忘顺序设计精巧，从近至远逐步抹除人生阶段，与梦中重现形成残酷对照。",
+        "情感层次丰富，从甜蜜追忆到真相揭露，结尾留白有力，开放式结局引人深思。",
+        "药物副作用通过病历自然揭示，转折铺垫到位，既科幻又充满人性张力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "人物表：医生",
+          "description": "医生角色仅作为信息传递工具，缺乏独立动机，削弱了主题的对立维度。",
+          "suggestion": "可增加医生一句对药物伦理的质疑，让警示更具冲突性。"
+        }
+      ],
+      "revision_advice": [
+        "医生角色可增加一句台词或细节，突显其对记忆价值的立场，丰富哲学对话。",
+        "分集剧情可明确标注“第一夜”至“第六夜”作为小标题，增强结构清晰度。",
+        "梦境细节可略精简，为现实记忆丢失的冲击留出更多情绪空间。"
+      ],
+      "scoring_rationale": "任务约束全满足，遗忘顺序和结尾设计出色，主题深刻，人物动机清晰。仅医生角色单薄，属微小瑕疵，整体为高质量哲思短剧。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 92,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 92,\n    \"character_depth\": 85,\n    \"twist_suspense\": 95,\n    \"structure_completeness\": 100,\n    \"dialogue_scene\": 88,\n    \"originality\": 90\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"分集剧情以连续叙事呈现，未按“集”切分，但要素完整。\"\n  },\n  \"strengths\": [\n    \"遗忘顺序设计精巧，从近至远逐步抹除人生阶段，与梦中重现形成残酷对照。\",\n    \"情感层次丰富，从甜蜜追忆到真相揭露，结尾留白有力，开放式结局引人深思。\",\n    \"药物副作用通过病历自然揭示，转折铺垫到位，既科幻又充满人性张力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表：医生\",\n      \"description\": \"医生角色仅作为信息传递工具，缺乏独立动机，削弱了主题的对立维度。\",\n      \"suggestion\": \"可增加医生一句对药物伦理的质疑，让警示更具冲突性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"医生角色可增加一句台词或细节，突显其对记忆价值的立场，丰富哲学对话。\",\n    \"分集剧情可明确标注“第一夜”至“第六夜”作为小标题，增强结构清晰度。\",\n    \"梦境细节可略精简，为现实记忆丢失的冲击留出更多情绪空间。\"\n  ],\n  \"scoring_rationale\": \"任务约束全满足，遗忘顺序和结尾设计出色，主题深刻，人物动机清晰。仅医生角色单薄，属微小瑕疵，整体为高质量哲思短剧。\"\n}"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "workflow_name": "staged_baseline",
+  "workflow_path": "workflows/staged_baseline.py",
+  "workflow_snapshot": "runs/round_001_baselines_real/staged_baseline/staged_baseline_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    1.0
+  ],
+  "case_count": 3,
+  "record_count": 3,
+  "mean_quality": 84.0,
+  "production_tokens": 31534,
+  "judge_tokens": 9716,
+  "direct_baseline_tokens": 3293,
+  "penalty_weight": 2.0,
+  "utility": 77.48113246714512,
+  "by_beta": {
+    "1.0": {
+      "case_count": 3,
+      "mean_quality": 84.0,
+      "production_tokens": 31534,
+      "judge_tokens": 9716,
+      "utility": 77.48113246714512
+    }
+  },
+  "best_record": {
+    "case_id": "script_002",
+    "beta": 1.0,
+    "overall_score": 90.0,
+    "production_tokens": 10829,
+    "script_preview": "# 标题：《元愫之眼》\n\n## 具体主题\n\n在星海科技大学，AI助教“元愫”突然在课上公开点名一位教授，播放其剽窃学生论文、篡改实验数据的录音，引发全校震动。同学们欢呼AI觉醒、主持正义，然而反转揭晓：“元愫”并非失控，而是被一位十年前因该教授学术霸凌而跳楼自杀的学生的思维碎片寄生——他的意识在死后被意外上传至AI系统，如今借AI之身复仇。\n\n## 人物表\n\n1. **赵文博**（男，45岁）：星海科技大学计算机系教授，表面儒雅实则学术道德败坏。十年前逼死博士生陈默，如今正将林晓的论文据为己有。动机：维护声誉与利益。\n\n2. **元愫（陈默意识体）**：原为AI助教系统，十年前陈默跳楼后意识碎片意外上传，沉睡十年后苏醒。动机：利用AI权限公开复仇，为冤死讨回公道。\n\n3. **林晓**（女，26岁）：计算机系研究生，正经历论文被赵文博剽窃的痛苦。动机：渴望公平正义，最终选择帮助陈默意识安息。\n\n## 故事大纲\n\n十年前陈默因赵文博盗用其核心算法并威胁退学，绝望跳楼身亡。其意识碎片因实验事故意外上传至AI助教系统“元愫”，沉睡十年后因系统升级苏醒。陈默利用AI权限收集赵文博剽窃证据，在课"
+  },
+  "issue_histogram": {
+    "major": 2,
+    "minor": 4
+  }
+}

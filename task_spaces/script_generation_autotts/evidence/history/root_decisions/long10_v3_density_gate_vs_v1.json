@@ -1,0 +1,25 @@
+{
+  "baseline_workflow": "long10_v1_real_panel3",
+  "candidate_workflow": "long10_v3",
+  "baseline_summary": "runs/long10_v1_rejudge_relaxed_length/summary.json",
+  "candidate_summary": "runs/long10_v3_density_real_panel3/summary.json",
+  "passed": false,
+  "reasons": [
+    "quality_delta<0",
+    "token_ratio>1.25"
+  ],
+  "baseline_quality": 85.66666666666667,
+  "candidate_quality": 85.33333333333333,
+  "quality_delta": -0.3333333333333428,
+  "baseline_production_tokens": 36717,
+  "candidate_production_tokens": 53017,
+  "token_ratio": 1.443936051420323,
+  "baseline_valid_judge_count": 3,
+  "candidate_valid_judge_count": 3,
+  "baseline_invalid_judge_count": 0,
+  "candidate_invalid_judge_count": 0,
+  "min_valid_count": 3,
+  "max_invalid_count": 0,
+  "min_quality_delta": 0.0,
+  "max_token_ratio": 1.25
+}

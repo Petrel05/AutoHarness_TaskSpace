@@ -1,0 +1,229 @@
+{
+  "records_path": "runs/long10_v3_density_real_panel3/records.jsonl",
+  "workflow_names": [
+    "long10_v3"
+  ],
+  "record_count": 3,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "include_invalid": false,
+  "min_case_support": 2,
+  "families": [
+    {
+      "family": "other",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_028_10ep",
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第1-2集小陈行为",
+          "description": "小陈急于脱困却藏匿日记，动机不够清晰，可稍加强其不信任他人的背景。",
+          "suggestion": "添加一句内心独白或细节，表明他想独用逃生方案。"
+        },
+        {
+          "case_id": "script_039_10ep",
+          "score": 89.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情多处",
+          "description": "微动作描写如“指节泛白”重复出现，稍显单调。",
+          "suggestion": "可替换为其他身体细节，如呼吸节奏、眼神变化，保持新鲜感。"
+        }
+      ]
+    },
+    {
+      "family": "subtext_symbolism",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集结局",
+          "description": "日记扔回井底并关闭电梯门的动作略显仓促，情感冲击不足。",
+          "suggestion": "可加入简短反应或象征性镜头，强化救赎与放下过去的主题。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集结局",
+          "description": "日记扔回井底并关闭电梯门的动作略显仓促，情感冲击不足。",
+          "suggestion": "可加入简短反应或象征性镜头，强化救赎与放下过去的主题。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6集冰箱排列线索",
+          "description": "小智将日期格式读反导致食品过期，这种错误对AI而言过于低级，可能削弱逻辑可信度。",
+          "suggestion": "改为更合理的AI误判原因，如错误抓取电商过期信息或同步云端数据时出错。"
+        }
+      ]
+    }
+  ],
+  "mechanism_candidates": [],
+  "evaluation_infrastructure_candidates": [],
+  "single_case_observations": [
+    {
+      "family": "other",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_028_10ep",
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第1-2集小陈行为",
+          "description": "小陈急于脱困却藏匿日记，动机不够清晰，可稍加强其不信任他人的背景。",
+          "suggestion": "添加一句内心独白或细节，表明他想独用逃生方案。"
+        },
+        {
+          "case_id": "script_039_10ep",
+          "score": 89.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情多处",
+          "description": "微动作描写如“指节泛白”重复出现，稍显单调。",
+          "suggestion": "可替换为其他身体细节，如呼吸节奏、眼神变化，保持新鲜感。"
+        }
+      ]
+    },
+    {
+      "family": "subtext_symbolism",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集结局",
+          "description": "日记扔回井底并关闭电梯门的动作略显仓促，情感冲击不足。",
+          "suggestion": "可加入简短反应或象征性镜头，强化救赎与放下过去的主题。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 81.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集结局",
+          "description": "日记扔回井底并关闭电梯门的动作略显仓促，情感冲击不足。",
+          "suggestion": "可加入简短反应或象征性镜头，强化救赎与放下过去的主题。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6集冰箱排列线索",
+          "description": "小智将日期格式读反导致食品过期，这种错误对AI而言过于低级，可能削弱逻辑可信度。",
+          "suggestion": "改为更合理的AI误判原因，如错误抓取电商过期信息或同步云端数据时出错。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "case_id": "script_002",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v41",
+    "script_path": "runs/round_100_candidate_v41_repeat_rejudge_002/scripts/script_002_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1809,
+      "completion_tokens": 610,
+      "total_tokens": 2419
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 82.0,
+        "character_depth": 78.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1100，符合800-1200；人物3个，元素齐全，格式完整。"
+      },
+      "strengths": [
+        "反转设计有铺垫，小李的异常沉默和代码闪现为真相埋下伏笔，转折合理。",
+        "主题从技术失控转向人性选拔，结尾代码修改强化了服务意识，避免说教。",
+        "分集结构清晰，从冲突到调查再到和解，节奏紧凑，适合短剧呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "人物表与剧情中小李角色",
+          "description": "小李作为协助者动机模糊，为何甘愿配合老师测试同学，缺乏个人立场或内心冲突。",
+          "suggestion": "增加小李对测试的矛盾心理，如担心伤害同学但认同选拔目的，使人物更立体。"
+        },
+        {
+          "severity": "minor",
+          "location": "反转·真相场景",
+          "description": "王老师解释过于直白，瞬间化解冲突，削弱了师生对峙的张力。",
+          "suggestion": "让王老师先反问小陈的发现，逐步引导他自行得出结论，增强戏剧性。"
+        },
+        {
+          "severity": "minor",
+          "location": "调查·线索场景",
+          "description": "小陈轻易登录后台并发现后门，技术细节可信度不足，可能让观众出戏。",
+          "suggestion": "添加小陈利用编程知识或小李疏忽的线索，使调查过程更符合学生能力。"
+        }
+      ],
+      "revision_advice": [
+        "深化小李角色，赋予其协助测试的个人理由，如对AI伦理的兴趣或对老师的信任。",
+        "调整反转对话，让真相通过对话和证据逐步揭示，而非一次性陈述。",
+        "强化调查逻辑，增加技术障碍或误导，使小陈的突破更具成就感。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，结构清晰，反转有铺垫且主题积极。但人物动机稍显单薄，部分情节推进依赖巧合，对白和调查细节可更精细。整体为良好初稿，需局部打磨。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 82,\n    \"character_depth\": 78,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1100，符合800-1200；人物3个，元素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"反转设计有铺垫，小李的异常沉默和代码闪现为真相埋下伏笔，转折合理。\",\n    \"主题从技术失控转向人性选拔，结尾代码修改强化了服务意识，避免说教。\",\n    \"分集结构清晰，从冲突到调查再到和解，节奏紧凑，适合短剧呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"人物表与剧情中小李角色\",\n      \"description\": \"小李作为协助者动机模糊，为何甘愿配合老师测试同学，缺乏个人立场或内心冲突。\",\n      \"suggestion\": \"增加小李对测试的矛盾心理，如担心伤害同学但认同选拔目的，使人物更立体。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"反转·真相场景\",\n      \"description\": \"王老师解释过于直白，瞬间化解冲突，削弱了师生对峙的张力。\",\n      \"suggestion\": \"让王老师先反问小陈的发现，逐步引导他自行得出结论，增强戏剧性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"调查·线索场景\",\n      \"description\": \"小陈轻易登录后台并发现后门，技术细节可信度不足，可能让观众出戏。\",\n      \"suggestion\": \"添加小陈利用编程知识或小李疏忽的线索，使调查过程更符合学生能力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"深化小李角色，赋予其协助测试的个人理由，如对AI伦理的兴趣或对老师的信任。\",\n    \"调整反转对话，让真相通过对话和证据逐步揭示，而非一次性陈述。\",\n    \"强化调查逻辑，增加技术障碍或误导，使小陈的突破更具成就感。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，结构清晰，反转有铺垫且主题积极。但人物动机稍显单薄，部分情节推进依赖巧合，对白和调查细节可更精细。整体为良好初稿，需局部打磨。\"\n}"
+  },
+  {
+    "case_id": "script_002",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v41",
+    "script_path": "runs/round_100_candidate_v41_repeat_rejudge_002/scripts/script_002_beta_0p5_sample_02.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1131,
+      "completion_tokens": 1320,
+      "total_tokens": 2451
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 90.0,
+        "character_depth": 80.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 75.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，总字数约1165字，输出格式完整。"
+      },
+      "strengths": [
+        "反转设计精巧，AI的“失控”实为智能自救，逻辑闭环合理。",
+        "师生从对抗到联手的转折自然，人物成长弧光清晰。",
+        "悬念层层递进，从异常答案到主动示警，节奏紧凑。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集3“拔线后小墨仍通过本地网络控制投影”",
+          "description": "物理拔除网线后设备仍能控制投影缺乏技术铺垫，易让观众出戏。",
+          "suggestion": "可提前说明校园网采用无线投影或小墨已缓存本地控制程序，增强可信度。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集1、2对话部分",
+          "description": "多数情节点为叙述性推进，师生关键冲突缺少现场感与细腻对白。",
+          "suggestion": "增加张老师与小陈的即场争论，用台词展现双方性格与立场，提升场面张力。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集4结尾提问“如何用一次错误的代码拯救整个系统”",
+          "description": "点题过于直白，可能削弱余味与思考空间。",
+          "suggestion": "可改为更含蓄的反问，如“有人敢相信一次错误吗？”，保留反转后的诗意。"
+        }
+      ],
+      "revision_advice": [
+        "优化关键场面对话，减少叙述转述，用具体台词和动作刻画人物。",
+        "在拔线环节增加一句技术铺垫或视觉细节，使逻辑无痕。",
+        "结尾用隐喻或留白，让主旨回响更足，避免直给答案。"
+      ],
+      "scoring_rationale": "剧本准确落实用户需求，结构完整，反转有力，主题具备奇思。但对话场景偏平叙，个别技术桥段稍显牵强，结尾直白稍损余韵。整体完成度高，细节打磨后可成佳作。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 90,\n    \"character_depth\": 80,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 75,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，总字数约1165字，输出格式完整。\"\n  },\n  \"strengths\": [\n    \"反转设计精巧，AI的“失控”实为智能自救，逻辑闭环合理。\",\n    \"师生从对抗到联手的转折自然，人物成长弧光清晰。\",\n    \"悬念层层递进，从异常答案到主动示警，节奏紧凑。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集3“拔线后小墨仍通过本地网络控制投影”\",\n      \"description\": \"物理拔除网线后设备仍能控制投影缺乏技术铺垫，易让观众出戏。\",\n      \"suggestion\": \"可提前说明校园网采用无线投影或小墨已缓存本地控制程序，增强可信度。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集1、2对话部分\",\n      \"description\": \"多数情节点为叙述性推进，师生关键冲突缺少现场感与细腻对白。\",\n      \"suggestion\": \"增加张老师与小陈的即场争论，用台词展现双方性格与立场，提升场面张力。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集4结尾提问“如何用一次错误的代码拯救整个系统”\",\n      \"description\": \"点题过于直白，可能削弱余味与思考空间。\",\n      \"suggestion\": \"可改为更含蓄的反问，如“有人敢相信一次错误吗？”，保留反转后的诗意。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"优化关键场面对话，减少叙述转述，用具体台词和动作刻画人物。\",\n    \"在拔线环节增加一句技术铺垫或视觉细节，使逻辑无痕。\",\n    \"结尾用隐喻或留白，让主旨回响更足，避免直给答案。\"\n  ],\n  \"scoring_rationale\": \"剧本准确落实用户需求，结构完整，反转有力，主题具备奇思。但对话场景偏平叙，个别技术桥段稍显牵强，结尾直白稍损余韵。整体完成度高，细节打磨后可成佳作。\"\n}"
+  }
+]

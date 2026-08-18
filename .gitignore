@@ -1,6 +1,7 @@
 # Task-space campaign artifacts
 task_spec.yaml
 evidence/runs/
+**/evidence/runs/
 
 # Local environment and editor files
 .env

@@ -1,0 +1,179 @@
+[
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v57",
+    "script_path": "runs/round_162_candidate_v57_script010_rejudge_invalid/scripts/script_010_beta_0p5_sample_01.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1807,
+      "completion_tokens": 2094,
+      "total_tokens": 3901
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 88.0,
+        "theme_depth": 85.0,
+        "character_depth": 82.0,
+        "twist_suspense": 92.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 80.0,
+        "originality": 88.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束满足，长度符合要求，元素齐全。"
+      },
+      "strengths": [
+        "设定新颖，镜像警告与催眠反转结合巧妙。",
+        "结构完整，分集剧情层层递进，悬念保持到结尾。",
+        "心理悬疑氛围营造到位，镜子的意象运用恰当。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "人物表/第四段",
+          "description": "周正动机单一（仅因学术质疑），削弱反派合理性。",
+          "suggestion": "增加苏晚与周正更深的个人恩怨，如职业生涯关键冲突。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四段反转解释",
+          "description": "无意识录制警告的过程解释略简，催眠指令的持久性存疑。",
+          "suggestion": "补充周正如何持续强化条件反射，如定期触发暗示。"
+        }
+      ],
+      "revision_advice": [
+        "深化周正动机，增加心理扭曲背景，使人物更立体。",
+        "细化催眠植入机制，让反转更可信。",
+        "丰富对话和场景细节，增强画面感与张力。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，反转设计有新意且铺垫到位。人物动机和部分逻辑解释可再打磨，整体良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 88,\n    \"theme_depth\": 85,\n    \"character_depth\": 82,\n    \"twist_suspense\": 92,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 80,\n    \"originality\": 88\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束满足，长度符合要求，元素齐全。\"\n  },\n  \"strengths\": [\n    \"设定新颖，镜像警告与催眠反转结合巧妙。\",\n    \"结构完整，分集剧情层层递进，悬念保持到结尾。\",\n    \"心理悬疑氛围营造到位，镜子的意象运用恰当。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表/第四段\",\n      \"description\": \"周正动机单一（仅因学术质疑），削弱反派合理性。\",\n      \"suggestion\": \"增加苏晚与周正更深的个人恩怨，如职业生涯关键冲突。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段反转解释\",\n      \"description\": \"无意识录制警告的过程解释略简，催眠指令的持久性存疑。\",\n      \"suggestion\": \"补充周正如何持续强化条件反射，如定期触发暗示。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"深化周正动机，增加心理扭曲背景，使人物更立体。\",\n    \"细化催眠植入机制，让反转更可信。\",\n    \"丰富对话和场景细节，增强画面感与张力。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，反转设计有新意且铺垫到位。人物动机和部分逻辑解释可再打磨，整体良好。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v57",
+    "script_path": "runs/round_162_candidate_v57_script010_rejudge_invalid/scripts/script_010_beta_0p5_sample_02.md",
+    "overall_score": 75.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1253,
+      "completion_tokens": 2261,
+      "total_tokens": 3514
+    },
+    "judge": {
+      "overall_score": 75.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 70.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 60.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，格式完整，元素齐全。"
+      },
+      "strengths": [
+        "真相反转情感冲击力强，从猜疑丈夫到直面丧子创伤，层层递进。",
+        "结构严谨，引子、发展、冲突、反转、余韵环环相扣，节奏控制得当。",
+        "主题深刻，透过心理悬疑外衣探讨创伤、记忆与爱的救赎。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "【真相反转】陈诚解释镜子警告来源",
+          "description": "投影仪和防水喷雾制造镜像的设定过于牵强，监控录像与警告矛盾，削弱可信度。",
+          "suggestion": "改为催眠暗示或预先编程的智能镜装置，使妻子在特定时间看到预设影像，逻辑更自洽。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表赵医生动机描述及【调查与误导】",
+          "description": "赵医生“无意中助长误会”仅停留在设定，剧情中未有效体现其误导作用，人物功能较弱。",
+          "suggestion": "增加赵医生与陈诚的暗中协作线索，如误诊或刻意强化妻子的幻觉怀疑，使反转更意外。"
+        }
+      ],
+      "revision_advice": [
+        "为投影镜子的技术手段增加铺垫，如前期暗示家中存在智能投影设备，减少解释时的突兀感。",
+        "强化赵医生角色的冲突参与度，让她的行为直接影响主角判断，使人物关系更复杂。",
+        "补充关键场景的心理描写和对白，如林薇看到儿子照片时的内心独白，提升对白场面维度表现。"
+      ],
+      "scoring_rationale": "剧本任务遵循度好，结构完整，反转情感有力，但真相反转的逻辑解释稍显机械，科技设定欠说服力，且整体以叙述为主，缺乏细节对白和场面刻画，拉低了原创性与对白维度的得分。综合得75分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 75,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 70,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 60,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，格式完整，元素齐全。\"\n  },\n  \"strengths\": [\n    \"真相反转情感冲击力强，从猜疑丈夫到直面丧子创伤，层层递进。\",\n    \"结构严谨，引子、发展、冲突、反转、余韵环环相扣，节奏控制得当。\",\n    \"主题深刻，透过心理悬疑外衣探讨创伤、记忆与爱的救赎。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"【真相反转】陈诚解释镜子警告来源\",\n      \"description\": \"投影仪和防水喷雾制造镜像的设定过于牵强，监控录像与警告矛盾，削弱可信度。\",\n      \"suggestion\": \"改为催眠暗示或预先编程的智能镜装置，使妻子在特定时间看到预设影像，逻辑更自洽。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表赵医生动机描述及【调查与误导】\",\n      \"description\": \"赵医生“无意中助长误会”仅停留在设定，剧情中未有效体现其误导作用，人物功能较弱。\",\n      \"suggestion\": \"增加赵医生与陈诚的暗中协作线索，如误诊或刻意强化妻子的幻觉怀疑，使反转更意外。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为投影镜子的技术手段增加铺垫，如前期暗示家中存在智能投影设备，减少解释时的突兀感。\",\n    \"强化赵医生角色的冲突参与度，让她的行为直接影响主角判断，使人物关系更复杂。\",\n    \"补充关键场景的心理描写和对白，如林薇看到儿子照片时的内心独白，提升对白场面维度表现。\"\n  ],\n  \"scoring_rationale\": \"剧本任务遵循度好，结构完整，反转情感有力，但真相反转的逻辑解释稍显机械，科技设定欠说服力，且整体以叙述为主，缺乏细节对白和场面刻画，拉低了原创性与对白维度的得分。综合得75分。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v57",
+    "script_path": "runs/round_162_candidate_v57_script010_rejudge_invalid/scripts/script_010_beta_0p5_sample_03.md",
+    "overall_score": 73.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1773,
+      "completion_tokens": 2375,
+      "total_tokens": 4148
+    },
+    "judge": {
+      "overall_score": 73.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 60.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 50.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "投影解释牵强，逻辑有漏洞；对白和场面描写不足，仅情节概要。"
+      },
+      "strengths": [
+        "结构完整，严格遵循硬约束和输出格式。",
+        "主题清晰，用镜像投射愧疚的构思有心理悬疑感。",
+        "故事大纲和分集剧情脉络清楚，起承转合完整。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "真假反转与投影设定",
+          "description": "微型投影器制造镜中警告的科技手段难以匹配实时倒影变化，解释不成立，导致逻辑断裂。",
+          "suggestion": "改为心理幻觉或更可信的暗示方式，如药物致幻、催眠暗示，或让投影仅用于特定场景。"
+        },
+        {
+          "severity": "minor",
+          "location": "全篇叙事方式",
+          "description": "仅有情节概要，缺少具体对白和场面描写，拍成短剧的视觉与听觉表现力不足。",
+          "suggestion": "在关键转折点增加一段详细场景，包含对话、动作和镜中异象的视听设计。"
+        }
+      ],
+      "revision_advice": [
+        "修正警告制造机制，确保逻辑自洽，避免科技设定漏洞。",
+        "补充至少两场完整对白和动作描写，突出悬疑氛围与人物心理。",
+        "加深陈远动机的层次，可加入与林晓的过去纠葛，使嫉妒更具冲突性。"
+      ],
+      "scoring_rationale": "任务遵循度良好，结构完整；但核心反转依靠不可信技术解释，导致逻辑因果重大缺陷，且缺乏可拍性细节。整体合格，需改写逻辑和增加场面描写。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 73,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 60,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 50,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"投影解释牵强，逻辑有漏洞；对白和场面描写不足，仅情节概要。\"\n  },\n  \"strengths\": [\n    \"结构完整，严格遵循硬约束和输出格式。\",\n    \"主题清晰，用镜像投射愧疚的构思有心理悬疑感。\",\n    \"故事大纲和分集剧情脉络清楚，起承转合完整。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"真假反转与投影设定\",\n      \"description\": \"微型投影器制造镜中警告的科技手段难以匹配实时倒影变化，解释不成立，导致逻辑断裂。\",\n      \"suggestion\": \"改为心理幻觉或更可信的暗示方式，如药物致幻、催眠暗示，或让投影仅用于特定场景。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全篇叙事方式\",\n      \"description\": \"仅有情节概要，缺少具体对白和场面描写，拍成短剧的视觉与听觉表现力不足。\",\n      \"suggestion\": \"在关键转折点增加一段详细场景，包含对话、动作和镜中异象的视听设计。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"修正警告制造机制，确保逻辑自洽，避免科技设定漏洞。\",\n    \"补充至少两场完整对白和动作描写，突出悬疑氛围与人物心理。\",\n    \"加深陈远动机的层次，可加入与林晓的过去纠葛，使嫉妒更具冲突性。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度良好，结构完整；但核心反转依靠不可信技术解释，导致逻辑因果重大缺陷，且缺乏可拍性细节。整体合格，需改写逻辑和增加场面描写。\"\n}"
+  }
+]

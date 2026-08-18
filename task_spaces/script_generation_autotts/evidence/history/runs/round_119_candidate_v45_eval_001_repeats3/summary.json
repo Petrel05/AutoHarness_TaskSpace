@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v45",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_119_candidate_v45_eval_001_repeats3/candidate_reflective_blueprint_v45_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 54.333333333333336,
+  "mean_quality_valid_judges": 81.5,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 1,
+  "production_tokens": 7906,
+  "judge_tokens": 12356,
+  "direct_baseline_tokens": 7906,
+  "penalty_weight": 2.0,
+  "utility": 54.333333333333336,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 54.333333333333336,
+      "mean_quality_valid_judges": 81.5,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 1,
+      "production_tokens": 7906,
+      "judge_tokens": 12356,
+      "utility": 54.333333333333336
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 88.0,
+    "production_tokens": 3039,
+    "script_preview": "# 标题：午夜订单\n\n# 具体主题\n\n便利店的午夜订单引发库存谜团，店员追查真相发现梦游症导致的自动下单，揭示信任危机与善意误解。\n\n# 人物表\n\n- 小林：22岁，夜班店员，勤恳但粗心，为保住工作拼命追查订单真相。\n- 老陈：50岁，便利店老板，精明急躁，怀疑员工偷窃，坚持扣工资。\n- 阿杰：30岁，常客，程序员，严重失眠，梦游中完成下单和取货却毫无记忆。\n\n# 故事大纲\n\n小林值夜班时，每天午夜都有一笔匿名订单支付成功，但监控显示无人取货，库存却实打实少了饭团和咖啡。老陈认定小林监守自盗，威胁扣工资。小林为自证清白，通过订单手机号锁定阿杰，但阿杰拒不承认。小林暗中观察，发现阿杰梦游取货。老陈道歉，阿杰就医，谜团解除。\n\n# 分集剧情\n\n**第一段：谜团出现**\n\n午夜十二点整，收银台电脑叮咚一声弹出新订单：一份金枪鱼饭团和一杯冰咖啡。小林扫了眼空荡荡的便利店，没见客人。他打印订单条，等了五分钟仍无人取货。次日早晨盘点，饭团和咖啡果然各少一份，库存系统和实物对不上。老陈脸色铁青，指着小林：“连续五天，每天少货，监控里就你一个人动过货架！”小林辩解：“订单支付了，但真没人来拿，监控也没"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 2,
+    "critical": 1
+  }
+}

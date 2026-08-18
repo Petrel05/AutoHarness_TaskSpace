@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v66",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_178_v66_generic_pair_001_020/candidate_reflective_blueprint_v66_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 2,
+  "mean_quality": 86.0,
+  "mean_quality_valid_judges": 86.0,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 9617,
+  "judge_tokens": 6823,
+  "direct_baseline_tokens": 9617,
+  "penalty_weight": 2.0,
+  "utility": 86.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 86.0,
+      "mean_quality_valid_judges": 86.0,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 9617,
+      "judge_tokens": 6823,
+      "utility": 86.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 89.0,
+    "production_tokens": 4072,
+    "script_preview": "# 标题\n午夜订单\n\n# 具体主题\n午夜便利店，神秘订单牵起两个孤独灵魂的相遇，一场误会让善意与理解悄然生长。\n\n# 人物表\n阿杰——23岁，便利店夜班店员，性格孤僻但善良，对连续出现的匿名订单感到不安且执着追查。小雯——24岁，患有夜游症的女孩，每晚梦游订牛奶和雨伞，内心渴望母亲的陪伴。林姐——40岁，便利店常客，热心但多疑，她的主观猜测成为阿杰调查中的误导线索。\n\n# 故事大纲\n阿杰在便利店连续一周收到午夜零点的匿名订单，订购牛奶和雨伞却无人领取。常客林姐提供线索让他怀疑是水果摊老板报复，阿杰与老板争吵并举报，事后发现冤枉对方。他重查监控，发现订单是小雯梦游时用手机支付下单的。阿杰没有揭穿，而是每晚为她保留货物并悄然守护，两人在便利店中找到了彼此的情感寄托。\n\n# 分集剧情\n\n午夜十二点整，便利店收银台前的打印机突然吐出订单：牛奶一盒、雨伞一把，地址空白。阿杰眉头紧锁——这已经是第七天。他拿起订单看向门口，玻璃门外空无一人，只有路灯投下昏黄的影子。他拨通订单上的电话，呼叫提示关机。阿杰想：难道真是恶作剧？不，那不可能。他决定今晚不睡觉，守在监控前，看看到底是谁在作怪。\n\n第二天，阿"
+  },
+  "issue_histogram": {
+    "minor": 4,
+    "major": 1
+  }
+}

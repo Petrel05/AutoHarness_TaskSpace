@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v9",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_008_candidate_v9_fix_007_018_beta05/candidate_reflective_blueprint_v9_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 2,
+  "record_count": 2,
+  "mean_quality": 67.5,
+  "mean_quality_valid_judges": 67.5,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 11283,
+  "judge_tokens": 8505,
+  "direct_baseline_tokens": 11283,
+  "penalty_weight": 2.0,
+  "utility": 67.5,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 67.5,
+      "mean_quality_valid_judges": 67.5,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 11283,
+      "judge_tokens": 8505,
+      "utility": 67.5
+    }
+  },
+  "best_record": {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "overall_score": 80.0,
+    "production_tokens": 6490,
+    "script_preview": "标题：《时空书阁的小管理员》\n\n**具体主题**：一个内向女孩通过帮助唐代迷路小诗童，克服自我怀疑，学会勇敢与分享，发现每段时空相遇都是成长的礼物。强调“接纳不同”与“微小善意连接世界”。\n\n**人物表**：\n- **林小朵**（10岁）——害羞、沉迷书海的五年级生。动机：证明自己不是“隐形人”。\n- **陈爷爷**（60+）——老图书馆管理员，守护时空廊桥的向导。动机：把接力棒交给下一代。\n- **小蚂蚁**（9岁，来自公元742年）——唐朝小诗童，因丢失诗稿困在现代。动机：找回唯一能证明身份的诗句。\n- **小胖**（10岁）——小朵同学，客串。动机：好奇图书馆的“秘密”。\n\n**故事大纲**：小朵放学躲进老图书馆，在古籍区发现一本发光的《唐诗别集》，打开后时空交错，小蚂蚁从书架跌落。小蚂蚁诗稿每夜字迹褪去，必须在月圆前回到唐朝。小朵拼贴诗稿失败，小蚂蚁身体半透明。她尝试用手机搜索“唐诗”强行灌注，导致小蚂蚁痛苦眩晕。陈爷爷拿出小朵3岁时在留言簿画的小帆船，暗示“勇气是钥匙”。小朵深夜按书架木纹说出“我想送朋友回家”，书架裂开星光，小蚂蚁消失前留下半句诗。小朵将图书馆改造成“时空书"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 3,
+    "critical": 1
+  }
+}

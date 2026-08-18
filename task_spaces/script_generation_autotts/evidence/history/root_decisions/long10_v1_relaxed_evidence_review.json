@@ -1,0 +1,392 @@
+{
+  "records_path": "runs/long10_v1_rejudge_relaxed_length/records.jsonl",
+  "workflow_names": [
+    "long10_v1"
+  ],
+  "record_count": 3,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "include_invalid": false,
+  "min_case_support": 2,
+  "families": [
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_039_10ep",
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 82.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第7集转折",
+          "description": "父亲首次喝汤的动机铺垫稍弱，仅凭纸条内容触发略显突然。",
+          "suggestion": "在前几集增加父亲对汤的细微关注或犹豫动作，强化内心转变的积累。"
+        },
+        {
+          "case_id": "script_040_10ep",
+          "score": 88.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第8集取消信用卡",
+          "description": "阿知冻结信用卡的理由是消费增长20.3%，但出差刷卡被冻结的因果稍显跳跃。",
+          "suggestion": "增加阿知误判盗刷风险的铺垫，如异常地点消费。"
+        }
+      ]
+    },
+    {
+      "family": "scene_voice_genre_fit",
+      "issue_count": 2,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 87.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情整体",
+          "description": "对白多为叙述性提示，缺乏具体台词，场面可拍性稍弱。",
+          "suggestion": "在关键冲突处增补简短对白，强化人物交流的即时感。"
+        },
+        {
+          "case_id": "script_028_10ep",
+          "score": 87.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第7-8集技术解释",
+          "description": "技术术语稍密集，可能影响一般观众理解。",
+          "suggestion": "通过人物之口用更白话的方式解释限速器、安全回路等概念。"
+        }
+      ]
+    },
+    {
+      "family": "character_depth",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 87.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "人物表与分集表现",
+          "description": "外卖员周平与中年妇女王秀娟工具性较强，深度不足。",
+          "suggestion": "为次要人物增加背景细节或主动推动情节的行动，避免单一功能。"
+        }
+      ]
+    },
+    {
+      "family": "turn_pacing",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 82.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第7集转折",
+          "description": "父亲首次喝汤的动机铺垫稍弱，仅凭纸条内容触发略显突然。",
+          "suggestion": "在前几集增加父亲对汤的细微关注或犹豫动作，强化内心转变的积累。"
+        }
+      ]
+    },
+    {
+      "family": "subtext_symbolism",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 82.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第9集母亲坦白",
+          "description": "母亲直接说出焦虑，稍显直白，削弱了细节暗示的克制风格。",
+          "suggestion": "改为通过动作或物件间接表达，如反复擦拭汤碗或调整筷子，保持沉默张力。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 82.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集结尾",
+          "description": "洗碗场景虽克制，但路灯亮起的意象略常规，新鲜感不足。",
+          "suggestion": "用更独特的细节收尾，如桌上残留的汤渍或未收的纸条，增强余味。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 88.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第5集重复出差",
+          "description": "昆明至深圳飞行1.5小时不准确，实际约2小时，影响可信度。",
+          "suggestion": "调整飞行时间或改为更近的城市。"
+        }
+      ]
+    }
+  ],
+  "mechanism_candidates": [
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 2,
+      "case_count": 2,
+      "case_ids": [
+        "script_039_10ep",
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 82.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第7集转折",
+          "description": "父亲首次喝汤的动机铺垫稍弱，仅凭纸条内容触发略显突然。",
+          "suggestion": "在前几集增加父亲对汤的细微关注或犹豫动作，强化内心转变的积累。"
+        },
+        {
+          "case_id": "script_040_10ep",
+          "score": 88.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第8集取消信用卡",
+          "description": "阿知冻结信用卡的理由是消费增长20.3%，但出差刷卡被冻结的因果稍显跳跃。",
+          "suggestion": "增加阿知误判盗刷风险的铺垫，如异常地点消费。"
+        }
+      ]
+    }
+  ],
+  "evaluation_infrastructure_candidates": [],
+  "single_case_observations": [
+    {
+      "family": "scene_voice_genre_fit",
+      "issue_count": 2,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 2
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 87.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情整体",
+          "description": "对白多为叙述性提示，缺乏具体台词，场面可拍性稍弱。",
+          "suggestion": "在关键冲突处增补简短对白，强化人物交流的即时感。"
+        },
+        {
+          "case_id": "script_028_10ep",
+          "score": 87.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第7-8集技术解释",
+          "description": "技术术语稍密集，可能影响一般观众理解。",
+          "suggestion": "通过人物之口用更白话的方式解释限速器、安全回路等概念。"
+        }
+      ]
+    },
+    {
+      "family": "character_depth",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 87.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "人物表与分集表现",
+          "description": "外卖员周平与中年妇女王秀娟工具性较强，深度不足。",
+          "suggestion": "为次要人物增加背景细节或主动推动情节的行动，避免单一功能。"
+        }
+      ]
+    },
+    {
+      "family": "turn_pacing",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 82.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第7集转折",
+          "description": "父亲首次喝汤的动机铺垫稍弱，仅凭纸条内容触发略显突然。",
+          "suggestion": "在前几集增加父亲对汤的细微关注或犹豫动作，强化内心转变的积累。"
+        }
+      ]
+    },
+    {
+      "family": "subtext_symbolism",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 82.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第9集母亲坦白",
+          "description": "母亲直接说出焦虑，稍显直白，削弱了细节暗示的克制风格。",
+          "suggestion": "改为通过动作或物件间接表达，如反复擦拭汤碗或调整筷子，保持沉默张力。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 82.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集结尾",
+          "description": "洗碗场景虽克制，但路灯亮起的意象略常规，新鲜感不足。",
+          "suggestion": "用更独特的细节收尾，如桌上残留的汤渍或未收的纸条，增强余味。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 88.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第5集重复出差",
+          "description": "昆明至深圳飞行1.5小时不准确，实际约2小时，影响可信度。",
+          "suggestion": "调整飞行时间或改为更近的城市。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="640" viewBox="0 0 1180 640" role="img" aria-labelledby="title desc">
+  <title id="title">Evidence-Governed Iteration Loop</title>
+  <desc id="desc">Iteration loop for evidence-governed Auto Research.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .node { fill: #ffffff; stroke: #334155; stroke-width: 1.5; rx: 8; }
+      .eval { fill: #eef6ff; stroke: #2563eb; stroke-width: 1.4; rx: 8; }
+      .evidence { fill: #f5f3ff; stroke: #7c3aed; stroke-width: 1.4; rx: 8; }
+      .gate { fill: #fff7ed; stroke: #ea580c; stroke-width: 1.4; rx: 8; }
+      .human { fill: #f0fdf4; stroke: #16a34a; stroke-width: 1.4; rx: 8; }
+      .title { font: 700 26px Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+      .h { font: 700 17px Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #111827; }
+      .t { font: 14px Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .small { font: 12px Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #475569; }
+      .arrow { stroke: #334155; stroke-width: 1.8; fill: none; marker-end: url(#arrow); }
+      .dash { stroke: #64748b; stroke-width: 1.4; fill: none; stroke-dasharray: 6 5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect class="bg" width="1180" height="640"/>
+  <text class="title" x="42" y="48">Evidence-Governed Iteration Loop</text>
+  <text class="t" x="42" y="76">每一轮都先收集证据，再分类失败，最后选择要修改的 workflow layer</text>
+
+  <rect class="node" x="70" y="150" width="160" height="92"/>
+  <text class="h" x="100" y="184">1. Baseline</text>
+  <text class="t" x="100" y="212">active workflow</text>
+
+  <rect class="node" x="290" y="150" width="160" height="92"/>
+  <text class="h" x="326" y="184">2. Run</text>
+  <text class="t" x="326" y="212">shared panel</text>
+
+  <rect class="eval" x="510" y="150" width="160" height="92"/>
+  <text class="h" x="544" y="184">3. Judge</text>
+  <text class="t" x="544" y="212">fixed rubric</text>
+
+  <rect class="evidence" x="730" y="135" width="190" height="122"/>
+  <text class="h" x="760" y="170">4. Evidence</text>
+  <text class="t" x="760" y="198">scores / issues</text>
+  <text class="t" x="760" y="222">traces / states / cost</text>
+
+  <rect class="node" x="970" y="135" width="160" height="122"/>
+  <text class="h" x="1002" y="170">5. Classify</text>
+  <text class="t" x="1002" y="198">mechanism</text>
+  <text class="t" x="1002" y="222">single-case</text>
+  <text class="t" x="1002" y="246">infrastructure</text>
+
+  <rect class="node" x="820" y="360" width="190" height="122"/>
+  <text class="h" x="850" y="395">6. Mechanism</text>
+  <text class="t" x="850" y="423">选择 state / operator</text>
+  <text class="t" x="850" y="447">scheduler / verifier</text>
+
+  <rect class="node" x="560" y="360" width="180" height="122"/>
+  <text class="h" x="592" y="395">7. Candidate</text>
+  <text class="t" x="592" y="423">implement</text>
+  <text class="t" x="592" y="447">cheap validation</text>
+
+  <rect class="gate" x="310" y="360" width="180" height="122"/>
+  <text class="h" x="348" y="395">8. Gate</text>
+  <text class="t" x="348" y="423">quality / cost</text>
+  <text class="t" x="348" y="447">mechanism audit</text>
+
+  <rect class="node" x="80" y="360" width="170" height="122"/>
+  <text class="h" x="112" y="395">9. Decision</text>
+  <text class="t" x="112" y="423">promote</text>
+  <text class="t" x="112" y="447">archive / reject</text>
+
+  <rect class="human" x="360" y="535" width="460" height="72"/>
+  <text class="h" x="390" y="566">Human Governance</text>
+  <text class="t" x="390" y="590">审批真实运行、审查抽象、阻止过拟合、控制 evaluator version 和成本</text>
+
+  <path class="arrow" d="M230 196 L290 196"/>
+  <path class="arrow" d="M450 196 L510 196"/>
+  <path class="arrow" d="M670 196 L730 196"/>
+  <path class="arrow" d="M920 196 L970 196"/>
+  <path class="arrow" d="M1050 257 C1050 310 990 332 935 360"/>
+  <path class="arrow" d="M820 421 L740 421"/>
+  <path class="arrow" d="M560 421 L490 421"/>
+  <path class="arrow" d="M310 421 L250 421"/>
+  <path class="arrow" d="M165 360 C130 300 115 255 130 242"/>
+  <path class="dash" d="M590 535 L650 482"/>
+  <path class="dash" d="M520 535 L420 482"/>
+  <path class="dash" d="M660 535 L910 482"/>
+  <text class="small" x="166" y="306">reflection before next iteration</text>
+</svg>

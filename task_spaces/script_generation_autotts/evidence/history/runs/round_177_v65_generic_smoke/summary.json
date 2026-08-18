@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v65",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_177_v65_generic_smoke/candidate_reflective_blueprint_v65_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "mean_quality": 53.0,
+  "mean_quality_valid_judges": 79.5,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 1,
+  "production_tokens": 13128,
+  "judge_tokens": 13249,
+  "direct_baseline_tokens": 13128,
+  "penalty_weight": 2.0,
+  "utility": 53.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 53.0,
+      "mean_quality_valid_judges": 79.5,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 1,
+      "production_tokens": 13128,
+      "judge_tokens": 13249,
+      "utility": 53.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 87.0,
+    "production_tokens": 2198,
+    "script_preview": "标题：安眠药\n\n具体主题：一款能定制美梦的安眠药，每服用一次，便会偷走一段记忆。当一个人用美好梦境逃避现实，她失去的不仅是记忆，还有面对真实自我的勇气。\n\n人物表：\n- 苏眠：28岁，程序员，长期失眠，因逃避工作与情感压力开始服用“梦安”。\n- 陈默：30岁，苏眠好友，心理医生，察觉苏眠异常后试图阻止她继续用药。\n- 药店老板：40岁，神秘商人，只收现金，卖药时不解释副作用。\n\n故事大纲：苏眠因失眠购买“梦安”定制梦境。第一次服药后，她梦到与男友复合的甜蜜画面，但醒来后发现忘记了男友分手的真正原因。她沉迷美梦，连续服药，记忆不断被偷走。陈默发现后试图干预，苏眠却抗拒真相。最终，她选择继续服药，在梦中与完美幻象相拥，而现实中的自己正逐渐变成一具空洞的躯壳。\n\n分集剧情：\n第一集：引子与谜团出现\n深夜，苏眠独自坐在出租屋电脑前，屏幕上是密密麻麻的代码。她揉着太阳穴，拿起手机拨通陈默的电话，抱怨失眠已经持续两周。挂断后，她换上运动服出门，走到24小时便利店侧巷，那里有一家无名药店。老板递给她一盒印着蓝色药丸的小包装，神秘地笑着说：“只收现金。这一盒能让你睡得很沉，还能做想做的梦。”苏眠犹豫片"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 3,
+    "critical": 1
+  }
+}

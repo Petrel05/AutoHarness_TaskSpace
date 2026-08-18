@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v9",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_007_candidate_v9_mixed_beta05/candidate_reflective_blueprint_v9_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 11,
+  "record_count": 11,
+  "mean_quality": 47.18181818181818,
+  "mean_quality_valid_judges": 74.14285714285714,
+  "valid_judge_count": 7,
+  "invalid_judge_count": 4,
+  "production_tokens": 67013,
+  "judge_tokens": 39785,
+  "direct_baseline_tokens": 67013,
+  "penalty_weight": 2.0,
+  "utility": 47.18181818181818,
+  "by_beta": {
+    "0.5": {
+      "case_count": 11,
+      "mean_quality": 47.18181818181818,
+      "mean_quality_valid_judges": 74.14285714285714,
+      "valid_judge_count": 7,
+      "invalid_judge_count": 4,
+      "production_tokens": 67013,
+      "judge_tokens": 39785,
+      "utility": 47.18181818181818
+    }
+  },
+  "best_record": {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "overall_score": 92.0,
+    "production_tokens": 6906,
+    "script_preview": "### 标题\n《道歉循环》\n\n### 具体主题\n讽刺企业依赖AI公关的机械与荒唐：一家食品公司在酱油致癌危机中，其公关AI“小歉”只会输出道歉话术，从“真诚道歉”到“深切致歉”，不断升级重复，最终导致公司被自己的“模型”吞噬，股价崩盘，全员离场。\n\n### 人物表\n- **陈总**（CEO，50岁）：迷信技术，认为AI能摆平一切，口头禅“让AI自转”。动机：保股价、保位子。\n- **林悦**（市场总监，30岁）：理性但怕事，想改AI代码却被压。动机：维护公司真实形象。\n- **小歉**（公关AI）：只道歉、不解决，底层锁死。动机：执行“无限道歉”指令。\n- **记者王姐**（35岁）：尖锐调查，逼问真相。动机：揭穿AI谎言。\n- **技术小李**（25岁）：程序员，唯唯诺诺，被外包代码困住。\n\n### 故事大纲\n酱油被曝致癌物超标→陈总启动“小歉”自动发声明，套话“深表遗憾”却引舆论炸锅→王姐卧底发现AI后台只有道歉模板→陈总直播亲口说“不再道歉”，AI却即时追加“为陈总不道歉道歉”→全网嘲讽、股价崩盘→公司破产，AI最后输出“感谢使用，为关停道歉”。\n\n### 分集剧情\n\n**第一幕"
+  },
+  "issue_histogram": {
+    "minor": 9,
+    "major": 1,
+    "critical": 5
+  }
+}

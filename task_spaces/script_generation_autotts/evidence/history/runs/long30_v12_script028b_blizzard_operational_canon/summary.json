@@ -1,0 +1,56 @@
+{
+  "workflow_name": "long30_v12_operational_canon_ledger",
+  "workflow_path": "workflows/long30_v12_operational_canon_workflow.py",
+  "workflow_snapshot": "runs/long30_v12_script028b_blizzard_operational_canon/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v12_script028b_blizzard_operational_canon/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 58.666666666666664,
+  "mean_quality_valid_judges": 58.666666666666664,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 779233,
+  "judge_tokens": 104228,
+  "records_path": "runs/long30_v12_script028b_blizzard_operational_canon/records.jsonl",
+  "judge_results_path": "runs/long30_v12_script028b_blizzard_operational_canon/judge_results.json",
+  "scripts_path": "runs/long30_v12_script028b_blizzard_operational_canon/scripts",
+  "llm_checkpoint_path": "runs/long30_v12_script028b_blizzard_operational_canon/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v12_script028b_blizzard_operational_canon/reflection.md",
+  "reflection_template_path": "runs/long30_v12_script028b_blizzard_operational_canon/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 58.666666666666664,
+      "mean_quality_valid_judges": 58.666666666666664,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 779233,
+      "judge_tokens": 104228,
+      "utility": 58.666666666666664
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 89.0,
+    "production_tokens": 420137,
+    "script_preview": "# 标题\n暴雪围城·三十日生途\n\n# 具体主题\n一场持续数周的极端暴雪将城市推入生存绝境——交通瘫痪、供电崩溃、供暖断停、通信失效、物资枯竭逐层递进，一栋公寓楼成为人类秩序的微型实验场。暴雪不仅是环境暴力，更是检验每一道选择的透镜：当规则只能保护少数人，当牺牲成为无法绕行的代价，当信任反复破碎又被迫重组，一群原本互不设防的人在供暖优先权、物资短缺与分配公式中不断面对生死选择。城市暴雪覆盖了旧世界的交通与信号，也揭开了被日常掩埋的愧疚、隐瞒与前史——一次误判致同事死亡的预案科员、一段夭折孩子带来的隐秘守护、一场被公式反噬的方舱内乱、一封未被寄出的遗书。在基础设施失效倒计时中，社区秩序从集中强制转向手册传递，最终以自愿牺牲发出撤退信号，证明哪怕在冰封末日中，规则仍可被一个人交到另一个人手里。\n\n# 人物表\n**林述（决策者·实际出场第1-30集）**\n- 身份/关系：前应急管理局预案科员，被公寓住户默认推举为组织者；与暖通工周岩因旧识互不信任；被迫成为程朗的临时监护人；与外部避难者方露形成规则设计上的镜像关系，后因“公式暴政”前史产生猜忌与深层理解。\n- 外表与声纹：三十出头，瘦削，声音偏"
+  },
+  "issue_histogram": {
+    "minor": 4,
+    "critical": 1,
+    "major": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

@@ -1,0 +1,12 @@
+{
+  "source_records": "runs/round_083_v19_repeat_sample_low4/records.jsonl",
+  "record_count": 8,
+  "mean_quality": 83.375,
+  "mean_quality_valid_judges": 83.375,
+  "valid_judge_count": 8,
+  "invalid_judge_count": 0,
+  "production_tokens": 37775,
+  "judge_tokens": 30297,
+  "records_path": "runs/round_084_v19_repeat_rejudge_low4/records.jsonl",
+  "judge_results_path": "runs/round_084_v19_repeat_rejudge_low4/judge_results.json"
+}

@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v46",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_128_candidate_v46_eval_020_repeats3/candidate_reflective_blueprint_v46_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 85.66666666666667,
+  "mean_quality_valid_judges": 85.66666666666667,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 13443,
+  "judge_tokens": 13359,
+  "direct_baseline_tokens": 13443,
+  "penalty_weight": 2.0,
+  "utility": 85.66666666666667,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 85.66666666666667,
+      "mean_quality_valid_judges": 85.66666666666667,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 13443,
+      "judge_tokens": 13359,
+      "utility": 85.66666666666667
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 4897,
+    "script_preview": "标题：梦忆盗\n\n具体主题：当安眠药能给你最渴望的梦境，代价是夺走你一段记忆，你愿用多少真实换取虚幻的温暖？\n\n人物表：\n- 林佑：28岁程序员，长期失眠，母亲早逝。渴望重温与母亲的最后时光，性格内敛但固执，逐渐在记忆碎片中迷失自我。\n- 方晨：27岁林佑的室友和挚友，理性务实，细心观察，试图阻止林佑的自毁行为，最后陷入是否该尊重朋友选择的矛盾。\n\n故事大纲：\n林佑为缓解失眠购买“梦忆清”安眠药，药效让他梦见最想见的人，但每次服药都会永久丢失一段记忆。方晨记录下林佑的记忆漏洞，并出示药盒警告。林佑在梦境与母亲重逢的诱惑下不断服药，直至失去关于母亲去世的认知。他试图停药，但戒断反应和空白的记忆让他陷入终极选择：放弃梦境接受真相，还是继续服药永远活在虚构的温暖中。方晨的介入无法扭转林佑内心的渴望，两人的关系在药片与记忆之间撕裂。\n\n分集剧情：\n第一场：深夜药店，林佑揉着太阳穴对店员说：“只要那种能做梦的药。”店员递过“梦忆清”药盒：“做美梦的代价，自己看说明。”林佑随手放进口袋，并未细看底部小字。当晚，他吞下药片，梦境中母亲在厨房煎蛋，说着“佑佑快起床”，油锅滋滋声清晰如真。醒来后他微笑，却"
+  },
+  "issue_histogram": {
+    "minor": 5,
+    "major": 1
+  }
+}

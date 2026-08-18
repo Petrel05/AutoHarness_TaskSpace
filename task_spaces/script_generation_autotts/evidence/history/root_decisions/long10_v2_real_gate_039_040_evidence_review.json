@@ -1,0 +1,65 @@
+{
+  "records_path": "runs/long10_v2_real_gate_039_040/records.jsonl",
+  "workflow_names": [
+    "long10_v2"
+  ],
+  "record_count": 1,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "include_invalid": false,
+  "min_case_support": 1,
+  "families": [
+    {
+      "family": "length_constraint",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "critical": 1
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 68.0,
+          "judge_valid_json": true,
+          "severity": "critical",
+          "location": "整体篇幅",
+          "description": "全文仅1460字，远低于1800字硬性下限，且多集不足150字/集要求。",
+          "suggestion": "大幅扩充每集场景描述与内心活动，确保总字数和分集字数达标，保持克制风格。"
+        }
+      ]
+    }
+  ],
+  "mechanism_candidates": [
+    {
+      "family": "length_constraint",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "critical": 1
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 68.0,
+          "judge_valid_json": true,
+          "severity": "critical",
+          "location": "整体篇幅",
+          "description": "全文仅1460字，远低于1800字硬性下限，且多集不足150字/集要求。",
+          "suggestion": "大幅扩充每集场景描述与内心活动，确保总字数和分集字数达标，保持克制风格。"
+        }
+      ]
+    }
+  ],
+  "evaluation_infrastructure_candidates": [],
+  "single_case_observations": []
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "case_id": "script_040b_30ep_android_life",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_fact_assertion",
+    "script_path": "runs/long30_v18_density_remaining3_retry1/scripts/script_040b_30ep_android_life_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 21007,
+      "completion_tokens": 2279,
+      "total_tokens": 23286
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 78.0,
+        "logic_causality": 85.0,
+        "theme_depth": 88.0,
+        "character_depth": 84.0,
+        "twist_suspense": 86.0,
+        "structure_completeness": 75.0,
+        "dialogue_scene": 80.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "本地统计显示分集剧情约2.2万字，但仅检测到6集标题；实际正文已覆盖30集。‘仿生机器人’、‘扮演人类’、‘身份伪装’、‘追踪压力’、‘一生选择’均进入故事因果，虽仅‘出逃’表面命中，其余均以持续状态与选择兑现，语义覆盖完整。"
+      },
+      "longform_consistency_audit": {
+        "contract_body_consistency": "minor",
+        "narrative_scale_consistency": "pass",
+        "event_role_consistency": "pass",
+        "relationship_phase_consistency": "pass",
+        "notes": "头部承诺林远‘为保护所爱之人牺牲自己’，但终局为假死更名、10年后重逢，非传统‘牺牲’，承诺兑现方式略有偏移。其余主要承诺、关系阶段、身份状态均前后一致，无断裂。"
+      },
+      "strengths": [
+        "主题从出逃到终老贯穿‘像人一样活过’，将仿生人寿命限制、记忆衰退与伦理选择层层叠加，情感与哲思交融而不说教。",
+        "人物关系弧线完整，林远-苏晴-老周-陈锋-赵明轩各有独立动机与转变，尤其老周去世、苏晴抉择、陈锋弃捕几场戏扎实动人。",
+        "世界观设定细致且前后一致：CN-117法案、芯片寿命、RSAA线索、关节维护等持续构成压力，技术与制度限制形成真实威胁。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "整体分集剧情",
+          "description": "第1-30集虽在叙事中覆盖，但多数集呈现为场景化摘要而非完整场面对白推进，后1/3密度下降尤为明显，部分集仅百余字。",
+          "suggestion": "选取关键集（如第8-9集身份暴露、第12集老周去世、第29集假死）扩展为包含具体对白、动作、场景细节的完整场次，避免大纲化。"
+        },
+        {
+          "severity": "minor",
+          "location": "第5集—第9集苏晴怀疑段落",
+          "description": "苏晴从‘无汗’到‘瞳孔变色’再到‘身份证不存在’，怀疑线索层层递进，但第9集追问后迅速转为信任，心理转折可更充分。",
+          "suggestion": "增加苏晴在发现真相后内心挣扎的具体场景，如独处时的痛苦、查阅仿生人资讯的恐惧，使信任重建更具情感重量。"
+        },
+        {
+          "severity": "minor",
+          "location": "第15-16集陈锋女儿捐献线",
+          "description": "陈锋女儿配型设定为剧情强制反转，未在前期充分铺垫其病情与陈锋情感弱点，推动力稍显机械。",
+          "suggestion": "在前10集中插入陈锋家庭侧写，如他与女儿通话、翻看照片，让后续捐献、放弃追捕的情绪转折更自然。"
+        }
+      ],
+      "revision_advice": [
+        "将后10集中关键场面（如第25集苏晴承诺、第29集假死）扩展为完整对话场景，提升观看性与情感密度。",
+        "强化苏晴从怀疑到接受的内心转折，增加她独自面对真相时的恐惧、挣扎与最终接纳的具体细节。",
+        "为陈锋家庭线在前期增加1-2个伏笔场景，使其结局选择更具情感铺垫，减少‘惊喜反转’的突兀感。"
+      ],
+      "scoring_rationale": "剧本完整覆盖从出逃到终老的一生，主题深刻，人物弧线清晰，世界观自洽且压力持续。但分集剧情密度不均，后段越发简洁，部分场面停留于梗概，影响结构完整性与可拍性。核心承诺兑现略有偏移，但整体剧作质量良好，属可进一步打磨的扎实初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 78,\n    \"logic_causality\": 85,\n    \"theme_depth\": 88,\n    \"character_depth\": 84,\n    \"twist_suspense\": 86,\n    \"structure_completeness\": 75,\n    \"dialogue_scene\": 80,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"本地统计显示分集剧情约2.2万字，但仅检测到6集标题；实际正文已覆盖30集。‘仿生机器人’、‘扮演人类’、‘身份伪装’、‘追踪压力’、‘一生选择’均进入故事因果，虽仅‘出逃’表面命中，其余均以持续状态与选择兑现，语义覆盖完整。\"\n  },\n  \"longform_consistency_audit\": {\n    \"contract_body_consistency\": \"minor\",\n    \"narrative_scale_consistency\": \"pass\",\n    \"event_role_consistency\": \"pass\",\n    \"relationship_phase_consistency\": \"pass\",\n    \"notes\": \"头部承诺林远‘为保护所爱之人牺牲自己’，但终局为假死更名、10年后重逢，非传统‘牺牲’，承诺兑现方式略有偏移。其余主要承诺、关系阶段、身份状态均前后一致，无断裂。\"\n  },\n  \"strengths\": [\n    \"主题从出逃到终老贯穿‘像人一样活过’，将仿生人寿命限制、记忆衰退与伦理选择层层叠加，情感与哲思交融而不说教。\",\n    \"人物关系弧线完整，林远-苏晴-老周-陈锋-赵明轩各有独立动机与转变，尤其老周去世、苏晴抉择、陈锋弃捕几场戏扎实动人。\",\n    \"世界观设定细致且前后一致：CN-117法案、芯片寿命、RSAA线索、关节维护等持续构成压力，技术与制度限制形成真实威胁。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"整体分集剧情\",\n      \"description\": \"第1-30集虽在叙事中覆盖，但多数集呈现为场景化摘要而非完整场面对白推进，后1/3密度下降尤为明显，部分集仅百余字。\",\n      \"suggestion\": \"选取关键集（如第8-9集身份暴露、第12集老周去世、第29集假死）扩展为包含具体对白、动作、场景细节的完整场次，避免大纲化。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第5集—第9集苏晴怀疑段落\",\n      \"description\": \"苏晴从‘无汗’到‘瞳孔变色’再到‘身份证不存在’，怀疑线索层层递进，但第9集追问后迅速转为信任，心理转折可更充分。\",\n      \"suggestion\": \"增加苏晴在发现真相后内心挣扎的具体场景，如独处时的痛苦、查阅仿生人资讯的恐惧，使信任重建更具情感重量。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第15-16集陈锋女儿捐献线\",\n      \"description\": \"陈锋女儿配型设定为剧情强制反转，未在前期充分铺垫其病情与陈锋情感弱点，推动力稍显机械。\",\n      \"suggestion\": \"在前10集中插入陈锋家庭侧写，如他与女儿通话、翻看照片，让后续捐献、放弃追捕的情绪转折更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"将后10集中关键场面（如第25集苏晴承诺、第29集假死）扩展为完整对话场景，提升观看性与情感密度。\",\n    \"强化苏晴从怀疑到接受的内心转折，增加她独自面对真相时的恐惧、挣扎与最终接纳的具体细节。\",\n    \"为陈锋家庭线在前期增加1-2个伏笔场景，使其结局选择更具情感铺垫，减少‘惊喜反转’的突兀感。\"\n  ],\n  \"scoring_rationale\": \"剧本完整覆盖从出逃到终老的一生，主题深刻，人物弧线清晰，世界观自洽且压力持续。但分集剧情密度不均，后段越发简洁，部分场面停留于梗概，影响结构完整性与可拍性。核心承诺兑现略有偏移，但整体剧作质量良好，属可进一步打磨的扎实初稿。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_density_remaining3_retry1/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_density_remaining3_retry1/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_density_remaining3_retry1/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_density_remaining3_retry1/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_canon_bible_final.json",
+      "fact_assertion_index": "runs/long30_v18_density_remaining3_retry1/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_fact_assertion_index.json",
+      "immutable_fact_register": "runs/long30_v18_density_remaining3_retry1/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_immutable_fact_register.json"
+    }
+  }
+]

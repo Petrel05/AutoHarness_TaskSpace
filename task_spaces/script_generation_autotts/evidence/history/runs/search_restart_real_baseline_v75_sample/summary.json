@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v75",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/search_restart_real_baseline_v75_sample/candidate_reflective_blueprint_v75_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "mean_quality": 25.0,
+  "mean_quality_valid_judges": 75.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 2,
+  "production_tokens": 18358,
+  "judge_tokens": 11651,
+  "direct_baseline_tokens": 18358,
+  "penalty_weight": 2.0,
+  "utility": 25.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 25.0,
+      "mean_quality_valid_judges": 75.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 2,
+      "production_tokens": 18358,
+      "judge_tokens": 11651,
+      "utility": 25.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028",
+    "beta": 0.5,
+    "overall_score": 75.0,
+    "production_tokens": 6336,
+    "script_preview": "标题：暗梯求生\n\n具体主题：一场突发停电，将四个陌生人困在黑暗电梯中。恐惧、指责、冲突接连爆发，但在绝境中，他们被迫放下成见，合作自救，最终在黑暗中找回人性与出路。\n\n人物表：\n- 老周：55岁，小区保安，曾因电梯事故被停职，心怀内疚，熟悉电梯机械。\n- 陈岚：30岁，白领，幽闭恐惧症患者，童年被困电梯留下阴影，对外界极度不信任。\n- 林芳：28岁，孕妇，初期妊娠紧张，敏感脆弱，担心胎儿安全。\n- 小刘：22岁，外卖员，最后一单超时将罚款千元，暴躁冲动，急于脱困。\n\n故事大纲：小区突发停电，电梯坠停，困住四人。陈岚恐慌指责老周失职，小刘暴力撬门导致电梯晃动，林芳腹痛加剧。老周用手机照明检查，发现安全锁卡住导轨，提出合作自救方案。众人从分裂到协作，最终打开轿厢门，爬出井道，成功脱险。\n\n分集剧情：\n\n第一段：傍晚六点，小区突发停电，电梯猛地一震后急停，灯光熄灭，陷入伸手不见五指的黑暗。老周迅速稳住扶手，掏出手机照明。林芳蹲在角落捂肚子，脸色苍白。陈岚惊恐尖叫，疯狂拍门：“我就知道你们保安不靠谱！早该检修！”小刘猛踹电梯门，怒吼道：“快开门！我最后一单超时了，要扣一千！”老周厉声喝止：“别"
+  },
+  "issue_histogram": {
+    "critical": 2,
+    "major": 1,
+    "minor": 2
+  }
+}

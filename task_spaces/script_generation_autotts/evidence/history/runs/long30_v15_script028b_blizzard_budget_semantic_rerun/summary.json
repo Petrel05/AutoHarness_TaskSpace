@@ -1,0 +1,55 @@
+{
+  "workflow_name": "long30_v15_final_state_schedule",
+  "workflow_path": "workflows/long30_v15_final_state_schedule_workflow.py",
+  "workflow_snapshot": "runs/long30_v15_script028b_blizzard_budget_semantic_rerun/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v15_script028b_blizzard_budget_semantic_rerun/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 78.0,
+  "mean_quality_valid_judges": 78.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 273724,
+  "judge_tokens": 43767,
+  "records_path": "runs/long30_v15_script028b_blizzard_budget_semantic_rerun/records.jsonl",
+  "judge_results_path": "runs/long30_v15_script028b_blizzard_budget_semantic_rerun/judge_results.json",
+  "scripts_path": "runs/long30_v15_script028b_blizzard_budget_semantic_rerun/scripts",
+  "llm_checkpoint_path": "runs/long30_v15_script028b_blizzard_budget_semantic_rerun/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v15_script028b_blizzard_budget_semantic_rerun/reflection.md",
+  "reflection_template_path": "runs/long30_v15_script028b_blizzard_budget_semantic_rerun/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 78.0,
+      "mean_quality_valid_judges": 78.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 273724,
+      "judge_tokens": 43767,
+      "utility": 78.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 78.0,
+    "production_tokens": 273724,
+    "script_preview": "标题：《冰封抉择：暴雪纪元》\n\n具体主题：当一场持续三十天的极端暴雪摧毁城市全部基础设施，公寓楼成为孤岛，物资短缺将人心推向极限。在零下四十度的酷寒中，旧秩序崩解，幸存者必须一次次做出生死选择——是守住规则，还是撕破脸皮？是施舍同情，还是权衡收益？从堡垒管理者到社区秩序员，从外部求生者到内部叛徒，每个人都在成为自己最恐惧的那一面。城市暴雪不仅掩埋了街道，更埋葬了所有人曾经确信的文明底线。\n\n---\n\n**人物表：**\n\n1. **林越（王）——42岁，物业总工程师，堡垒实际掌控者**  \n   - 身份与动机：无家属，高血压病史，降压药仅够45天。目标是维持堡垒秩序与物资储备最大化，恐惧回到原始混乱。  \n   - 性格矛盾：理智冷酷，计算死亡数字时麻木，却暗中照顾老人与孩子。早年曾在部队宣传处画图，有隐藏的艺术修养。  \n   - 隐瞒：私藏整栋楼住户的物资底细地图与监控记录，知道谁家藏药；堡垒的“规则”实际源自前老板张老板的手写便条——“堡垒钥匙在总控室”。  \n   - 转变轨迹：从“规则制定者”到权力被迫交出（第22集苏敏以降压药要挟），最终在第30集选择将自己与柴油一同锁入地"
+  },
+  "issue_histogram": {
+    "major": 2,
+    "minor": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

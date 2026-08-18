@@ -1,0 +1,420 @@
+from __future__ import annotations
+
+import re
+
+from autotts_script.workflow import WorkflowResult
+
+
+NAME = "search_workflow_v2"
+
+
+SYSTEM = (
+    "你是中文短剧编剧，但本workflow要求你先做可验证的故事搜索，再写最终稿。"
+    "你重视人物动机连续、因果账本、关键道具铺垫、转折回收和可拍性。"
+    "输出中文，严格遵守用户硬约束。"
+)
+
+
+def run(case, llm, beta, ctx):
+    schedule = _schedule(beta)
+    ctx.record("search_start", schedule=schedule, learning_source="real_judge_v75_baseline")
+
+    raw_candidates = llm.complete(
+        system=SYSTEM,
+        user=_capsule_prompt(case, schedule),
+        temperature=schedule["plan_temperature"],
+        max_tokens=None,
+        purpose="search_v2_compact_capsule_candidates",
+    )
+    candidate_texts = _parse_candidates(raw_candidates)
+    if not candidate_texts:
+        candidate_texts = [{"mode": "fallback", "text": raw_candidates.strip()}]
+
+    plans = []
+    for item in candidate_texts[: schedule["max_candidates"]]:
+        text = item["text"]
+        score, reasons = _score_blueprint(text, case)
+        plan = {"mode": item["mode"], "text": text, "score": score, "reasons": reasons}
+        plans.append(plan)
+        ctx.record(
+            "search_candidate",
+            stage="capsule",
+            mode=item["mode"],
+            score=round(score, 3),
+            reasons=reasons,
+            chars=len(text),
+        )
+
+    selected_plan = max(plans, key=lambda item: item["score"])
+    ctx.record(
+        "search_select",
+        stage="capsule",
+        selected_mode=selected_plan["mode"],
+        selected_score=round(selected_plan["score"], 3),
+        candidates=[
+            {"mode": item["mode"], "score": round(item["score"], 3), "reasons": item["reasons"]}
+            for item in plans
+        ],
+    )
+
+    draft_prompt = _draft_prompt(case, selected_plan["text"], schedule)
+    draft = llm.complete(
+        system=SYSTEM,
+        user=draft_prompt,
+        temperature=schedule["draft_temperature"],
+        max_tokens=None,
+        purpose="search_v2_expand_selected_capsule",
+    ).strip()
+    ctx.record("draft_done", chars=len(draft), zh_chars=_zh_char_count(draft))
+
+    needs_repair, repair_reasons = _needs_repair(draft, case)
+    script = draft
+    if needs_repair:
+        ctx.record("repair_needed", reasons=repair_reasons)
+        script = llm.complete(
+            system=SYSTEM,
+            user=_repair_prompt(case, selected_plan["text"], draft, repair_reasons),
+            temperature=0.35,
+            max_tokens=None,
+            purpose="search_v2_targeted_repair",
+        ).strip()
+        ctx.record("repair_done", chars=len(script), zh_chars=_zh_char_count(script))
+
+    final_score, final_reasons = _score_script_surface(script, case)
+    ctx.record(
+        "search_final_verifier",
+        score=round(final_score, 3),
+        reasons=final_reasons,
+        zh_chars=_zh_char_count(script),
+    )
+
+    return WorkflowResult(
+        script=script,
+        metadata={
+            "strategy": "compact_capsule_search_then_expand",
+            "schedule": schedule,
+            "selected_plan": {
+                "mode": selected_plan["mode"],
+                "score": selected_plan["score"],
+                "reasons": selected_plan["reasons"],
+            },
+            "plan_candidates": [
+                {"mode": item["mode"], "score": item["score"], "reasons": item["reasons"]}
+                for item in plans
+            ],
+            "final_surface_score": final_score,
+            "final_surface_reasons": final_reasons,
+        },
+    )
+
+
+def diagnose(case, llm, beta, ctx, stage="blueprint"):
+    if stage != "blueprint":
+        return run(case, llm, beta, ctx)
+    schedule = _schedule(beta)
+    raw = llm.complete(
+        system=SYSTEM,
+        user=_capsule_prompt(case, schedule),
+        temperature=schedule["plan_temperature"],
+        max_tokens=None,
+        purpose="search_v2_diagnose_capsules",
+    )
+    parsed = _parse_candidates(raw)
+    text = parsed[0]["text"] if parsed else raw.strip()
+    mode = parsed[0]["mode"] if parsed else "fallback"
+    score, reasons = _score_blueprint(text, case)
+    ctx.record("diagnose_capsule", mode=mode, score=round(score, 3), reasons=reasons)
+    return WorkflowResult(
+        script=text,
+        metadata={"stage": "blueprint", "mode": mode, "surface_score": score, "reasons": reasons},
+    )
+
+
+def _schedule(beta):
+    beta = max(0.25, min(2.0, float(beta)))
+    if beta < 0.8:
+        modes = ["continuity", "character"]
+    elif beta < 1.25:
+        modes = ["continuity", "character", "twist"]
+    else:
+        modes = ["continuity", "character", "twist", "plausibility"]
+    return {
+        "beta": beta,
+        "plan_modes": modes,
+        "max_candidates": min(len(modes), 2 if beta < 0.8 else 3),
+        "plan_temperature": max(0.45, 0.78 - 0.08 * beta),
+        "draft_temperature": max(0.45, 0.72 - 0.07 * beta),
+        "target_scene_hint": "4-5个短情节段为默认参考，单一场景题可写4个心理/动作节点",
+        "repair": "top_up_missing_or_short_only; compress only when extreme",
+    }
+
+
+def _capsule_prompt(case, schedule):
+    lower, upper = _length_bounds(case)
+    length_line = (
+        f"最终稿中文字符范围：{lower}-{upper}。"
+        if lower and upper
+        else "最终稿篇幅按用户要求控制。"
+    )
+    risk_profile = _risk_profile(case)
+    required = "、".join(case.required_elements) or "无额外必备元素"
+    return (
+        "请一次性输出多个短候选capsule，供workflow剪枝选择；不要写最终剧本。\n"
+        "每个候选必须短，不超过420个中文字符。放在<CANDIDATES>和</CANDIDATES>之间。\n"
+        f"候选模式：{schedule['plan_modes']}\n"
+        f"题型风险：{risk_profile}\n"
+        f"体裁：{case.genre}\n"
+        f"主题线索：{case.theme}\n"
+        f"用户要求：{case.user_prompt}\n"
+        f"必备元素（最终稿要自然出现这些原词）：{required}\n"
+        f"{length_line}\n"
+        "每个候选格式：\n"
+        "[CANDIDATE:模式名]\n"
+        "核心命题：...\n"
+        "人物状态账本：...\n"
+        "因果与道具账本：...\n"
+        "转折铺垫账本：...\n"
+        "场次链：4个左右节点，每个写行动/冲突/新信息/后果。\n"
+        "长度分配：人物表短，分集剧情占主体；单一场景靠微动作、环境声、沉默反应扩充。\n"
+        "风险自检：...\n"
+        "[/CANDIDATE]\n"
+        "不要输出候选之外的解释。\n"
+        "<CANDIDATES>\n"
+    )
+
+
+def _draft_prompt(case, plan, schedule):
+    lower, upper = _length_bounds(case)
+    target = (lower + upper) // 2 if lower and upper else None
+    exact_required = "、".join(case.required_elements) or "无额外必备元素"
+    risk_profile = _risk_profile(case)
+    length_guidance = (
+        f"最终稿中文字符必须在{lower}-{upper}之间，目标约{target}；宁可接近上限也不要低于下限。"
+        if target
+        else "最终稿篇幅适中，避免过短或散漫。"
+    )
+    return (
+        "请根据已选蓝图写最终中文短剧。不要输出蓝图分析，只输出最终稿。\n"
+        f"用户任务：{case.to_prompt_block()}\n"
+        f"题型风险：{risk_profile}\n"
+        f"{length_guidance}\n"
+        "必须包含并按顺序呈现：标题、具体主题、人物表、故事大纲、分集剧情。\n"
+        f"必备元素原词要自然出现：{exact_required}。\n"
+        "分集剧情是主体，每个情节段必须包含行动、冲突变化、新信息或选择、后果。"
+        "人物表中的设定必须在分集剧情中保持一致；关键道具、规则、技术动作、医学/安全细节必须先铺垫再使用。"
+        "结尾反转只能回收蓝图中的前置线索，不能新增核心规则或新身份。\n"
+        "如果是单一场景或极简心理题，不要为了凑情节换场景；用餐具、呼吸、停顿、视线、环境声和微动作增加密度。\n"
+        "已选capsule如下：\n"
+        f"{plan}\n"
+    )
+
+
+def _repair_prompt(case, plan, draft, reasons):
+    lower, upper = _length_bounds(case)
+    length_guidance = (
+        f"修复后中文字符保持在{lower}-{upper}之间，目标靠近{(lower + upper) // 2}，不要低于下限。"
+        if lower and upper
+        else "修复后篇幅适中。"
+    )
+    if any(str(reason).startswith("too_short") for reason in reasons):
+        mode_line = (
+            "本次主要做长度补写：保留原有结构，在分集剧情中增加微动作、因果解释、人物反应、环境细节。"
+            "不要删减已有内容。"
+        )
+    elif any(str(reason).startswith("too_long") for reason in reasons):
+        mode_line = (
+            "本次只做轻度压缩：删重复解释，不要压缩关键场次、人物反应或分集剧情主体。"
+            "压缩后仍必须高于长度下限。"
+        )
+    else:
+        mode_line = "本次只补齐缺失标题、必备原词或明显格式问题。"
+    return (
+        "下面的剧本需要保守修复。只输出修复后的最终稿，不要解释。\n"
+        f"用户任务：{case.to_prompt_block()}\n"
+        f"修复原因：{reasons}\n"
+        f"{length_guidance}\n"
+        f"{mode_line}\n"
+        "保留原稿核心人物、事件、真相和情感走向；只补齐格式、长度、必备元素、前后矛盾或缺铺垫处。"
+        "禁止新增改变真相的新机制、新身份、新责任方。\n"
+        "已选capsule：\n"
+        f"{plan}\n\n"
+        "待修复稿：\n"
+        f"{draft}\n"
+    )
+
+
+def _score_blueprint(text, case):
+    score = 0.0
+    reasons = []
+    required_sections = [
+        "核心命题",
+        "人物状态账本",
+        "因果与道具账本",
+        "转折铺垫账本",
+        "场次链",
+        "风险自检",
+    ]
+    for section in required_sections:
+        if section in text:
+            score += 4.0
+            reasons.append(f"has:{section}")
+        else:
+            score -= 3.0
+            reasons.append(f"missing:{section}")
+    for item in case.required_elements:
+        if item and item in text:
+            score += 2.0
+            reasons.append(f"required:{item}")
+        elif item:
+            score -= 2.5
+            reasons.append(f"missing_required:{item}")
+    payoff_markers = _count_any(text, ["回收", "铺垫", "前置线索", "后果", "代价"])
+    score += min(10.0, payoff_markers * 1.2)
+    transition_markers = _count_any(text, ["转变", "选择", "压力", "恐惧", "欲望", "动机"])
+    score += min(8.0, transition_markers * 1.0)
+    scene_count = len(re.findall(r"(?:场次|第[一二三四五六七八九十]+[段集幕场])", text))
+    if scene_count >= 4:
+        score += 5.0
+        reasons.append(f"scene_count:{scene_count}")
+    else:
+        score -= 4.0
+        reasons.append(f"low_scene_count:{scene_count}")
+    if len(text) < 350:
+        score -= 6.0
+        reasons.append("too_short_blueprint")
+    return score, reasons[:14]
+
+
+def _score_script_surface(script, case):
+    score = 0.0
+    reasons = []
+    for heading in ["标题", "具体主题", "人物表", "故事大纲", "分集剧情"]:
+        if heading in script:
+            score += 4.0
+            reasons.append(f"has:{heading}")
+        else:
+            score -= 8.0
+            reasons.append(f"missing:{heading}")
+    for item in case.required_elements:
+        if item and item in script:
+            score += 2.0
+            reasons.append(f"required:{item}")
+        elif item:
+            score -= 5.0
+            reasons.append(f"missing_required:{item}")
+    zh_chars = _zh_char_count(script)
+    lower, upper = _length_bounds(case)
+    if lower and upper and lower <= zh_chars <= upper:
+        score += 8.0
+        reasons.append("length_ok")
+    elif lower and zh_chars < lower:
+        score -= 8.0
+        reasons.append(f"too_short:{zh_chars}")
+    elif upper and zh_chars > int(upper * 1.15):
+        score -= 4.0
+        reasons.append(f"too_long:{zh_chars}")
+    if _count_episode_units(script) >= 4:
+        score += 4.0
+        reasons.append("episode_units_ok")
+    else:
+        score -= 3.0
+        reasons.append("few_episode_units")
+    return score, reasons
+
+
+def _needs_repair(script, case):
+    reasons = []
+    for heading in ["标题", "具体主题", "人物表", "故事大纲", "分集剧情"]:
+        if heading not in script:
+            reasons.append(f"missing_heading:{heading}")
+    for item in case.required_elements:
+        if item and item not in script:
+            reasons.append(f"missing_required:{item}")
+    zh_chars = _zh_char_count(script)
+    lower, upper = _length_bounds(case)
+    if lower and zh_chars < lower:
+        reasons.append(f"too_short:{zh_chars}")
+    if upper and zh_chars > int(upper * 1.35):
+        reasons.append(f"too_long:{zh_chars}")
+    if _count_episode_units(script) < 4 and not _is_single_scene_case(case):
+        reasons.append("few_episode_units")
+    return bool(reasons), reasons
+
+
+def _parse_candidates(text):
+    candidates = []
+    pattern = re.compile(
+        r"\[CANDIDATE:([^\]]+)\]\s*(.*?)\s*\[/CANDIDATE\]",
+        flags=re.S,
+    )
+    for match in pattern.finditer(text):
+        mode = match.group(1).strip()
+        body = match.group(2).strip()
+        if body:
+            candidates.append({"mode": mode, "text": body})
+    if candidates:
+        return candidates
+    inner = _extract_tag(text, "CANDIDATES") or text
+    chunks = re.split(r"\n\s*(?=核心命题[:：])", inner)
+    for idx, chunk in enumerate(chunks, start=1):
+        chunk = chunk.strip()
+        if "核心命题" in chunk:
+            candidates.append({"mode": f"chunk_{idx}", "text": chunk})
+    return candidates
+
+
+def _risk_profile(case):
+    text = " ".join([case.genre, case.theme, case.user_prompt, " ".join(case.required_elements)])
+    risks = []
+    if _is_single_scene_case(case):
+        risks.append("single_scene_subtext_density")
+    if any(word in text for word in ["求生", "太空", "氧气", "法律", "医学", "算法", "科技", "灾难"]):
+        risks.append("plausibility_and_evidence_chain")
+    if any(word in text for word in ["心理", "家庭", "老人", "关系", "沉默", "陪伴"]):
+        risks.append("character_transition_continuity")
+    if any(word in text for word in ["悬疑", "警告", "消失", "谜", "监控", "报警", "反转"]):
+        risks.append("twist_setup_payoff")
+    return risks or ["general_causality_character_theme"]
+
+
+def _is_single_scene_case(case):
+    text = " ".join([case.genre, case.user_prompt, " ".join(case.required_elements)])
+    return any(word in text for word in ["单一场景", "极简", "餐桌", "沉默"])
+
+
+def _extract_tag(text, tag):
+    match = re.search(rf"<{tag}>\s*(.*?)\s*</{tag}>", text, flags=re.S)
+    if match:
+        return match.group(1).strip()
+    return ""
+
+
+def _length_bounds(case):
+    raw = str(case.constraints.get("length_zh_chars", ""))
+    if "-" not in raw:
+        return None, None
+    left, right = raw.split("-", 1)
+    try:
+        return int(left), int(right)
+    except ValueError:
+        return None, None
+
+
+def _zh_char_count(text):
+    return sum(1 for char in text if "\u4e00" <= char <= "\u9fff")
+
+
+def _count_any(text, needles):
+    return sum(text.count(needle) for needle in needles)
+
+
+def _count_episode_units(text):
+    tail = text.split("分集剧情", 1)[-1] if "分集剧情" in text else text
+    patterns = [
+        r"第[一二三四五六七八九十]+[集段幕场]",
+        r"情节[一二三四五六七八九十]+",
+        r"场次[一二三四五六七八九十]+",
+        r"\n[一二三四五六七八九十][、.．]",
+        r"\n\d+[、.．]",
+    ]
+    return sum(len(re.findall(pattern, tail)) for pattern in patterns)

@@ -1,0 +1,185 @@
+[
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v58",
+    "script_path": "runs/round_165_candidate_v58_script020_repeats3/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 80.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1415,
+      "completion_tokens": 2051,
+      "total_tokens": 3466
+    },
+    "judge": {
+      "overall_score": 80.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 78.0,
+        "character_depth": 70.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 70.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "概念集中，围绕记忆与幸福的代价展开，开放式结局余韵悠长。",
+        "结构严谨，五段式推进引子、调查、冲突、反转、收束，节奏控制得当。",
+        "核心元素自然融入剧情，安眠药、梦境、记忆删除均紧密服务于主题表达。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第二段陈瑶解释与第四段电话",
+          "description": "记忆删除机制前后矛盾：先称随机阻断海马体，后说专删最想掩盖的记忆，动摇设定可信度。",
+          "suggestion": "统一为“药物倾向消除带有强烈回避情绪的记忆”，避免随机与针对性并存，并铺垫纸条信息留白。"
+        },
+        {
+          "severity": "minor",
+          "location": "主角全程表现",
+          "description": "林深行为被动，只在服药与懊悔间反复，缺乏主动探寻真相或对抗失忆的动作，性格单薄。",
+          "suggestion": "可增加他记录日记、设法留存记忆或反向调查药物来源的细节，展现挣扎与能动性。"
+        },
+        {
+          "severity": "minor",
+          "location": "冲突升级段陈瑶对白",
+          "description": "关键揭示过于说教：“它会删掉你最想掩盖的记忆”直接点题，削弱戏剧张力与观众回味空间。",
+          "suggestion": "改用隐喻或暗示，如“它让你忘了绊倒的石头，也忘了走路”，保留悬念让观众自行推断。"
+        }
+      ],
+      "revision_advice": [
+        "统一记忆删除逻辑，消除随机与针对性矛盾，使设定自洽并增加科技真实感。",
+        "丰富林深的主动行为，如利用碎片记录对抗遗忘，强化人物弧线与悬疑感。",
+        "深化陈瑶的伦理困境，给她独立的行动线，避免沦为解释工具，提升人物立体度。"
+      ],
+      "scoring_rationale": "剧本格式完整，约束全满足，结构清晰，结局留白出色。哲学思辨中规中矩，但记忆删除机制前后矛盾是硬伤，人物塑造被动，对白欠含蓄。整体是扎实的概念短片，仍可打磨逻辑与人物深度。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 80,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 78,\n    \"character_depth\": 70,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 70,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"概念集中，围绕记忆与幸福的代价展开，开放式结局余韵悠长。\",\n    \"结构严谨，五段式推进引子、调查、冲突、反转、收束，节奏控制得当。\",\n    \"核心元素自然融入剧情，安眠药、梦境、记忆删除均紧密服务于主题表达。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第二段陈瑶解释与第四段电话\",\n      \"description\": \"记忆删除机制前后矛盾：先称随机阻断海马体，后说专删最想掩盖的记忆，动摇设定可信度。\",\n      \"suggestion\": \"统一为“药物倾向消除带有强烈回避情绪的记忆”，避免随机与针对性并存，并铺垫纸条信息留白。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"主角全程表现\",\n      \"description\": \"林深行为被动，只在服药与懊悔间反复，缺乏主动探寻真相或对抗失忆的动作，性格单薄。\",\n      \"suggestion\": \"可增加他记录日记、设法留存记忆或反向调查药物来源的细节，展现挣扎与能动性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"冲突升级段陈瑶对白\",\n      \"description\": \"关键揭示过于说教：“它会删掉你最想掩盖的记忆”直接点题，削弱戏剧张力与观众回味空间。\",\n      \"suggestion\": \"改用隐喻或暗示，如“它让你忘了绊倒的石头，也忘了走路”，保留悬念让观众自行推断。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"统一记忆删除逻辑，消除随机与针对性矛盾，使设定自洽并增加科技真实感。\",\n    \"丰富林深的主动行为，如利用碎片记录对抗遗忘，强化人物弧线与悬疑感。\",\n    \"深化陈瑶的伦理困境，给她独立的行动线，避免沦为解释工具，提升人物立体度。\"\n  ],\n  \"scoring_rationale\": \"剧本格式完整，约束全满足，结构清晰，结局留白出色。哲学思辨中规中矩，但记忆删除机制前后矛盾是硬伤，人物塑造被动，对白欠含蓄。整体是扎实的概念短片，仍可打磨逻辑与人物深度。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v58",
+    "script_path": "runs/round_165_candidate_v58_script020_repeats3/scripts/script_020_beta_0p5_sample_02.md",
+    "overall_score": 94.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1876,
+      "completion_tokens": 1719,
+      "total_tokens": 3595
+    },
+    "judge": {
+      "overall_score": 94.0,
+      "dimension_scores": {
+        "task_following": 98.0,
+        "logic_causality": 92.0,
+        "theme_depth": 95.0,
+        "character_depth": 93.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 93.0,
+        "originality": 95.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "格式完整，长度适中，必需要素齐全，结束于开放选择。"
+      },
+      "strengths": [
+        "用美梦与记忆交换的核心冲突折射出深刻伦理困境，情感冲击集中。",
+        "开放式结局保持张力，留给观众对幸福本质的悬想。",
+        "梦境与现实的意象转换自然，象征‘遗忘即清醒’的主题表达。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二场至第三场过渡",
+          "description": "仅删除关于丈夫的记忆缺乏机制解释，略显刻意。",
+          "suggestion": "在药品警告中简提‘靶向替换与美梦相关的情感记忆’，增强逻辑自洽。"
+        }
+      ],
+      "revision_advice": [
+        "可增加一场林晴发现说明书细节的戏，强化记忆清除的规则性。",
+        "陈默的离开可铺垫更多日常细节累积，让情感渐次崩塌。",
+        "结尾可加入林晴扔掉药后某个瞬间的模糊闪回，暗示记忆残余。"
+      ],
+      "scoring_rationale": "剧本严格遵循各项约束，主线因果清晰，主题探讨有层次，人物塑造扎实，悬念收尾有力，整体完成度很高。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 94,\n  \"dimension_scores\": {\n    \"task_following\": 98,\n    \"logic_causality\": 92,\n    \"theme_depth\": 95,\n    \"character_depth\": 93,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 93,\n    \"originality\": 95\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"格式完整，长度适中，必需要素齐全，结束于开放选择。\"\n  },\n  \"strengths\": [\n    \"用美梦与记忆交换的核心冲突折射出深刻伦理困境，情感冲击集中。\",\n    \"开放式结局保持张力，留给观众对幸福本质的悬想。\",\n    \"梦境与现实的意象转换自然，象征‘遗忘即清醒’的主题表达。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二场至第三场过渡\",\n      \"description\": \"仅删除关于丈夫的记忆缺乏机制解释，略显刻意。\",\n      \"suggestion\": \"在药品警告中简提‘靶向替换与美梦相关的情感记忆’，增强逻辑自洽。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可增加一场林晴发现说明书细节的戏，强化记忆清除的规则性。\",\n    \"陈默的离开可铺垫更多日常细节累积，让情感渐次崩塌。\",\n    \"结尾可加入林晴扔掉药后某个瞬间的模糊闪回，暗示记忆残余。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循各项约束，主线因果清晰，主题探讨有层次，人物塑造扎实，悬念收尾有力，整体完成度很高。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v58",
+    "script_path": "runs/round_165_candidate_v58_script020_repeats3/scripts/script_020_beta_0p5_sample_03.md",
+    "overall_score": 72.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1303,
+      "completion_tokens": 1469,
+      "total_tokens": 2772
+    },
+    "judge": {
+      "overall_score": 72.0,
+      "dimension_scores": {
+        "task_following": 78.0,
+        "logic_causality": 85.0,
+        "theme_depth": 90.0,
+        "character_depth": 80.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 45.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有必需元素均出现，格式符合要求，中文总字数约1100字，符合。"
+      },
+      "strengths": [
+        "以梦境中亡妻的自我意识反抗为内核，将记忆消耗的痛感外化为角色的挣扎，情感冲击力强。",
+        "开放式结局将哲学抉择抛给观众，既保留悬念又深化主题，不落俗套。",
+        "层层递进展示记忆流失，从遗忘细节到遗忘面容，悲剧节奏控制精准。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "分集剧情整体",
+          "description": "剧本为梗概体，无完整对白和舞台指示，仅是剧情概述，未呈现符合短剧要求的场景实感。",
+          "suggestion": "需扩展为含对白、动作、场景描写的剧本正文，至少完整呈现梦境对话和现实独白场面。"
+        },
+        {
+          "severity": "minor",
+          "location": "第3集梦境苏晚对话",
+          "description": "苏晚说“刚才我忘了你姓什么”稍显直白，削弱了记忆残影通过行为暗示的细腻感。",
+          "suggestion": "可改为苏晚话语突然卡顿，或叫错名字，用动作失误展现记忆残缺，更含蓄有力。"
+        },
+        {
+          "severity": "minor",
+          "location": "第2集何明解释药物机制",
+          "description": "“每片药消耗约1MB记忆数据”的拟数据化表达与整体哲思基调略不协调，略显生硬。",
+          "suggestion": "改为更诗意的比喻，如“它像剪刀修剪记忆的枝桠，但你无从选择剪掉哪一片”。"
+        }
+      ],
+      "revision_advice": [
+        "将分集剧情扩展为包含完整对白、动作、心理描写的脚本，尤其强化梦境场景的感官细节。",
+        "梦境中苏晚的觉醒可通过更多非语言细节呈现，如物品消失、环境变色，增加视觉哲思。",
+        "结尾可添加一个小的行为锚点（如照片逐渐褪色的特写），增强开放结局的影像冲击力。"
+      ],
+      "scoring_rationale": "剧本核心概念深刻，人物关系扎实，结构完整，开放式结局处理出彩；但仅以大纲体呈现，缺乏场景对白和视听化描写，导致戏剧性打折扣，任务完成度不足。逻辑严谨，主题挖掘到位，原创性中等。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 72,\n  \"dimension_scores\": {\n    \"task_following\": 78,\n    \"logic_causality\": 85,\n    \"theme_depth\": 90,\n    \"character_depth\": 80,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 45,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有必需元素均出现，格式符合要求，中文总字数约1100字，符合。\"\n  },\n  \"strengths\": [\n    \"以梦境中亡妻的自我意识反抗为内核，将记忆消耗的痛感外化为角色的挣扎，情感冲击力强。\",\n    \"开放式结局将哲学抉择抛给观众，既保留悬念又深化主题，不落俗套。\",\n    \"层层递进展示记忆流失，从遗忘细节到遗忘面容，悲剧节奏控制精准。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"剧本为梗概体，无完整对白和舞台指示，仅是剧情概述，未呈现符合短剧要求的场景实感。\",\n      \"suggestion\": \"需扩展为含对白、动作、场景描写的剧本正文，至少完整呈现梦境对话和现实独白场面。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第3集梦境苏晚对话\",\n      \"description\": \"苏晚说“刚才我忘了你姓什么”稍显直白，削弱了记忆残影通过行为暗示的细腻感。\",\n      \"suggestion\": \"可改为苏晚话语突然卡顿，或叫错名字，用动作失误展现记忆残缺，更含蓄有力。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第2集何明解释药物机制\",\n      \"description\": \"“每片药消耗约1MB记忆数据”的拟数据化表达与整体哲思基调略不协调，略显生硬。\",\n      \"suggestion\": \"改为更诗意的比喻，如“它像剪刀修剪记忆的枝桠，但你无从选择剪掉哪一片”。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"将分集剧情扩展为包含完整对白、动作、心理描写的脚本，尤其强化梦境场景的感官细节。\",\n    \"梦境中苏晚的觉醒可通过更多非语言细节呈现，如物品消失、环境变色，增加视觉哲思。\",\n    \"结尾可添加一个小的行为锚点（如照片逐渐褪色的特写），增强开放结局的影像冲击力。\"\n  ],\n  \"scoring_rationale\": \"剧本核心概念深刻，人物关系扎实，结构完整，开放式结局处理出彩；但仅以大纲体呈现，缺乏场景对白和视听化描写，导致戏剧性打折扣，任务完成度不足。逻辑严谨，主题挖掘到位，原创性中等。\"\n}"
+  }
+]

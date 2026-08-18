@@ -1,0 +1,43 @@
+{
+  "workflow_name": "long10_v3",
+  "workflow_path": "workflows/long10_workflow.py",
+  "workflow_snapshot": "runs/long10_v3_density_real_panel3/long10_v3_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "mean_quality": 85.33333333333333,
+  "mean_quality_valid_judges": 85.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 53017,
+  "judge_tokens": 15291,
+  "direct_baseline_tokens": 36717,
+  "penalty_weight": 2.0,
+  "utility": 84.27331963328994,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 85.33333333333333,
+      "mean_quality_valid_judges": 85.33333333333333,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 53017,
+      "judge_tokens": 15291,
+      "utility": 84.27331963328994
+    }
+  },
+  "best_record": {
+    "case_id": "script_039_10ep",
+    "beta": 0.5,
+    "overall_score": 89.0,
+    "production_tokens": 17054,
+    "script_preview": "# 第二次保守扩写稿\n\n## 标题\n餐桌上的沉默\n\n## 具体主题\n因沉默而生的罪责链条，在真相中解脱——一张餐桌，三个活人，一个空位，十年积怨。\n\n## 人物表\n- 父亲林建国：67岁，胃癌晚期，隐瞒病情，怕拖累子女。惯用台词：“菜咸了，多喝点水。”\n- 哥哥林志远：35岁，出租车司机，沉默隐忍，背负幼年偷钱愧疚。惯用台词：“是我拿了钱，现在我还。”\n- 妹妹林晓琳：28岁，广告公司职员，怨恨父亲偏心哥哥。惯用台词：“这十年，你看我的时候，在想谁？”\n- 母亲(已故)：十年前病逝，始终缺席，空座位旁的水杯成为符号。\n\n## 故事大纲\n父亲隐瞒绝症，哥哥为幼年偷钱给母亲买药而愧疚，妹妹怨恨父亲偏心。三人在餐桌沉默中试探、冲突、揭晓，最终父亲烫伤暴露病情，哥哥掏出泛黄药单承认偷钱真相——当年他误拿错药加剧母亲病情，父亲因愧疚多给哥哥打菜。第十集，妹妹在母亲空位旁多放一杯水，三人第一次完整吃饭。\n\n## 分集剧情\n\n**第1集**：父亲坐在老位置，母亲空位前照例放着一杯凉透的水。他给哥哥多夹一筷子红烧肉，肉块落在米饭上，油渍渗开。哥哥盯着碗，把肉夹回菜盘，低声说：“咸了。”父亲沉默倒水，水"
+  },
+  "issue_histogram": {
+    "minor": 4
+  }
+}

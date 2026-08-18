@@ -1,0 +1,185 @@
+[
+  {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v72",
+    "script_path": "runs/round_192_v72_remaining_rejudge_invalid/scripts/script_003_beta_0p5_sample_01.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1727,
+      "completion_tokens": 2635,
+      "total_tokens": 4362
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 85.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 88.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "无"
+      },
+      "strengths": [
+        "情感真实，母亲隐瞒父亲死因的设定让代际误解更具合理性。",
+        "旧手机作为关键道具，承载隐藏记忆，推动情节和解。",
+        "结尾画面温暖，夕阳与手机反光象征希望，呼应主题。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集1与分集5",
+          "description": "手机掉桌上屏幕黑掉，但结尾又亮起，未交代修复或未真坏。",
+          "suggestion": "增加一句说明屏幕只是闪烁后恢复，或母亲后续修理过。"
+        }
+      ],
+      "revision_advice": [
+        "补充手机屏幕后续修复的细节，增强道具连贯性。",
+        "可适当增加女儿翻看手机前内心挣扎，使转折更富悬念。",
+        "强化王姨角色的立体性，如透露更多知情细节。"
+      ],
+      "scoring_rationale": "剧情完整回应任务，代际误解与和解主题突出，情感真挚。逻辑流畅，人物动机合理，结尾温暖。手机道具利用充分，但细节如屏幕黑掉需交代修复。总体结构、对白与场面可拍性强，原创性中上。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 85,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 88,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"无\"\n  },\n  \"strengths\": [\n    \"情感真实，母亲隐瞒父亲死因的设定让代际误解更具合理性。\",\n    \"旧手机作为关键道具，承载隐藏记忆，推动情节和解。\",\n    \"结尾画面温暖，夕阳与手机反光象征希望，呼应主题。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集1与分集5\",\n      \"description\": \"手机掉桌上屏幕黑掉，但结尾又亮起，未交代修复或未真坏。\",\n      \"suggestion\": \"增加一句说明屏幕只是闪烁后恢复，或母亲后续修理过。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充手机屏幕后续修复的细节，增强道具连贯性。\",\n    \"可适当增加女儿翻看手机前内心挣扎，使转折更富悬念。\",\n    \"强化王姨角色的立体性，如透露更多知情细节。\"\n  ],\n  \"scoring_rationale\": \"剧情完整回应任务，代际误解与和解主题突出，情感真挚。逻辑流畅，人物动机合理，结尾温暖。手机道具利用充分，但细节如屏幕黑掉需交代修复。总体结构、对白与场面可拍性强，原创性中上。\"\n}"
+  },
+  {
+    "case_id": "script_011",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v72",
+    "script_path": "runs/round_192_v72_remaining_rejudge_invalid/scripts/script_011_beta_0p5_sample_01.md",
+    "overall_score": 78.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1594,
+      "completion_tokens": 1888,
+      "total_tokens": 3482
+    },
+    "judge": {
+      "overall_score": 78.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 80.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数估计约1200字，所有硬性元素与格式要求均已满足。"
+      },
+      "strengths": [
+        "对白生动且充满细节，如剥橘子、砸水杯等动作将紧张感具象化，场景感强。",
+        "结尾克制有力，医生放弃打电话直接走进病房，留白引发观众对伦理的沉思。",
+        "故事结构紧凑，五场起承转合清晰，冲突递进一直到抢救与新预警，节奏得当。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "人物塑造贯穿全文，尤其张建国和刘主任",
+          "description": "张建国仅作为被动患者，缺乏独立动机与内心世界；刘主任仅作为保守对立面出现，性格扁平。",
+          "suggestion": "增加张建国的简短独白或细节，如回忆妻子辛苦，使沉默更具重量；为刘主任设计一次过往误诊经历，赋予保守立场情感依据。"
+        },
+        {
+          "severity": "major",
+          "location": "第五场结尾伦理冲突的解决",
+          "description": "医生决定直接沟通，但未充分展示内心伦理挣扎的层次，冲突从外部转向内部的过程略显仓促。",
+          "suggestion": "在拿起电话又放下时，加入数秒心理活动或回忆起患者女儿视频的画面，强化算法与人性的两难张力。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三场、第四场算法与事件因果",
+          "description": "算法预警92%猝死概率，患者最终因室颤被救活而未猝死，可能被误读为算法不准，影响逻辑可信度。",
+          "suggestion": "通过角色对话明确算法是风险概率而非确定事件，并加入“如果再晚几分钟可能就没命”的台词，强化预言可靠性。"
+        }
+      ],
+      "revision_advice": [
+        "深化患者与家属的背景动机，让“怕花钱”与“怕风险”背后有具体生活困境，避免刻板印象。",
+        "给刘主任设计一个算法误报导致家庭破裂的往事，使他的保守立场具有悲剧性，增加冲突复杂性。",
+        "在结尾让医生与家属共同面对新预警，而非独自行动，以增加伦理困境的协作探索意味。"
+      ],
+      "scoring_rationale": "剧本严格完成格式与要素要求，对白与结构表现良好，伦理主题得到基本呈现。但人物塑造较单薄，冲突解决偏于简单，转折悬念不足，影响了深度与感染力。综合评分78分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 78,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 80,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数估计约1200字，所有硬性元素与格式要求均已满足。\"\n  },\n  \"strengths\": [\n    \"对白生动且充满细节，如剥橘子、砸水杯等动作将紧张感具象化，场景感强。\",\n    \"结尾克制有力，医生放弃打电话直接走进病房，留白引发观众对伦理的沉思。\",\n    \"故事结构紧凑，五场起承转合清晰，冲突递进一直到抢救与新预警，节奏得当。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"人物塑造贯穿全文，尤其张建国和刘主任\",\n      \"description\": \"张建国仅作为被动患者，缺乏独立动机与内心世界；刘主任仅作为保守对立面出现，性格扁平。\",\n      \"suggestion\": \"增加张建国的简短独白或细节，如回忆妻子辛苦，使沉默更具重量；为刘主任设计一次过往误诊经历，赋予保守立场情感依据。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第五场结尾伦理冲突的解决\",\n      \"description\": \"医生决定直接沟通，但未充分展示内心伦理挣扎的层次，冲突从外部转向内部的过程略显仓促。\",\n      \"suggestion\": \"在拿起电话又放下时，加入数秒心理活动或回忆起患者女儿视频的画面，强化算法与人性的两难张力。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场、第四场算法与事件因果\",\n      \"description\": \"算法预警92%猝死概率，患者最终因室颤被救活而未猝死，可能被误读为算法不准，影响逻辑可信度。\",\n      \"suggestion\": \"通过角色对话明确算法是风险概率而非确定事件，并加入“如果再晚几分钟可能就没命”的台词，强化预言可靠性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"深化患者与家属的背景动机，让“怕花钱”与“怕风险”背后有具体生活困境，避免刻板印象。\",\n    \"给刘主任设计一个算法误报导致家庭破裂的往事，使他的保守立场具有悲剧性，增加冲突复杂性。\",\n    \"在结尾让医生与家属共同面对新预警，而非独自行动，以增加伦理困境的协作探索意味。\"\n  ],\n  \"scoring_rationale\": \"剧本严格完成格式与要素要求，对白与结构表现良好，伦理主题得到基本呈现。但人物塑造较单薄，冲突解决偏于简单，转折悬念不足，影响了深度与感染力。综合评分78分。\"\n}"
+  },
+  {
+    "case_id": "script_018",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v72",
+    "script_path": "runs/round_192_v72_remaining_rejudge_invalid/scripts/script_018_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1909,
+      "completion_tokens": 2968,
+      "total_tokens": 4877
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 78.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 78.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1336字，人物3人，要素齐全"
+      },
+      "strengths": [
+        "硬约束全部满足，格式完整，要素齐全",
+        "情节围绕核心谜题展开，逻辑通顺，现实解释合理",
+        "人物关系清晰，冲突递进有层次"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三段",
+          "description": "林晓擅自进入宿舍翻找抽屉的动机不足，发现纸页的巧合性过强",
+          "suggestion": "可安排更自然的发现方式，如陈宇无意掉落或授权进入后偶然看到"
+        },
+        {
+          "severity": "minor",
+          "location": "第一段",
+          "description": "王茜提供误导线索的动机和消息来源交代不清，显得工具化",
+          "suggestion": "铺垫王茜与陈宇的关系或消息渠道，增加可信度"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段",
+          "description": "结尾台词‘感谢真诚的错误’等直白说教，削弱情感余味",
+          "suggestion": "用动作或含蓄对白传递主题，如只写修正公式，不做书签"
+        }
+      ],
+      "revision_advice": [
+        "增强转折铺垫：前期埋伏陈宇计算疏忽的伏笔，使失误解释更自然",
+        "丰富王茜角色：赋予其独立动机，避免纯工具化",
+        "精炼结尾对白：用画面细节替代直白点题，提升含蓄感"
+      ],
+      "scoring_rationale": "整体完成度良好，谜题设置与解释符合现实逻辑，人物动机基本合理，但部分情节巧合性强，人物深度和原创性一般，结尾说教稍显直白。"
+    },
+    "judge_raw_text": "{\"overall_score\":82,\"dimension_scores\":{\"task_following\":92,\"logic_causality\":85,\"theme_depth\":80,\"character_depth\":78,\"twist_suspense\":75,\"structure_completeness\":85,\"dialogue_scene\":78,\"originality\":75},\"constraint_check\":{\"format_complete\":true,\"length_ok\":true,\"required_elements_ok\":true,\"notes\":\"字数约1336字，人物3人，要素齐全\"},\"strengths\":[\"硬约束全部满足，格式完整，要素齐全\",\"情节围绕核心谜题展开，逻辑通顺，现实解释合理\",\"人物关系清晰，冲突递进有层次\"],\"issues\":[{\"severity\":\"minor\",\"location\":\"第三段\",\"description\":\"林晓擅自进入宿舍翻找抽屉的动机不足，发现纸页的巧合性过强\",\"suggestion\":\"可安排更自然的发现方式，如陈宇无意掉落或授权进入后偶然看到\"},{\"severity\":\"minor\",\"location\":\"第一段\",\"description\":\"王茜提供误导线索的动机和消息来源交代不清，显得工具化\",\"suggestion\":\"铺垫王茜与陈宇的关系或消息渠道，增加可信度\"},{\"severity\":\"minor\",\"location\":\"第五段\",\"description\":\"结尾台词‘感谢真诚的错误’等直白说教，削弱情感余味\",\"suggestion\":\"用动作或含蓄对白传递主题，如只写修正公式，不做书签\"}],\"revision_advice\":[\"增强转折铺垫：前期埋伏陈宇计算疏忽的伏笔，使失误解释更自然\",\"丰富王茜角色：赋予其独立动机，避免纯工具化\",\"精炼结尾对白：用画面细节替代直白点题，提升含蓄感\"],\"scoring_rationale\":\"整体完成度良好，谜题设置与解释符合现实逻辑，人物动机基本合理，但部分情节巧合性强，人物深度和原创性一般，结尾说教稍显直白。\"}"
+  }
+]

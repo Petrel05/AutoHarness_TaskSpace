@@ -1,0 +1,162 @@
+[
+  {
+    "case_id": "script_039b_30ep_table_30years",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_fact_assertion",
+    "script_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/scripts/script_039b_30ep_table_30years_beta_0p5_sample_01.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 20244,
+      "completion_tokens": 2783,
+      "total_tokens": 23027
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 88.0,
+        "logic_causality": 82.0,
+        "theme_depth": 86.0,
+        "character_depth": 85.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 87.0,
+        "dialogue_scene": 83.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "人物表含8人，但背景轴心3人均已标注且符合排除规则，主要人物5人合规。必备元素均通过三十年代际叙事与餐桌核心场域持续兑现。"
+      },
+      "longform_consistency_audit": {
+        "contract_body_consistency": "pass",
+        "narrative_scale_consistency": "pass",
+        "event_role_consistency": "minor",
+        "relationship_phase_consistency": "pass",
+        "notes": "姑姑林秀兰的信在27集与28集内容表述略有不一致（烧信与信封留存）；父亲陈建国的秘密在时间线上有轻微漂移，但不影响整体。"
+      },
+      "strengths": [
+        "餐桌作为核心物理锚点贯穿始终，裂痕、修补细节与人物关系变化高度同构，象征意义深且具体。",
+        "陈建国与李秀英的权力转移、压抑与公开坦陈写得非常细腻，从沉默到打破沉默的过程有持续的因果铺垫。",
+        "多重秘密（姑姑出走、父亲汇款、母亲知情）通过碎片化方式逐步揭露，节奏控制得当，结局的不完美接纳符合承诺。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第21集陈建国死亡与第1集陈晓芳承诺死亡",
+          "description": "本地统计提示陈晓芳、陈老爷子的死亡承诺未兑现，但陈晓芳在分集中并未被承诺死亡；陈老爷子已故设定在人物表明确标注，不必兑现。无实质矛盾。",
+          "suggestion": "无需修改。但可检查本地统计的承诺死亡线索是否误判。"
+        },
+        {
+          "severity": "minor",
+          "location": "第27-28集姑姑信件",
+          "description": "27集明杰找到的信纸是“姑姑说不想见我”，28集姑姑带来的信封是父亲的信，且姑姑说“看完就烧了，这是信封”，但28集晓芳拿信封时“发现它不像看上去那么新，而是被反复打开过无数次”，略有文字矛盾。",
+          "suggestion": "调整表述，明确保留的是信封而非信纸，或让信封状态更一致。"
+        },
+        {
+          "severity": "minor",
+          "location": "第19集明杰出国",
+          "description": "明杰摔碗后宣布出国，但第22集又突然出现在遗产争夺中，中间行程交代略跳跃，可能造成时间线困惑。",
+          "suggestion": "在第20-21集间加入明杰因母亲病情取消出国的简短交代，或调整其回归动机。"
+        }
+      ],
+      "revision_advice": [
+        "梳理姑姑信件与信封的细节逻辑，确保前后表述一致，避免烧信与留存信封的歧义。",
+        "强化明杰在出国宣告后突然回归的动因衔接，可在第20集或第22集中补一句话交代其未走成的原因。",
+        "第10集后至第15集间的年份跳跃（1997至2000）可稍加强时间标记，让三十年的推进更均匀可感。"
+      ],
+      "scoring_rationale": "剧本完整覆盖了硬约束与长篇不变量，餐桌成为情感与秘密的核心场域。人物弧光清晰，因果链总体稳固，但部分细节逻辑有微小瑕疵，对白密度适中。整体为良好偏上的长篇初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 88,\n    \"logic_causality\": 82,\n    \"theme_depth\": 86,\n    \"character_depth\": 85,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 87,\n    \"dialogue_scene\": 83,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"人物表含8人，但背景轴心3人均已标注且符合排除规则，主要人物5人合规。必备元素均通过三十年代际叙事与餐桌核心场域持续兑现。\"\n  },\n  \"longform_consistency_audit\": {\n    \"contract_body_consistency\": \"pass\",\n    \"narrative_scale_consistency\": \"pass\",\n    \"event_role_consistency\": \"minor\",\n    \"relationship_phase_consistency\": \"pass\",\n    \"notes\": \"姑姑林秀兰的信在27集与28集内容表述略有不一致（烧信与信封留存）；父亲陈建国的秘密在时间线上有轻微漂移，但不影响整体。\"\n  },\n  \"strengths\": [\n    \"餐桌作为核心物理锚点贯穿始终，裂痕、修补细节与人物关系变化高度同构，象征意义深且具体。\",\n    \"陈建国与李秀英的权力转移、压抑与公开坦陈写得非常细腻，从沉默到打破沉默的过程有持续的因果铺垫。\",\n    \"多重秘密（姑姑出走、父亲汇款、母亲知情）通过碎片化方式逐步揭露，节奏控制得当，结局的不完美接纳符合承诺。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第21集陈建国死亡与第1集陈晓芳承诺死亡\",\n      \"description\": \"本地统计提示陈晓芳、陈老爷子的死亡承诺未兑现，但陈晓芳在分集中并未被承诺死亡；陈老爷子已故设定在人物表明确标注，不必兑现。无实质矛盾。\",\n      \"suggestion\": \"无需修改。但可检查本地统计的承诺死亡线索是否误判。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第27-28集姑姑信件\",\n      \"description\": \"27集明杰找到的信纸是“姑姑说不想见我”，28集姑姑带来的信封是父亲的信，且姑姑说“看完就烧了，这是信封”，但28集晓芳拿信封时“发现它不像看上去那么新，而是被反复打开过无数次”，略有文字矛盾。\",\n      \"suggestion\": \"调整表述，明确保留的是信封而非信纸，或让信封状态更一致。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第19集明杰出国\",\n      \"description\": \"明杰摔碗后宣布出国，但第22集又突然出现在遗产争夺中，中间行程交代略跳跃，可能造成时间线困惑。\",\n      \"suggestion\": \"在第20-21集间加入明杰因母亲病情取消出国的简短交代，或调整其回归动机。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"梳理姑姑信件与信封的细节逻辑，确保前后表述一致，避免烧信与留存信封的歧义。\",\n    \"强化明杰在出国宣告后突然回归的动因衔接，可在第20集或第22集中补一句话交代其未走成的原因。\",\n    \"第10集后至第15集间的年份跳跃（1997至2000）可稍加强时间标记，让三十年的推进更均匀可感。\"\n  ],\n  \"scoring_rationale\": \"剧本完整覆盖了硬约束与长篇不变量，餐桌成为情感与秘密的核心场域。人物弧光清晰，因果链总体稳固，但部分细节逻辑有微小瑕疵，对白密度适中。整体为良好偏上的长篇初稿。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_density_failed2_plan_boundary_retry2/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_density_failed2_plan_boundary_retry2/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_density_failed2_plan_boundary_retry2/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_density_failed2_plan_boundary_retry2/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_canon_bible_final.json",
+      "fact_assertion_index": "runs/long30_v18_density_failed2_plan_boundary_retry2/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_fact_assertion_index.json",
+      "immutable_fact_register": "runs/long30_v18_density_failed2_plan_boundary_retry2/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_immutable_fact_register.json"
+    }
+  },
+  {
+    "case_id": "script_042b_30ep_youth_esports_team",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_fact_assertion",
+    "script_path": "runs/long30_v18_density_failed2_plan_boundary_retry2/scripts/script_042b_30ep_youth_esports_team_beta_0p5_sample_01.md",
+    "overall_score": 83.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 21718,
+      "completion_tokens": 2846,
+      "total_tokens": 24564
+    },
+    "judge": {
+      "overall_score": 83.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 82.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 82.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "主要人物6人符合要求，必备元素均融入剧情因果，30集完整，格式齐全。"
+      },
+      "longform_consistency_audit": {
+        "contract_body_consistency": "minor",
+        "narrative_scale_consistency": "pass",
+        "event_role_consistency": "pass",
+        "relationship_phase_consistency": "minor",
+        "notes": "结尾人物去向（如张扬是否继续电竞）与前期契约存在模糊，林越与母亲约定高三前放弃的处理不够明确。"
+      },
+      "strengths": [
+        "人物成长线清晰，六名队员各有完整动机和转变，关系递进合理。",
+        "现实主义压力描写真实，学业、家庭、伤病等多重阻碍交织自然。",
+        "30集结构完整，从网吧赛到全国赛的晋级历程层层推进，起承转合明确。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第8-10集张扬转变",
+          "description": "张扬从冲动固执到接受轮换的转变铺垫稍显不足，心理刻画欠缺。",
+          "suggestion": "增加张扬独自反思或与林越深夜长谈的细节，强化内心挣扎与领悟。"
+        },
+        {
+          "severity": "minor",
+          "location": "全国赛阶段（第26-30集）",
+          "description": "比赛过程描写简略，战术细节和对抗张力较弱，节奏略显仓促。",
+          "suggestion": "补充关键团战的指挥沟通、操作细节及对手策略，提升比赛场面的可拍性与悬念。"
+        },
+        {
+          "severity": "minor",
+          "location": "结尾部分",
+          "description": "人物最终去向交代不清，张扬的抉择、林越与母亲约定结果等留有模糊。",
+          "suggestion": "明确各人是否继续电竞或回归学业，回应前期契约，保持人物落点一致。"
+        }
+      ],
+      "revision_advice": [
+        "强化张扬等人物关键转变点的心理描写，增加细腻情感戏，使成长更有说服力。",
+        "全国赛段扩展具体比赛场景，加入更多战术博弈和队伍决策过程，增强戏剧张力。",
+        "结尾清楚收束各人物线索，明确林越的约定结果和队友的未来选择，避免开放式模糊。"
+      ],
+      "scoring_rationale": "剧本任务完成度高，30集结构完整，人物关系与成长线扎实，现实压力融合自然。局部转变铺垫不足及结尾交代稍弱，但整体因果连贯、主题鲜明，属良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 83,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 82,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 82,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"主要人物6人符合要求，必备元素均融入剧情因果，30集完整，格式齐全。\"\n  },\n  \"longform_consistency_audit\": {\n    \"contract_body_consistency\": \"minor\",\n    \"narrative_scale_consistency\": \"pass\",\n    \"event_role_consistency\": \"pass\",\n    \"relationship_phase_consistency\": \"minor\",\n    \"notes\": \"结尾人物去向（如张扬是否继续电竞）与前期契约存在模糊，林越与母亲约定高三前放弃的处理不够明确。\"\n  },\n  \"strengths\": [\n    \"人物成长线清晰，六名队员各有完整动机和转变，关系递进合理。\",\n    \"现实主义压力描写真实，学业、家庭、伤病等多重阻碍交织自然。\",\n    \"30集结构完整，从网吧赛到全国赛的晋级历程层层推进，起承转合明确。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第8-10集张扬转变\",\n      \"description\": \"张扬从冲动固执到接受轮换的转变铺垫稍显不足，心理刻画欠缺。\",\n      \"suggestion\": \"增加张扬独自反思或与林越深夜长谈的细节，强化内心挣扎与领悟。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全国赛阶段（第26-30集）\",\n      \"description\": \"比赛过程描写简略，战术细节和对抗张力较弱，节奏略显仓促。\",\n      \"suggestion\": \"补充关键团战的指挥沟通、操作细节及对手策略，提升比赛场面的可拍性与悬念。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"结尾部分\",\n      \"description\": \"人物最终去向交代不清，张扬的抉择、林越与母亲约定结果等留有模糊。\",\n      \"suggestion\": \"明确各人是否继续电竞或回归学业，回应前期契约，保持人物落点一致。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化张扬等人物关键转变点的心理描写，增加细腻情感戏，使成长更有说服力。\",\n    \"全国赛段扩展具体比赛场景，加入更多战术博弈和队伍决策过程，增强戏剧张力。\",\n    \"结尾清楚收束各人物线索，明确林越的约定结果和队友的未来选择，避免开放式模糊。\"\n  ],\n  \"scoring_rationale\": \"剧本任务完成度高，30集结构完整，人物关系与成长线扎实，现实压力融合自然。局部转变铺垫不足及结尾交代稍弱，但整体因果连贯、主题鲜明，属良好初稿。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_density_failed2_plan_boundary_retry2/artifacts/canon/script_042b_30ep_youth_esports_team_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_density_failed2_plan_boundary_retry2/artifacts/canon/script_042b_30ep_youth_esports_team_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_density_failed2_plan_boundary_retry2/artifacts/canon/script_042b_30ep_youth_esports_team_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_density_failed2_plan_boundary_retry2/artifacts/canon/script_042b_30ep_youth_esports_team_beta_0p5_sample_01_canon_bible_final.json",
+      "fact_assertion_index": "runs/long30_v18_density_failed2_plan_boundary_retry2/artifacts/canon/script_042b_30ep_youth_esports_team_beta_0p5_sample_01_fact_assertion_index.json",
+      "immutable_fact_register": "runs/long30_v18_density_failed2_plan_boundary_retry2/artifacts/canon/script_042b_30ep_youth_esports_team_beta_0p5_sample_01_immutable_fact_register.json"
+    }
+  }
+]

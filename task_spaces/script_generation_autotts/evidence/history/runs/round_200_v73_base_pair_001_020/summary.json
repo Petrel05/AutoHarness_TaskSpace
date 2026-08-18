@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v73",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_200_v73_base_pair_001_020/candidate_reflective_blueprint_v73_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 2,
+  "mean_quality": 83.0,
+  "mean_quality_valid_judges": 83.0,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 10478,
+  "judge_tokens": 8969,
+  "direct_baseline_tokens": 10478,
+  "penalty_weight": 2.0,
+  "utility": 83.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 83.0,
+      "mean_quality_valid_judges": 83.0,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 10478,
+      "judge_tokens": 8969,
+      "utility": 83.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 86.0,
+    "production_tokens": 3762,
+    "script_preview": "标题\n\n具体主题  \n便利店午夜匿名订单之谜，揭示一个母亲为保护梦游儿子的隐忍与牺牲，以及人与人之间从猜疑到谅解的温暖转变。\n\n人物表  \n- 阿杰：便利店夜班店员，年轻有好奇心，想保住工作，对神秘订单执着追查。  \n- 老陈：店长，表面严厉冷漠，实则暗中保护员工和顾客，掌握关键信息。  \n- 林小姐：年轻母亲，每晚神秘取走订单物品，动作紧张但无害，因儿子梦游症而隐瞒真相。  \n- 小宇：林小姐9岁儿子，梦游症患者，每晚自动下单，从未正面出现，却是谜团核心。\n\n故事大纲  \n阿杰发现便利店每天午夜出现匿名订单，订购矿泉水却无人取货，怀疑有人恶作剧。他追查中觉得店长老陈行为诡异，误以为店长在掩盖什么。跟踪后抓住取货的林小姐，才知真相是林小姐儿子梦游自动下单，她每晚提前取走以防孩子梦游出门。阿杰与店长合作，帮助林小姐安全应对。\n\n分集剧情  \n午夜12点整，便利店系统弹出一笔订单：一瓶矿泉水，现金已预付。阿杰按提示把水放在门口花盆下，等待半小时无人来取，只好带回店内。连续三天如此，阿杰查看监控，发现每晚00:05有一个戴帽黑影在门口快速拿水离开，但画面模糊，看不清脸。他怀疑有人故意搞事，向"
+  },
+  "issue_histogram": {
+    "minor": 2,
+    "critical": 1,
+    "major": 1
+  }
+}

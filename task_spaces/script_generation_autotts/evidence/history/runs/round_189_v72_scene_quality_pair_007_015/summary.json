@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v72",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_189_v72_scene_quality_pair_007_015/candidate_reflective_blueprint_v72_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 2,
+  "mean_quality": 45.0,
+  "mean_quality_valid_judges": 90.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 1,
+  "production_tokens": 10654,
+  "judge_tokens": 8316,
+  "direct_baseline_tokens": 10654,
+  "penalty_weight": 2.0,
+  "utility": 45.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 45.0,
+      "mean_quality_valid_judges": 90.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 1,
+      "production_tokens": 10654,
+      "judge_tokens": 8316,
+      "utility": 45.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_015",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 5814,
+    "script_preview": "标题  \n署名权之争  \n\n具体主题  \n当AI生成画作与人类独创风格高度相似时，创作者能否对训练数据来源主张署名权？法庭辩论聚焦技术自主性与艺术价值的冲突，探讨署名权归属对创作生态和行业规则的影响。  \n\n人物表  \n- 林晓，38岁，人类水墨画家，独创“水墨印象”风格十年，因AI作品冒用其风格而起诉，渴望在技术洪流中保住个人标签。  \n- 陈启明，45岁，AI公司CEO，坚信技术中立，认为AI产物属集体智慧，反对个人署名，但内心担忧判决阻碍商业发展。  \n- 法官周明，55岁，资深知识产权法官，追求平衡裁决，注重证据链和行业长远影响，暗中推动双方直面核心矛盾。  \n\n故事大纲  \n林晓发现AI公司生成的画作与她的“水墨印象”风格高度一致，仅署名“AI”，起诉要求标注“受林晓风格影响”。陈启明辩称AI使用公开数据集且生成不可控。法庭辩论中，林晓出示原始画作证明样式独特性，陈启明展示开源协议。法官调取训练日志，发现公司刻意筛选林晓作品作为核心集并赋予最高权重。最终判决要求AI公司在详情页标注风格来源，但不改变署名。双方部分接受，价值冲突未消。  \n\n分集剧情  \n第一场：法庭内，林晓展"
+  },
+  "issue_histogram": {
+    "critical": 1,
+    "minor": 1
+  }
+}

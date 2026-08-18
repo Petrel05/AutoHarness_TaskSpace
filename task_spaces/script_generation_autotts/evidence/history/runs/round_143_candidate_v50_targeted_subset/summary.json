@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v50",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_143_candidate_v50_targeted_subset/candidate_reflective_blueprint_v50_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 7,
+  "repeats": 1,
+  "record_count": 7,
+  "mean_quality": 79.85714285714286,
+  "mean_quality_valid_judges": 79.85714285714286,
+  "valid_judge_count": 7,
+  "invalid_judge_count": 0,
+  "production_tokens": 27109,
+  "judge_tokens": 26945,
+  "direct_baseline_tokens": 27109,
+  "penalty_weight": 2.0,
+  "utility": 79.85714285714286,
+  "by_beta": {
+    "0.5": {
+      "case_count": 7,
+      "mean_quality": 79.85714285714286,
+      "mean_quality_valid_judges": 79.85714285714286,
+      "valid_judge_count": 7,
+      "invalid_judge_count": 0,
+      "production_tokens": 27109,
+      "judge_tokens": 26945,
+      "utility": 79.85714285714286
+    }
+  },
+  "best_record": {
+    "case_id": "script_011",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 4879,
+    "script_preview": "# 标题：算法的囚徒\n\n## 具体主题\n当预测算法成为医生与家属之间信任的鸿沟，谁有权决定病人的命运？在冰冷的数据与温暖的亲情之间，一个医生必须在职业伦理与人性关怀中找到答案。\n\n## 人物表\n- **林峰**：心内科主治医生，45岁，严谨执着，对算法保持怀疑，但受医院规定束缚。\n- **王丽**：病人女儿，32岁，护士，因母亲心脏病逝而对医院缺乏信任，执意给父亲手术。\n- **张建国**：退休教师，65岁，王丽的父亲，心脏瓣膜疾病患者，渴望手术但被算法标记为高风险。\n- **陈主任**：医院伦理委员会负责人，50岁，保守派，主张算法至上，避免医疗纠纷。\n\n## 故事大纲\n预测算法提示张建国术后有80%血栓风险，林峰建议保守治疗。王丽查阅文献后坚持手术，认为算法数据来自欧美人群且年龄偏差严重。林峰发现算法训练集偏斜，但陈主任要求遵循算法。王丽用父亲身体力行证明算法错误，林峰最终放弃签字，由王丽承担风险。手术成功，但林峰的伦理困境并未解决，算法系统也得到更新。\n\n## 分集剧情\n\n**第1场：预警。** 心内科办公室，林峰盯着屏幕弹出红色预警：张建国主动脉瓣置换术后血栓风险80%。他调出"
+  },
+  "issue_histogram": {
+    "major": 5,
+    "minor": 11,
+    "critical": 1
+  }
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v67",
+    "script_path": "runs/round_179_v67_script020_micro_topup/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2202,
+      "completion_tokens": 1511,
+      "total_tokens": 3713
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 90.0,
+        "theme_depth": 90.0,
+        "character_depth": 85.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 85.0,
+        "originality": 90.0
+      },
+      "constraint_check": {
+        "format_complete": false,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "分集剧情为连续叙述，未标明分集标题或编号，格式不完整。"
+      },
+      "strengths": [
+        "以记忆与快乐的代价为核心，主题深刻，开放式结局引发思辨。",
+        "服药导致记忆永久删除的机制设计清晰，逻辑链完整。",
+        "场景细节丰富，画面感强，适合影视化呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情部分",
+          "description": "剧情未按集划分，没有分集标题或编号，不符合“分集剧情”格式要求。",
+          "suggestion": "将连续剧情切分为3-5集，每集添加标题和概要，保持整体连贯。"
+        }
+      ],
+      "revision_advice": [
+        "明确切分集数，如第1集“试药”、第2集“发现”等，强化结构。",
+        "可增加李薇服药后的心理刻画，丰富人物层次。",
+        "适当延长两人试图挽回记忆的互动，增强情感张力。"
+      ],
+      "scoring_rationale": "任务硬约束基本满足，分集格式欠缺，主题和逻辑完成度高，人物和结构有提升空间，整体质量良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 90,\n    \"theme_depth\": 90,\n    \"character_depth\": 85,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 85,\n    \"originality\": 90\n  },\n  \"constraint_check\": {\n    \"format_complete\": false,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"分集剧情为连续叙述，未标明分集标题或编号，格式不完整。\"\n  },\n  \"strengths\": [\n    \"以记忆与快乐的代价为核心，主题深刻，开放式结局引发思辨。\",\n    \"服药导致记忆永久删除的机制设计清晰，逻辑链完整。\",\n    \"场景细节丰富，画面感强，适合影视化呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情部分\",\n      \"description\": \"剧情未按集划分，没有分集标题或编号，不符合“分集剧情”格式要求。\",\n      \"suggestion\": \"将连续剧情切分为3-5集，每集添加标题和概要，保持整体连贯。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"明确切分集数，如第1集“试药”、第2集“发现”等，强化结构。\",\n    \"可增加李薇服药后的心理刻画，丰富人物层次。\",\n    \"适当延长两人试图挽回记忆的互动，增强情感张力。\"\n  ],\n  \"scoring_rationale\": \"任务硬约束基本满足，分集格式欠缺，主题和逻辑完成度高，人物和结构有提升空间，整体质量良好。\"\n}"
+  }
+]

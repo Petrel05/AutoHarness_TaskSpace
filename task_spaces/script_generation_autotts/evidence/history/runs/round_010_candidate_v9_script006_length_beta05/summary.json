@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v9",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_010_candidate_v9_script006_length_beta05/candidate_reflective_blueprint_v9_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "record_count": 1,
+  "mean_quality": 81.0,
+  "mean_quality_valid_judges": 81.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 7877,
+  "judge_tokens": 4799,
+  "direct_baseline_tokens": 7877,
+  "penalty_weight": 2.0,
+  "utility": 81.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 81.0,
+      "mean_quality_valid_judges": 81.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 7877,
+      "judge_tokens": 4799,
+      "utility": 81.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_006",
+    "beta": 0.5,
+    "overall_score": 81.0,
+    "production_tokens": 7877,
+    "script_preview": "# 标题：十年驿书\n\n## 具体主题\n边疆驿站因一封滞留十年的家书，引发三人关于承诺、误判与放下的情感风暴。主题围绕“没送出的信”探讨：当真相迟到，揭开的代价与价值。情感抉择指向：接受现实还是追寻旧梦？放下他人，也放走自己。\n\n## 人物表\n- **沈驿丞**（30岁，驿站老吏）勤恳怯懦，十年前为躲避马贼将信藏入驿簿夹层，后遗忘。内心愧疚但害怕改变现状，面对信件真相时陷入两难。\n- **林戍卒**（28岁，退役士兵）十年戍边归来，寄出信约定归期，却发现未婚妻已嫁。怀疑她变心，愤怒与痛苦交织，执意要一个答案。\n- **柳娘子**（26岁，村妇）苦等三年无信，以为林戍卒已死，被迫嫁人。一年前夫死守寡，对林戍卒既怨又盼，心中埋着那封不回的信，更想确认一封不存在的信是否真的写过。\n\n## 故事大纲\n十年前林戍卒从驿站寄出约定归期的信，沈驿丞为保护驿卒性命，将信藏入驿簿夹层，后彻底遗忘。林戍卒归来，见柳娘子已嫁，认定她背弃诺言。柳娘子认定他无情抛弃，心怀怨愤。三年失望后她被迫嫁人，夫死守寡。十年后沈驿丞重见信件，发现信中约定迎娶，因未送达导致柳娘子绝望嫁人。他面临抉择：交出信则林戍卒清白，但柳娘"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v11",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_013_candidate_v11_blueprint_sample/candidate_reflective_blueprint_v11_snapshot.py",
+  "stage": "blueprint",
+  "betas": [
+    0.5
+  ],
+  "case_count": 10,
+  "record_count": 10,
+  "production_tokens": 23767,
+  "records_path": "runs/round_013_candidate_v11_blueprint_sample/records.jsonl",
+  "artifacts_path": "runs/round_013_candidate_v11_blueprint_sample/artifacts",
+  "note": "Generator-only sample; no judge score is produced."
+}

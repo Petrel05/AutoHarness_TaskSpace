@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v8_tail_micro_repair_anchor_timeline",
+    "script_path": "runs/long30_v8_script028b_blizzard_tail_micro_repair/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 43962,
+      "completion_tokens": 682,
+      "total_tokens": 44644
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 85.0,
+        "character_depth": 88.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 82.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "30集完整，格式齐全，必备元素全部命中，人物数7人符合要求。"
+      },
+      "strengths": [
+        "人物塑造立体，每个角色都有清晰的动机、创伤和转变弧线，如陈默的官僚愧疚、方磊的妹妹创伤、赵峰的丧子之恨。",
+        "环境压力递进清晰，从暴雪、水管冻结、楼体裂缝到物资耗尽，每集都有具体的生存危机推动情节。",
+        "主题贯穿始终，通过分配制度、生死选择等具体冲突，深入探讨了效率与道德、个体与集体的末日伦理。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第22集结尾",
+          "description": "王建国被冰锥砸伤后，情节突然中断，未交代其伤势后果和后续处理，造成叙事断裂。",
+          "suggestion": "补充王建国受伤后的紧急处理、他人反应及对撤离计划的影响，确保情节连贯。"
+        },
+        {
+          "severity": "minor",
+          "location": "第14集食物失窃",
+          "description": "食物失窃线索指向暖气管沟有人居住，但后续未明确揭示窃贼身份，悬念未完全回收。",
+          "suggestion": "可在后续剧集中通过对话或发现痕迹，暗示窃贼为其他幸存者或解释为动物所致，闭合悬念。"
+        },
+        {
+          "severity": "minor",
+          "location": "第26-27集地陷营救",
+          "description": "陈默和赵峰坠坑后，郑浩的及时出现略显巧合，缺乏足够铺垫。",
+          "suggestion": "在前几集增加郑浩熟悉该路段或苏瑾安排他沿路寻找的伏笔，增强合理性。"
+        }
+      ],
+      "revision_advice": [
+        "强化关键情节的因果闭环，如食物失窃、王建国受伤等，避免悬念悬而未决。",
+        "优化部分营救和转折的铺垫，减少巧合感，如郑浩找到坠坑者可提前埋下他熟悉地形的伏笔。",
+        "第22集结尾的断裂需优先修补，确保每一集结尾为下一集提供明确的情节钩子。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，30集压力递进清晰，人物立体且转变可信，主题深刻。主要问题在于局部情节断裂和悬念回收不足，影响逻辑连贯性，但整体质量良好，属可改进的初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 85,\n    \"character_depth\": 88,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 82,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"30集完整，格式齐全，必备元素全部命中，人物数7人符合要求。\"\n  },\n  \"strengths\": [\n    \"人物塑造立体，每个角色都有清晰的动机、创伤和转变弧线，如陈默的官僚愧疚、方磊的妹妹创伤、赵峰的丧子之恨。\",\n    \"环境压力递进清晰，从暴雪、水管冻结、楼体裂缝到物资耗尽，每集都有具体的生存危机推动情节。\",\n    \"主题贯穿始终，通过分配制度、生死选择等具体冲突，深入探讨了效率与道德、个体与集体的末日伦理。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第22集结尾\",\n      \"description\": \"王建国被冰锥砸伤后，情节突然中断，未交代其伤势后果和后续处理，造成叙事断裂。\",\n      \"suggestion\": \"补充王建国受伤后的紧急处理、他人反应及对撤离计划的影响，确保情节连贯。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第14集食物失窃\",\n      \"description\": \"食物失窃线索指向暖气管沟有人居住，但后续未明确揭示窃贼身份，悬念未完全回收。\",\n      \"suggestion\": \"可在后续剧集中通过对话或发现痕迹，暗示窃贼为其他幸存者或解释为动物所致，闭合悬念。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第26-27集地陷营救\",\n      \"description\": \"陈默和赵峰坠坑后，郑浩的及时出现略显巧合，缺乏足够铺垫。\",\n      \"suggestion\": \"在前几集增加郑浩熟悉该路段或苏瑾安排他沿路寻找的伏笔，增强合理性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化关键情节的因果闭环，如食物失窃、王建国受伤等，避免悬念悬而未决。\",\n    \"优化部分营救和转折的铺垫，减少巧合感，如郑浩找到坠坑者可提前埋下他熟悉地形的伏笔。\",\n    \"第22集结尾的断裂需优先修补，确保每一集结尾为下一集提供明确的情节钩子。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，30集压力递进清晰，人物立体且转变可信，主题深刻。主要问题在于局部情节断裂和悬念回收不足，影响逻辑连贯性，但整体质量良好，属可改进的初稿。\"\n}"
+  }
+]

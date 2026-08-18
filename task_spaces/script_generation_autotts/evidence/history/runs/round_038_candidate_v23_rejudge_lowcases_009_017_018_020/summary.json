@@ -1,0 +1,12 @@
+{
+  "source_records": "runs/round_037_candidate_v23_full_sample_lowcases_009_017_018_020/records.jsonl",
+  "record_count": 4,
+  "mean_quality": 86.5,
+  "mean_quality_valid_judges": 86.5,
+  "valid_judge_count": 4,
+  "invalid_judge_count": 0,
+  "production_tokens": 26866,
+  "judge_tokens": 22890,
+  "records_path": "runs/round_038_candidate_v23_rejudge_lowcases_009_017_018_020/records.jsonl",
+  "judge_results_path": "runs/round_038_candidate_v23_rejudge_lowcases_009_017_018_020/judge_results.json"
+}

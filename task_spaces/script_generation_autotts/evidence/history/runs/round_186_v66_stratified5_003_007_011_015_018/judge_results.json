@@ -1,0 +1,257 @@
+[
+  {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_186_v66_stratified5_003_007_011_015_018/scripts/script_003_beta_0p5_sample_01.md",
+    "overall_score": 92.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1783,
+      "completion_tokens": 2627,
+      "total_tokens": 4410
+    },
+    "judge": {
+      "overall_score": 92.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 92.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约900，符合要求；所有必要元素齐全，含家庭争执、旧手机、隐藏记忆和温暖结尾。"
+      },
+      "strengths": [
+        "情感层次丰富，通过旧手机自然引出代际误解与和解，主题集中。",
+        "人物动机清晰，老李的逃避与悔悟、小明的思念与倔强真实可信。",
+        "对白简洁有力，摔手机、看视频等场景画面感强，适合视觉呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四集妻子视频中‘画面里她摸着肚子’",
+          "description": "暗示妻子去世前怀孕，但全剧未交代后续，略显唐突，可能分散主线。",
+          "suggestion": "可删除摸肚子细节，或在前文用小明言行埋下伏笔，使线索完整。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四集老李的内心活动",
+          "description": "老李‘想起自己刻意扔掉照片’等用文字叙述，缺少外部动作，场面不易拍摄。",
+          "suggestion": "改为老李快步打开锁着的柜子，拿出照片等物，用行动表现后悔。"
+        }
+      ],
+      "revision_advice": [
+        "精简第五集和解对白，避免过于直白，保留更多潜台词。",
+        "在第一集提前暗示手机密码线索，增强奶奶行为的铺垫。",
+        "在第二集增加小明和奶奶的简短互动，丰富人物关系网。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，逻辑通顺，情感真挚，人物立体，结构清晰。个别细节如怀孕暗示和内心回忆的画面化可进一步打磨，整体质量优秀。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 92,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 92,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约900，符合要求；所有必要元素齐全，含家庭争执、旧手机、隐藏记忆和温暖结尾。\"\n  },\n  \"strengths\": [\n    \"情感层次丰富，通过旧手机自然引出代际误解与和解，主题集中。\",\n    \"人物动机清晰，老李的逃避与悔悟、小明的思念与倔强真实可信。\",\n    \"对白简洁有力，摔手机、看视频等场景画面感强，适合视觉呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四集妻子视频中‘画面里她摸着肚子’\",\n      \"description\": \"暗示妻子去世前怀孕，但全剧未交代后续，略显唐突，可能分散主线。\",\n      \"suggestion\": \"可删除摸肚子细节，或在前文用小明言行埋下伏笔，使线索完整。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四集老李的内心活动\",\n      \"description\": \"老李‘想起自己刻意扔掉照片’等用文字叙述，缺少外部动作，场面不易拍摄。\",\n      \"suggestion\": \"改为老李快步打开锁着的柜子，拿出照片等物，用行动表现后悔。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"精简第五集和解对白，避免过于直白，保留更多潜台词。\",\n    \"在第一集提前暗示手机密码线索，增强奶奶行为的铺垫。\",\n    \"在第二集增加小明和奶奶的简短互动，丰富人物关系网。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，逻辑通顺，情感真挚，人物立体，结构清晰。个别细节如怀孕暗示和内心回忆的画面化可进一步打磨，整体质量优秀。\"\n}"
+  },
+  {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_186_v66_stratified5_003_007_011_015_018/scripts/script_007_beta_0p5_sample_01.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 1102,
+      "completion_tokens": 2999,
+      "total_tokens": 4101
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: No JSON object found | compact_plain_json: Unbalanced JSON object",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 65,\n  \"dimension_scores\": {\n    \"task_following\": 60,\n    \"logic_causality\": 75,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 70,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 75,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"总汉字数约728，低于最低800字要求，长度严重不足。\"\n  },\n  \"strengths\": [\n    \"主题积极温暖，聚焦分享与成长，契合儿童心理。\",\n    \"人物成长线清晰，阿宁从内向到主动的转变有具体事件支撑。\",\n    \"时空图书馆设定有趣，利用‘真心之钥’隐喻分享勇气。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"整体篇幅\",\n      \"description\": \"全文字数约728，未达到用户最低800字要求，属于硬性违规。\",\n      \"suggestion\": \"需增加至少80字，可扩充分集情节或增添图书馆场景细节、心理描写。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第3-4集转折处\",\n      \"description\": \"阿宁领悟‘真心之钥’即分享勇气的过程稍显仓促，逻辑铺垫不足。\",\n      \"suggestion\": \"可增加阿宁在失败中逐渐反思的内心独白，或夏爷爷的暗示性点拨，让转折更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充外貌、环境描写和对话，使总字数达标，同时丰富场景氛围。\",\n    \"强化小石头透明化与阿宁心态变化的因果联系，增加中间波折。\",\n    \"在开头或结尾加入呼应细节，如时空之书发光条件的多次显现，提升结构回环感。\"\n  ],\n  \"scoring_rationale\": \"作品完成度良好，主题鲜明，但字数不足严重违规。逻辑基本自洽，转折处理稍显"
+  },
+  {
+    "case_id": "script_011",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_186_v66_stratified5_003_007_011_015_018/scripts/script_011_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1323,
+      "completion_tokens": 1635,
+      "total_tokens": 2958
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 78.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 92.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "格式完整，字数约1100字，医院、算法、伦理冲突及克制结尾均呈现。"
+      },
+      "strengths": [
+        "冲突节奏紧凑，从数据对峙到紧急抢救一气呵成。",
+        "对白张力足，“数据不撒谎，可人心会”点题有力。",
+        "克制结尾留白，阳光下的和解富含思考空间。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "分集4-5王芳的转变",
+          "description": "王芳从极端拒绝到全盘自责缺少心理过渡，心梗后立刻道歉显得突兀。",
+          "suggestion": "补充她在抢救等待时的闪回或独白，流露回忆父亲隐瞒症状的瞬间。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集2科主任提议观察24小时",
+          "description": "科主任提出观察后就此消失，后续无相关行动，角色浪费。",
+          "suggestion": "增加科主任查房时试图沟通的戏份，或通过护士转述其观察结果。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集1算法预警时间点",
+          "description": "只写72小时预警，未点明心梗具体时刻，削弱紧迫感。",
+          "suggestion": "在分集3抢救时可借护士或监护仪提示“距预警仅18小时”，强化逻辑。"
+        }
+      ],
+      "revision_advice": [
+        "为王芳增加内心转折细节，如抢救时回忆父亲曾说“怕你担心”。",
+        "补写科主任在观察期的举动，例劝王芳时被拒，使冲突更立体。",
+        "强调时间差，让82%概率的紧迫感贯穿叙事。"
+      ],
+      "scoring_rationale": "剧本完整呈现算法与信任的伦理困境，结构紧凑，对白生动，但王芳转变仓促损害了人物弧光，科主任线未利用充分，算法预警的时间感可加强。整体完成度高，深度尚有提升空间，综合评86分。"
+    },
+    "judge_raw_text": "{\"overall_score\":86,\"dimension_scores\":{\"task_following\":95,\"logic_causality\":90,\"theme_depth\":88,\"character_depth\":78,\"twist_suspense\":82,\"structure_completeness\":95,\"dialogue_scene\":92,\"originality\":80},\"constraint_check\":{\"format_complete\":true,\"length_ok\":true,\"required_elements_ok\":true,\"notes\":\"格式完整，字数约1100字，医院、算法、伦理冲突及克制结尾均呈现。\"},\"strengths\":[\"冲突节奏紧凑，从数据对峙到紧急抢救一气呵成。\",\"对白张力足，“数据不撒谎，可人心会”点题有力。\",\"克制结尾留白，阳光下的和解富含思考空间。\"],\"issues\":[{\"severity\":\"major\",\"location\":\"分集4-5王芳的转变\",\"description\":\"王芳从极端拒绝到全盘自责缺少心理过渡，心梗后立刻道歉显得突兀。\",\"suggestion\":\"补充她在抢救等待时的闪回或独白，流露回忆父亲隐瞒症状的瞬间。\"},{\"severity\":\"minor\",\"location\":\"分集2科主任提议观察24小时\",\"description\":\"科主任提出观察后就此消失，后续无相关行动，角色浪费。\",\"suggestion\":\"增加科主任查房时试图沟通的戏份，或通过护士转述其观察结果。\"},{\"severity\":\"minor\",\"location\":\"分集1算法预警时间点\",\"description\":\"只写72小时预警，未点明心梗具体时刻，削弱紧迫感。\",\"suggestion\":\"在分集3抢救时可借护士或监护仪提示“距预警仅18小时”，强化逻辑。\"}],\"revision_advice\":[\"为王芳增加内心转折细节，如抢救时回忆父亲曾说“怕你担心”。\",\"补写科主任在观察期的举动，例劝王芳时被拒，使冲突更立体。\",\"强调时间差，让82%概率的紧迫感贯穿叙事。\"],\"scoring_rationale\":\"剧本完整呈现算法与信任的伦理困境，结构紧凑，对白生动，但王芳转变仓促损害了人物弧光，科主任线未利用充分，算法预警的时间感可加强。整体完成度高，深度尚有提升空间，综合评86分。\"}"
+  },
+  {
+    "case_id": "script_015",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_186_v66_stratified5_003_007_011_015_018/scripts/script_015_beta_0p5_sample_01.md",
+    "overall_score": 81.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1936,
+      "completion_tokens": 1518,
+      "total_tokens": 3454
+    },
+    "judge": {
+      "overall_score": 81.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1350字，要素齐全，结构完整。"
+      },
+      "strengths": [
+        "法庭对峙阶段分明，由举证、反证到技术鉴定，节奏紧凑。",
+        "对白兼顾法理与情绪，“技术不认眼泪”等台词强化戏剧张力。",
+        "结局从对立转向合作，既扣题又避免说教，处理较自然。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "人物苏晴的转变",
+          "description": "苏晴从强硬否认到承认篡改并提议合作，转折稍显急促，缺少内心挣扎铺垫。",
+          "suggestion": "可在庭审后期增加苏晴的独白或细节，暗示其价值观松动。"
+        },
+        {
+          "severity": "minor",
+          "location": "主题深度",
+          "description": "辩论多停留在侵权与否，对署名权背后的技术伦理、版权体系冲击探讨较浅。",
+          "suggestion": "增加法官或专家对AI创作与人类创作关系的深层质问，提升思辨性。"
+        },
+        {
+          "severity": "minor",
+          "location": "助理赵雪的功能",
+          "description": "赵雪仅为关键证据提供者，工具性较强，缺乏独立人物弧光。",
+          "suggestion": "可赋予赵雪个人立场或与林远更丰富的关系，避免成为剧情道具。"
+        }
+      ],
+      "revision_advice": [
+        "深挖AI署名权的悖论：添加双方对法律空白的争论，增强现实感。",
+        "让苏晴的立场更复杂，如展现其个人道德困境，非单纯公司代言。",
+        "优化结尾合作，可设置苏晴主动提出署名方案，而非法官直接调解。"
+      ],
+      "scoring_rationale": "任务硬约束全满足，情节因果链清晰，法庭场景可拍性强。但主题深度和人物层次稍欠，苏晴转变突兀，助理工具化，整体良好偏上，属可打磨初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 81,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1350字，要素齐全，结构完整。\"\n  },\n  \"strengths\": [\n    \"法庭对峙阶段分明，由举证、反证到技术鉴定，节奏紧凑。\",\n    \"对白兼顾法理与情绪，“技术不认眼泪”等台词强化戏剧张力。\",\n    \"结局从对立转向合作，既扣题又避免说教，处理较自然。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物苏晴的转变\",\n      \"description\": \"苏晴从强硬否认到承认篡改并提议合作，转折稍显急促，缺少内心挣扎铺垫。\",\n      \"suggestion\": \"可在庭审后期增加苏晴的独白或细节，暗示其价值观松动。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"主题深度\",\n      \"description\": \"辩论多停留在侵权与否，对署名权背后的技术伦理、版权体系冲击探讨较浅。\",\n      \"suggestion\": \"增加法官或专家对AI创作与人类创作关系的深层质问，提升思辨性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"助理赵雪的功能\",\n      \"description\": \"赵雪仅为关键证据提供者，工具性较强，缺乏独立人物弧光。\",\n      \"suggestion\": \"可赋予赵雪个人立场或与林远更丰富的关系，避免成为剧情道具。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"深挖AI署名权的悖论：添加双方对法律空白的争论，增强现实感。\",\n    \"让苏晴的立场更复杂，如展现其个人道德困境，非单纯公司代言。\",\n    \"优化结尾合作，可设置苏晴主动提出署名方案，而非法官直接调解。\"\n  ],\n  \"scoring_rationale\": \"任务硬约束全满足，情节因果链清晰，法庭场景可拍性强。但主题深度和人物层次稍欠，苏晴转变突兀，助理工具化，整体良好偏上，属可打磨初稿。\"\n}"
+  },
+  {
+    "case_id": "script_018",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_186_v66_stratified5_003_007_011_015_018/scripts/script_018_beta_0p5_sample_01.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 1419,
+      "completion_tokens": 3000,
+      "total_tokens": 4419
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: No JSON object found | compact_plain_json: No JSON object found",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": "我们被要求以严格的中文剧本评价模型输出，只JSON。需要评价这个剧本。首先分析剧本内容，根据维度打分，然后检查硬约束，给出strengths, issues, revision_advice，以及scoring_rationale。长度要求1000-1400字，本剧本多少字？我可以快速估算。标题到第五集结束的字符数。大致数一下。不算空格和标点，中文字符大约... 整体大概1200多字，可能符合。人物4个，有实验记录本、第十三页、误导线索、现实解释。输出格式有标题、具体主题、人物表、故事大纲、分集剧情。所以constraint_check应该是都符合。但如果仔细检查，可能有些问题：误导线索是什么？剧本中有误导线索吗？剧本里周鸣撕了纸，是误撕，有胶痕，有铅笔压痕，有沈教授批改的数据偏差，这些可能构成误导？最终解释是用铅笔转印恢复内容，揭露篡改数据，是现实解释，没有超自然。所以required_elements应该都满足。输出格式也包含了所有项。length我们可以计算一下字数。先计算。\n\n剧本内容：\n标题：消失的第十三页\n具体主题：一张被撕去的纸张，是否就能抹去过去的错误？\n人物表：4人\n故事大纲：一段\n分集剧情：五集，每集若干描述。\n\n我需要计算所有中文字符（只算汉字，不包括标点、数字、英文字母等？用户要求长度限制是\"length_zh_chars\": \"1000-1400\"，所以应该只统计中文字符。用户任务中写的是\"length_zh_chars\": \"1000-1400\"，那么待评价剧本的中文字符数需要检查。通常我会统计中文字符数（不含标点、英文字母等，但“0.15%”这样的数字和%可能不算中文字符。但剧本中英文较少。大致估算：标题6字，具体主题13字？我们来数一数：“消失的第十三页” 6字，“一张被撕去的纸张，是否就能抹去过去的错误？” 汉字：一张被撕去的纸张是否就能抹去过去的错误？ 共12字（一、张、被、撕、去、的、纸、张、是、否、就、能、抹、去、过、去、的、错、误，19字？等等：一张被撕去的纸张，是否就能抹去过去的错误？ 去掉标点：一、张、被、撕、去、的、纸、张、是、否、就、能、抹、去、过、去、的、错、误，19字。人物表：“林晚：研究生，执着于实验数据真相。” -> 林晚研究生执着于实验数据真相，8字。陈锐：已毕业学长，科研新星，寄来实验记录本。-> 陈锐已毕业学长科研新星寄来实验记录本，10字？其实“实验记录本”4字。周鸣：林晚的室友，热心但粗心。-> 周鸣林晚的室友热心但粗心，7字。沈教授：实验室主任，权威但冷漠。-> 沈教授实验室主任权威但冷漠，8字。人物表部分大约 8+10+7+8=33字。故事大纲：“林晚收到已毕业学长陈锐的珍贵实验记录本，却被室友周鸣误撕了其中一页。林晚怀疑陈锐隐藏关键数据，暗中追查却发现撕页另有隐情。最终她用铅笔转印法恢复了第十三页内容，揭露陈锐早期数据错误，但学术之路因此面临抉择。” 去除标点：林晚收到已毕业学长陈锐的珍贵实验记录本却被室友周鸣误撕了其中一页林晚怀疑陈锐隐藏关键数据暗中追查却发现撕页另有隐情最终她用铅笔转印法恢复了第十三页内容揭露陈锐早期数据错误但学术之路因此面临抉择。 字数：林晚收到已毕业学长陈锐的珍贵实验记录本却被室友周鸣误撕了其中一页：收到、已、毕业、学长、陈锐、的、珍贵、实验、记录、本、却、被、室友、周鸣、误、撕、了、其中、一、页 -> 21字？其实“实验记录本”是四个字：实、验、记、录、本？这里“实验记录本”作为一个词，但要数汉字：实、验、记、录、本，5字。“珍贵”2字。“其中”2字。所以这半句：林晚（2）收到（2）已（1）毕业（2）学长（2）陈锐（2）的（1）珍贵（2）实验（2）记录（2）本（1）却（1）被（1）室友（2）周鸣（2）误（1）撕（1）了（1）其中（2）一（1）页（1）。数一下：林晚2 + 收到2 + 已1 + 毕业2 + 学长2 + 陈锐2 + 的1 + 珍贵2 + 实验2 + 记录2 + 本1 + 却1 + 被1 + 室友2 + 周鸣2 + 误1 + 撕1 + 了1 + 其中2 + 一1 + 页1 = 34字？ 计算可能不对，快速用字串算：完整句子：“林晚收到已毕业学长陈锐的珍贵实验记录本，却被室友周鸣误撕了其中一页。” 汉字：林晚收到已毕业学长陈锐的珍贵实验记录本却被室友周鸣误撕了其中一页。数：林(1)晚(2)收(3)到(4)已(5)毕(6)业(7)学(8)长(9)陈(10)锐(11)的(12)珍(13)贵(14)实(15)验(16)记(17)录(18)本(19)却(20)被(21)室(22)友(23)周(24)鸣(25)误(26)撕(27)了(28)其(29)中(30)一(31)页(32)。 32字。下一句：“林晚怀疑陈锐隐藏关键数据，暗中追查却发现撕页另有隐情。” 林晚怀疑陈锐隐藏关键数据暗中追查却发现撕页另有隐情：林(1)晚(2)怀(3)疑(4)陈(5)锐(6)隐(7)藏(8)关(9)键(10)数(11)据(12)暗(13)中(14)追(15)查(16)却(17)发(18)现(19)撕(20)页(21)另(22)有(23)隐(24)情(25)。25字。下一句：“最终她用铅笔转印法恢复了第十三页内容，揭露陈锐早期数据错误，但学术之路因此面临抉择。” 最终她用铅笔转印法恢复了第十三页内容揭露陈锐早期数据错误但学术之路因此面临抉择：最(1)终(2)她(3)用(4)铅(5)笔(6)转(7)印(8)法(9)恢(10)复(11)了(12)第(13)十(14)三(15)页(16)内(17)容(18)揭(19)露(20)陈(21)锐(22)早(23)期(24)数(25)据(26)错(27)误(28)但(29)学(30)术(31)之(32)路(33)因(34)此(35)面(36)临(37)抉(38)择(39)。39字。故事大纲总字数 32+25+39=96字。\n\n分集剧情好多。第一集：“深夜实验室，林晚打开陈锐寄来的实验记录本。翻到第十三页时，发现此处有整齐的撕痕，纸边残留胶痕，像是被人刻意撕下。她翻开第十二页的背面，隐约看到铅笔压痕：“原液浓度需重新验证”。林晚手一抖，记录本掉落在地。她捡起时注意到第十三页前的骑缝编号不连续，从12直接跳到14，中间明显缺了一页。林晚立刻拨通陈锐电话，电话那头传来陈锐模糊的声音：“那页我删掉了，数据有误。”林晚追问为何不提前告知实验参数变动，陈锐沉默五秒后挂断了通话。” 去掉标点数字，仅汉字：深夜实验室林晚打开陈锐寄来的实验记录本翻到第十三页时发现此处有整齐的撕痕纸边残留胶痕像是被人刻意撕下她翻开第十二页的背面隐约看到铅笔压痕原液浓度需重新验证林晚手一抖记录本掉落在地她捡起时注意到第十三页前的骑缝编号不连续从12直接跳到14中间明显缺了一页林晚立刻拨通陈锐电话电话那头传来陈锐模糊的声音那页我删掉了数据有误林晚追问为何不提前告知实验参数变动陈锐沉默五秒后挂断了通话。 数一数：深(1)夜(2)实(3)验(4)室(5)林(6)晚(7)打(8)开(9)陈(10)锐(11)寄(12)来(13)的(14)实(15)验(16)记(17)录(18)本(19)翻(20)到(21)第(22)十(23)三(24)页(25)时(26)发(27)现(28)此(29)处(30)有(31)整(32)齐(33)的(34)撕(35)痕(36)纸(37)边(38)残(39)留(40)胶(41)痕(42)像(43)是(44)被(45)人(46)刻(47)意(48)撕(49)下(50)她(51)翻(52)开(53)第(54)十(55)二(56)页(57)的(58)背(59)面(60)隐(61)约(62)看(63)到(64)铅(65)笔(66)压(67)痕(68)原(69)液(70)浓(71)度(72)需(73)重(74)新(75)验(76)证(77)林(78)晚(79)手(80)一(81)抖(82)记(83)录(84)本(85)掉(86)落(87)在(88)地(89)她(90)捡(91)起(92)时(93)注(94)意(95)到(96)第(97)十(98)三(99)页(100)前(101)的(102)骑(103)缝(104)编(105)号(106)不(107)连(108)续(109)从(110)12(数)直(111)接(112)跳(113)到(114)14(数)中(115)间(116)明(117)显(118)缺(119)了(120)一(121)页(122)林(123)晚(124)立(125)刻(126)拨(127)通(128)陈(129)锐(130)电(131)话(132)电(133)话(134)那(135)头(136)传(137)来(138)陈(139)锐(140)模(141)糊(142)的(143)声(144)音(145)那(146)页(147)我(148)删(149)掉(150)了(151)数(152)据(153)有(154)误(155)林(156)晚(157)追(158)问(159)为(160)何(161)不(162)提(163)前(164)告(165)知(166)实(167)验(168)参(169)数(170)变(171)动(172)陈(173)锐(174)沉(175)默(176)五(177)秒(178)后(179)挂(180)断(181)了(182)通(183)话(184)。184字。加上前面的184字，当前总字数为标题6+主题19+人物表33+大纲96+第一集184=338字。第二集：“第二天林晚在校内遇见沈教授，提起第十三页的事。沈教授瞥了一眼记录本，冷声说“实验失败很正常，不必小题大做”，转身时不经意扫了一眼林晚手中的记录本。周鸣从背后冒出来，手里拿着半张皱巴巴的纸：“昨晚我整理你桌上废纸时看见这页，以为是没用的。”林晚接过纸片，发现角落有签字笔画的“×”，字迹与记录本一致，内容写着阶段性结论：某试剂纯度低于标注。陈锐下午赶到实验室，面色难看地抢夺纸片。林晚侧身躲开，陈锐撞倒器材，试管架碎了一地，碎玻璃溅到陈锐脚边，他愣了一下。” 去掉标点括号数字英文：第二天林晚在校内遇见沈教授提起第十三页的事沈教授瞥了一眼记录本冷声说实验失败很正常不必"
+  }
+]
