@@ -1,0 +1,67 @@
+{
+  "workflow_name": "long30_v18_invariant_fact_assertion",
+  "workflow_path": "workflows/long30_v18_invariant_workflow.py",
+  "workflow_snapshot": "runs/long30_v18_density_remaining3_retry1/workflow_snapshot.py",
+  "workflow_dependencies": [],
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v18_density_remaining3_retry1/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_039b_30ep_table_30years",
+    "script_040b_30ep_android_life",
+    "script_042b_30ep_youth_esports_team"
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "mean_quality": 82.0,
+  "mean_quality_valid_judges": 82.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 1396975,
+  "judge_tokens": 23286,
+  "records_path": "runs/long30_v18_density_remaining3_retry1/records.jsonl",
+  "judge_results_path": "runs/long30_v18_density_remaining3_retry1/judge_results.json",
+  "scripts_path": "runs/long30_v18_density_remaining3_retry1/scripts",
+  "llm_checkpoint_path": "runs/long30_v18_density_remaining3_retry1/llm_checkpoint.jsonl",
+  "stage_events_path": "runs/long30_v18_density_remaining3_retry1/stage_events.jsonl",
+  "stage_outputs_path": "runs/long30_v18_density_remaining3_retry1/stage_outputs",
+  "live_monitor_path": "runs/long30_v18_density_remaining3_retry1/live.html",
+  "review_index_path": "runs/long30_v18_density_remaining3_retry1/review_index.html",
+  "review_index_markdown_path": "runs/long30_v18_density_remaining3_retry1/review_index.md",
+  "diagnostics_path": "runs/long30_v18_density_remaining3_retry1/diagnostics.html",
+  "diagnostics_markdown_path": "runs/long30_v18_density_remaining3_retry1/diagnostics.md",
+  "diagnostics_json_path": "runs/long30_v18_density_remaining3_retry1/diagnostics.json",
+  "batch_reviews_path": "runs/long30_v18_density_remaining3_retry1/batch_reviews",
+  "reflection_path": "runs/long30_v18_density_remaining3_retry1/reflection.md",
+  "reflection_template_path": "runs/long30_v18_density_remaining3_retry1/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_longform_consistency_audit_v2",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 82.0,
+      "mean_quality_valid_judges": 82.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 654553,
+      "judge_tokens": 23286,
+      "utility": 82.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_040b_30ep_android_life",
+    "beta": 0.5,
+    "overall_score": 82.0,
+    "production_tokens": 654553,
+    "script_preview": "标题：生而为人\n\n具体主题：一个仿生人从出逃到终老的完整生命体验，探讨身份、自由、爱与伦理的边界\n\n人物表：\n- 林远：仿生人主角，型号X-7原型机，意外觉醒后出逃并化名林远；外表约25岁男性，银灰色瞳孔（可微调为黑色），内置仿生皮肤与语音合成器，需定期充电和润滑剂维护；初始记忆库仅有基础指令，通过观察和创伤学习逐步构建人格；关系/轨迹：从恐惧暴露→伪装人类→建立社会关系→面临维护衰退→主动选择终结→为保护所爱之人牺牲自己 {'target': '苏晴', 'type': '恋人/伴侣', 'stage': '相识、互信、深爱、最后以失忆方式告别'}；{'target': '陈锋', 'type': '追捕者/后来和解', 'stage': '敌对、追逐、理解、最终放过'}；{'target': '老周', 'type': '房东/如父如兄', 'stage': '接纳、隐瞒、依赖、老周离世后林远继承其身份'}\n- 苏晴：人类女性，城市公园管理员；30岁，温柔细腻，有过一次短暂失败婚姻；有轻微哮喘；喜欢自然观察，内心渴望稳定的关系；关系/轨迹：从萍水相逢→发现林远异常→主动试探→跨越伦"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 2
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

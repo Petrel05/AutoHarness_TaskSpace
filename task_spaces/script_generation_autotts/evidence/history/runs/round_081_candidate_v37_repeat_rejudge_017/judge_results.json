@@ -1,0 +1,132 @@
+[
+  {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v37",
+    "script_path": "runs/round_081_candidate_v37_repeat_rejudge_017/scripts/script_017_beta_0p5_sample_01.md",
+    "overall_score": 81.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1940,
+      "completion_tokens": 2779,
+      "total_tokens": 4719
+    },
+    "judge": {
+      "overall_score": 81.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 80.0,
+        "theme_depth": 75.0,
+        "character_depth": 80.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 75.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "结构清晰，四段循环递进展现失败与成长，起承转合完整。",
+        "人物关系鲜明，张浩的毒舌推动林晓反思，对白有推动力。",
+        "主题扣合学生实际，从花哨PPT回归扎实内容，有现实意义。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "故事大纲与全篇",
+          "description": "时间循环的触发与解除机制模糊，仅用“逃避”解释因果，削弱逻辑可信度。",
+          "suggestion": "增加具体触发象征（如点击错误公式时顿悟）和解除条件（如验证全部关键数据），使循环规则明确。"
+        },
+        {
+          "severity": "minor",
+          "location": "全篇",
+          "description": "喜剧元素较弱，整体氛围偏焦虑，未充分体现喜剧体裁的幽默感。",
+          "suggestion": "插入更多荒诞意外或搞笑细节，如鼠标乱跳、室友梦话泄密，增强喜剧效果。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四段",
+          "description": "主角成长转折稍显突兀，从全面逃避到直面核心变化不够细腻。",
+          "suggestion": "在前段循环中增加短暂反省或挣扎，使最后转变更自然。"
+        }
+      ],
+      "revision_advice": [
+        "明确循环的奇幻触发条件，在开篇埋伏笔，增强因果说服力。",
+        "增加夸张动作与视觉笑料，平衡焦虑感，突出喜剧调性。",
+        "在前期循环中点缀主角的自我怀疑，让成长弧线更平滑。"
+      ],
+      "scoring_rationale": "基本满足任务要求，结构完整，主题清晰，但循环因果解释单薄、喜剧感不足，转折力度弱，整体属良好初稿，有明确提升空间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 81,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 80,\n    \"theme_depth\": 75,\n    \"character_depth\": 80,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 75,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"结构清晰，四段循环递进展现失败与成长，起承转合完整。\",\n    \"人物关系鲜明，张浩的毒舌推动林晓反思，对白有推动力。\",\n    \"主题扣合学生实际，从花哨PPT回归扎实内容，有现实意义。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"故事大纲与全篇\",\n      \"description\": \"时间循环的触发与解除机制模糊，仅用“逃避”解释因果，削弱逻辑可信度。\",\n      \"suggestion\": \"增加具体触发象征（如点击错误公式时顿悟）和解除条件（如验证全部关键数据），使循环规则明确。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全篇\",\n      \"description\": \"喜剧元素较弱，整体氛围偏焦虑，未充分体现喜剧体裁的幽默感。\",\n      \"suggestion\": \"插入更多荒诞意外或搞笑细节，如鼠标乱跳、室友梦话泄密，增强喜剧效果。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段\",\n      \"description\": \"主角成长转折稍显突兀，从全面逃避到直面核心变化不够细腻。\",\n      \"suggestion\": \"在前段循环中增加短暂反省或挣扎，使最后转变更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"明确循环的奇幻触发条件，在开篇埋伏笔，增强因果说服力。\",\n    \"增加夸张动作与视觉笑料，平衡焦虑感，突出喜剧调性。\",\n    \"在前期循环中点缀主角的自我怀疑，让成长弧线更平滑。\"\n  ],\n  \"scoring_rationale\": \"基本满足任务要求，结构完整，主题清晰，但循环因果解释单薄、喜剧感不足，转折力度弱，整体属良好初稿，有明确提升空间。\"\n}"
+  },
+  {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v37",
+    "script_path": "runs/round_081_candidate_v37_repeat_rejudge_017/scripts/script_017_beta_0p5_sample_02.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1896,
+      "completion_tokens": 2205,
+      "total_tokens": 4101
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本汉字约1250，在900–1300范围内，所有要求元素齐全。"
+      },
+      "strengths": [
+        "结构完整，分集剧情层次清晰，起承转合分明，成长主线突出。",
+        "喜剧细节生动，如猫踩键盘、搞笑弹幕，贴合时间循环喜剧气质。",
+        "主题鲜明不空洞，通过反复修改PPT领悟接受不完美与求助的价值。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "全剧缺少循环触发原因的交代",
+          "description": "循环为何发生未提及，虽喜剧可留白，但可能削弱逻辑闭环。",
+          "suggestion": "可添加一句简单暗示，如“答辩系统故障”或“神秘邮件”，增强可信度。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三场林晨爆发段落",
+          "description": "林晨抢夺手机并摔地的反应略显突兀，情绪转折铺垫不足。",
+          "suggestion": "增加他前期逐渐积累的压力细节，如眼神、自语，使爆发更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "王浩角色功能较单一",
+          "description": "王浩主要作为喜剧调剂和推动者，自身动机与变化较少。",
+          "suggestion": "可让王浩在最后一次循环也展现小缺点或成长，使人物更立体。"
+        }
+      ],
+      "revision_advice": [
+        "增加一句循环起因的暗示（如电脑弹出神秘窗口），提升闭环感。",
+        "细化林晨情绪层次，用更多身体细节表现焦虑累积，避免爆发突感。",
+        "让王浩在结尾也有微小改变，如承认自己帮倒忙，深化双人成长。"
+      ],
+      "scoring_rationale": "剧本完全遵循任务，结构完整，喜剧感在线，主题清晰；但循环逻辑留白、部分情绪转折稍生硬、配角深度不足，整体质量良好，可作初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本汉字约1250，在900–1300范围内，所有要求元素齐全。\"\n  },\n  \"strengths\": [\n    \"结构完整，分集剧情层次清晰，起承转合分明，成长主线突出。\",\n    \"喜剧细节生动，如猫踩键盘、搞笑弹幕，贴合时间循环喜剧气质。\",\n    \"主题鲜明不空洞，通过反复修改PPT领悟接受不完美与求助的价值。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全剧缺少循环触发原因的交代\",\n      \"description\": \"循环为何发生未提及，虽喜剧可留白，但可能削弱逻辑闭环。\",\n      \"suggestion\": \"可添加一句简单暗示，如“答辩系统故障”或“神秘邮件”，增强可信度。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三场林晨爆发段落\",\n      \"description\": \"林晨抢夺手机并摔地的反应略显突兀，情绪转折铺垫不足。\",\n      \"suggestion\": \"增加他前期逐渐积累的压力细节，如眼神、自语，使爆发更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"王浩角色功能较单一\",\n      \"description\": \"王浩主要作为喜剧调剂和推动者，自身动机与变化较少。\",\n      \"suggestion\": \"可让王浩在最后一次循环也展现小缺点或成长，使人物更立体。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加一句循环起因的暗示（如电脑弹出神秘窗口），提升闭环感。\",\n    \"细化林晨情绪层次，用更多身体细节表现焦虑累积，避免爆发突感。\",\n    \"让王浩在结尾也有微小改变，如承认自己帮倒忙，深化双人成长。\"\n  ],\n  \"scoring_rationale\": \"剧本完全遵循任务，结构完整，喜剧感在线，主题清晰；但循环逻辑留白、部分情绪转折稍生硬、配角深度不足，整体质量良好，可作初稿。\"\n}"
+  }
+]

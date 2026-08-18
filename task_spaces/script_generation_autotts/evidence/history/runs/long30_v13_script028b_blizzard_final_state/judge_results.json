@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v13_final_state_consistency",
+    "script_path": "runs/long30_v13_script028b_blizzard_final_state/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 38939,
+      "completion_tokens": 1515,
+      "total_tokens": 40454
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 78.0,
+        "logic_causality": 85.0,
+        "theme_depth": 82.0,
+        "character_depth": 88.0,
+        "twist_suspense": 83.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 85.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": false,
+        "notes": "检测集数=36，超出30集要求；38-40行疑似截断；'基础设施失效''物资短缺''三十集压力递进'未完整呈现或被暗含叙事削弱。"
+      },
+      "strengths": [
+        "人物立体度高，每个角色的动机、创伤弧线和最终选择互锁紧密，构成复合权力网络。",
+        "关键转折（收音机揭穿、医疗选择、希望证伪）铺垫充分，因果链条完整，延伸至终局。",
+        "对白与场景可拍性强，温度、物资、人际关系通过密集感官细节完成了持续的情绪累积。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "分集剧情整体",
+          "description": "实际生成36集，超出30集硬约束；疑似截断集影响剧情完整度和结构准确度。",
+          "suggestion": "严格按30集分集，合并冗余冲突线，将多余情节压缩至核心事件，确保每集闭环。"
+        },
+        {
+          "severity": "major",
+          "location": "分集剧情后半段",
+          "description": "'基础设施失效'的递进断裂：水管/锅炉危机后，供电/通信/公共交通的持续恶化缺乏刻画。",
+          "suggestion": "每5集设置一个基础设施节点的升级事件，如区域电网崩溃、通信静默、道路桥梁损毁等。"
+        },
+        {
+          "severity": "minor",
+          "location": "第24-30集",
+          "description": "后期节奏略有滞涩，人物被动等待多于主动行动，部分单元张力依赖重复性内讧。",
+          "suggestion": "引入外部一次性信息或有限行动（如截获真实无线电片段），驱动人物做出不可逆抉择。"
+        }
+      ],
+      "revision_advice": [
+        "按30集硬约束重构分集，将林建国自救队失败前移，合并孟琦受罚与隔离事件。",
+        "补强基础设施递减链：供电完全崩溃、手机网络消失、水压持续下降等，每5集给出量化节点。",
+        "后期增加一次外部希望证据（如真实的直升机声），再将其证伪，强化希望耗尽前的最后挣扎。"
+      ],
+      "scoring_rationale": "人物弧线、因果逻辑和气氛营造出色，但集数超限与结构断裂拉低了任务遵循及完整性；核心必备元素表现不足。剧本具备极强可拍性和情感深度，经重构可至优秀水准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 78,\n    \"logic_causality\": 85,\n    \"theme_depth\": 82,\n    \"character_depth\": 88,\n    \"twist_suspense\": 83,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 85,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": false,\n    \"notes\": \"检测集数=36，超出30集要求；38-40行疑似截断；'基础设施失效''物资短缺''三十集压力递进'未完整呈现或被暗含叙事削弱。\"\n  },\n  \"strengths\": [\n    \"人物立体度高，每个角色的动机、创伤弧线和最终选择互锁紧密，构成复合权力网络。\",\n    \"关键转折（收音机揭穿、医疗选择、希望证伪）铺垫充分，因果链条完整，延伸至终局。\",\n    \"对白与场景可拍性强，温度、物资、人际关系通过密集感官细节完成了持续的情绪累积。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"实际生成36集，超出30集硬约束；疑似截断集影响剧情完整度和结构准确度。\",\n      \"suggestion\": \"严格按30集分集，合并冗余冲突线，将多余情节压缩至核心事件，确保每集闭环。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"分集剧情后半段\",\n      \"description\": \"'基础设施失效'的递进断裂：水管/锅炉危机后，供电/通信/公共交通的持续恶化缺乏刻画。\",\n      \"suggestion\": \"每5集设置一个基础设施节点的升级事件，如区域电网崩溃、通信静默、道路桥梁损毁等。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第24-30集\",\n      \"description\": \"后期节奏略有滞涩，人物被动等待多于主动行动，部分单元张力依赖重复性内讧。\",\n      \"suggestion\": \"引入外部一次性信息或有限行动（如截获真实无线电片段），驱动人物做出不可逆抉择。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"按30集硬约束重构分集，将林建国自救队失败前移，合并孟琦受罚与隔离事件。\",\n    \"补强基础设施递减链：供电完全崩溃、手机网络消失、水压持续下降等，每5集给出量化节点。\",\n    \"后期增加一次外部希望证据（如真实的直升机声），再将其证伪，强化希望耗尽前的最后挣扎。\"\n  ],\n  \"scoring_rationale\": \"人物弧线、因果逻辑和气氛营造出色，但集数超限与结构断裂拉低了任务遵循及完整性；核心必备元素表现不足。剧本具备极强可拍性和情感深度，经重构可至优秀水准。\"\n}"
+  }
+]

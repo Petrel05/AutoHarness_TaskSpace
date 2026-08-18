@@ -1,0 +1,197 @@
+[
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v56",
+    "script_path": "runs/round_160_candidate_v56_script010_rejudge_invalid/scripts/script_010_beta_0p5_sample_01.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1839,
+      "completion_tokens": 2251,
+      "total_tokens": 4090
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 82.0,
+        "character_depth": 83.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 75.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数为1050左右，符合900-1300区间，所有硬约束均满足。"
+      },
+      "strengths": [
+        "反转设计精巧，用镜面投影与记忆篡改解构预知，逻辑自洽。",
+        "心理压力刻画细腻，主角从受惑、怀疑到崩溃觉醒的弧线完整。",
+        "结局碎片裂纹的意象留白，准确传达了创伤未愈的余韵。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四段真相揭示",
+          "description": "镜面装置如何制造多重时间错觉的技术细节未交代，可信度略弱。",
+          "suggestion": "加入一两句暗示林舟使用投影、录音与催眠药物的结合手法。"
+        },
+        {
+          "severity": "minor",
+          "location": "全篇分集剧情",
+          "description": "通篇为叙述性概要，缺少实际对白示例，削弱可拍性和瞬间张力。",
+          "suggestion": "在关键对峙（如第三段质问、第四段镜中对话）添加短小的对白片段。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段林舟动机交代",
+          "description": "林舟“被父亲自闭留身边”的过往仅一句话，动机显得单薄。",
+          "suggestion": "在第三或第四段用闪回或对话暗示其控制欲的成因，使反转更扎实。"
+        }
+      ],
+      "revision_advice": [
+        "补充林舟的背景细节，用简短的回忆展示他如何从受害者变为控制者。",
+        "在第三、四段加入直接对话，突出苏念与林舟对峙时的心理攻防。",
+        "精简“父亲委托”的二次反转，通过一个关键道具（如录像时间戳）一次戳穿，避免重复解释。"
+      ],
+      "scoring_rationale": "任务硬约束完整满足，结构清晰；多轮反转铺垫到位，心理悬疑氛围浓厚，主题具有现实层次；但技术解释稍欠、对白缺失与反派动机深度不足拉低了场面感与部分逻辑信服度。综合评分为良好偏上。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 82,\n    \"character_depth\": 83,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 75,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数为1050左右，符合900-1300区间，所有硬约束均满足。\"\n  },\n  \"strengths\": [\n    \"反转设计精巧，用镜面投影与记忆篡改解构预知，逻辑自洽。\",\n    \"心理压力刻画细腻，主角从受惑、怀疑到崩溃觉醒的弧线完整。\",\n    \"结局碎片裂纹的意象留白，准确传达了创伤未愈的余韵。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段真相揭示\",\n      \"description\": \"镜面装置如何制造多重时间错觉的技术细节未交代，可信度略弱。\",\n      \"suggestion\": \"加入一两句暗示林舟使用投影、录音与催眠药物的结合手法。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全篇分集剧情\",\n      \"description\": \"通篇为叙述性概要，缺少实际对白示例，削弱可拍性和瞬间张力。\",\n      \"suggestion\": \"在关键对峙（如第三段质问、第四段镜中对话）添加短小的对白片段。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段林舟动机交代\",\n      \"description\": \"林舟“被父亲自闭留身边”的过往仅一句话，动机显得单薄。\",\n      \"suggestion\": \"在第三或第四段用闪回或对话暗示其控制欲的成因，使反转更扎实。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充林舟的背景细节，用简短的回忆展示他如何从受害者变为控制者。\",\n    \"在第三、四段加入直接对话，突出苏念与林舟对峙时的心理攻防。\",\n    \"精简“父亲委托”的二次反转，通过一个关键道具（如录像时间戳）一次戳穿，避免重复解释。\"\n  ],\n  \"scoring_rationale\": \"任务硬约束完整满足，结构清晰；多轮反转铺垫到位，心理悬疑氛围浓厚，主题具有现实层次；但技术解释稍欠、对白缺失与反派动机深度不足拉低了场面感与部分逻辑信服度。综合评分为良好偏上。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v56",
+    "script_path": "runs/round_160_candidate_v56_script010_rejudge_invalid/scripts/script_010_beta_0p5_sample_02.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1777,
+      "completion_tokens": 2821,
+      "total_tokens": 4598
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 68.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "中文字数约1100，人物2人，四要素齐全，格式完整。"
+      },
+      "strengths": [
+        "镜子意象贯穿全剧，从恐怖警告到释放象征，结构完整清晰。",
+        "主题聚焦创伤面对与自我接纳，心理反转设计有情感深度。",
+        "五集剧情起承转合严密，悬念逐层递进，冲突升级自然。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第1集咖啡馆爆炸",
+          "description": "真实爆炸事件与后续揭露的心理操控解释矛盾，无法用投影暗示圆合。",
+          "suggestion": "改为幻觉或林静策划的虚假新闻，或明确主角被困虚假记忆场。"
+        },
+        {
+          "severity": "minor",
+          "location": "第3集心率监测",
+          "description": "林静如何实时监测主角心率未说明，显突兀且缺乏技术铺垫。",
+          "suggestion": "在前文埋伏林静曾建议佩戴健康手环或心理监测设备。"
+        },
+        {
+          "severity": "minor",
+          "location": "第4集成团恢复",
+          "description": "主角从怒砸镜子到瞬间痛哭恢复记忆，转折稍显仓促。",
+          "suggestion": "增加一个触发细节，如看到病历中母亲照片，强化情绪层次。"
+        }
+      ],
+      "revision_advice": [
+        "统一解释所有“预知”事件，确保心理操控设定能闭环。",
+        "补充林静干预的技术细节，避免关键情节依赖巧合。",
+        "丰富陈默的内心独白或记忆碎片，让创伤揭露更渐进。"
+      ],
+      "scoring_rationale": "很好回应任务，结构完整，主题有感染力，但核心因果断裂（真爆炸与心理操控）拉低逻辑分，否则可入优秀档。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 68,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"中文字数约1100，人物2人，四要素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"镜子意象贯穿全剧，从恐怖警告到释放象征，结构完整清晰。\",\n    \"主题聚焦创伤面对与自我接纳，心理反转设计有情感深度。\",\n    \"五集剧情起承转合严密，悬念逐层递进，冲突升级自然。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第1集咖啡馆爆炸\",\n      \"description\": \"真实爆炸事件与后续揭露的心理操控解释矛盾，无法用投影暗示圆合。\",\n      \"suggestion\": \"改为幻觉或林静策划的虚假新闻，或明确主角被困虚假记忆场。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第3集心率监测\",\n      \"description\": \"林静如何实时监测主角心率未说明，显突兀且缺乏技术铺垫。\",\n      \"suggestion\": \"在前文埋伏林静曾建议佩戴健康手环或心理监测设备。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第4集成团恢复\",\n      \"description\": \"主角从怒砸镜子到瞬间痛哭恢复记忆，转折稍显仓促。\",\n      \"suggestion\": \"增加一个触发细节，如看到病历中母亲照片，强化情绪层次。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"统一解释所有“预知”事件，确保心理操控设定能闭环。\",\n    \"补充林静干预的技术细节，避免关键情节依赖巧合。\",\n    \"丰富陈默的内心独白或记忆碎片，让创伤揭露更渐进。\"\n  ],\n  \"scoring_rationale\": \"很好回应任务，结构完整，主题有感染力，但核心因果断裂（真爆炸与心理操控）拉低逻辑分，否则可入优秀档。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v56",
+    "script_path": "runs/round_160_candidate_v56_script010_rejudge_invalid/scripts/script_010_beta_0p5_sample_03.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1832,
+      "completion_tokens": 2322,
+      "total_tokens": 4154
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 88.0,
+        "theme_depth": 82.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 72.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，人物略少但符合2-3人要求。"
+      },
+      "strengths": [
+        "真相反转设计巧妙，用投影解释镜中警告既意外又合理，提升悬疑感。",
+        "情节推进紧凑，三晚警告递进，因果链清晰，节奏把控得当。",
+        "主题鲜明，紧扣创业压力与偏执心理，避免空泛说教。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "故事大纲与分集第四段",
+          "description": "承诺书投影的物理逻辑未明确交代，读者可能质疑其可行性。",
+          "suggestion": "增加细节铺垫：如承诺书位置与光源关系，或提前暗示镜子成像原理。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表及分集",
+          "description": "张诚动机与行动线较单薄，举报等关键转折缺乏主动刻画。",
+          "suggestion": "补充张诚搜集证据的具体目的，以及与林牧冲突的深层推动力。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情整体",
+          "description": "对白篇幅少，叙事性强，剧本可拍性略有不足。",
+          "suggestion": "在冲突场景增加简短对话，强化人物互动与情绪张力。"
+        }
+      ],
+      "revision_advice": [
+        "强化张诚人物弧光，明确其保护公司的初衷与后续反应，使关系更立体。",
+        "细化投影机制的科学性或心理幻觉的铺垫，让反转更经得起推敲。",
+        "在关键场面融入体现心理压力的台词与动作，提升短剧呈现效果。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，反转设计有巧思；但人物刻画稍弱，逻辑细节可打磨，对白表现力欠佳，故综合为良好水平。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 88,\n    \"theme_depth\": 82,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 72,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，人物略少但符合2-3人要求。\"\n  },\n  \"strengths\": [\n    \"真相反转设计巧妙，用投影解释镜中警告既意外又合理，提升悬疑感。\",\n    \"情节推进紧凑，三晚警告递进，因果链清晰，节奏把控得当。\",\n    \"主题鲜明，紧扣创业压力与偏执心理，避免空泛说教。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"故事大纲与分集第四段\",\n      \"description\": \"承诺书投影的物理逻辑未明确交代，读者可能质疑其可行性。\",\n      \"suggestion\": \"增加细节铺垫：如承诺书位置与光源关系，或提前暗示镜子成像原理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表及分集\",\n      \"description\": \"张诚动机与行动线较单薄，举报等关键转折缺乏主动刻画。\",\n      \"suggestion\": \"补充张诚搜集证据的具体目的，以及与林牧冲突的深层推动力。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"对白篇幅少，叙事性强，剧本可拍性略有不足。\",\n      \"suggestion\": \"在冲突场景增加简短对话，强化人物互动与情绪张力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化张诚人物弧光，明确其保护公司的初衷与后续反应，使关系更立体。\",\n    \"细化投影机制的科学性或心理幻觉的铺垫，让反转更经得起推敲。\",\n    \"在关键场面融入体现心理压力的台词与动作，提升短剧呈现效果。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，反转设计有巧思；但人物刻画稍弱，逻辑细节可打磨，对白表现力欠佳，故综合为良好水平。\"\n}"
+  }
+]

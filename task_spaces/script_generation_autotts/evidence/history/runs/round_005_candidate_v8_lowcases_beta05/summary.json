@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v8",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_005_candidate_v8_lowcases_beta05/candidate_reflective_blueprint_v8_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 4,
+  "record_count": 4,
+  "mean_quality": 66.75,
+  "mean_quality_valid_judges": 89.0,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 1,
+  "production_tokens": 27689,
+  "judge_tokens": 14389,
+  "direct_baseline_tokens": 27689,
+  "penalty_weight": 2.0,
+  "utility": 66.75,
+  "by_beta": {
+    "0.5": {
+      "case_count": 4,
+      "mean_quality": 66.75,
+      "mean_quality_valid_judges": 89.0,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 1,
+      "production_tokens": 27689,
+      "judge_tokens": 14389,
+      "utility": 66.75
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 8664,
+    "script_preview": "# 标题：午夜订单\n\n## 具体主题\n一个父亲用午夜匿名订单维系与亡女的虚幻联结，年轻店员在追查真相中学会理解。执念需要被看见，而非被打破。\n\n## 人物表\n- **林阳**（23岁，夜班店员）：理性强迫症，对异常必须追根究底。动机：证明世界可解释。\n- **赵叔**（50岁，老板）：丧女三年，每晚用女儿生前手机远程下单再取消，维持幻觉。动机：无法接受女儿已死。\n- **老钱**（65岁，流浪汉）：每晚午夜翻垃圾桶。动机：觅食，但成为误导线索。\n\n## 故事大纲\n林阳发现每天午夜0:00收银机打印一份“关东煮+汽水”订单，两分钟后自动取消。他查监控发现赵叔凌晨进办公室操作电脑。林阳怀疑老钱（时间吻合+有前科），质问后老钱说“老板有个秘密，他女儿……”。林阳潜入办公室发现一部旧手机，显示定时短信“爸，我回来了，给你带了夜宵”。他吓得准备辞职。赵叔坦白：女儿三年前车祸，生前每晚发此短信让他买夜宵等她。他用程序远程下单再取消，上周程序故障，只好手动。林阳劝他放手，赵叔删除程序。\n\n## 分集剧情\n\n**第一段：引子/谜团出现**\n货架阴影拉长，电子钟跳至0:00。收银机突然“咔”一声吐出小票"
+  },
+  "issue_histogram": {
+    "minor": 4,
+    "critical": 1
+  }
+}

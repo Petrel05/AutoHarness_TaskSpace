@@ -1,0 +1,321 @@
+[
+  {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_187_v66_stratified5_rejudge_invalid/scripts/script_003_beta_0p5_sample_01.md",
+    "overall_score": 92.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1783,
+      "completion_tokens": 2627,
+      "total_tokens": 4410
+    },
+    "judge": {
+      "overall_score": 92.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 92.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约900，符合要求；所有必要元素齐全，含家庭争执、旧手机、隐藏记忆和温暖结尾。"
+      },
+      "strengths": [
+        "情感层次丰富，通过旧手机自然引出代际误解与和解，主题集中。",
+        "人物动机清晰，老李的逃避与悔悟、小明的思念与倔强真实可信。",
+        "对白简洁有力，摔手机、看视频等场景画面感强，适合视觉呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四集妻子视频中‘画面里她摸着肚子’",
+          "description": "暗示妻子去世前怀孕，但全剧未交代后续，略显唐突，可能分散主线。",
+          "suggestion": "可删除摸肚子细节，或在前文用小明言行埋下伏笔，使线索完整。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四集老李的内心活动",
+          "description": "老李‘想起自己刻意扔掉照片’等用文字叙述，缺少外部动作，场面不易拍摄。",
+          "suggestion": "改为老李快步打开锁着的柜子，拿出照片等物，用行动表现后悔。"
+        }
+      ],
+      "revision_advice": [
+        "精简第五集和解对白，避免过于直白，保留更多潜台词。",
+        "在第一集提前暗示手机密码线索，增强奶奶行为的铺垫。",
+        "在第二集增加小明和奶奶的简短互动，丰富人物关系网。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，逻辑通顺，情感真挚，人物立体，结构清晰。个别细节如怀孕暗示和内心回忆的画面化可进一步打磨，整体质量优秀。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 92,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 92,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约900，符合要求；所有必要元素齐全，含家庭争执、旧手机、隐藏记忆和温暖结尾。\"\n  },\n  \"strengths\": [\n    \"情感层次丰富，通过旧手机自然引出代际误解与和解，主题集中。\",\n    \"人物动机清晰，老李的逃避与悔悟、小明的思念与倔强真实可信。\",\n    \"对白简洁有力，摔手机、看视频等场景画面感强，适合视觉呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四集妻子视频中‘画面里她摸着肚子’\",\n      \"description\": \"暗示妻子去世前怀孕，但全剧未交代后续，略显唐突，可能分散主线。\",\n      \"suggestion\": \"可删除摸肚子细节，或在前文用小明言行埋下伏笔，使线索完整。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四集老李的内心活动\",\n      \"description\": \"老李‘想起自己刻意扔掉照片’等用文字叙述，缺少外部动作，场面不易拍摄。\",\n      \"suggestion\": \"改为老李快步打开锁着的柜子，拿出照片等物，用行动表现后悔。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"精简第五集和解对白，避免过于直白，保留更多潜台词。\",\n    \"在第一集提前暗示手机密码线索，增强奶奶行为的铺垫。\",\n    \"在第二集增加小明和奶奶的简短互动，丰富人物关系网。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，逻辑通顺，情感真挚，人物立体，结构清晰。个别细节如怀孕暗示和内心回忆的画面化可进一步打磨，整体质量优秀。\"\n}"
+  },
+  {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_187_v66_stratified5_rejudge_invalid/scripts/script_007_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1102,
+      "completion_tokens": 2818,
+      "total_tokens": 3920
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 78.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 68.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 75.0,
+        "originality": 72.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有格式项齐全，字数约900字符，人物3名，必要元素完整。"
+      },
+      "strengths": [
+        "主题温暖积极，通过分享勇气收获友谊的成长线清晰，契合儿童剧定位。",
+        "结构完整，从发现到危机再到解决，四集情节递进有序。",
+        "图书馆与时空交错的设定兼具奇幻感与场景统一性。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "故事大纲及分集2-3",
+          "description": "“真心之钥”的揭示稍显生硬，从翻找古董到顿悟分享缺乏足够情绪铺垫。",
+          "suggestion": "增加阿宁在绝望中回忆起自己曾因分享而开心的瞬间，让转折更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表与小石头表现",
+          "description": "小石头除活泼外无个性深度，其唐代背景未充分融入互动，略显工具化。",
+          "suggestion": "让他在手工课中展现唐代孩童的认知差异，丰富形象并增强文化碰撞。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情整体",
+          "description": "对白多为间接转述，缺乏具体对话场面，削弱了现场感和儿童剧趣味。",
+          "suggestion": "在各集加入生动简短对白，如阿宁与小石头的逗趣对话，增强可演性。"
+        }
+      ],
+      "revision_advice": [
+        "细化“真心之钥”的领悟过程，可用一件与分享有关的旧物触发回忆。",
+        "让小石头在对话中对比古今学堂趣事，突出时空交错与人物成长厚度。",
+        "增添一两处充满童趣的冲突或笑点，使奇幻设定更贴近儿童心理。"
+      ],
+      "scoring_rationale": "剧本完整呈现了时空图书馆的温暖成长故事，格式与要素完全合规。核心转折稍欠铺垫，人物刻画较浅，对白以叙述为主，影响了张力和趣味性。整体结构清晰，主题鲜明，达到儿童奇幻剧的基础要求，因此给予82分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 78,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 68,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 75,\n    \"originality\": 72\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有格式项齐全，字数约900字符，人物3名，必要元素完整。\"\n  },\n  \"strengths\": [\n    \"主题温暖积极，通过分享勇气收获友谊的成长线清晰，契合儿童剧定位。\",\n    \"结构完整，从发现到危机再到解决，四集情节递进有序。\",\n    \"图书馆与时空交错的设定兼具奇幻感与场景统一性。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"故事大纲及分集2-3\",\n      \"description\": \"“真心之钥”的揭示稍显生硬，从翻找古董到顿悟分享缺乏足够情绪铺垫。\",\n      \"suggestion\": \"增加阿宁在绝望中回忆起自己曾因分享而开心的瞬间，让转折更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表与小石头表现\",\n      \"description\": \"小石头除活泼外无个性深度，其唐代背景未充分融入互动，略显工具化。\",\n      \"suggestion\": \"让他在手工课中展现唐代孩童的认知差异，丰富形象并增强文化碰撞。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"对白多为间接转述，缺乏具体对话场面，削弱了现场感和儿童剧趣味。\",\n      \"suggestion\": \"在各集加入生动简短对白，如阿宁与小石头的逗趣对话，增强可演性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"细化“真心之钥”的领悟过程，可用一件与分享有关的旧物触发回忆。\",\n    \"让小石头在对话中对比古今学堂趣事，突出时空交错与人物成长厚度。\",\n    \"增添一两处充满童趣的冲突或笑点，使奇幻设定更贴近儿童心理。\"\n  ],\n  \"scoring_rationale\": \"剧本完整呈现了时空图书馆的温暖成长故事，格式与要素完全合规。核心转折稍欠铺垫，人物刻画较浅，对白以叙述为主，影响了张力和趣味性。整体结构清晰，主题鲜明，达到儿童奇幻剧的基础要求，因此给予82分。\"\n}"
+  },
+  {
+    "case_id": "script_011",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_187_v66_stratified5_rejudge_invalid/scripts/script_011_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1323,
+      "completion_tokens": 1635,
+      "total_tokens": 2958
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 78.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 92.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "格式完整，字数约1100字，医院、算法、伦理冲突及克制结尾均呈现。"
+      },
+      "strengths": [
+        "冲突节奏紧凑，从数据对峙到紧急抢救一气呵成。",
+        "对白张力足，“数据不撒谎，可人心会”点题有力。",
+        "克制结尾留白，阳光下的和解富含思考空间。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "分集4-5王芳的转变",
+          "description": "王芳从极端拒绝到全盘自责缺少心理过渡，心梗后立刻道歉显得突兀。",
+          "suggestion": "补充她在抢救等待时的闪回或独白，流露回忆父亲隐瞒症状的瞬间。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集2科主任提议观察24小时",
+          "description": "科主任提出观察后就此消失，后续无相关行动，角色浪费。",
+          "suggestion": "增加科主任查房时试图沟通的戏份，或通过护士转述其观察结果。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集1算法预警时间点",
+          "description": "只写72小时预警，未点明心梗具体时刻，削弱紧迫感。",
+          "suggestion": "在分集3抢救时可借护士或监护仪提示“距预警仅18小时”，强化逻辑。"
+        }
+      ],
+      "revision_advice": [
+        "为王芳增加内心转折细节，如抢救时回忆父亲曾说“怕你担心”。",
+        "补写科主任在观察期的举动，例劝王芳时被拒，使冲突更立体。",
+        "强调时间差，让82%概率的紧迫感贯穿叙事。"
+      ],
+      "scoring_rationale": "剧本完整呈现算法与信任的伦理困境，结构紧凑，对白生动，但王芳转变仓促损害了人物弧光，科主任线未利用充分，算法预警的时间感可加强。整体完成度高，深度尚有提升空间，综合评86分。"
+    },
+    "judge_raw_text": "{\"overall_score\":86,\"dimension_scores\":{\"task_following\":95,\"logic_causality\":90,\"theme_depth\":88,\"character_depth\":78,\"twist_suspense\":82,\"structure_completeness\":95,\"dialogue_scene\":92,\"originality\":80},\"constraint_check\":{\"format_complete\":true,\"length_ok\":true,\"required_elements_ok\":true,\"notes\":\"格式完整，字数约1100字，医院、算法、伦理冲突及克制结尾均呈现。\"},\"strengths\":[\"冲突节奏紧凑，从数据对峙到紧急抢救一气呵成。\",\"对白张力足，“数据不撒谎，可人心会”点题有力。\",\"克制结尾留白，阳光下的和解富含思考空间。\"],\"issues\":[{\"severity\":\"major\",\"location\":\"分集4-5王芳的转变\",\"description\":\"王芳从极端拒绝到全盘自责缺少心理过渡，心梗后立刻道歉显得突兀。\",\"suggestion\":\"补充她在抢救等待时的闪回或独白，流露回忆父亲隐瞒症状的瞬间。\"},{\"severity\":\"minor\",\"location\":\"分集2科主任提议观察24小时\",\"description\":\"科主任提出观察后就此消失，后续无相关行动，角色浪费。\",\"suggestion\":\"增加科主任查房时试图沟通的戏份，或通过护士转述其观察结果。\"},{\"severity\":\"minor\",\"location\":\"分集1算法预警时间点\",\"description\":\"只写72小时预警，未点明心梗具体时刻，削弱紧迫感。\",\"suggestion\":\"在分集3抢救时可借护士或监护仪提示“距预警仅18小时”，强化逻辑。\"}],\"revision_advice\":[\"为王芳增加内心转折细节，如抢救时回忆父亲曾说“怕你担心”。\",\"补写科主任在观察期的举动，例劝王芳时被拒，使冲突更立体。\",\"强调时间差，让82%概率的紧迫感贯穿叙事。\"],\"scoring_rationale\":\"剧本完整呈现算法与信任的伦理困境，结构紧凑，对白生动，但王芳转变仓促损害了人物弧光，科主任线未利用充分，算法预警的时间感可加强。整体完成度高，深度尚有提升空间，综合评86分。\"}"
+  },
+  {
+    "case_id": "script_015",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_187_v66_stratified5_rejudge_invalid/scripts/script_015_beta_0p5_sample_01.md",
+    "overall_score": 81.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1936,
+      "completion_tokens": 1518,
+      "total_tokens": 3454
+    },
+    "judge": {
+      "overall_score": 81.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1350字，要素齐全，结构完整。"
+      },
+      "strengths": [
+        "法庭对峙阶段分明，由举证、反证到技术鉴定，节奏紧凑。",
+        "对白兼顾法理与情绪，“技术不认眼泪”等台词强化戏剧张力。",
+        "结局从对立转向合作，既扣题又避免说教，处理较自然。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "人物苏晴的转变",
+          "description": "苏晴从强硬否认到承认篡改并提议合作，转折稍显急促，缺少内心挣扎铺垫。",
+          "suggestion": "可在庭审后期增加苏晴的独白或细节，暗示其价值观松动。"
+        },
+        {
+          "severity": "minor",
+          "location": "主题深度",
+          "description": "辩论多停留在侵权与否，对署名权背后的技术伦理、版权体系冲击探讨较浅。",
+          "suggestion": "增加法官或专家对AI创作与人类创作关系的深层质问，提升思辨性。"
+        },
+        {
+          "severity": "minor",
+          "location": "助理赵雪的功能",
+          "description": "赵雪仅为关键证据提供者，工具性较强，缺乏独立人物弧光。",
+          "suggestion": "可赋予赵雪个人立场或与林远更丰富的关系，避免成为剧情道具。"
+        }
+      ],
+      "revision_advice": [
+        "深挖AI署名权的悖论：添加双方对法律空白的争论，增强现实感。",
+        "让苏晴的立场更复杂，如展现其个人道德困境，非单纯公司代言。",
+        "优化结尾合作，可设置苏晴主动提出署名方案，而非法官直接调解。"
+      ],
+      "scoring_rationale": "任务硬约束全满足，情节因果链清晰，法庭场景可拍性强。但主题深度和人物层次稍欠，苏晴转变突兀，助理工具化，整体良好偏上，属可打磨初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 81,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1350字，要素齐全，结构完整。\"\n  },\n  \"strengths\": [\n    \"法庭对峙阶段分明，由举证、反证到技术鉴定，节奏紧凑。\",\n    \"对白兼顾法理与情绪，“技术不认眼泪”等台词强化戏剧张力。\",\n    \"结局从对立转向合作，既扣题又避免说教，处理较自然。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物苏晴的转变\",\n      \"description\": \"苏晴从强硬否认到承认篡改并提议合作，转折稍显急促，缺少内心挣扎铺垫。\",\n      \"suggestion\": \"可在庭审后期增加苏晴的独白或细节，暗示其价值观松动。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"主题深度\",\n      \"description\": \"辩论多停留在侵权与否，对署名权背后的技术伦理、版权体系冲击探讨较浅。\",\n      \"suggestion\": \"增加法官或专家对AI创作与人类创作关系的深层质问，提升思辨性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"助理赵雪的功能\",\n      \"description\": \"赵雪仅为关键证据提供者，工具性较强，缺乏独立人物弧光。\",\n      \"suggestion\": \"可赋予赵雪个人立场或与林远更丰富的关系，避免成为剧情道具。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"深挖AI署名权的悖论：添加双方对法律空白的争论，增强现实感。\",\n    \"让苏晴的立场更复杂，如展现其个人道德困境，非单纯公司代言。\",\n    \"优化结尾合作，可设置苏晴主动提出署名方案，而非法官直接调解。\"\n  ],\n  \"scoring_rationale\": \"任务硬约束全满足，情节因果链清晰，法庭场景可拍性强。但主题深度和人物层次稍欠，苏晴转变突兀，助理工具化，整体良好偏上，属可打磨初稿。\"\n}"
+  },
+  {
+    "case_id": "script_018",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_187_v66_stratified5_rejudge_invalid/scripts/script_018_beta_0p5_sample_01.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1972,
+      "completion_tokens": 2686,
+      "total_tokens": 4658
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 85.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 75.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1100，符合范围；所有硬性元素齐全。"
+      },
+      "strengths": [
+        "悬念层层递进，从发现撕页到铅笔转印再到导师操控，逻辑严密。",
+        "人物关系真实，学生面对学术权威的压力有现实感。",
+        "现实解释巧妙，用铅笔转印法恢复内容，符合科学逻辑。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四集铅笔转印法",
+          "description": "铅笔转印恢复内容的方式出现突然，缺少林晚如何想到此方法的铺垫。",
+          "suggestion": "在前几集加入林晚看到书画鉴定的类似方法或提示。"
+        },
+        {
+          "severity": "minor",
+          "location": "第一集/第二集纸片状态矛盾",
+          "description": "撕页被描述为整齐撕痕，但周鸣拿出的纸片是皱巴巴的，可能造成前后不一致。",
+          "suggestion": "明确是周鸣之后揉皱的，或调整撕痕描述。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五集结局",
+          "description": "林晚交出证据却轻易妥协，沈教授用U盘替换备份，她似乎没有采取进一步行动，动机弱化。",
+          "suggestion": "给出林晚保留证据或寻求其他途径的暗示。"
+        }
+      ],
+      "revision_advice": [
+        "增加林晚发现铅笔转印法的灵感来源，使推理过程更自然。",
+        "统一纸片状态描述，或补充周鸣揉皱纸片的细节。",
+        "强化结局林晚的后续行动，让主题更鲜明。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，逻辑清晰，主题有深度，但人物部分扁平，对话场景较少，部分细节铺垫不足。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 85,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 75,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1100，符合范围；所有硬性元素齐全。\"\n  },\n  \"strengths\": [\n    \"悬念层层递进，从发现撕页到铅笔转印再到导师操控，逻辑严密。\",\n    \"人物关系真实，学生面对学术权威的压力有现实感。\",\n    \"现实解释巧妙，用铅笔转印法恢复内容，符合科学逻辑。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四集铅笔转印法\",\n      \"description\": \"铅笔转印恢复内容的方式出现突然，缺少林晚如何想到此方法的铺垫。\",\n      \"suggestion\": \"在前几集加入林晚看到书画鉴定的类似方法或提示。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第一集/第二集纸片状态矛盾\",\n      \"description\": \"撕页被描述为整齐撕痕，但周鸣拿出的纸片是皱巴巴的，可能造成前后不一致。\",\n      \"suggestion\": \"明确是周鸣之后揉皱的，或调整撕痕描述。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五集结局\",\n      \"description\": \"林晚交出证据却轻易妥协，沈教授用U盘替换备份，她似乎没有采取进一步行动，动机弱化。\",\n      \"suggestion\": \"给出林晚保留证据或寻求其他途径的暗示。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加林晚发现铅笔转印法的灵感来源，使推理过程更自然。\",\n    \"统一纸片状态描述，或补充周鸣揉皱纸片的细节。\",\n    \"强化结局林晚的后续行动，让主题更鲜明。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，逻辑清晰，主题有深度，但人物部分扁平，对话场景较少，部分细节铺垫不足。\"\n}"
+  }
+]

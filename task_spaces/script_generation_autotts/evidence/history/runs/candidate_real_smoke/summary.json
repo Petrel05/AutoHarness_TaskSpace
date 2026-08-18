@@ -1,0 +1,37 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v1",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/candidate_real_smoke/candidate_reflective_blueprint_v1_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "record_count": 1,
+  "mean_quality": 25.0,
+  "production_tokens": 3556,
+  "judge_tokens": 2666,
+  "direct_baseline_tokens": 3556,
+  "penalty_weight": 2.0,
+  "utility": 25.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 25.0,
+      "production_tokens": 3556,
+      "judge_tokens": 2666,
+      "utility": 25.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 25.0,
+    "production_tokens": 3556,
+    "script_preview": "# 标题：便利店的午夜订单\n\n## 具体主题\n孤独城市中，一个便利店夜班店员遭遇每天午夜准时出现的匿名订单，在恐慌与好奇中追寻真相，最终发现这是他人善意与自身疾病交织的温暖秘密。探讨误解如何产生，以及微小善举如何点亮黑暗。\n\n## 人物表\n- **小美（22岁）**：便利店夜班店员，细心敏感，独居城市，因上夜班而缺乏社交。动机：好奇心和恐惧驱使其调查订单来源。\n- **老陈（50岁）**：便利店店主，表面粗犷实则心细，知道订单内幕但选择隐瞒。动机：保护一位特殊顾客的隐私。\n- **神秘男子（约30岁）**：每天午夜准时来取订单物品，戴口罩和棒球帽，沉默寡言。动机：患有梦游症，在无意识状态下定时下单购买猫粮，喂食流浪猫。\n\n## 故事大纲\n小美接手便利店夜班后，发现系统每天午夜自动生成一笔匿名订单：一杯热牛奶和一个罐头。物品备好后，总有一个戴口罩的男子准时出现取走，从不说话。小美怀疑是犯罪暗号或恶作剧，她开始暗中调查。她发现订单的预留电话是空号，IP地址显示为废弃网吧。老陈得知后行为变得可疑，频繁查看监控并警告小美别多管闲事。小美跟踪神秘男子，发现他走进一栋废弃居民楼，报警后警察却称楼内"
+  },
+  "issue_histogram": {
+    "critical": 2,
+    "major": 1
+  }
+}

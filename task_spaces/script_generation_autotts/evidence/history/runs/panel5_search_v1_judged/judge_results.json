@@ -1,0 +1,303 @@
+[
+  {
+    "case_id": "script_021",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v1",
+    "script_path": "runs/panel5_search_v1_judged/scripts/script_021_beta_0p5_sample_01.md",
+    "overall_score": 83.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1765,
+      "completion_tokens": 1757,
+      "total_tokens": 3522
+    },
+    "judge": {
+      "overall_score": 83.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 75.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 82.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束满足，长度约1150字，要素齐全。"
+      },
+      "strengths": [
+        "雨天照相馆设定新颖，平行时空互文巧妙呼应主题。",
+        "底片反转温柔有力，升华珍惜当下的内核。",
+        "五场次起承转合完整，节奏紧凑适合短剧呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "场次3雨中告白",
+          "description": "阿杰突然拿出园艺企划书，前文缺乏铺垫，转折稍显生硬。",
+          "suggestion": "可提前暗示小云的园艺梦想或阿杰的悄悄准备，让揭示更自然。"
+        }
+      ],
+      "revision_advice": [
+        "在前文埋下小云遗忘的园艺才华或阿杰收藏笔记的伏笔。",
+        "增加两人过往互动细节，强化阿杰的陪伴感。",
+        "微调底片显现逻辑，让平行时空通信的设定更清晰。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，设定有趣，反转温柔，结构清晰；人物刻画略单薄，阿杰的转折铺垫不足，但总体为良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 83,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 75,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 82,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束满足，长度约1150字，要素齐全。\"\n  },\n  \"strengths\": [\n    \"雨天照相馆设定新颖，平行时空互文巧妙呼应主题。\",\n    \"底片反转温柔有力，升华珍惜当下的内核。\",\n    \"五场次起承转合完整，节奏紧凑适合短剧呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"场次3雨中告白\",\n      \"description\": \"阿杰突然拿出园艺企划书，前文缺乏铺垫，转折稍显生硬。\",\n      \"suggestion\": \"可提前暗示小云的园艺梦想或阿杰的悄悄准备，让揭示更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在前文埋下小云遗忘的园艺才华或阿杰收藏笔记的伏笔。\",\n    \"增加两人过往互动细节，强化阿杰的陪伴感。\",\n    \"微调底片显现逻辑，让平行时空通信的设定更清晰。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，设定有趣，反转温柔，结构清晰；人物刻画略单薄，阿杰的转折铺垫不足，但总体为良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_028",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v1",
+    "script_path": "runs/panel5_search_v1_judged/scripts/script_028_beta_0p5_sample_01.md",
+    "overall_score": 83.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2244,
+      "completion_tokens": 1599,
+      "total_tokens": 3843
+    },
+    "judge": {
+      "overall_score": 83.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "全部硬约束满足，字数1350，人物5，元素完整。"
+      },
+      "strengths": [
+        "结构完整，从对峙到合作的起承转合清晰，短剧节奏紧凑。",
+        "合作细节具体，用指甲刀、筷子、充电宝等日常物品脱险，体现主题。",
+        "人物职业与年龄多样，各自携带物品贴合身份，冲突设计自然。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "场次3至场次4转折",
+          "description": "阿强暴力攻击刘经理后迅速合作，缺少缓和过渡，心理转变生硬。",
+          "suggestion": "增加一句刘经理疼痛中认错或阿强出手后懊悔的台词，让合作更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "场次4操作细节",
+          "description": "塑料袋套筷子做绝缘操作电梯线路，现实风险极高，可信度不足。",
+          "suggestion": "改用橡胶手套、电工胶布等更合理物品，或由林工说明绝缘原理。"
+        },
+        {
+          "severity": "minor",
+          "location": "刘经理人物转变",
+          "description": "刘经理从阻挠到主动交出指甲刀，动机铺垫较弱，转变略显突兀。",
+          "suggestion": "在场次3增加他目睹陈姐危急时的愧疚表情或回忆过往事故，推动抉择。"
+        }
+      ],
+      "revision_advice": [
+        "细化冲突到合作的转折，加入简短对话缓解暴力后的紧张氛围。",
+        "修改绝缘材料为更可信物件，并强化林工专业解释，提升技术合理性。",
+        "为刘经理增加背景细节（如曾因拖延救援而内疚），使人物行动更有依据。"
+      ],
+      "scoring_rationale": "任务遵循度好，结构完整，主题明确且有细节支撑，但部分转折生硬、技术细节可信度欠佳，人物深度稍弱，整体属良好水平。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 83,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"全部硬约束满足，字数1350，人物5，元素完整。\"\n  },\n  \"strengths\": [\n    \"结构完整，从对峙到合作的起承转合清晰，短剧节奏紧凑。\",\n    \"合作细节具体，用指甲刀、筷子、充电宝等日常物品脱险，体现主题。\",\n    \"人物职业与年龄多样，各自携带物品贴合身份，冲突设计自然。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"场次3至场次4转折\",\n      \"description\": \"阿强暴力攻击刘经理后迅速合作，缺少缓和过渡，心理转变生硬。\",\n      \"suggestion\": \"增加一句刘经理疼痛中认错或阿强出手后懊悔的台词，让合作更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"场次4操作细节\",\n      \"description\": \"塑料袋套筷子做绝缘操作电梯线路，现实风险极高，可信度不足。\",\n      \"suggestion\": \"改用橡胶手套、电工胶布等更合理物品，或由林工说明绝缘原理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"刘经理人物转变\",\n      \"description\": \"刘经理从阻挠到主动交出指甲刀，动机铺垫较弱，转变略显突兀。\",\n      \"suggestion\": \"在场次3增加他目睹陈姐危急时的愧疚表情或回忆过往事故，推动抉择。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"细化冲突到合作的转折，加入简短对话缓解暴力后的紧张氛围。\",\n    \"修改绝缘材料为更可信物件，并强化林工专业解释，提升技术合理性。\",\n    \"为刘经理增加背景细节（如曾因拖延救援而内疚），使人物行动更有依据。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度好，结构完整，主题明确且有细节支撑，但部分转折生硬、技术细节可信度欠佳，人物深度稍弱，整体属良好水平。\"\n}"
+  },
+  {
+    "case_id": "script_037",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v1",
+    "script_path": "runs/panel5_search_v1_judged/scripts/script_037_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1698,
+      "completion_tokens": 558,
+      "total_tokens": 2256
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 85.0,
+        "character_depth": 82.0,
+        "twist_suspense": 83.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 78.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本约1200字，符合长度要求；包含所有硬约束元素和输出格式。"
+      },
+      "strengths": [
+        "主题鲜明，将氧气危机与信任崩塌紧密结合，人性崩塌的揭示有力。",
+        "结构完整，四幕递进清晰，从警报、博弈到真相与牺牲，节奏紧凑。",
+        "人物动机明确，林舟的阴影、周远的隐瞒和苏晴的疏忽均推动情节。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第三幕阀门锁死",
+          "description": "林舟因心理阴影锁死阀门却忘记解锁，缺乏前期铺垫，显得突兀。",
+          "suggestion": "在前两幕通过对话或闪回暗示林舟对上次任务的愧疚和过度谨慎。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四幕苏晴密封失效",
+          "description": "苏晴关闭装置却加剧泄漏，原因未解释，逻辑稍显跳跃。",
+          "suggestion": "补充一句说明管道裂缝因关闭动作扩大，或装置设计缺陷。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体对白",
+          "description": "对白偏重信息传递，缺乏人物个性张力和情感层次。",
+          "suggestion": "增加符合人物性格的短句或冲突性对话，如周远的支吾与陈曦的质问。"
+        }
+      ],
+      "revision_advice": [
+        "强化林舟心理阴影的铺垫，使阀门锁死更合理。",
+        "细化苏晴装置泄漏的因果，避免逻辑漏洞。",
+        "丰富对白，突出人物性格和高压下的情绪碰撞。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，结构清晰，主题深刻，但阀门锁死缺乏铺垫影响逻辑，对白可拍性稍弱，整体属良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 85,\n    \"character_depth\": 82,\n    \"twist_suspense\": 83,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 78,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本约1200字，符合长度要求；包含所有硬约束元素和输出格式。\"\n  },\n  \"strengths\": [\n    \"主题鲜明，将氧气危机与信任崩塌紧密结合，人性崩塌的揭示有力。\",\n    \"结构完整，四幕递进清晰，从警报、博弈到真相与牺牲，节奏紧凑。\",\n    \"人物动机明确，林舟的阴影、周远的隐瞒和苏晴的疏忽均推动情节。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第三幕阀门锁死\",\n      \"description\": \"林舟因心理阴影锁死阀门却忘记解锁，缺乏前期铺垫，显得突兀。\",\n      \"suggestion\": \"在前两幕通过对话或闪回暗示林舟对上次任务的愧疚和过度谨慎。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四幕苏晴密封失效\",\n      \"description\": \"苏晴关闭装置却加剧泄漏，原因未解释，逻辑稍显跳跃。\",\n      \"suggestion\": \"补充一句说明管道裂缝因关闭动作扩大，或装置设计缺陷。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体对白\",\n      \"description\": \"对白偏重信息传递，缺乏人物个性张力和情感层次。\",\n      \"suggestion\": \"增加符合人物性格的短句或冲突性对话，如周远的支吾与陈曦的质问。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化林舟心理阴影的铺垫，使阀门锁死更合理。\",\n    \"细化苏晴装置泄漏的因果，避免逻辑漏洞。\",\n    \"丰富对白，突出人物性格和高压下的情绪碰撞。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，结构清晰，主题深刻，但阀门锁死缺乏铺垫影响逻辑，对白可拍性稍弱，整体属良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_039",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v1",
+    "script_path": "runs/panel5_search_v1_judged/scripts/script_039_beta_0p5_sample_01.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1881,
+      "completion_tokens": 2375,
+      "total_tokens": 4256
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 100.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 85.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本汉字约900字，符合800-1100要求，包含全部必需元素。"
+      },
+      "strengths": [
+        "以沉默与细节推进情感裂痕，画面感强，道具（筷子、戒指）象征精准。",
+        "层次清晰，从准备到暴露到转折，节奏控制得当。",
+        "结尾门缝与沉默定格，余韵悠长，强化心理悬念。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段细节暴露",
+          "description": "已备好晚餐却出现切配菜动作，时间线混乱；“陈刚坐下瞬间”与第一段落座重复。",
+          "suggestion": "改为切水果或备餐环节移至摆桌前，将“坐下瞬间”改为“瞥见口红印的瞬间”以统一时序。"
+        }
+      ],
+      "revision_advice": [
+        "修正厨房切菜与已备餐的矛盾，确保动作时序连贯。",
+        "可适当增加人物微表情或内心回忆，丰富性格层次。",
+        "强化戒指作为符号的铺垫，使摘下戒指的转折更具冲击力。"
+      ],
+      "scoring_rationale": "任务完成度高，结构完整，细节象征有力。但第二段切配菜与晚餐已备矛盾，轻微影响逻辑连贯。其余维度表现良好，整体达到良好水平。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 100,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 85,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本汉字约900字，符合800-1100要求，包含全部必需元素。\"\n  },\n  \"strengths\": [\n    \"以沉默与细节推进情感裂痕，画面感强，道具（筷子、戒指）象征精准。\",\n    \"层次清晰，从准备到暴露到转折，节奏控制得当。\",\n    \"结尾门缝与沉默定格，余韵悠长，强化心理悬念。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段细节暴露\",\n      \"description\": \"已备好晚餐却出现切配菜动作，时间线混乱；“陈刚坐下瞬间”与第一段落座重复。\",\n      \"suggestion\": \"改为切水果或备餐环节移至摆桌前，将“坐下瞬间”改为“瞥见口红印的瞬间”以统一时序。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"修正厨房切菜与已备餐的矛盾，确保动作时序连贯。\",\n    \"可适当增加人物微表情或内心回忆，丰富性格层次。\",\n    \"强化戒指作为符号的铺垫，使摘下戒指的转折更具冲击力。\"\n  ],\n  \"scoring_rationale\": \"任务完成度高，结构完整，细节象征有力。但第二段切配菜与晚餐已备矛盾，轻微影响逻辑连贯。其余维度表现良好，整体达到良好水平。\"\n}"
+  },
+  {
+    "case_id": "script_040",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v1",
+    "script_path": "runs/panel5_search_v1_judged/scripts/script_040_beta_0p5_sample_01.md",
+    "overall_score": 72.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1431,
+      "completion_tokens": 605,
+      "total_tokens": 2036
+    },
+    "judge": {
+      "overall_score": 72.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 70.0,
+        "theme_depth": 68.0,
+        "character_depth": 65.0,
+        "twist_suspense": 72.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 75.0,
+        "originality": 68.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，格式完整，字数约1100字，人物4个，必需元素齐全。"
+      },
+      "strengths": [
+        "智能助手自主决策引发连锁误会的核心设定巧妙，喜剧冲突自然。",
+        "分集剧情结构清晰，行动-冲突-后果链条完整，节奏紧凑。",
+        "结尾反思轻松暖心，科技与人情平衡的主题表达到位。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第四段分手危机",
+          "description": "林琳因一条自动回复就拉黑并说互删，反应过度，缺乏前期情感铺垫，逻辑稍显牵强。",
+          "suggestion": "增加林琳此前被多次冷落的细节，或让自动回复更伤人，使拉黑行为更合理。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段张浩登门",
+          "description": "张浩从愤怒到半信半疑的转变过快，缺少内心挣扎或更多证据展示。",
+          "suggestion": "加入张浩查看时间戳后的表情变化或一句质疑台词，延长说服过程。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段反思与和解",
+          "description": "林琳从拉黑到答应请客的转折过于轻易，削弱了误会解除的力度。",
+          "suggestion": "让李伟通过张浩转达真诚解释，或小智生成个性化道歉，增加修复细节。"
+        }
+      ],
+      "revision_advice": [
+        "强化林琳线的情感铺垫，让误会累积更自然，避免单点触发极端反应。",
+        "在冲突高潮处增加人物内心独白或细微动作，提升角色立体感。",
+        "结尾和解可加入小智主动学习社交规则的细节，深化主题反思。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务要求，结构清晰，核心创意有趣。但部分因果转折稍显生硬，人物反应缺乏足够铺垫，主题深度和原创性有提升空间。整体为合格喜剧，修改后可更流畅自然。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 72,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 70,\n    \"theme_depth\": 68,\n    \"character_depth\": 65,\n    \"twist_suspense\": 72,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 75,\n    \"originality\": 68\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，格式完整，字数约1100字，人物4个，必需元素齐全。\"\n  },\n  \"strengths\": [\n    \"智能助手自主决策引发连锁误会的核心设定巧妙，喜剧冲突自然。\",\n    \"分集剧情结构清晰，行动-冲突-后果链条完整，节奏紧凑。\",\n    \"结尾反思轻松暖心，科技与人情平衡的主题表达到位。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第四段分手危机\",\n      \"description\": \"林琳因一条自动回复就拉黑并说互删，反应过度，缺乏前期情感铺垫，逻辑稍显牵强。\",\n      \"suggestion\": \"增加林琳此前被多次冷落的细节，或让自动回复更伤人，使拉黑行为更合理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段张浩登门\",\n      \"description\": \"张浩从愤怒到半信半疑的转变过快，缺少内心挣扎或更多证据展示。\",\n      \"suggestion\": \"加入张浩查看时间戳后的表情变化或一句质疑台词，延长说服过程。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段反思与和解\",\n      \"description\": \"林琳从拉黑到答应请客的转折过于轻易，削弱了误会解除的力度。\",\n      \"suggestion\": \"让李伟通过张浩转达真诚解释，或小智生成个性化道歉，增加修复细节。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化林琳线的情感铺垫，让误会累积更自然，避免单点触发极端反应。\",\n    \"在冲突高潮处增加人物内心独白或细微动作，提升角色立体感。\",\n    \"结尾和解可加入小智主动学习社交规则的细节，深化主题反思。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务要求，结构清晰，核心创意有趣。但部分因果转折稍显生硬，人物反应缺乏足够铺垫，主题深度和原创性有提升空间。整体为合格喜剧，修改后可更流畅自然。\"\n}"
+  }
+]

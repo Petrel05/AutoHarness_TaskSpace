@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v61",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_173_candidate_v61_positive_subset/candidate_reflective_blueprint_v61_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 5,
+  "repeats": 1,
+  "record_count": 5,
+  "mean_quality": 67.0,
+  "mean_quality_valid_judges": 83.75,
+  "valid_judge_count": 4,
+  "invalid_judge_count": 1,
+  "production_tokens": 23068,
+  "judge_tokens": 16167,
+  "direct_baseline_tokens": 23068,
+  "penalty_weight": 2.0,
+  "utility": 67.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 5,
+      "mean_quality": 67.0,
+      "mean_quality_valid_judges": 83.75,
+      "valid_judge_count": 4,
+      "invalid_judge_count": 1,
+      "production_tokens": 23068,
+      "judge_tokens": 16167,
+      "utility": 67.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 91.0,
+    "production_tokens": 2336,
+    "script_preview": "标题：梦蚀\n\n具体主题：一款名为“梦忆”的安眠药能让服用者梦见最渴望的场景，但每次服药都会永久丢失一段记忆。当主角发现药物在偷走他与逝去妻子最后的回忆时，他必须在美梦与遗忘之间做出无法挽回的选择。\n\n人物表：  \n陈默，35岁程序员，妻子车祸去世后重度失眠，渴望在梦中重温过往。  \n林悦，陈默亡妻，温柔聪慧，在梦中出现，面容随陈默记忆流失逐渐模糊。  \n周医生，神经内科医师，开具“梦忆”处方并告知风险，但未说明选择性遗忘的真相。\n\n故事大纲：陈默因失眠接受周医生的“梦忆”治疗，首次服药梦见妻子，醒来却忘记当日工作内容。他继续服药，发现记忆丢失呈递进式——从琐事到人际关系，甚至忘记妻子长相。当他试图停药时，梦中的妻子开始哀求他不要离开，陈默意识到药物在系统性地偷走他最珍贵的记忆作为梦的燃料。最终他在最后一次服药中与妻子正式告别，醒来后彻底失忆，只留下自己写的警告纸条。\n\n分集剧情：\n\n1. 深夜，陈默瞪着天花板上开裂的缝隙，连续失眠第七天。周医生递给他一盒白色药片：“梦忆，每晚一粒，让你梦见想见的人。但副作用是会丢失部分近期记忆——你要签知情同意书。”陈默签了。当天晚上他吞下药片，坠入一"
+  },
+  "issue_histogram": {
+    "minor": 9,
+    "critical": 1,
+    "major": 1
+  }
+}

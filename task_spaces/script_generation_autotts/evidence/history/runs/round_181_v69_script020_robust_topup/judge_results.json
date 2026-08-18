@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v69",
+    "script_path": "runs/round_181_v69_script020_robust_topup/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1324,
+      "completion_tokens": 2506,
+      "total_tokens": 3830
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 78.0,
+        "character_depth": 72.0,
+        "twist_suspense": 70.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1100字符，符合要求；安眠药、做梦、记忆、开放式结局齐全。"
+      },
+      "strengths": [
+        "梦境对白富有诗意与疏离感，精准传达记忆剥离的情绪。",
+        "开放式结局设计巧妙，不强行解答，留下哲思余韵。",
+        "记忆消逝与渴望重聚的矛盾贯穿始终，主题集中有力。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "人物表及第二段",
+          "description": "林杉角色功能单一，仅为警示工具，缺乏独立动机与情感层次。",
+          "suggestion": "增加林杉与陈默、苏晚的过往关联，使阻止行为更具情感深度。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体情节推进",
+          "description": "故事按预期直线发展，缺少意外转折或内部冲突升级。",
+          "suggestion": "在梦中设置苏晚主动揭示记忆兑换规则，制造角色的主动抉择张力。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段结尾",
+          "description": "结局过于模糊，观众难以确定情感落点，可能削弱共鸣。",
+          "suggestion": "可用一个细微的感官细节暗示现实重逢的可能，增强余味又不失开放。"
+        }
+      ],
+      "revision_advice": [
+        "丰富林杉角色，让她带有自身遗憾或羁绊，使劝阻成为双向救赎。",
+        "在梦境中让苏晚透露更多关于“记忆借贷”的真相，提升情节悬念。",
+        "结局可让陈默在街角触摸一个遗漏的物件，触发似曾相识的震颤。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，核心设定与情感主线匹配，对白氛围佳。人物略显单薄，林杉工具化，情节缺乏意外转折，但开放式结局保持了哲思气质。综合评定82分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 78,\n    \"character_depth\": 72,\n    \"twist_suspense\": 70,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1100字符，符合要求；安眠药、做梦、记忆、开放式结局齐全。\"\n  },\n  \"strengths\": [\n    \"梦境对白富有诗意与疏离感，精准传达记忆剥离的情绪。\",\n    \"开放式结局设计巧妙，不强行解答，留下哲思余韵。\",\n    \"记忆消逝与渴望重聚的矛盾贯穿始终，主题集中有力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"人物表及第二段\",\n      \"description\": \"林杉角色功能单一，仅为警示工具，缺乏独立动机与情感层次。\",\n      \"suggestion\": \"增加林杉与陈默、苏晚的过往关联，使阻止行为更具情感深度。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体情节推进\",\n      \"description\": \"故事按预期直线发展，缺少意外转折或内部冲突升级。\",\n      \"suggestion\": \"在梦中设置苏晚主动揭示记忆兑换规则，制造角色的主动抉择张力。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段结尾\",\n      \"description\": \"结局过于模糊，观众难以确定情感落点，可能削弱共鸣。\",\n      \"suggestion\": \"可用一个细微的感官细节暗示现实重逢的可能，增强余味又不失开放。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"丰富林杉角色，让她带有自身遗憾或羁绊，使劝阻成为双向救赎。\",\n    \"在梦境中让苏晚透露更多关于“记忆借贷”的真相，提升情节悬念。\",\n    \"结局可让陈默在街角触摸一个遗漏的物件，触发似曾相识的震颤。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，核心设定与情感主线匹配，对白氛围佳。人物略显单薄，林杉工具化，情节缺乏意外转折，但开放式结局保持了哲思气质。综合评定82分。\"\n}"
+  }
+]

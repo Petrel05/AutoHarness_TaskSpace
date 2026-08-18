@@ -1,0 +1,65 @@
+{
+  "workflow_name": "long30_v18_invariant_fact_assertion",
+  "workflow_path": "workflows/long30_v18_invariant_workflow.py",
+  "workflow_snapshot": "runs/long30_v18_fact_assertion_blizzard_retry3/workflow_snapshot.py",
+  "workflow_dependencies": [],
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v18_fact_assertion_blizzard_retry3/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 40.0,
+  "mean_quality_valid_judges": 40.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 535948,
+  "judge_tokens": 19706,
+  "records_path": "runs/long30_v18_fact_assertion_blizzard_retry3/records.jsonl",
+  "judge_results_path": "runs/long30_v18_fact_assertion_blizzard_retry3/judge_results.json",
+  "scripts_path": "runs/long30_v18_fact_assertion_blizzard_retry3/scripts",
+  "llm_checkpoint_path": "runs/long30_v18_fact_assertion_blizzard_retry3/llm_checkpoint.jsonl",
+  "stage_events_path": "runs/long30_v18_fact_assertion_blizzard_retry3/stage_events.jsonl",
+  "stage_outputs_path": "runs/long30_v18_fact_assertion_blizzard_retry3/stage_outputs",
+  "live_monitor_path": "runs/long30_v18_fact_assertion_blizzard_retry3/live.html",
+  "review_index_path": "runs/long30_v18_fact_assertion_blizzard_retry3/review_index.html",
+  "review_index_markdown_path": "runs/long30_v18_fact_assertion_blizzard_retry3/review_index.md",
+  "diagnostics_path": "runs/long30_v18_fact_assertion_blizzard_retry3/diagnostics.html",
+  "diagnostics_markdown_path": "runs/long30_v18_fact_assertion_blizzard_retry3/diagnostics.md",
+  "diagnostics_json_path": "runs/long30_v18_fact_assertion_blizzard_retry3/diagnostics.json",
+  "batch_reviews_path": "runs/long30_v18_fact_assertion_blizzard_retry3/batch_reviews",
+  "reflection_path": "runs/long30_v18_fact_assertion_blizzard_retry3/reflection.md",
+  "reflection_template_path": "runs/long30_v18_fact_assertion_blizzard_retry3/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_longform_consistency_audit_v2",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 40.0,
+      "mean_quality_valid_judges": 40.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 535948,
+      "judge_tokens": 19706,
+      "utility": 40.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 40.0,
+    "production_tokens": 535948,
+    "script_preview": "标题：冰城三十天\n\n具体主题：极端暴雪下城市生存秩序的重建与人性的终极考验\n\n人物表：\n- 赵雷：退役军人，公寓楼自发组织者；38岁，退伍侦察兵，现为社区保安队长，冷静果断，有领导力但缺乏情感沟通技巧；关系/轨迹：从独善其身到承担群体责任，最终在牺牲与坚持间做出选择 与护士陈雪互有旧识但存隔阂；与程序员林宇因资源分配频繁冲突；视退休教师王秀兰为长者\n- 陈雪：社区诊所护士，医疗资源守护者；32岁，离婚后独自居住，专业强但情感封闭，因前夫意外去世对救援系统不信任；关系/轨迹：从只救己到主动参与伤患救治，在药物短缺和道德困境中理解牺牲 与赵雷因旧事有芥蒂；受王秀兰开导逐渐融入群体；照顾快递员刘伟的家人\n- 林宇：青年程序员，技术自救者；26岁，远程办公的IT工程师，擅长收集信息与设备维修，初期只顾囤积物资；关系/轨迹：从利己主义者转变为共享关键信息，最后利用技术协助社区建立应急通信 与赵雷因分配规则冲突；与快递员刘伟合作搭建电台；暗中联系外界救援未果\n- 王秀兰：退休小学教师，社区道德支柱；60岁，独居多年，温和但坚定，熟知邻里关系网，有户外生存经验；关系/轨迹：从被照顾者成为调解者和精神"
+  },
+  "issue_histogram": {
+    "critical": 2,
+    "major": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

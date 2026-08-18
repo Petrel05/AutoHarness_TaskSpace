@@ -1,0 +1,43 @@
+{
+  "workflow_name": "search_workflow_v3",
+  "workflow_path": "workflows/search_workflow.py",
+  "workflow_snapshot": "runs/search_v3_real_eval_028_040/search_workflow_v3_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 2,
+  "mean_quality": 85.0,
+  "mean_quality_valid_judges": 85.0,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 11636,
+  "judge_tokens": 9222,
+  "direct_baseline_tokens": 11636,
+  "penalty_weight": 2.0,
+  "utility": 85.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 85.0,
+      "mean_quality_valid_judges": 85.0,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 11636,
+      "judge_tokens": 9222,
+      "utility": 85.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028",
+    "beta": 0.5,
+    "overall_score": 87.0,
+    "production_tokens": 7941,
+    "script_preview": "标题：电梯求生\n\n具体主题：小区突发停电，四人被困电梯，通过理性合作找到唯一逃生路径。\n\n人物表：老陈（退休电工，冷静有经验）、小刘（孕妇，低血糖惧密闭）、小王（外卖员，暴躁易怒）、阿杰（程序员，戴智能手表）。\n\n故事大纲：停电造成电梯急停，四人被困。小王暴力扒门引发晃动，老陈制止并确认通风扇停转。阿杰手表显示CO2升高，老陈用钥匙打开检修口发现半米升降空间。众人说服小刘合作，小刘被托举脱出并用皮带固定轿厢，最终全员脱险。真相：负一层消防开关被误按导致急停。\n\n分集剧情：\n\n1. 电梯骤停，应急灯亮起。四人被困密闭轿厢。小王猛踹轿厢门痛骂物业，小刘捂住肚子蹲在角落发抖。阿杰盯着手表计时，老陈收回摸向口袋钥匙的手，沉声说：“别乱动，电梯不是故障。”小王怒视：“你还懂这个？”老陈不答，目光扫向通风扇——扇叶正缓缓停下。\n\n2. 小王按下紧急按钮，毫无回应。他将手机高举又放下：“没信号！”阿杰低声记录：“已过3分钟。”小刘呼吸急促：“我……我透不过气。”老陈蹲下轻声：“深呼吸，那是闭房间的恐慌，不是缺氧。”小刘指腹抓地，指甲泛白。阿杰突然亮出手表：“二氧化碳浓度明显升高，通风扇全停。”空气开"
+  },
+  "issue_histogram": {
+    "minor": 5
+  }
+}

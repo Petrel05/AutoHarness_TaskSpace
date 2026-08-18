@@ -1,0 +1,34 @@
+{
+  "promoted": false,
+  "dry_run": false,
+  "active_workflow": "workflows/search_workflow.py",
+  "candidate_workflow_path": "workflows/history/search_real_v9__7df48715.py",
+  "gate": {
+    "baseline_workflow": "panel5_search_real_v4_samples",
+    "candidate_workflow": "search_real_v9",
+    "baseline_summary": "runs/panel5_search_real_v4_judged/summary.json",
+    "candidate_summary": "runs/search_real_v9_real_panel5/summary.json",
+    "passed": false,
+    "reasons": [
+      "candidate_valid_judge_count<5",
+      "candidate_invalid_judge_count>0",
+      "quality_delta<0",
+      "token_ratio>1.05"
+    ],
+    "baseline_quality": 85.6,
+    "candidate_quality": 79.33333333333333,
+    "quality_delta": -6.266666666666666,
+    "baseline_production_tokens": 38987,
+    "candidate_production_tokens": 46361,
+    "token_ratio": 1.189139969733501,
+    "baseline_valid_judge_count": 5,
+    "candidate_valid_judge_count": 3,
+    "baseline_invalid_judge_count": 0,
+    "candidate_invalid_judge_count": 2,
+    "min_valid_count": 5,
+    "max_invalid_count": 0,
+    "min_quality_delta": 0.0,
+    "max_token_ratio": 1.05
+  },
+  "reason": "evidence_gate_failed"
+}

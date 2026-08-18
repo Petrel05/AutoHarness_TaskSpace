@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v10",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_012_candidate_v10_targeted_beta05/candidate_reflective_blueprint_v10_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 10,
+  "record_count": 10,
+  "mean_quality": 72.1,
+  "mean_quality_valid_judges": 80.11111111111111,
+  "valid_judge_count": 9,
+  "invalid_judge_count": 1,
+  "production_tokens": 61946,
+  "judge_tokens": 36559,
+  "direct_baseline_tokens": 61946,
+  "penalty_weight": 2.0,
+  "utility": 72.1,
+  "by_beta": {
+    "0.5": {
+      "case_count": 10,
+      "mean_quality": 72.1,
+      "mean_quality_valid_judges": 80.11111111111111,
+      "valid_judge_count": 9,
+      "invalid_judge_count": 1,
+      "production_tokens": 61946,
+      "judge_tokens": 36559,
+      "utility": 72.1
+    }
+  },
+  "best_record": {
+    "case_id": "script_016",
+    "beta": 0.5,
+    "overall_score": 91.0,
+    "production_tokens": 5163,
+    "script_preview": "# 标题：《柜门内外》\n\n## 具体主题\n\n通过智能快递柜在乡村的落地，展现老人对新科技的抵触与年轻人对便捷的依赖之间的代际冲突。核心是“工具中藏着温情”——当老人发现快递柜里存着女儿偷偷为他买的助听器，而自己因不会取件差点毁掉这份心意时，两代人最终在“教与学”的行动中达成和解。\n\n## 人物表\n\n- **张大爷**（75岁）：独居乡村，耳背但固执，拒绝使用智能手机，认为快递柜是“铁皮怪物”。动机：想证明自己不需要别人照顾，却渴望女儿陪伴。\n- **张丽**（30岁）：女儿，在城里打工，工作忙但牵挂父亲。她偷偷为父亲买了助听器，用快递柜送达并留言指导，不料父亲拒学。动机：想让父亲晚年更舒适，弥补陪伴缺失。\n- **快递员小李**（25岁）：热心肠，主动教老人使用快递柜，是两代人沟通的“翻译官”。动机：保持村民满意度，也同情老人处境。\n\n## 故事大纲\n\n村口安装智能快递柜后，张大爷拒绝学习使用。女儿张丽寄来助听器，附录音留言指导。老人不会取件，向小李抱怨“柜子吞包裹”。小李教操作，老人故意学不会（实则抗拒认老）。快递柜因系统升级短暂离线（备用电池供电但语音提示中断）。老人误以为柜子坏了"
+  },
+  "issue_histogram": {
+    "major": 4,
+    "minor": 16,
+    "critical": 2
+  }
+}

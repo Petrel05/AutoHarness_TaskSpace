@@ -1,0 +1,61 @@
+[
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v38",
+    "script_path": "runs/round_091_candidate_v38_rejudge_020_third/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2014,
+      "completion_tokens": 1856,
+      "total_tokens": 3870
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 80.0,
+        "theme_depth": 90.0,
+        "character_depth": 85.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 75.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字符数约1400，在1000-1500范围内；人物2人；元素齐全；开放式结局。"
+      },
+      "strengths": [
+        "主题深刻，以记忆锚点切入幸福与真相悖论，哲学意味浓。",
+        "结构完整，开放式结局留白得当，引发思考。",
+        "人物动机清晰，林晓逃避现实的上瘾链条真实可信。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第五段开头",
+          "description": "赵明突然提供解药，此前未铺垫，显得机械降神。",
+          "suggestion": "在人物表或前期对话中暗示解药研究，让转折更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "全篇",
+          "description": "叙述性强，对白和场景动作细节不足，戏剧张力较弱。",
+          "suggestion": "在关键情节增加对白和动作描写，增强画面感。"
+        }
+      ],
+      "revision_advice": [
+        "在赵明背景中加入解药研发的伏笔，使转折有铺垫。",
+        "增加林晓与赵明的对话场景，用对白展现内心冲突。",
+        "细化药效机制，让遗忘逻辑更统一，减少随机感。"
+      ],
+      "scoring_rationale": "完全遵循硬约束，主题鲜明，结构完整，但解药转折铺垫不足，对白可拍性有待加强。整体质量良好，总分87。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 80,\n    \"theme_depth\": 90,\n    \"character_depth\": 85,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 75,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字符数约1400，在1000-1500范围内；人物2人；元素齐全；开放式结局。\"\n  },\n  \"strengths\": [\n    \"主题深刻，以记忆锚点切入幸福与真相悖论，哲学意味浓。\",\n    \"结构完整，开放式结局留白得当，引发思考。\",\n    \"人物动机清晰，林晓逃避现实的上瘾链条真实可信。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第五段开头\",\n      \"description\": \"赵明突然提供解药，此前未铺垫，显得机械降神。\",\n      \"suggestion\": \"在人物表或前期对话中暗示解药研究，让转折更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全篇\",\n      \"description\": \"叙述性强，对白和场景动作细节不足，戏剧张力较弱。\",\n      \"suggestion\": \"在关键情节增加对白和动作描写，增强画面感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在赵明背景中加入解药研发的伏笔，使转折有铺垫。\",\n    \"增加林晓与赵明的对话场景，用对白展现内心冲突。\",\n    \"细化药效机制，让遗忘逻辑更统一，减少随机感。\"\n  ],\n  \"scoring_rationale\": \"完全遵循硬约束，主题鲜明，结构完整，但解药转折铺垫不足，对白可拍性有待加强。整体质量良好，总分87。\"\n}"
+  }
+]

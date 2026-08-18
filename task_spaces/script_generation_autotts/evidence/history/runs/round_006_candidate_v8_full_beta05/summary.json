@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v8",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_006_candidate_v8_full_beta05/candidate_reflective_blueprint_v8_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 20,
+  "record_count": 20,
+  "mean_quality": 75.0,
+  "mean_quality_valid_judges": 78.94736842105263,
+  "valid_judge_count": 19,
+  "invalid_judge_count": 1,
+  "production_tokens": 122394,
+  "judge_tokens": 78690,
+  "direct_baseline_tokens": 122394,
+  "penalty_weight": 2.0,
+  "utility": 75.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 20,
+      "mean_quality": 75.0,
+      "mean_quality_valid_judges": 78.94736842105263,
+      "valid_judge_count": 19,
+      "invalid_judge_count": 1,
+      "production_tokens": 122394,
+      "judge_tokens": 78690,
+      "utility": 75.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_013",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 4591,
+    "script_preview": "# 标题\n《不灭的灯》\n\n# 具体主题\n通过一盏永亮的路灯与一座逐渐沉寂的城市，隐喻人类对自然资源的透支与生态系统的脆弱平衡。\n\n# 人物表\n- **老赵（60岁）**：护灯人，30年如一日维护路灯，坚信“灯在城在”。动机：对旧日荣光的执念，拒绝承认城市已死。\n- **小鹿（23岁）**：环保调研员，偶然发现路灯异常热源。动机：追踪生态数据，试图唤醒老赵直面现实。\n- **路灯（拟人化象征）**：依靠深层微生物群持续发光，但菌群因土壤污染正成批死亡。\n\n# 故事大纲\n路灯永亮→老赵骄傲维护（无知）→小鹿发现热辐射异常（揭示）→检测发现菌群濒死（危机）→老赵拒绝相信（冲突）→路灯开始频闪（警告）→老赵冒雨维修，发现灯芯内部菌膜变黑（真相）→老赵主动关闭总闸（转变）→路灯熄灭，城市唯一光源消失（毁灭）→远处废墟中出现萤火虫（希望）。\n\n# 分集剧情\n\n## 第一场：引子——孤灯之城\n空荡街道，唯一路灯照亮老赵扫地。他哼着曲，灯下有个鸟巢空了。他抬头说：“你们走了也不跟老赵说声。”擦灯罩时手指被烫伤，他自语：“比以前热了。”远处便利店招牌歪斜，钟表停在十点。\n\n## 第二场：调查与误导\n小鹿"
+  },
+  "issue_histogram": {
+    "minor": 35,
+    "critical": 3,
+    "major": 4
+  }
+}

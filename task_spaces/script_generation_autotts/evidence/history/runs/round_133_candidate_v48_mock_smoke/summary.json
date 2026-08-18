@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v48",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_133_candidate_v48_mock_smoke/candidate_reflective_blueprint_v48_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 2,
+  "record_count": 2,
+  "mean_quality": 82.0,
+  "mean_quality_valid_judges": 82.0,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 6394,
+  "judge_tokens": 3710,
+  "direct_baseline_tokens": 6394,
+  "penalty_weight": 2.0,
+  "utility": 82.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 82.0,
+      "mean_quality_valid_judges": 82.0,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 6394,
+      "judge_tokens": 3710,
+      "utility": 82.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 82.0,
+    "production_tokens": 3197,
+    "script_preview": "标题：《午夜未完成的订单》\n具体主题：人在被误解时仍然选择承担，真相来自一次克制的回望。\n人物表：\n1. 林舟，便利店夜班店员，谨慎但有逃避倾向。\n2. 许曼，常来买热牛奶的护士，观察细致。\n3. 老周，附近小区保安，知道十年前的一段旧事。\n故事大纲：午夜订单连续出现，林舟以为有人恶作剧。线索围绕安眠药、做梦、记忆、开放式结局逐步展开，误导指向老周，最终发现订单来自自动续订系统，背后是一次迟到的道歉。\n分集剧情：\n第一集：午夜零点，系统弹出匿名订单，收货地址却不存在。\n第二集：林舟追查监控，发现许曼和老周都像在隐瞒。\n第三集：真相揭开，订单是旧手机账号留下的纪念提醒。林舟把热牛奶送到医院，完成一次温柔的告别。"
+  },
+  "issue_histogram": {
+    "minor": 2
+  }
+}

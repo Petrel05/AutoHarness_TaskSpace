@@ -11,16 +11,24 @@ Included:
 - relevant tests, release/architecture docs, and benchmark verifier;
 - immutable raw checkpoints, records, reflections, diagnostics, readable stage
   outputs, and scripts for the selected v18-v20 evidence line, stored as
-  lossless split archives with SHA-256 verification.
+  lossless split archives with SHA-256 verification;
+- every available workflow source and historical workflow snapshot from the
+  source workspace, including the short-form/search, long10, and long30 lines;
+- every available compact run-level reflection, summary, judge result,
+  diagnostic, evidence review, gate, promotion decision, and round note.
 
 Excluded as redundant or unsafe:
 
 - `.env`, credentials, local proxy/auth configuration;
 - `__pycache__`, `.DS_Store`, archive zip files;
 - creator scratch jobs and browser-local job state;
-- failed/partial v18 retries superseded by retry6;
-- older v1-v17 workflow stacks already summarized in reports and not needed to
-  resume the current v18-v20 line.
+- large screenplay exports, full records/traces, most model checkpoints,
+  per-call stage outputs, event streams, and live HTML outside the five selected
+  raw continuation archives.
+
+The older v1-v17 workflows and their compact reasoning evidence are now
+present. Failed and rejected versions are retained when a compact decision or
+reflection exists; inclusion is traceability, not endorsement.
 
 The imported run directories are append-only evidence. Continue work in a new
 run directory and never rewrite them to make comparisons look cleaner.

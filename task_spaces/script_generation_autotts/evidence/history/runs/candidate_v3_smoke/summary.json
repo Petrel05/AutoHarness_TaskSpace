@@ -1,0 +1,36 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v3",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/candidate_v3_smoke/candidate_reflective_blueprint_v3_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "record_count": 1,
+  "mean_quality": 90.0,
+  "production_tokens": 5766,
+  "judge_tokens": 4712,
+  "direct_baseline_tokens": 5766,
+  "penalty_weight": 2.0,
+  "utility": 90.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 90.0,
+      "production_tokens": 5766,
+      "judge_tokens": 4712,
+      "utility": 90.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 5766,
+    "script_preview": "标题：《午夜单号》\n\n**具体主题**  \n一个被午夜匿名订单困扰的便利店老板，在寻踪过程中被迫直面自己十年前肇事逃逸的罪责。当“报复”以守护而非伤害的面目出现时，正义的边界正在悄然松动。订单谜团的核心，是一瓶过期牛奶、一个货架位置，以及一个被掩埋的死亡现场。\n\n**人物表**  \n- **陈志强（35岁）**：便利店老板，破产边缘，性格急躁却谨慎。动机：揭穿恶作剧者以保住店铺声誉，却一步步被拖入自己埋下的罪孽。  \n- **林晓（13岁）**：每晚10点戴恐龙面具取订单的女孩。动机：替去世的父亲“完成未付的账单”，逼迫陈志强自首。  \n- **张警官（40岁）**：常客，半退休状态。动机：因十年前包庇陈志强而负疚，暗中设局让陈志强自首，完成自我救赎。\n\n**故事大纲**  \n陈志强的便利店每晚午夜12:00准时收到匿名订单——一瓶过期牛奶，要求放在第3层货架。他以为是对手捣乱，调监控发现面具女孩林晓。追踪时遭张警官警告“别碰她”。陈志强查出林晓父亲死于十年前肇事逃逸，而自己正是那名司机。订单谜团的合理解释终于浮现：林晓非为复仇，而是用仪式逼迫陈自首——那瓶牛奶是父亲生前每次光顾必买的"
+  },
+  "issue_histogram": {
+    "minor": 3
+  }
+}

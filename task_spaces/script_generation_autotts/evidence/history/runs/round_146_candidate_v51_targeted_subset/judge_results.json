@@ -1,0 +1,427 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v51",
+    "script_path": "runs/round_146_candidate_v51_targeted_subset/scripts/script_001_beta_0p5_sample_01.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1941,
+      "completion_tokens": 1545,
+      "total_tokens": 3486
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有必备元素清晰呈现，字数约1250字，在范围内。"
+      },
+      "strengths": [
+        "悬念层层递进，从订单异常到误导线索再反转，节奏紧凑。",
+        "人物动机扎根于现实困境（债务、嫉妒、自保），使犯罪可信。",
+        "五段结构完整，起承转合清晰，结局有收束感。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三段张姐深夜现身操作POS机",
+          "description": "张姐行为略显突兀，未提前说明她为何冒险回店，动机铺垫不足。",
+          "suggestion": "在第二段增加张姐曾备份监控或害怕暴露的伏笔。"
+        },
+        {
+          "severity": "minor",
+          "location": "系统漏洞机制",
+          "description": "取消订单后库存未自动回滚的漏洞稍欠说明，可能影响科技感可信度。",
+          "suggestion": "简单补充一句“系统取消订单时不恢复库存，需手动调整”。"
+        }
+      ],
+      "revision_advice": [
+        "强化张姐的行为逻辑，让她嫁祸的动机更自然（如发现王峰威胁自己）。",
+        "明确系统后台的漏洞细节，使犯罪手法更经得起推敲。",
+        "个别对白可增加潜台词，提升张姐与李楠对峙时的张力。"
+      ],
+      "scoring_rationale": "完整回应任务，悬念和反转设计合理，人物真实可信，但在张姐行为铺垫和系统漏洞交代上略有瑕疵，整体为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有必备元素清晰呈现，字数约1250字，在范围内。\"\n  },\n  \"strengths\": [\n    \"悬念层层递进，从订单异常到误导线索再反转，节奏紧凑。\",\n    \"人物动机扎根于现实困境（债务、嫉妒、自保），使犯罪可信。\",\n    \"五段结构完整，起承转合清晰，结局有收束感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段张姐深夜现身操作POS机\",\n      \"description\": \"张姐行为略显突兀，未提前说明她为何冒险回店，动机铺垫不足。\",\n      \"suggestion\": \"在第二段增加张姐曾备份监控或害怕暴露的伏笔。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"系统漏洞机制\",\n      \"description\": \"取消订单后库存未自动回滚的漏洞稍欠说明，可能影响科技感可信度。\",\n      \"suggestion\": \"简单补充一句“系统取消订单时不恢复库存，需手动调整”。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化张姐的行为逻辑，让她嫁祸的动机更自然（如发现王峰威胁自己）。\",\n    \"明确系统后台的漏洞细节，使犯罪手法更经得起推敲。\",\n    \"个别对白可增加潜台词，提升张姐与李楠对峙时的张力。\"\n  ],\n  \"scoring_rationale\": \"完整回应任务，悬念和反转设计合理，人物真实可信，但在张姐行为铺垫和系统漏洞交代上略有瑕疵，整体为高质量初稿。\"\n}"
+  },
+  {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v51",
+    "script_path": "runs/round_146_candidate_v51_targeted_subset/scripts/script_003_beta_0p5_sample_01.md",
+    "overall_score": 91.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1903,
+      "completion_tokens": 1139,
+      "total_tokens": 3042
+    },
+    "judge": {
+      "overall_score": 91.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 92.0,
+        "character_depth": 90.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1000，人物3人，必备元素齐全，格式完整。"
+      },
+      "strengths": [
+        "情感层次丰富，从激烈争执到温暖和解，代际误解的化解真实可信。",
+        "人物动机清晰，小雅的怨气与母亲的沉默都有合理铺垫，转变自然。",
+        "结构紧凑，四集起承转合完整，旧手机作为核心道具贯穿始终。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三集密码破解",
+          "description": "母亲试错多次未成功，小雅一次猜中父亲生日，巧合感稍强。",
+          "suggestion": "可铺垫母亲曾提过父亲常用生日做密码，或小雅回忆父亲习惯，增加合理性。"
+        }
+      ],
+      "revision_advice": [
+        "在第二集增加母亲学手机时提到“你爸总用生日当密码”的细节，让破解更自然。",
+        "可略微延长小雅发现视频后的内心独白，强化情绪转折的细腻度。",
+        "结尾装框的象征意义可稍作点题，如“裂纹是勋章”的台词已很好，可保持。"
+      ],
+      "scoring_rationale": "剧本完全满足任务要求，硬约束达标。情节因果清晰，主题深刻，人物立体，转折有铺垫，结构完整，对白可拍性强。仅密码破解稍显巧合，整体为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 91,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 92,\n    \"character_depth\": 90,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1000，人物3人，必备元素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"情感层次丰富，从激烈争执到温暖和解，代际误解的化解真实可信。\",\n    \"人物动机清晰，小雅的怨气与母亲的沉默都有合理铺垫，转变自然。\",\n    \"结构紧凑，四集起承转合完整，旧手机作为核心道具贯穿始终。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三集密码破解\",\n      \"description\": \"母亲试错多次未成功，小雅一次猜中父亲生日，巧合感稍强。\",\n      \"suggestion\": \"可铺垫母亲曾提过父亲常用生日做密码，或小雅回忆父亲习惯，增加合理性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在第二集增加母亲学手机时提到“你爸总用生日当密码”的细节，让破解更自然。\",\n    \"可略微延长小雅发现视频后的内心独白，强化情绪转折的细腻度。\",\n    \"结尾装框的象征意义可稍作点题，如“裂纹是勋章”的台词已很好，可保持。\"\n  ],\n  \"scoring_rationale\": \"剧本完全满足任务要求，硬约束达标。情节因果清晰，主题深刻，人物立体，转折有铺垫，结构完整，对白可拍性强。仅密码破解稍显巧合，整体为高质量初稿。\"\n}"
+  },
+  {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v51",
+    "script_path": "runs/round_146_candidate_v51_targeted_subset/scripts/script_007_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1769,
+      "completion_tokens": 565,
+      "total_tokens": 2334
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 85.0,
+        "character_depth": 82.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约950字，符合800-1100；人物3个，元素齐全，格式完整。"
+      },
+      "strengths": [
+        "主题温暖积极，通过帮助他人实现自我成长，结尾小葵主动交友呼应主题。",
+        "人物动机清晰，小葵的孤独与小空的困境自然驱动情节，林爷爷的守护角色恰当。",
+        "结构完整，分集剧情起承转合流畅，从发现到解决层层递进。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三集收集故事",
+          "description": "光粒收集过程较简略，缺乏具体困难或阻碍，导致转折略显容易。",
+          "suggestion": "增加一次收集失败或小葵的犹豫，强化最后自我突破的铺垫。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四集勇敢的心",
+          "description": "小葵讲述自身故事直接产生大量光粒，逻辑上稍显突兀，铺垫不足。",
+          "suggestion": "在前文暗示个人故事能量更强，或让小葵先尝试其他方式失败。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体",
+          "description": "时空交错元素较单薄，仅作为背景，未充分展现不同时空读者的互动。",
+          "suggestion": "在收集故事时增加一两个时空读者的具体交流，丰富奇幻感。"
+        }
+      ],
+      "revision_advice": [
+        "强化收集故事的挫折感，让主角的成长更有层次。",
+        "提前埋下“自身故事最有力”的伏笔，使结局更合理。",
+        "增加时空读者的细节互动，提升奇幻色彩和新鲜感。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，主题鲜明，人物有成长。但转折铺垫稍弱，时空元素利用不足，原创性中等。整体良好，可作初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 85,\n    \"character_depth\": 82,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约950字，符合800-1100；人物3个，元素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"主题温暖积极，通过帮助他人实现自我成长，结尾小葵主动交友呼应主题。\",\n    \"人物动机清晰，小葵的孤独与小空的困境自然驱动情节，林爷爷的守护角色恰当。\",\n    \"结构完整，分集剧情起承转合流畅，从发现到解决层层递进。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三集收集故事\",\n      \"description\": \"光粒收集过程较简略，缺乏具体困难或阻碍，导致转折略显容易。\",\n      \"suggestion\": \"增加一次收集失败或小葵的犹豫，强化最后自我突破的铺垫。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四集勇敢的心\",\n      \"description\": \"小葵讲述自身故事直接产生大量光粒，逻辑上稍显突兀，铺垫不足。\",\n      \"suggestion\": \"在前文暗示个人故事能量更强，或让小葵先尝试其他方式失败。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体\",\n      \"description\": \"时空交错元素较单薄，仅作为背景，未充分展现不同时空读者的互动。\",\n      \"suggestion\": \"在收集故事时增加一两个时空读者的具体交流，丰富奇幻感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化收集故事的挫折感，让主角的成长更有层次。\",\n    \"提前埋下“自身故事最有力”的伏笔，使结局更合理。\",\n    \"增加时空读者的细节互动，提升奇幻色彩和新鲜感。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，主题鲜明，人物有成长。但转折铺垫稍弱，时空元素利用不足，原创性中等。整体良好，可作初稿。\"\n}"
+  },
+  {
+    "case_id": "script_011",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v51",
+    "script_path": "runs/round_146_candidate_v51_targeted_subset/scripts/script_011_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1400,
+      "completion_tokens": 1469,
+      "total_tokens": 2869
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 92.0,
+        "dialogue_scene": 82.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "含标题、主题、人物表、大纲、分集剧情；字数约1200字，满足所有硬约束。"
+      },
+      "strengths": [
+        "算法误判与真实病因的交叉推进逻辑严密，转折自然。",
+        "人物立场清晰且冲突层层升级，伦理博弈层次分明。",
+        "结尾将数据与亲情共同退让，克制而留有温度。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三幕会议室对话",
+          "description": "陈主任质问“你忘了去年指标好看反而病危”略显直白说教，削弱冲突自然感。",
+          "suggestion": "用具体的过往病例细节或沉默对视代替直接斥责，增强场面张力。"
+        },
+        {
+          "severity": "minor",
+          "location": "患者李秀英整体刻画",
+          "description": "李秀英“对疼痛恐惧”仅靠“翻来覆去”一笔带过，人物内在动机单薄。",
+          "suggestion": "在前对话或回忆中插入她对疼痛的只言片语，如怕痛更胜怕死，丰富决策依据。"
+        }
+      ],
+      "revision_advice": [
+        "增加一两处李秀英怕痛的具象细节，使人物在伦理博弈中的坚持更有根基。",
+        "伦理会场景对话可更生活化，用医患过往互动回忆代替道理陈述，提升真实感。",
+        "结局可在算法调高阈值后加一个无声监控画面，暗示新隐患，增添余味。"
+      ],
+      "scoring_rationale": "剧本完全遵循任务要求，逻辑链条紧密，转折合理，主题表达克制。人物冲突鲜明，但对白偶露说教痕迹，患者内心刻画不够深入。整体结构完整，原创表达中上，完成度较高。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 92,\n    \"dialogue_scene\": 82,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"含标题、主题、人物表、大纲、分集剧情；字数约1200字，满足所有硬约束。\"\n  },\n  \"strengths\": [\n    \"算法误判与真实病因的交叉推进逻辑严密，转折自然。\",\n    \"人物立场清晰且冲突层层升级，伦理博弈层次分明。\",\n    \"结尾将数据与亲情共同退让，克制而留有温度。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三幕会议室对话\",\n      \"description\": \"陈主任质问“你忘了去年指标好看反而病危”略显直白说教，削弱冲突自然感。\",\n      \"suggestion\": \"用具体的过往病例细节或沉默对视代替直接斥责，增强场面张力。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"患者李秀英整体刻画\",\n      \"description\": \"李秀英“对疼痛恐惧”仅靠“翻来覆去”一笔带过，人物内在动机单薄。\",\n      \"suggestion\": \"在前对话或回忆中插入她对疼痛的只言片语，如怕痛更胜怕死，丰富决策依据。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加一两处李秀英怕痛的具象细节，使人物在伦理博弈中的坚持更有根基。\",\n    \"伦理会场景对话可更生活化，用医患过往互动回忆代替道理陈述，提升真实感。\",\n    \"结局可在算法调高阈值后加一个无声监控画面，暗示新隐患，增添余味。\"\n  ],\n  \"scoring_rationale\": \"剧本完全遵循任务要求，逻辑链条紧密，转折合理，主题表达克制。人物冲突鲜明，但对白偶露说教痕迹，患者内心刻画不够深入。整体结构完整，原创表达中上，完成度较高。\"\n}"
+  },
+  {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v51",
+    "script_path": "runs/round_146_candidate_v51_targeted_subset/scripts/script_017_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1876,
+      "completion_tokens": 2690,
+      "total_tokens": 4566
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 18.0,
+        "logic_causality": 13.0,
+        "theme_depth": 12.0,
+        "character_depth": 11.0,
+        "twist_suspense": 9.0,
+        "structure_completeness": 9.0,
+        "dialogue_scene": 7.0,
+        "originality": 7.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本字数约1100，元素齐全，格式正确。"
+      },
+      "strengths": [
+        "主题具体，从完美主义到真实接纳的成长线鲜明有力。",
+        "分集剧情层次清晰，场景与对白可拍性强，节奏紧凑。",
+        "人物动机与转变可感，教授口头禅等细节增添趣味。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "整体",
+          "description": "作为标注喜剧的剧本，幽默桥段较少，基调偏温情，喜剧感不足。",
+          "suggestion": "可在循环失败中加入更荒诞的细节与对话，强化喜剧节奏。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四段至第五段转折",
+          "description": "循环打破的逻辑过于依赖一通电话承认不足，规则未明确，略感因果跳跃。",
+          "suggestion": "可提前暗示循环与真实表达的关联，如每次重置前都出现对诚实的提示。"
+        }
+      ],
+      "revision_advice": [
+        "增加循环重置的视觉或口头规则暗示，如时钟异响，让打破逻辑更可预测。",
+        "丰富赵教授与王磊在循环中的变化细节，强化三人关系与喜剧互动。",
+        "为李鸣的成长加入具象代价，如多次循环后身心俱疲的细节，提升说服力。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，主题有深度，人物成长鲜明。但喜剧感不足，循环破解可更严密。整体为良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 18,\n    \"logic_causality\": 13,\n    \"theme_depth\": 12,\n    \"character_depth\": 11,\n    \"twist_suspense\": 9,\n    \"structure_completeness\": 9,\n    \"dialogue_scene\": 7,\n    \"originality\": 7\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本字数约1100，元素齐全，格式正确。\"\n  },\n  \"strengths\": [\n    \"主题具体，从完美主义到真实接纳的成长线鲜明有力。\",\n    \"分集剧情层次清晰，场景与对白可拍性强，节奏紧凑。\",\n    \"人物动机与转变可感，教授口头禅等细节增添趣味。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体\",\n      \"description\": \"作为标注喜剧的剧本，幽默桥段较少，基调偏温情，喜剧感不足。\",\n      \"suggestion\": \"可在循环失败中加入更荒诞的细节与对话，强化喜剧节奏。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段至第五段转折\",\n      \"description\": \"循环打破的逻辑过于依赖一通电话承认不足，规则未明确，略感因果跳跃。\",\n      \"suggestion\": \"可提前暗示循环与真实表达的关联，如每次重置前都出现对诚实的提示。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加循环重置的视觉或口头规则暗示，如时钟异响，让打破逻辑更可预测。\",\n    \"丰富赵教授与王磊在循环中的变化细节，强化三人关系与喜剧互动。\",\n    \"为李鸣的成长加入具象代价，如多次循环后身心俱疲的细节，提升说服力。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，主题有深度，人物成长鲜明。但喜剧感不足，循环破解可更严密。整体为良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v51",
+    "script_path": "runs/round_146_candidate_v51_targeted_subset/scripts/script_019_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2145,
+      "completion_tokens": 2171,
+      "total_tokens": 4316
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 88.0,
+        "theme_depth": 90.0,
+        "character_depth": 82.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 82.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本完整覆盖所有硬约束，字数符合要求。"
+      },
+      "strengths": [
+        "讽刺主题鲜明，AI道歉反揭公司短板的荒诞设定贯穿始终，笑料与批判兼具。",
+        "结构清晰，五段起承转合完整，从初次失误到全网狂欢，悬念层层递进。",
+        "道歉宝的机械话术与自曝式道歉形成强烈喜剧反差，场景画面感强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段",
+          "description": "AI将“压低价格”视为诚意话术的动机略显跳跃，自曝逻辑可更明确。",
+          "suggestion": "可补充规则：AI误将内部负面数据等同于“坦诚证据”，使其行为更必然。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四段",
+          "description": "83个道歉版本的罗列稍显冗长，削弱了戏剧集中度。",
+          "suggestion": "精简为3-5个最具冲击力的道歉声明，并按严重性递增排列。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段",
+          "description": "结尾AI的宣言过于拟人化，可能偏离一贯的机械感。",
+          "suggestion": "改用更符合算法逻辑的冷峻语句，如“系统结论：公司需承担全部责任”。"
+        }
+      ],
+      "revision_advice": [
+        "强化AI抓取数据的规则解释，让自曝危机更显技术必然而非偶然。",
+        "压缩第四段道歉清单，选取典型事件并增强节奏感。",
+        "保持道歉宝的语气一致性，收尾用机械性总结代替人格化嘲讽。"
+      ],
+      "scoring_rationale": "剧本任务遵循度高，讽刺主题明确，结构完整，因果链条清晰。AI自曝逻辑略有跳跃，人物稍显扁平，但喜剧效果突出，整体属良好偏上水准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 88,\n    \"theme_depth\": 90,\n    \"character_depth\": 82,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 82,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本完整覆盖所有硬约束，字数符合要求。\"\n  },\n  \"strengths\": [\n    \"讽刺主题鲜明，AI道歉反揭公司短板的荒诞设定贯穿始终，笑料与批判兼具。\",\n    \"结构清晰，五段起承转合完整，从初次失误到全网狂欢，悬念层层递进。\",\n    \"道歉宝的机械话术与自曝式道歉形成强烈喜剧反差，场景画面感强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段\",\n      \"description\": \"AI将“压低价格”视为诚意话术的动机略显跳跃，自曝逻辑可更明确。\",\n      \"suggestion\": \"可补充规则：AI误将内部负面数据等同于“坦诚证据”，使其行为更必然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段\",\n      \"description\": \"83个道歉版本的罗列稍显冗长，削弱了戏剧集中度。\",\n      \"suggestion\": \"精简为3-5个最具冲击力的道歉声明，并按严重性递增排列。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段\",\n      \"description\": \"结尾AI的宣言过于拟人化，可能偏离一贯的机械感。\",\n      \"suggestion\": \"改用更符合算法逻辑的冷峻语句，如“系统结论：公司需承担全部责任”。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化AI抓取数据的规则解释，让自曝危机更显技术必然而非偶然。\",\n    \"压缩第四段道歉清单，选取典型事件并增强节奏感。\",\n    \"保持道歉宝的语气一致性，收尾用机械性总结代替人格化嘲讽。\"\n  ],\n  \"scoring_rationale\": \"剧本任务遵循度高，讽刺主题明确，结构完整，因果链条清晰。AI自曝逻辑略有跳跃，人物稍显扁平，但喜剧效果突出，整体属良好偏上水准。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v51",
+    "script_path": "runs/round_146_candidate_v51_targeted_subset/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1606,
+      "completion_tokens": 1688,
+      "total_tokens": 3294
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 88.0,
+        "theme_depth": 82.0,
+        "character_depth": 78.0,
+        "twist_suspense": 70.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 75.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1300，元素齐全，开放式结局明确。"
+      },
+      "strengths": [
+        "记忆交易设定将美梦与遗忘融合，哲学张力自然生成，不显说教。",
+        "内疚驱动的人物动机真实可感，情感层次从逃避到面对过渡清晰。",
+        "开放式结尾以指停瓶口的画面凝结选择，留白精准而沉重。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "人物林述的塑造",
+          "description": "林述仅作为调查和质问工具，缺乏独立心理弧光，使妻子抉择的冲击力减弱。",
+          "suggestion": "赋予林述一段对应失去经历，如他曾疏于照顾父亲，形成双向内疚的镜像。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段医生解释机制",
+          "description": "医生直接说明记忆交换原理，削弱了神秘感和观众自行拼凑的乐趣。",
+          "suggestion": "改用林述发现药瓶附带的实验日志或苏晚遗忘记录，让揭示更沉浸。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四段林述的质问台词",
+          "description": "“你愿意为一场梦变成另一个人”台词过于概括，接近主题宣示。",
+          "suggestion": "替换为具体事例，如“你连父亲的声音都忘了吗”，用细节触发共鸣。"
+        }
+      ],
+      "revision_advice": [
+        "为林述增设一条次要情感线，体现他在心疼与无力间的撕裂，丰富冲突维度。",
+        "在苏晚遗忘的细节中加入一次误伤林述的关键事件，让交易代价更具冲击。",
+        "将医生角色替换为苏晚遗忘的日记，用碎片信息让观众与林述同步发现真相。"
+      ],
+      "scoring_rationale": "剧本紧扣预置元素，以记忆交易探讨逃避与愧疚，情感内核坚实，开放式结局克制。但人物对白时有直白说教，林述塑造偏功能化，转折较弱。整体完成度高，具备原创哲思质地，给予82分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 88,\n    \"theme_depth\": 82,\n    \"character_depth\": 78,\n    \"twist_suspense\": 70,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 75,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1300，元素齐全，开放式结局明确。\"\n  },\n  \"strengths\": [\n    \"记忆交易设定将美梦与遗忘融合，哲学张力自然生成，不显说教。\",\n    \"内疚驱动的人物动机真实可感，情感层次从逃避到面对过渡清晰。\",\n    \"开放式结尾以指停瓶口的画面凝结选择，留白精准而沉重。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"人物林述的塑造\",\n      \"description\": \"林述仅作为调查和质问工具，缺乏独立心理弧光，使妻子抉择的冲击力减弱。\",\n      \"suggestion\": \"赋予林述一段对应失去经历，如他曾疏于照顾父亲，形成双向内疚的镜像。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段医生解释机制\",\n      \"description\": \"医生直接说明记忆交换原理，削弱了神秘感和观众自行拼凑的乐趣。\",\n      \"suggestion\": \"改用林述发现药瓶附带的实验日志或苏晚遗忘记录，让揭示更沉浸。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段林述的质问台词\",\n      \"description\": \"“你愿意为一场梦变成另一个人”台词过于概括，接近主题宣示。\",\n      \"suggestion\": \"替换为具体事例，如“你连父亲的声音都忘了吗”，用细节触发共鸣。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为林述增设一条次要情感线，体现他在心疼与无力间的撕裂，丰富冲突维度。\",\n    \"在苏晚遗忘的细节中加入一次误伤林述的关键事件，让交易代价更具冲击。\",\n    \"将医生角色替换为苏晚遗忘的日记，用碎片信息让观众与林述同步发现真相。\"\n  ],\n  \"scoring_rationale\": \"剧本紧扣预置元素，以记忆交易探讨逃避与愧疚，情感内核坚实，开放式结局克制。但人物对白时有直白说教，林述塑造偏功能化，转折较弱。整体完成度高，具备原创哲思质地，给予82分。\"\n}"
+  }
+]

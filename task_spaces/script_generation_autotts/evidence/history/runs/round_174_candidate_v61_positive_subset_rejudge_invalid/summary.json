@@ -1,0 +1,12 @@
+{
+  "source_records": "runs/round_173_candidate_v61_positive_subset/records.jsonl",
+  "record_count": 5,
+  "mean_quality": 84.0,
+  "mean_quality_valid_judges": 84.0,
+  "valid_judge_count": 5,
+  "invalid_judge_count": 0,
+  "production_tokens": 23068,
+  "judge_tokens": 14348,
+  "records_path": "runs/round_174_candidate_v61_positive_subset_rejudge_invalid/records.jsonl",
+  "judge_results_path": "runs/round_174_candidate_v61_positive_subset_rejudge_invalid/judge_results.json"
+}

@@ -1,0 +1,120 @@
+[
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v40",
+    "script_path": "runs/round_105_v40_repeat_rejudge_009/scripts/script_009_beta_0p5_sample_01.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1763,
+      "completion_tokens": 2589,
+      "total_tokens": 4352
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 100.0,
+        "logic_causality": 90.0,
+        "theme_depth": 80.0,
+        "character_depth": 85.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1034，人物4位，元素齐全，格式完整。"
+      },
+      "strengths": [
+        "对白犀利幽默，如“手机和钟不同步”“自学成才”等，强化了喜剧效果。",
+        "反转环环相扣，从胶带反粘到算法预测，铺垫合理，节奏紧凑。",
+        "结构完整，起承转合清晰，结局引入人脸识别掀起全场笑点收尾有力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四至第五段过渡",
+          "description": "林跃服软转合作稍显突兀，缺少心理转变刻画，陈静接受条件的动机也未充分说明。",
+          "suggestion": "在第四段末尾加入林跃挫败后的反思，或在第五段开头交代陈静愿意共享算法的诱因。"
+        }
+      ],
+      "revision_advice": [
+        "强化林跃从对抗到合作的心理转折，可添加一句内心独白或王浩的点拨。",
+        "适当铺垫陈静对林跃的改观，如欣赏其执着，使合作更自然。",
+        "结局预约漏洞可稍作解释，比如两人如何伪造学号，避免逻辑跳脱。"
+      ],
+      "scoring_rationale": "任务遵循完美，逻辑因果扎实，对白场面充满张力，反转设计巧妙，整体结构完整。主题深度和人物转变稍欠铺垫，但瑕不掩瑜，是一部完成度高的校园喜剧短剧。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 100,\n    \"logic_causality\": 90,\n    \"theme_depth\": 80,\n    \"character_depth\": 85,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1034，人物4位，元素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"对白犀利幽默，如“手机和钟不同步”“自学成才”等，强化了喜剧效果。\",\n    \"反转环环相扣，从胶带反粘到算法预测，铺垫合理，节奏紧凑。\",\n    \"结构完整，起承转合清晰，结局引入人脸识别掀起全场笑点收尾有力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四至第五段过渡\",\n      \"description\": \"林跃服软转合作稍显突兀，缺少心理转变刻画，陈静接受条件的动机也未充分说明。\",\n      \"suggestion\": \"在第四段末尾加入林跃挫败后的反思，或在第五段开头交代陈静愿意共享算法的诱因。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化林跃从对抗到合作的心理转折，可添加一句内心独白或王浩的点拨。\",\n    \"适当铺垫陈静对林跃的改观，如欣赏其执着，使合作更自然。\",\n    \"结局预约漏洞可稍作解释，比如两人如何伪造学号，避免逻辑跳脱。\"\n  ],\n  \"scoring_rationale\": \"任务遵循完美，逻辑因果扎实，对白场面充满张力，反转设计巧妙，整体结构完整。主题深度和人物转变稍欠铺垫，但瑕不掩瑜，是一部完成度高的校园喜剧短剧。\"\n}"
+  },
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v40",
+    "script_path": "runs/round_105_v40_repeat_rejudge_009/scripts/script_009_beta_0p5_sample_02.md",
+    "overall_score": 72.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1353,
+      "completion_tokens": 1745,
+      "total_tokens": 3098
+    },
+    "judge": {
+      "overall_score": 72.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 60.0,
+        "character_depth": 65.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约936字，人物表3人符合要求，自习室、座位争夺、策略反转、幽默对白齐全。"
+      },
+      "strengths": [
+        "幽默对白生动自然，如“垃圾就该待在垃圾桶”“对症下药”等，喜剧节奏到位。",
+        "强迫症陷阱设计巧妙，既符合人物设定又制造反转，趣味性强。",
+        "结构完整，五场戏起承转合清晰，冲突递进至和解，收束利落。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二场电话骗局",
+          "description": "大刘手机绑定座位系统突然出现，缺乏铺垫，显得是为反转而设的机械降神。",
+          "suggestion": "在前一场增加小美发现大刘使用座位预约APP的细节，使反转合理。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四场新规纸条",
+          "description": "小明掏出新规纸条过于巧合，削弱说服力。",
+          "suggestion": "可提前让小明在开场时研究图书馆规定，埋下伏笔。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五场智力比拼",
+          "description": "笔未盖盖子导致大刘手抖的设定稍显牵强，强迫症表现较夸张。",
+          "suggestion": "增加前情：大刘曾因他人不盖笔帽发火，使此处呼应更自然。"
+        }
+      ],
+      "revision_advice": [
+        "为关键反转铺垫，如手机绑定系统、新规等，增强逻辑因果。",
+        "强化主题深度，可在和解时加入对“座位于人际”的感悟。",
+        "智力比拼环节可更合理化，避免依赖一次性的冷知识反转。"
+      ],
+      "scoring_rationale": "剧本完全遵循任务要求，喜剧桥段丰富，对白幽默，结构完整。但部分情节转折依靠未铺垫的设定，逻辑偶有牵强，主题较浅，人物略显工具化，整体完成度佳但深度有限。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 72,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 60,\n    \"character_depth\": 65,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约936字，人物表3人符合要求，自习室、座位争夺、策略反转、幽默对白齐全。\"\n  },\n  \"strengths\": [\n    \"幽默对白生动自然，如“垃圾就该待在垃圾桶”“对症下药”等，喜剧节奏到位。\",\n    \"强迫症陷阱设计巧妙，既符合人物设定又制造反转，趣味性强。\",\n    \"结构完整，五场戏起承转合清晰，冲突递进至和解，收束利落。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二场电话骗局\",\n      \"description\": \"大刘手机绑定座位系统突然出现，缺乏铺垫，显得是为反转而设的机械降神。\",\n      \"suggestion\": \"在前一场增加小美发现大刘使用座位预约APP的细节，使反转合理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四场新规纸条\",\n      \"description\": \"小明掏出新规纸条过于巧合，削弱说服力。\",\n      \"suggestion\": \"可提前让小明在开场时研究图书馆规定，埋下伏笔。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五场智力比拼\",\n      \"description\": \"笔未盖盖子导致大刘手抖的设定稍显牵强，强迫症表现较夸张。\",\n      \"suggestion\": \"增加前情：大刘曾因他人不盖笔帽发火，使此处呼应更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为关键反转铺垫，如手机绑定系统、新规等，增强逻辑因果。\",\n    \"强化主题深度，可在和解时加入对“座位于人际”的感悟。\",\n    \"智力比拼环节可更合理化，避免依赖一次性的冷知识反转。\"\n  ],\n  \"scoring_rationale\": \"剧本完全遵循任务要求，喜剧桥段丰富，对白幽默，结构完整。但部分情节转折依靠未铺垫的设定，逻辑偶有牵强，主题较浅，人物略显工具化，整体完成度佳但深度有限。\"\n}"
+  }
+]

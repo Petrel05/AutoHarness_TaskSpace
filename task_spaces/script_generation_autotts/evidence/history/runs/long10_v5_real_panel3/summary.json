@@ -1,0 +1,44 @@
+{
+  "workflow_name": "long10_v5",
+  "workflow_path": "workflows/long10_workflow.py",
+  "workflow_snapshot": "runs/long10_v5_real_panel3/long10_v5_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "mean_quality": 79.33333333333333,
+  "mean_quality_valid_judges": 79.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 35078,
+  "judge_tokens": 14848,
+  "direct_baseline_tokens": 38438,
+  "penalty_weight": 2.0,
+  "utility": 79.33333333333333,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 79.33333333333333,
+      "mean_quality_valid_judges": 79.33333333333333,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 35078,
+      "judge_tokens": 14848,
+      "utility": 79.33333333333333
+    }
+  },
+  "best_record": {
+    "case_id": "script_039_10ep",
+    "beta": 0.5,
+    "overall_score": 89.0,
+    "production_tokens": 14562,
+    "script_preview": "# 标题：餐桌上的沉默\n\n## 具体主题\n在遗产争夺的阴影下，一张餐桌成为亲情崩塌的战场，沉默与微动作揭示了多年的误解与偏爱，最终遗嘱的真相让所有人直面失去的真正代价。\n\n## 人物表\n- **陈守成**：45岁，长子，控制欲强，以“照顾父亲”为由暗中篡改遗嘱\n- **陈守业**：42岁，次子，沉默寡言，内心积怨多年，一直觉得自己不被重视\n- **陈守静**：38岁，小妹，家庭调解者，试图维持表面的和平，却发现自己也是受害者\n\n## 故事大纲\n父亲去世后，三兄妹在老家餐桌前处理遗产。大哥利用长子和遗嘱执行人的身份主导分配，二哥用沉默和微动作表达不满，小妹试图调解却陷入两难。随着餐桌上筷子的摆放方向、座位的固定模式、分菜的顺序等细节逐步揭示，二哥发现大哥篡改的遗嘱，小妹在崩溃中质问，最终真相揭晓——真正的遗嘱藏在桌垫下，见证了父亲的歉意和公平。\n\n## 分集剧情\n\n### 第1集\n晚七点，餐桌上的饭菜已经凉了。大哥陈守成率先坐到主位上，那是父亲生前的位置。他给自己倒了杯酒，眼神扫过空着的两张椅子，手指在桌面上敲了两下。二哥陈守业推门进来，看了大哥一眼，没说话，拉开对面的椅子坐下，椅子腿在"
+  },
+  "issue_histogram": {
+    "minor": 5,
+    "major": 1
+  }
+}

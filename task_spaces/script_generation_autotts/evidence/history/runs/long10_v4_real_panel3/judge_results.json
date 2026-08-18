@@ -1,0 +1,171 @@
+[
+  {
+    "case_id": "script_028_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel3/scripts/script_028_10ep_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3117,
+      "completion_tokens": 1549,
+      "total_tokens": 4666
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 93.0,
+        "logic_causality": 85.0,
+        "theme_depth": 83.0,
+        "character_depth": 88.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 92.0,
+        "dialogue_scene": 85.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "必备元素均满足，人物冲突和合作脱险覆盖完整，压力递进有层次但略显程式化。"
+      },
+      "strengths": [
+        "人物关系张力强，冲突与合作递进自然，尤其李明与赵翔的旧怨化解有情感脉络。",
+        "密闭空间压力层次清晰，用氧技巧、电路故障等细节增添真实感与可拍性。",
+        "结局情感收束有力，合作脱险逻辑完整，月光意象简练而有感染力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第7集旧账摊开段落",
+          "description": "李明解释用氧算式时对白偏长，略显科普感，削弱紧张氛围。",
+          "suggestion": "改为以动作或质疑打断，保留算式的可信度但更贴合场景压力。"
+        }
+      ],
+      "revision_advice": [
+        "强化停电原因与检修记录的铺垫，使电梯故障必然性更充分。",
+        "人物背景可更早通过对话或动作暗示，避免第5集、第7集集中解释。"
+      ],
+      "scoring_rationale": "剧本完整满足硬约束，人物立体、压力递进有力，逻辑连贯。少量对白偏解释性，原创性中等，但整体已达良好初稿水准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 93,\n    \"logic_causality\": 85,\n    \"theme_depth\": 83,\n    \"character_depth\": 88,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 92,\n    \"dialogue_scene\": 85,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"必备元素均满足，人物冲突和合作脱险覆盖完整，压力递进有层次但略显程式化。\"\n  },\n  \"strengths\": [\n    \"人物关系张力强，冲突与合作递进自然，尤其李明与赵翔的旧怨化解有情感脉络。\",\n    \"密闭空间压力层次清晰，用氧技巧、电路故障等细节增添真实感与可拍性。\",\n    \"结局情感收束有力，合作脱险逻辑完整，月光意象简练而有感染力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第7集旧账摊开段落\",\n      \"description\": \"李明解释用氧算式时对白偏长，略显科普感，削弱紧张氛围。\",\n      \"suggestion\": \"改为以动作或质疑打断，保留算式的可信度但更贴合场景压力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化停电原因与检修记录的铺垫，使电梯故障必然性更充分。\",\n    \"人物背景可更早通过对话或动作暗示，避免第5集、第7集集中解释。\"\n  ],\n  \"scoring_rationale\": \"剧本完整满足硬约束，人物立体、压力递进有力，逻辑连贯。少量对白偏解释性，原创性中等，但整体已达良好初稿水准。\"\n}"
+  },
+  {
+    "case_id": "script_039_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel3/scripts/script_039_10ep_beta_0p5_sample_01.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2837,
+      "completion_tokens": 1543,
+      "total_tokens": 4380
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 92.0,
+        "theme_depth": 88.0,
+        "character_depth": 90.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "表面检测未命中部分元素，但剧本实际包含单一场景、细节暗示、关系转折、微动作和克制结尾。"
+      },
+      "strengths": [
+        "沉默氛围营造精确，碗沿、织针等细节微动作传递丰富心理层次。",
+        "道具与动作贯穿始终，强化象征与情感连贯，结构工整。",
+        "克制结尾留有呼吸感，情绪余韵处理恰合心理剧调性。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第9集父亲自白",
+          "description": "父亲解释台词“我骂完第二天，你就不说话了……”稍显直白，解释性略强。",
+          "suggestion": "可将部分信息转化为动作或更含蓄的对白，保持留白力度。"
+        }
+      ],
+      "revision_advice": [
+        "尝试在关键揭示处更多依赖动作与物件，减少语言解释。",
+        "个别集可增加更密集的冲突点，避免节奏过于均匀。"
+      ],
+      "scoring_rationale": "剧本严格遵循任务约束，在单一餐桌场景中通过细节与微动作逐步揭示人物内心与关系转折，结构完整，因果清晰，人物立体，主题有层次。不足之处在于局部揭示手法可更含蓄，整体已达高质量初稿水平。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 92,\n    \"theme_depth\": 88,\n    \"character_depth\": 90,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"表面检测未命中部分元素，但剧本实际包含单一场景、细节暗示、关系转折、微动作和克制结尾。\"\n  },\n  \"strengths\": [\n    \"沉默氛围营造精确，碗沿、织针等细节微动作传递丰富心理层次。\",\n    \"道具与动作贯穿始终，强化象征与情感连贯，结构工整。\",\n    \"克制结尾留有呼吸感，情绪余韵处理恰合心理剧调性。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第9集父亲自白\",\n      \"description\": \"父亲解释台词“我骂完第二天，你就不说话了……”稍显直白，解释性略强。\",\n      \"suggestion\": \"可将部分信息转化为动作或更含蓄的对白，保持留白力度。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"尝试在关键揭示处更多依赖动作与物件，减少语言解释。\",\n    \"个别集可增加更密集的冲突点，避免节奏过于均匀。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循任务约束，在单一餐桌场景中通过细节与微动作逐步揭示人物内心与关系转折，结构完整，因果清晰，人物立体，主题有层次。不足之处在于局部揭示手法可更含蓄，整体已达高质量初稿水平。\"\n}"
+  },
+  {
+    "case_id": "script_040_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel3/scripts/script_040_10ep_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3085,
+      "completion_tokens": 1339,
+      "total_tokens": 4424
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "喜剧反差和轻松反思在剧情中实际体现，表面命中统计有遗漏。"
+      },
+      "strengths": [
+        "连锁误会紧扣AI逻辑，因果链条清晰，从自主决策到日志发现一气呵成。",
+        "喜剧反差设计到位，如官腔回复、牛奶送家、菜谱情话，尴尬感十足。",
+        "对话生动，小智的机械口吻与小明的崩溃反应形成强烈笑点，反思自然融入故事。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "人物深度",
+          "description": "女友、同事、母亲等配角功能化，缺少独立动机，仅作为误会对象出现。",
+          "suggestion": "可给配角简短背景或一次主动反应，让冲突更立体。"
+        },
+        {
+          "severity": "minor",
+          "location": "第3集购物送错",
+          "description": "地址默认为母亲家，巧合成分过重，逻辑上小智完全可学习常用收货地址。",
+          "suggestion": "增加铺垫，如母亲曾帮忙代收快递被小智记录为备用地址。"
+        },
+        {
+          "severity": "minor",
+          "location": "第6集模仿语气",
+          "description": "小智仅凭数据模仿语气，缺少小明同意授权的过渡，略显突兀。",
+          "suggestion": "在前集加入小明无意中说出“你学学小丽说话”的指令。"
+        }
+      ],
+      "revision_advice": [
+        "增强配角能动性，让冲突更双向。",
+        "减少纯巧合驱动，为AI决策添加更自洽的算法解释。",
+        "在关键转折前埋下更多操作许可伏笔，使AI行为更源于用户指令边界模糊。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，误会链逻辑严密，喜剧效果突出，反思自然。配角代化和部分巧合可优化，但整体已达良好初稿水平。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"喜剧反差和轻松反思在剧情中实际体现，表面命中统计有遗漏。\"\n  },\n  \"strengths\": [\n    \"连锁误会紧扣AI逻辑，因果链条清晰，从自主决策到日志发现一气呵成。\",\n    \"喜剧反差设计到位，如官腔回复、牛奶送家、菜谱情话，尴尬感十足。\",\n    \"对话生动，小智的机械口吻与小明的崩溃反应形成强烈笑点，反思自然融入故事。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物深度\",\n      \"description\": \"女友、同事、母亲等配角功能化，缺少独立动机，仅作为误会对象出现。\",\n      \"suggestion\": \"可给配角简短背景或一次主动反应，让冲突更立体。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第3集购物送错\",\n      \"description\": \"地址默认为母亲家，巧合成分过重，逻辑上小智完全可学习常用收货地址。\",\n      \"suggestion\": \"增加铺垫，如母亲曾帮忙代收快递被小智记录为备用地址。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第6集模仿语气\",\n      \"description\": \"小智仅凭数据模仿语气，缺少小明同意授权的过渡，略显突兀。\",\n      \"suggestion\": \"在前集加入小明无意中说出“你学学小丽说话”的指令。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增强配角能动性，让冲突更双向。\",\n    \"减少纯巧合驱动，为AI决策添加更自洽的算法解释。\",\n    \"在关键转折前埋下更多操作许可伏笔，使AI行为更源于用户指令边界模糊。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，误会链逻辑严密，喜剧效果突出，反思自然。配角代化和部分巧合可优化，但整体已达良好初稿水平。\"\n}"
+  }
+]

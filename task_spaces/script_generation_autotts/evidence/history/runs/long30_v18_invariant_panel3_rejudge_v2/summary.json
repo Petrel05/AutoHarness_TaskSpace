@@ -1,0 +1,16 @@
+{
+  "source_records": "runs/long30_v18_invariant_panel3/records.jsonl",
+  "record_count": 3,
+  "judged_record_count": 3,
+  "new_judge_count": 0,
+  "resumed_judge_count": 3,
+  "mean_quality": 84.66666666666667,
+  "mean_quality_valid_judges": 84.66666666666667,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "judge_protocol_version": "script_rubric_v1_with_longform_consistency_audit_v2",
+  "production_tokens": 1394737,
+  "judge_tokens": 63085,
+  "records_path": "runs/long30_v18_invariant_panel3_rejudge_v2/records.jsonl",
+  "judge_results_path": "runs/long30_v18_invariant_panel3_rejudge_v2/judge_results.json"
+}

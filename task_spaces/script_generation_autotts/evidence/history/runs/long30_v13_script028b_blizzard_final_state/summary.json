@@ -1,0 +1,55 @@
+{
+  "workflow_name": "long30_v13_final_state_consistency",
+  "workflow_path": "workflows/long30_v13_final_state_workflow.py",
+  "workflow_snapshot": "runs/long30_v13_script028b_blizzard_final_state/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v13_script028b_blizzard_final_state/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 82.0,
+  "mean_quality_valid_judges": 82.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 308106,
+  "judge_tokens": 40454,
+  "records_path": "runs/long30_v13_script028b_blizzard_final_state/records.jsonl",
+  "judge_results_path": "runs/long30_v13_script028b_blizzard_final_state/judge_results.json",
+  "scripts_path": "runs/long30_v13_script028b_blizzard_final_state/scripts",
+  "llm_checkpoint_path": "runs/long30_v13_script028b_blizzard_final_state/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v13_script028b_blizzard_final_state/reflection.md",
+  "reflection_template_path": "runs/long30_v13_script028b_blizzard_final_state/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 82.0,
+      "mean_quality_valid_judges": 82.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 308106,
+      "judge_tokens": 40454,
+      "utility": 82.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 82.0,
+    "production_tokens": 308106,
+    "script_preview": "# 标题\n\n**暴雪围城·三十日**\n\n# 具体主题\n\n一场持续三十天的城市暴雪，让基础设施全面失效，物资极度短缺，一群幸存者在封闭楼道中依靠虚假的救援希望维系秩序，又因谎言被揭穿而分裂，最终在希望证伪与信任崩塌之后，各自走向风雪中的无人之路。这不是一个关于英雄的故事，而是关于普通人如何在极端生存压力下暴露、妥协、背叛与沉默的故事。城市暴雪不曾停歇，社区秩序从建立到崩坏，每一次生死选择都留下无法弥合的伤口，直到三十天过去，雪停了，但一切已经改变。\n\n# 人物表\n\n**一、林建国（权威者）**\n- **身份**：50岁，前企业中层管理者，暴雪前24小时预谋囤积物资与仿制收音机。\n- **关系**：与陈旷有旧仇（陈母曾是其下属，被恶意解雇）；与赵振国曾因小区维修基金争吵；收买刘姐作为眼线；利用孟琦的恐惧将其控制。\n- **动机**：外在目标——维持群体秩序、集中资源控制权；内在恐惧——群体失控后会因旧日劳工纠纷遭报复清算。\n- **性格矛盾**：表面强硬果断，实则极度脆弱，需要用谎言支撑自我价值；能精准识别他人弱点，但无法面对自己的恐惧。\n- **转变轨迹**：从绝对控制者（第1～12集）"
+  },
+  "issue_histogram": {
+    "major": 2,
+    "minor": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

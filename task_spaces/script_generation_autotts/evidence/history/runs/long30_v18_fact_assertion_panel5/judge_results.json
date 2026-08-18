@@ -1,0 +1,81 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_fact_assertion",
+    "script_path": "runs/long30_v18_fact_assertion_panel5/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 65.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 16293,
+      "completion_tokens": 3374,
+      "total_tokens": 19667
+    },
+    "judge": {
+      "overall_score": 65.0,
+      "dimension_scores": {
+        "task_following": 80.0,
+        "logic_causality": 40.0,
+        "theme_depth": 75.0,
+        "character_depth": 65.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 75.0,
+        "dialogue_scene": 70.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "必备元素均有语义覆盖，但周宇轨迹矛盾严重削弱了压力递进与因果连贯性。"
+      },
+      "longform_consistency_audit": {
+        "contract_body_consistency": "major",
+        "narrative_scale_consistency": "pass",
+        "event_role_consistency": "major",
+        "relationship_phase_consistency": "major",
+        "notes": "周宇在第23集随刘雯离开，但第25集又出现在楼内且第26集重复出发，人物轨迹严重不一致，破坏事件角色与关系阶段约定。"
+      },
+      "strengths": [
+        "人物设定细致，多数角色有明确动机与成长弧光。",
+        "暴雪环境压力逐集递进，基础设施失效描写具体。",
+        "部分场景（如第16集周宇坠坑、第22集防御战）富有戏剧张力。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "第23集与第25-26集",
+          "description": "周宇在第23集已随刘雯搜索队离开，但第25集又出现在楼内参与搜药，第26集再次独自出发，形成无法解释的轨迹断裂。",
+          "suggestion": "统一周宇行动线：若离开则不应再参与楼内事件，或明确返回经过；否则需删改相关情节。"
+        },
+        {
+          "severity": "major",
+          "location": "第16集与第17集衔接",
+          "description": "周宇坠入雪坑被判断已死，次日又自行返回，缺少合理解释且与前文绝望氛围抵触。",
+          "suggestion": "细化生还过程，或降低死亡暗示强度，保持悬念与逻辑一致性。"
+        },
+        {
+          "severity": "minor",
+          "location": "第24集、第29集等",
+          "description": "部分集数剧情密度明显下降，主要以概括性动作推进，缺乏具体场景与对白支撑。",
+          "suggestion": "增加关键场景的细节描写与人物互动，避免信息罗列，保持每集可拍性。"
+        }
+      ],
+      "revision_advice": [
+        "重构周宇的人物行动线，确保其时间线连贯，优先消除第23集与第25集的根本矛盾。",
+        "补全死亡或失踪事件的合理过渡，避免靠巧合或未解释的复活强行推动剧情。",
+        "对后半程集数进行扩写，加强具体对白与场面细节，平衡叙事力度。"
+      ],
+      "scoring_rationale": "剧本基本满足格式与元素要求，人物与主题有一定深度，但周宇轨迹的重大逻辑断裂导致因果与一致性严重失分，整体勉强可用。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 65,\n  \"dimension_scores\": {\n    \"task_following\": 80,\n    \"logic_causality\": 40,\n    \"theme_depth\": 75,\n    \"character_depth\": 65,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 75,\n    \"dialogue_scene\": 70,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"必备元素均有语义覆盖，但周宇轨迹矛盾严重削弱了压力递进与因果连贯性。\"\n  },\n  \"longform_consistency_audit\": {\n    \"contract_body_consistency\": \"major\",\n    \"narrative_scale_consistency\": \"pass\",\n    \"event_role_consistency\": \"major\",\n    \"relationship_phase_consistency\": \"major\",\n    \"notes\": \"周宇在第23集随刘雯离开，但第25集又出现在楼内且第26集重复出发，人物轨迹严重不一致，破坏事件角色与关系阶段约定。\"\n  },\n  \"strengths\": [\n    \"人物设定细致，多数角色有明确动机与成长弧光。\",\n    \"暴雪环境压力逐集递进，基础设施失效描写具体。\",\n    \"部分场景（如第16集周宇坠坑、第22集防御战）富有戏剧张力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"第23集与第25-26集\",\n      \"description\": \"周宇在第23集已随刘雯搜索队离开，但第25集又出现在楼内参与搜药，第26集再次独自出发，形成无法解释的轨迹断裂。\",\n      \"suggestion\": \"统一周宇行动线：若离开则不应再参与楼内事件，或明确返回经过；否则需删改相关情节。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第16集与第17集衔接\",\n      \"description\": \"周宇坠入雪坑被判断已死，次日又自行返回，缺少合理解释且与前文绝望氛围抵触。\",\n      \"suggestion\": \"细化生还过程，或降低死亡暗示强度，保持悬念与逻辑一致性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第24集、第29集等\",\n      \"description\": \"部分集数剧情密度明显下降，主要以概括性动作推进，缺乏具体场景与对白支撑。\",\n      \"suggestion\": \"增加关键场景的细节描写与人物互动，避免信息罗列，保持每集可拍性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"重构周宇的人物行动线，确保其时间线连贯，优先消除第23集与第25集的根本矛盾。\",\n    \"补全死亡或失踪事件的合理过渡，避免靠巧合或未解释的复活强行推动剧情。\",\n    \"对后半程集数进行扩写，加强具体对白与场面细节，平衡叙事力度。\"\n  ],\n  \"scoring_rationale\": \"剧本基本满足格式与元素要求，人物与主题有一定深度，但周宇轨迹的重大逻辑断裂导致因果与一致性严重失分，整体勉强可用。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_fact_assertion_panel5/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_fact_assertion_panel5/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_fact_assertion_panel5/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_fact_assertion_panel5/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_bible_final.json",
+      "fact_assertion_index": "runs/long30_v18_fact_assertion_panel5/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_fact_assertion_index.json"
+    }
+  }
+]

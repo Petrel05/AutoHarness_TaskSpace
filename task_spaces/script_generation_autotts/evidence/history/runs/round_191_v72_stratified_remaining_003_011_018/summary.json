@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v72",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_191_v72_stratified_remaining_003_011_018/candidate_reflective_blueprint_v72_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "mean_quality": 57.0,
+  "mean_quality_valid_judges": 85.5,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 1,
+  "production_tokens": 17060,
+  "judge_tokens": 13833,
+  "direct_baseline_tokens": 17060,
+  "penalty_weight": 2.0,
+  "utility": 57.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 57.0,
+      "mean_quality_valid_judges": 85.5,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 1,
+      "production_tokens": 17060,
+      "judge_tokens": 13833,
+      "utility": 57.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "overall_score": 89.0,
+    "production_tokens": 2385,
+    "script_preview": "标题：旧手机里的光\n\n具体主题：女儿发现母亲珍藏一部旧手机，误以为是对背叛者的留恋，实则是父亲临终前录下的道歉与母亲为她存下的教育基金，代际误解在真相中消融。\n\n人物表：\n- 林慧（母亲，50岁，独自抚养女儿，沉默隐忍，因隐瞒前夫病情而愧疚）\n- 小雨（女儿，25岁，白领，因父亲缺席而怨恨母亲，倔强但渴望理解）\n- 王姨（林慧闺蜜，60岁，知情人，希望母女和解，主动引导小雨发现真相）\n\n故事大纲：小雨回家撞见母亲擦拭旧手机，误以为她仍怀念出轨父亲，激烈争吵。王姨约小雨喝茶，暗示手机里有父亲秘密。小雨翻看手机发现父亲临终道歉视频和母亲为她的存款记录，才知父亲因病早逝、母亲独自扛起一切。母女相认，手机成为和解桥梁。\n\n分集剧情：\n1. 小雨周末回家，撞见母亲林慧坐在客厅，正用软布小心翼翼地擦拭一部旧款翻盖手机。小雨认出这是父亲当年用的那部，顿时怒气上涌：“你还留着这破东西？他抛下我们这么多年，你还不死心？”林慧手一抖，手机掉在茶几上，屏幕闪了闪黑掉。她嘴唇颤抖，却只说：“你不懂。”小雨摔门回房，林慧默默捡起手机，指尖发白。\n\n2. 王姨约小雨在小区咖啡馆见面，递给她一杯热奶茶：“你妈那部手"
+  },
+  "issue_histogram": {
+    "minor": 4,
+    "critical": 1
+  }
+}

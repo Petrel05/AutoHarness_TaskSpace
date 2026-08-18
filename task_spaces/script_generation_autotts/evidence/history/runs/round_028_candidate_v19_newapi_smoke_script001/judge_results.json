@@ -1,0 +1,60 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_028_candidate_v19_newapi_smoke_script001/scripts/script_001_beta_0p5.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1904,
+      "completion_tokens": 1936,
+      "total_tokens": 3840
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 78.0,
+        "character_depth": 75.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 85.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1200，人物3个，要素齐全，格式完整。"
+      },
+      "strengths": [
+        "悬念层层递进，从匿名订单到监控失灵、货物丢失，最终揭露技术盗窃，节奏紧凑。",
+        "误导线索自然融入，雨衣人和流浪汉的虚假目标有效转移注意力。",
+        "场景细节清晰，如午夜订单提示音、追捕巷子、仓库对峙，画面感强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段追雨衣人",
+          "description": "垃圾桶旁的水渍未解释，与后续真相无关，略显突兀。",
+          "suggestion": "可补充为夜归住户随手丢弃的饮料瓶痕迹，或直接删除以保持干净。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段路由器线索",
+          "description": "小李通过路由器日志发现固定IP来自隔壁仓库，技术门槛略高且缺乏过渡。",
+          "suggestion": "可加入小李无意发现异常连接记录的情节，使发现过程更自然。"
+        }
+      ],
+      "revision_advice": [
+        "强化小刘犯罪动机，例如增加经济压力或与老陈的前史矛盾，使人物更立体。",
+        "细化监控掉线的技术解释，如订单触发后系统自动切换网络导致短暂中断。",
+        "在雨衣人误导后增加一次老陈的误判挫折，提升悬念张力。"
+      ],
+      "scoring_rationale": "任务要求完整满足，结构清晰，逻辑基本通顺。悬念设置和误导有效，主题明确但人物动机稍显单薄，技术解释可更扎实。整体属良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 78,\n    \"character_depth\": 75,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 85,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1200，人物3个，要素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"悬念层层递进，从匿名订单到监控失灵、货物丢失，最终揭露技术盗窃，节奏紧凑。\",\n    \"误导线索自然融入，雨衣人和流浪汉的虚假目标有效转移注意力。\",\n    \"场景细节清晰，如午夜订单提示音、追捕巷子、仓库对峙，画面感强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段追雨衣人\",\n      \"description\": \"垃圾桶旁的水渍未解释，与后续真相无关，略显突兀。\",\n      \"suggestion\": \"可补充为夜归住户随手丢弃的饮料瓶痕迹，或直接删除以保持干净。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段路由器线索\",\n      \"description\": \"小李通过路由器日志发现固定IP来自隔壁仓库，技术门槛略高且缺乏过渡。\",\n      \"suggestion\": \"可加入小李无意发现异常连接记录的情节，使发现过程更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化小刘犯罪动机，例如增加经济压力或与老陈的前史矛盾，使人物更立体。\",\n    \"细化监控掉线的技术解释，如订单触发后系统自动切换网络导致短暂中断。\",\n    \"在雨衣人误导后增加一次老陈的误判挫折，提升悬念张力。\"\n  ],\n  \"scoring_rationale\": \"任务要求完整满足，结构清晰，逻辑基本通顺。悬念设置和误导有效，主题明确但人物动机稍显单薄，技术解释可更扎实。整体属良好初稿。\"\n}"
+  }
+]

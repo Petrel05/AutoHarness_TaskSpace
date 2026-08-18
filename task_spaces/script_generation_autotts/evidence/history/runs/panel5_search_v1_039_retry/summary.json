@@ -1,0 +1,26 @@
+{
+  "workflow_name": "search_workflow_v1",
+  "workflow_path": "workflows/history/search_workflow_v1__cc4e7dda.py",
+  "workflow_snapshot": "runs/panel5_search_v1_039_retry/search_workflow_v1_snapshot.py",
+  "stage": "full",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "production_tokens": 15445,
+  "by_case_beta": {
+    "script_039|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 15445,
+      "mean_production_tokens": 15445.0,
+      "min_production_tokens": 15445,
+      "max_production_tokens": 15445
+    }
+  },
+  "records_path": "runs/panel5_search_v1_039_retry/records.jsonl",
+  "artifacts_path": "runs/panel5_search_v1_039_retry/artifacts",
+  "note": "Generator-only sample; no judge score is produced."
+}

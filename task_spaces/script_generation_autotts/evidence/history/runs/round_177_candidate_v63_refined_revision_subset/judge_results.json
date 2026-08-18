@@ -1,0 +1,185 @@
+[
+  {
+    "case_id": "script_004",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v63",
+    "script_path": "runs/round_177_candidate_v63_refined_revision_subset/scripts/script_004_beta_0p5_sample_01.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2106,
+      "completion_tokens": 1877,
+      "total_tokens": 3983
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 85.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "约1200字，人物4个，必备元素齐全，格式完整。"
+      },
+      "strengths": [
+        "人物性格鲜明，林小北的隐忍、周姐的八卦、赵总监的刻板形成喜剧反差。",
+        "误会层层升级，从系统时间误差到AI误认脸，转折铺垫充分。",
+        "结尾轻松巧妙，用合影和解与系统自嘲收场，符合喜剧调性。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情四·真相反转",
+          "description": "AI误认工牌照片而非实时人脸，逻辑稍牵强，可优化为长相相似直接识别错误。",
+          "suggestion": "改为AI因两人相貌极似而误判，删除工牌照片误认，强化‘撞脸’核心设定。"
+        }
+      ],
+      "revision_advice": [
+        "调整个别逻辑漏洞，确保打卡时间与识别机制前后一致。",
+        "可在调查环节增加林小北内心挣扎，使人物更立体。",
+        "第五集结尾可稍缩短，避免过于冗长。"
+      ],
+      "scoring_rationale": "严格遵循任务所有约束，情节因果合理，人物鲜明，反转意外且铺垫足，对白有喜剧张力，结构完整。微小逻辑瑕疵不影响整体。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 85,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"约1200字，人物4个，必备元素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"人物性格鲜明，林小北的隐忍、周姐的八卦、赵总监的刻板形成喜剧反差。\",\n    \"误会层层升级，从系统时间误差到AI误认脸，转折铺垫充分。\",\n    \"结尾轻松巧妙，用合影和解与系统自嘲收场，符合喜剧调性。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情四·真相反转\",\n      \"description\": \"AI误认工牌照片而非实时人脸，逻辑稍牵强，可优化为长相相似直接识别错误。\",\n      \"suggestion\": \"改为AI因两人相貌极似而误判，删除工牌照片误认，强化‘撞脸’核心设定。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"调整个别逻辑漏洞，确保打卡时间与识别机制前后一致。\",\n    \"可在调查环节增加林小北内心挣扎，使人物更立体。\",\n    \"第五集结尾可稍缩短，避免过于冗长。\"\n  ],\n  \"scoring_rationale\": \"严格遵循任务所有约束，情节因果合理，人物鲜明，反转意外且铺垫足，对白有喜剧张力，结构完整。微小逻辑瑕疵不影响整体。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v63",
+    "script_path": "runs/round_177_candidate_v63_refined_revision_subset/scripts/script_010_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1391,
+      "completion_tokens": 1748,
+      "total_tokens": 3139
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 75.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 58.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "人物表仅列两个主要角色，剧情出现林姐等次要角色，但整体规模符合2-3个主要人物的要求。"
+      },
+      "strengths": [
+        "悬疑递进与反转闭环严密，从超自然警告到科技操控的揭露层次清晰。",
+        "五段结构工整，起承转合完整，心理压力逐级累积。",
+        "结局由恐惧转向自省，主题落脚于人物成长，余韵有质感。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "全局",
+          "description": "全篇以叙述为主，缺少人物对白戏，导致场面表现力薄弱。",
+          "suggestion": "在镜子警告和人物对峙等关键节点加入具体对话，增强临场感。"
+        },
+        {
+          "severity": "major",
+          "location": "冲突升级段落",
+          "description": "录像中背影并非陈铭却未说明如何伪造，逻辑衔接有缺口。",
+          "suggestion": "补充周远利用替身或AI换脸等手法的简短伏笔或解释。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表与动机",
+          "description": "周远动机仅为怀恨，缺乏心理复杂度，使反派略显扁平。",
+          "suggestion": "在人物表或大纲中加入其自卑或长期压抑的细节，铺垫更充分。"
+        }
+      ],
+      "revision_advice": [
+        "强化对白场面，如陈铭与镜中“自己”的警告对话，营造直接戏剧冲击。",
+        "丰富周远背景，增加其职场挫折与心理操控的成因，使冲突更有张力。",
+        "明确伪造录像的手段，提前在调查段落埋下技术彩蛋，保证逻辑无断点。"
+      ],
+      "scoring_rationale": "剧本严格遵循格式与要素，逻辑因果自洽，反转设计精巧，结构完整。但全篇叙事化突出，对白几乎空白，削弱了戏剧张力；反派塑造单薄且录像伪造环节模糊，拉低了人物立体度和局部逻辑。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 75,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 58,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"人物表仅列两个主要角色，剧情出现林姐等次要角色，但整体规模符合2-3个主要人物的要求。\"\n  },\n  \"strengths\": [\n    \"悬疑递进与反转闭环严密，从超自然警告到科技操控的揭露层次清晰。\",\n    \"五段结构工整，起承转合完整，心理压力逐级累积。\",\n    \"结局由恐惧转向自省，主题落脚于人物成长，余韵有质感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"全局\",\n      \"description\": \"全篇以叙述为主，缺少人物对白戏，导致场面表现力薄弱。\",\n      \"suggestion\": \"在镜子警告和人物对峙等关键节点加入具体对话，增强临场感。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"冲突升级段落\",\n      \"description\": \"录像中背影并非陈铭却未说明如何伪造，逻辑衔接有缺口。\",\n      \"suggestion\": \"补充周远利用替身或AI换脸等手法的简短伏笔或解释。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表与动机\",\n      \"description\": \"周远动机仅为怀恨，缺乏心理复杂度，使反派略显扁平。\",\n      \"suggestion\": \"在人物表或大纲中加入其自卑或长期压抑的细节，铺垫更充分。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化对白场面，如陈铭与镜中“自己”的警告对话，营造直接戏剧冲击。\",\n    \"丰富周远背景，增加其职场挫折与心理操控的成因，使冲突更有张力。\",\n    \"明确伪造录像的手段，提前在调查段落埋下技术彩蛋，保证逻辑无断点。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循格式与要素，逻辑因果自洽，反转设计精巧，结构完整。但全篇叙事化突出，对白几乎空白，削弱了戏剧张力；反派塑造单薄且录像伪造环节模糊，拉低了人物立体度和局部逻辑。\"\n}"
+  },
+  {
+    "case_id": "script_015",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v63",
+    "script_path": "runs/round_177_candidate_v63_refined_revision_subset/scripts/script_015_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1587,
+      "completion_tokens": 594,
+      "total_tokens": 2181
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 85.0,
+        "character_depth": 78.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 82.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均已满足，格式完整，字数在1000-1500范围内。"
+      },
+      "strengths": [
+        "主题紧扣AI署名权争议，双方论点均有现实依据，避免简单说教。",
+        "结构层次清晰，从开庭到判决起承转合完整，分集节奏得当。",
+        "对白与动作设计具有画面感，如拍桌、投影截图、握手等细节增强可拍性。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第四集反转与第五集判决",
+          "description": "文远提交日志后张峰迅速妥协，缺乏足够心理过渡，转折略显生硬。",
+          "suggestion": "增加张峰质疑或内心挣扎的简短对白，使态度转变更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表与剧情",
+          "description": "林姐作为证人出场较晚，前期铺垫不足，削弱其证词的情感冲击力。",
+          "suggestion": "在第一或第二集通过对话提及林姐身份，提前建立与文远的关联。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五集结尾",
+          "description": "合作开发AI工具的提议过于理想化，缺乏对现实商业冲突的回应。",
+          "suggestion": "加入一句张峰对商业利益的简短顾虑，再转向合作，增加真实感。"
+        }
+      ],
+      "revision_advice": [
+        "强化张峰在第四集的心理转变，通过一句台词展现其从对抗到认可的内心矛盾。",
+        "提前在举证阶段暗示林姐的存在，让证人出场更具铺垫和期待。",
+        "在结局合作提议后，添加审判长或旁听者反应，烘托主题的和解而非突兀圆满。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，结构清晰，主题有深度，双方观点平衡。但人物转变稍显跳跃，部分转折铺垫不足，影响逻辑因果和人物立体感，整体属良好偏上水平。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 85,\n    \"character_depth\": 78,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 82,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均已满足，格式完整，字数在1000-1500范围内。\"\n  },\n  \"strengths\": [\n    \"主题紧扣AI署名权争议，双方论点均有现实依据，避免简单说教。\",\n    \"结构层次清晰，从开庭到判决起承转合完整，分集节奏得当。\",\n    \"对白与动作设计具有画面感，如拍桌、投影截图、握手等细节增强可拍性。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第四集反转与第五集判决\",\n      \"description\": \"文远提交日志后张峰迅速妥协，缺乏足够心理过渡，转折略显生硬。\",\n      \"suggestion\": \"增加张峰质疑或内心挣扎的简短对白，使态度转变更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表与剧情\",\n      \"description\": \"林姐作为证人出场较晚，前期铺垫不足，削弱其证词的情感冲击力。\",\n      \"suggestion\": \"在第一或第二集通过对话提及林姐身份，提前建立与文远的关联。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五集结尾\",\n      \"description\": \"合作开发AI工具的提议过于理想化，缺乏对现实商业冲突的回应。\",\n      \"suggestion\": \"加入一句张峰对商业利益的简短顾虑，再转向合作，增加真实感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化张峰在第四集的心理转变，通过一句台词展现其从对抗到认可的内心矛盾。\",\n    \"提前在举证阶段暗示林姐的存在，让证人出场更具铺垫和期待。\",\n    \"在结局合作提议后，添加审判长或旁听者反应，烘托主题的和解而非突兀圆满。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，结构清晰，主题有深度，双方观点平衡。但人物转变稍显跳跃，部分转折铺垫不足，影响逻辑因果和人物立体感，整体属良好偏上水平。\"\n}"
+  }
+]

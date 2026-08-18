@@ -1,0 +1,1674 @@
+from __future__ import annotations
+
+import re
+
+from autotts_script.workflow import WorkflowResult
+
+
+NAME = "long10_v16_candidate"
+
+
+SYSTEM = (
+    "你是中文短剧编剧。这个workflow来自真实judge反馈："
+    "常见扣分点是铺垫不足、人物转变过快、规则或道具可信度弱、"
+    "固定空间时序矛盾、外部系统或关系误会升级缺少累积、对白缺少人物声纹。"
+    "最新10题panel反馈显示：人物缺少立体动机时，中后段坦白、揭示、规则修正、"
+    "责任承担和结尾收束都会显得突然。"
+    "本候选不把人物表和故事大纲留到最终稿阶段临时生成；"
+    "必须先搜索可剪枝的故事大纲，再迭代人物表与大纲，锁定故事状态后才写正文。输出中文。"
+)
+
+
+REAL_EVIDENCE_SOURCES = [
+    "runs/long10_v4_real_panel10_relaxed/records.jsonl",
+    "runs/long10_v4_panel10_relaxed_evidence_review.json",
+]
+
+
+REAL_FAILURE_FAMILIES = [
+    "late_reveal_without_foreshadowing",
+    "character_turn_without_visible_trigger",
+    "unanchored_character_motivation",
+    "rule_or_prop_without_source_or_boundary",
+    "single_space_timeline_contradiction",
+    "social_misunderstanding_without_accumulation",
+    "dialogue_without_character_voice",
+    "thin_episode_event_density",
+    "ending_resolution_too_fast",
+]
+
+
+def run(case, llm, beta, ctx):
+    schedule = _schedule(case, beta)
+    ctx.record(
+        "search_start",
+        schedule=schedule,
+        learning_source=REAL_EVIDENCE_SOURCES,
+        real_failure_families=REAL_FAILURE_FAMILIES,
+    )
+
+    raw_outlines = llm.complete(
+        system=SYSTEM,
+        user=_outline_prompt(case, schedule),
+        temperature=schedule["outline_temperature"],
+        max_tokens=schedule["outline_max_tokens"],
+        purpose="long10_v16_outline_candidates",
+    )
+    outlines = _parse_tagged_items(raw_outlines, "OUTLINE")
+    if not outlines:
+        outlines = [{"id": "fallback", "text": raw_outlines.strip()}]
+
+    scored_outlines = []
+    for item in outlines[: schedule["outline_count"]]:
+        score, reasons = _score_outline(item["text"], case, schedule)
+        scored_outlines.append(
+            {
+                "id": item["id"],
+                "text": item["text"],
+                "score": score,
+                "reasons": reasons,
+            }
+        )
+    scored_outlines.sort(key=lambda item: item["score"], reverse=True)
+    ctx.record(
+        "outline_candidates",
+        count=len(scored_outlines),
+        candidates=[
+            {
+                "id": item["id"],
+                "score": round(item["score"], 3),
+                "reasons": item["reasons"],
+                "chars": len(item["text"]),
+            }
+            for item in scored_outlines
+        ],
+    )
+
+    kept_outlines = scored_outlines[: schedule["keep_outlines"]]
+    ctx.record(
+        "outline_prune_1",
+        kept=[{"id": item["id"], "score": round(item["score"], 3)} for item in kept_outlines],
+        pruned=[
+            {"id": item["id"], "score": round(item["score"], 3)}
+            for item in scored_outlines[schedule["keep_outlines"] :]
+        ],
+    )
+
+    story_states = []
+    for outline in kept_outlines:
+        raw_state = llm.complete(
+            system=SYSTEM,
+            user=_state_seed_prompt(case, outline["text"], schedule),
+            temperature=schedule["state_temperature"],
+            max_tokens=schedule["state_max_tokens"],
+            purpose="long10_v16_character_outline_seed",
+        )
+        current_state = _parse_single_tag(raw_state, "STATE") or raw_state.strip()
+        state_score, state_reasons = _score_story_state(current_state, case, schedule)
+        rounds = [
+            {
+                "round": 0,
+                "score": state_score,
+                "reasons": state_reasons,
+                "chars": len(current_state),
+            }
+        ]
+        ctx.record(
+            "character_outline_state",
+            outline_id=outline["id"],
+            round=0,
+            score=round(state_score, 3),
+            reasons=state_reasons,
+            chars=len(current_state),
+        )
+
+        for round_index in range(1, schedule["refinement_rounds"] + 1):
+            raw_refined = llm.complete(
+                system=SYSTEM,
+                user=_state_refine_prompt(case, current_state, round_index, schedule),
+                temperature=schedule["state_temperature"],
+                max_tokens=schedule["state_max_tokens"],
+                purpose=f"long10_v16_state_refine_round_{round_index}",
+            )
+            refined = _parse_single_tag(raw_refined, "STATE") or raw_refined.strip()
+            refined_score, refined_reasons = _score_story_state(refined, case, schedule)
+            current_state = refined
+            rounds.append(
+                {
+                    "round": round_index,
+                    "score": refined_score,
+                    "reasons": refined_reasons,
+                    "chars": len(current_state),
+                }
+            )
+            ctx.record(
+                "state_refinement_round",
+                outline_id=outline["id"],
+                round=round_index,
+                score=round(refined_score, 3),
+                reasons=refined_reasons,
+                chars=len(current_state),
+            )
+
+        final_score, final_reasons = _score_story_state(current_state, case, schedule)
+        story_states.append(
+            {
+                "outline_id": outline["id"],
+                "source_outline": outline["text"],
+                "text": current_state,
+                "score": final_score,
+                "reasons": final_reasons,
+                "rounds": rounds,
+            }
+        )
+
+    selected_state = max(story_states, key=lambda item: item["score"])
+    ctx.record(
+        "state_prune_2",
+        selected_outline_id=selected_state["outline_id"],
+        selected_score=round(selected_state["score"], 3),
+        states=[
+            {
+                "outline_id": item["outline_id"],
+                "score": round(item["score"], 3),
+                "reasons": item["reasons"],
+                "rounds": [
+                    {"round": round_item["round"], "score": round(round_item["score"], 3)}
+                    for round_item in item["rounds"]
+                ],
+            }
+            for item in story_states
+        ],
+    )
+
+    header = llm.complete(
+        system=SYSTEM,
+        user=_header_prompt(case, selected_state["text"], schedule),
+        temperature=schedule["draft_temperature"],
+        max_tokens=schedule["header_max_tokens"],
+        purpose="long10_v16_header_from_locked_state",
+    ).strip()
+    header = _strip_episode_section(_strip_meta_tail(header))
+    ctx.record(
+        "header_from_locked_state",
+        outline_id=selected_state["outline_id"],
+        chars=len(header),
+        zh_chars=_zh_char_count(header),
+    )
+
+    episode_texts = []
+    previous_summaries = []
+    plan_by_index = {idx: body for idx, body in _episode_plan_bodies_from_state(selected_state["text"])}
+    expected_episodes = schedule.get("episode_count") or 10
+    batch_size = max(1, int(schedule.get("episode_batch_size") or 5))
+    for batch_start in range(1, expected_episodes + 1, batch_size):
+        batch_end = min(expected_episodes, batch_start + batch_size - 1)
+        batch_indices = list(range(batch_start, batch_end + 1))
+        raw_batch = llm.complete(
+            system=SYSTEM,
+            user=_episode_batch_rollout_prompt(
+                case,
+                selected_state["text"],
+                batch_indices,
+                plan_by_index,
+                previous_summaries,
+                schedule,
+            ),
+            temperature=schedule["draft_temperature"],
+            max_tokens=_episode_batch_token_cap(batch_indices, expected_episodes, schedule),
+            purpose=f"long10_v16_episode_batch_{batch_indices[0]}_{batch_indices[-1]}",
+        ).strip()
+        batch_episodes = _extract_batch_episode_texts(_strip_meta_tail(raw_batch), batch_indices)
+        for episode_index in batch_indices:
+            plan_body = plan_by_index.get(episode_index, "")
+            episode = batch_episodes.get(episode_index) or f"第{episode_index}集："
+            episode = _ensure_episode_heading(episode_index, episode)
+            episode_texts.append(episode)
+            previous_summaries.append(_episode_memory(episode_index, episode))
+            ctx.record(
+                "episode_batch_rollout",
+                batch=f"{batch_indices[0]}-{batch_indices[-1]}",
+                episode=episode_index,
+                plan_anchors=len(_alignment_anchor_units(plan_body)),
+                chars=len(episode),
+                zh_chars=_zh_char_count(episode),
+            )
+
+    draft = _assemble_episode_rollout_script(header, episode_texts)
+    draft, title_repaired = _ensure_title_heading(draft)
+    if title_repaired:
+        ctx.record("deterministic_title_heading_repair", stage="draft")
+    ctx.record(
+        "draft_from_locked_episode_batches",
+        outline_id=selected_state["outline_id"],
+        episode_count=len(episode_texts),
+        chars=len(draft),
+        zh_chars=_zh_char_count(draft),
+    )
+
+    script = draft
+    repair_decision = _repair_decision(script, case, schedule, selected_state["text"])
+    ctx.record(
+        "repair_triage",
+        repair=repair_decision["repair"],
+        hard_reasons=repair_decision["hard_reasons"],
+        soft_reasons=repair_decision["soft_reasons"],
+    )
+    if repair_decision["repair"]:
+        repair_reasons = repair_decision["hard_reasons"] + repair_decision["soft_reasons"]
+        ctx.record("density_or_consistency_repair", reasons=repair_reasons)
+        repaired = llm.complete(
+            system=SYSTEM,
+            user=_repair_prompt(case, selected_state["text"], script, repair_reasons, schedule),
+            temperature=0.28,
+            max_tokens=schedule["repair_max_tokens"],
+            purpose="long10_v16_locked_state_repair",
+        ).strip()
+        repaired = _strip_meta_tail(repaired)
+        repaired, repaired_title = _ensure_title_heading(repaired)
+        if repaired_title:
+            ctx.record("deterministic_title_heading_repair", stage="repair")
+        accepted = _accept_repair(script, repaired, case, schedule, selected_state["text"])
+        if accepted:
+            script = repaired
+        ctx.record(
+            "repair_done",
+            chars=len(script),
+            zh_chars=_zh_char_count(script),
+            candidate_chars=len(repaired),
+            candidate_zh_chars=_zh_char_count(repaired),
+            accepted=accepted,
+        )
+    elif repair_decision["soft_reasons"]:
+        ctx.record("repair_skipped_soft_only", reasons=repair_decision["soft_reasons"])
+
+    surface_score, surface_reasons = _score_script_surface(script, case, schedule, selected_state["text"])
+    ctx.record(
+        "search_final_verifier",
+        score=round(surface_score, 3),
+        reasons=surface_reasons,
+        zh_chars=_zh_char_count(script),
+    )
+
+    return WorkflowResult(
+        script=script,
+        metadata={
+            "strategy": "long10_v16_character_outline_episode_batches_with_ending_closure",
+            "candidate_iteration": "long10_v16_candidate_ending_closure_guard",
+            "evidence_sources": REAL_EVIDENCE_SOURCES,
+            "schedule": schedule,
+            "outline_candidates": [
+                {"id": item["id"], "score": item["score"], "reasons": item["reasons"]}
+                for item in scored_outlines
+            ],
+            "kept_outlines": [
+                {"id": item["id"], "score": item["score"], "reasons": item["reasons"]}
+                for item in kept_outlines
+            ],
+            "story_states": [
+                {
+                    "outline_id": item["outline_id"],
+                    "score": item["score"],
+                    "reasons": item["reasons"],
+                    "rounds": item["rounds"],
+                    "text_preview": _preview(item["text"]),
+                }
+                for item in story_states
+            ],
+            "selected_state": {
+                "outline_id": selected_state["outline_id"],
+                "score": selected_state["score"],
+                "reasons": selected_state["reasons"],
+                "text": selected_state["text"],
+            },
+            "final_surface_score": surface_score,
+            "final_surface_reasons": surface_reasons,
+        },
+    )
+
+
+def diagnose(case, llm, beta, ctx, stage="blueprint"):
+    schedule = _schedule(case, beta)
+    if stage == "outline":
+        raw = llm.complete(
+            system=SYSTEM,
+            user=_outline_prompt(case, schedule),
+            temperature=schedule["outline_temperature"],
+            max_tokens=schedule["outline_max_tokens"],
+            purpose="long10_v16_diagnose_outlines",
+        )
+        outlines = _parse_tagged_items(raw, "OUTLINE")
+        text = outlines[0]["text"] if outlines else raw.strip()
+        score, reasons = _score_outline(text, case, schedule)
+        ctx.record("diagnose_outline", score=round(score, 3), reasons=reasons)
+        return WorkflowResult(
+            script=text,
+            metadata={"stage": "outline", "surface_score": score, "reasons": reasons},
+        )
+    if stage == "blueprint":
+        raw = llm.complete(
+            system=SYSTEM,
+            user=_outline_prompt(case, schedule),
+            temperature=schedule["outline_temperature"],
+            max_tokens=schedule["outline_max_tokens"],
+            purpose="long10_v16_diagnose_outlines",
+        )
+        outlines = _parse_tagged_items(raw, "OUTLINE")
+        first = outlines[0]["text"] if outlines else raw.strip()
+        raw_state = llm.complete(
+            system=SYSTEM,
+            user=_state_seed_prompt(case, first, schedule),
+            temperature=schedule["state_temperature"],
+            max_tokens=schedule["state_max_tokens"],
+            purpose="long10_v16_diagnose_state",
+        )
+        state = _parse_single_tag(raw_state, "STATE") or raw_state.strip()
+        score, reasons = _score_story_state(state, case, schedule)
+        ctx.record("diagnose_state", score=round(score, 3), reasons=reasons)
+        return WorkflowResult(
+            script=state,
+            metadata={"stage": "blueprint", "surface_score": score, "reasons": reasons},
+        )
+    return run(case, llm, beta, ctx)
+
+
+def _schedule(case, beta):
+    beta = max(0.25, min(2.0, float(beta)))
+    risks = _risk_profile(case)
+    episode_count = _episode_count(case)
+    if episode_count and episode_count >= 8 and "long_serial" not in risks:
+        risks.append("long_serial")
+    return {
+        "beta": beta,
+        "risks": risks,
+        "outline_count": 4,
+        "keep_outlines": 2,
+        "refinement_rounds": 2,
+        "outline_temperature": max(0.48, 0.78 - 0.06 * beta),
+        "state_temperature": max(0.42, 0.68 - 0.04 * beta),
+        "draft_temperature": max(0.42, 0.66 - 0.05 * beta),
+        "outline_max_tokens": 2600,
+        "state_max_tokens": 4200,
+        "header_max_tokens": 3200,
+        "episode_batch_size": 5,
+        "episode_batch_max_tokens": 5200,
+        "final_episode_batch_max_tokens": 6800,
+        "draft_max_tokens": 11000,
+        "repair_max_tokens": 9000,
+        "repair_policy": "locked_state_format_density_consistency_repair",
+        "episode_count": episode_count,
+    }
+
+
+def _outline_prompt(case, schedule):
+    required = "、".join(case.required_elements) or "无额外必备元素"
+    route_line = _risk_route_guidance(schedule["risks"])
+    return (
+        "请生成4条可剪枝的10集故事大纲候选，不要写最终剧本，也不要写人物表。\n"
+        "每条候选只写结构承诺，不写场面正文、对白或长段描写。\n"
+        "这是第一道剪枝：目标是先比较长线故事是否能承载人物、规则、道具和结尾。\n"
+        f"题型风险：{schedule['risks']}\n"
+        f"风险路由：{route_line}\n"
+        f"体裁：{case.genre}\n"
+        f"主题线索：{case.theme}\n"
+        f"用户要求：{case.user_prompt}\n"
+        f"硬约束：{case.constraints}\n"
+        f"必备元素：{required}\n"
+        f"{_episode_outline_guidance(case)}\n"
+        "每条候选必须使用以下格式：\n"
+        "[OUTLINE:候选编号]\n"
+        "主冲突：一句话说明核心压力与双方/多方不可兼得的目标\n"
+        "人物需求：这个故事至少需要哪些功能性角色，不写姓名，只写作用和冲突位置\n"
+        "十集因果链：按集列出每集的新压力/新信息/新选择/后果，每集一句\n"
+        "关键转折：至少3个中后段转折，并说明需要前置什么信号\n"
+        "必备元素嵌入：说明必备元素如何进入因果，而不是只被点名\n"
+        "规则道具承诺：自然需要的规则、道具或外部能力；来源、边界、失败风险\n"
+        "结局承诺：最后要兑现的情感、规则或责任变化\n"
+        "风险点：本候选最容易被judge扣分的抽象风险\n"
+        "[/OUTLINE]\n"
+        "<OUTLINES>\n"
+    )
+
+
+def _state_seed_prompt(case, outline, schedule):
+    required = "、".join(case.required_elements) or "无额外必备元素"
+    return (
+        "请基于下面已保留的大纲候选，生成可继续迭代的人物表+故事大纲状态。不要写最终剧本。\n"
+        "状态要紧凑但信息完整：人物每人一条，分集计划每集一句，不写场面正文或完整对白。\n"
+        "这一步的目标不是扩写正文，而是让人物身份、关系、动机、性格矛盾和转变轨迹能反过来检验大纲。\n"
+        f"题型风险：{schedule['risks']}\n"
+        f"风险路由：{_risk_route_guidance(schedule['risks'])}\n"
+        f"用户任务：{case.to_prompt_block()}\n"
+        f"必备元素：{required}\n"
+        "允许新增、合并或删除功能性角色，但必须写清楚功能原因；不要针对具体题材套模板。\n"
+        "输出格式：\n"
+        "[STATE:候选编号]\n"
+        "人物表：每个主要人物=身份/与他人关系/外在目标/内在欲望或恐惧/性格矛盾/隐瞒或误解/预期转变\n"
+        "关系动机表：列出主要关系对，每对的利益冲突、情感旧账、误读来源、可见缓和动作\n"
+        "修订大纲：用人物动机重写长线因果，说明哪些情节因人物而改变\n"
+        "转折账本：关键坦白/揭示/规则修正/责任承担->前置信号->犹豫代价->行动后果\n"
+        "证据规则道具账本：只写本题自然需要的证据、规则、道具或能力；来源->边界->失败风险->回收\n"
+        "分集信息量计划：第1集至第10集，每集=行动场面/冲突选择/新信息/后果/下一集推进，每集一句；"
+        "每集至少写3个具体锚点（人物/物件/规则/选择/后果），避免只写抽象结果\n"
+        "缺口修复记录：指出原大纲的动机缺口、逻辑缺口、角色重复或缺失角色，以及如何修复\n"
+        "[/STATE]\n"
+        "已保留大纲候选：\n"
+        f"{outline}\n"
+    )
+
+
+def _state_refine_prompt(case, state, round_index, schedule):
+    return (
+        f"请执行第{round_index}轮人物表+故事大纲互相校正。不要写最终剧本。\n"
+        "输出紧凑完整状态：人物每人一条，分集计划每集一句，不写场面正文或完整对白。\n"
+        "先用人物表检查大纲：哪些转折缺动机、哪些行为不符合性格、哪些关系没有代价、"
+        "哪些规则/道具没有来源或回收，是否需要新增、合并或删除功能性角色。\n"
+        "再用修订后的大纲反查人物表：人物是否有足够身份、关系、外在目标、内在欲望、恐惧、性格矛盾和转变触发。\n"
+        f"题型风险：{schedule['risks']}\n"
+        f"风险路由：{_risk_route_guidance(schedule['risks'])}\n"
+        f"用户任务：{case.to_prompt_block()}\n"
+        "请输出完整替换后的状态，不要只写修改说明；格式仍为：\n"
+        "[STATE:候选编号]\n"
+        "人物表：...\n"
+        "关系动机表：...\n"
+        "修订大纲：...\n"
+        "转折账本：...\n"
+        "证据规则道具账本：...\n"
+        "分集信息量计划：...\n"
+        "缺口修复记录：...\n"
+        "[/STATE]\n"
+        "上一轮状态：\n"
+        f"{state}\n"
+    )
+
+
+def _draft_prompt(case, locked_state, schedule):
+    required = "、".join(case.required_elements) or "无额外必备元素"
+    return (
+        "请根据已锁定的故事状态写最终中文10集短剧，只输出最终稿。\n"
+        f"用户任务：{case.to_prompt_block()}\n"
+        f"题型风险：{schedule['risks']}\n"
+        f"风险路由：{_risk_route_guidance(schedule['risks'])}\n"
+        f"{_state_draft_guidance(case)}\n"
+        f"{_episode_draft_guidance(case)}\n"
+        "必须按顺序包含：标题、具体主题、人物表、故事大纲、分集剧情。\n"
+        "最终人物表必须继承锁定状态：身份、关系、动机、性格矛盾和转变轨迹都要清楚，不能只写一句身份介绍。\n"
+        "最终故事大纲必须继承锁定状态：写长线因果和人物变化，不要临时换主线。\n"
+        "分集剧情是主体，每集用自然叙事，必须逐集承接锁定状态里的“分集信息量计划”："
+        "第N集对应第N集，不合并、不换序、不把后段锚点提前解决。"
+        "每集必须有行动场面、冲突或选择、新信息、后果和下一集推进；"
+        "不要写“行动->冲突”等分析标签。\n"
+        f"必备元素要自然进入剧情因果：{required}。\n"
+        "不得新增新的主要人物来替代锁定人物；如需临时人物，只能服务于已锁定冲突。\n"
+        "不要写字数统计、原词清单、任务完成说明。\n"
+        "已锁定故事状态：\n"
+        f"{locked_state}\n"
+    )
+
+
+def _header_prompt(case, locked_state, schedule):
+    required = "、".join(case.required_elements) or "无额外必备元素"
+    return (
+        "请根据已锁定的故事状态写最终中文10集短剧的头部信息，不要写分集剧情正文。\n"
+        f"用户任务：{case.to_prompt_block()}\n"
+        f"题型风险：{schedule['risks']}\n"
+        f"风险路由：{_risk_route_guidance(schedule['risks'])}\n"
+        f"{_state_draft_guidance(case)}\n"
+        "只输出以下四个部分：标题、具体主题、人物表、故事大纲。\n"
+        "人物表必须继承锁定状态：身份、关系、动机、性格矛盾和转变轨迹都要清楚，不能只写一句身份介绍。\n"
+        "故事大纲必须继承锁定状态：写长线因果、人物变化、关键转折和规则/道具回收，不要临时换主线。\n"
+        f"必备元素要自然进入剧情因果：{required}。\n"
+        "不要写分集剧情，不要写字数统计、原词清单、任务完成说明。\n"
+        "已锁定故事状态：\n"
+        f"{locked_state}\n"
+    )
+
+
+def _episode_rollout_prompt(case, locked_state, episode_index, episode_plan, previous_summaries, schedule):
+    required = "、".join(case.required_elements) or "无额外必备元素"
+    previous = "\n".join(previous_summaries[-3:]) or "无"
+    plan = episode_plan or "锁定状态未给出单集计划；请从修订大纲和转折账本中提取本集应推进的信息。"
+    return (
+        f"请只写最终剧本的第{episode_index}集正文，不要写其他集，不要写人物表或故事大纲。\n"
+        f"用户任务：{case.to_prompt_block()}\n"
+        f"题型风险：{schedule['risks']}\n"
+        f"风险路由：{_risk_route_guidance(schedule['risks'])}\n"
+        f"{_episode_draft_guidance(case)}\n"
+        "本集必须继承已锁定人物、关系、动机、性格矛盾和转变轨迹，不得新增主要人物替代锁定人物。\n"
+        "本集必须兑现对应的分集计划：行动场面、冲突或选择、新信息、后果、下一集推进都要自然出现。\n"
+        "只允许使用临时人物服务于已锁定冲突；不得临时改主线、提前解决后段转折或跳过人物犹豫代价。\n"
+        f"必备元素需要按本集因果自然使用：{required}。\n"
+        f"前情摘要：\n{previous}\n"
+        f"本集锁定计划：第{episode_index}集：{plan}\n"
+        "已锁定故事状态：\n"
+        f"{locked_state}\n"
+        f"输出格式：\n第{episode_index}集：...\n"
+    )
+
+
+def _episode_batch_rollout_prompt(case, locked_state, batch_indices, plan_by_index, previous_summaries, schedule):
+    required = "、".join(case.required_elements) or "无额外必备元素"
+    previous = "\n".join(previous_summaries[-5:]) or "无"
+    batch_plan = "\n".join(
+        f"第{idx}集：{plan_by_index.get(idx) or '从修订大纲和转折账本中提取本集应推进的信息。'}"
+        for idx in batch_indices
+    )
+    start = batch_indices[0]
+    end = batch_indices[-1]
+    ending_contract = ""
+    if schedule.get("episode_count") and end >= schedule["episode_count"]:
+        ending_contract = (
+            "这是最终批次；最后一集必须写完最终行动后的结果、人物情感落点、"
+            "责任或关系或规则变化，不得停在未完成动作、未完成对白或半句话上。\n"
+        )
+    return (
+        f"请只写最终剧本的第{start}集至第{end}集正文，不要写其他集，不要写人物表或故事大纲。\n"
+        f"用户任务：{case.to_prompt_block()}\n"
+        f"题型风险：{schedule['risks']}\n"
+        f"风险路由：{_risk_route_guidance(schedule['risks'])}\n"
+        f"{_episode_draft_guidance(case)}\n"
+        "每一集都必须继承已锁定人物、关系、动机、性格矛盾和转变轨迹，不得新增主要人物替代锁定人物。\n"
+        "每一集都必须兑现对应的分集计划：行动场面、冲突或选择、新信息、后果、下一集推进都要自然出现。\n"
+        "按第N集逐条输出，不合并、不换序；不得临时改主线、提前解决后段转折或跳过人物犹豫代价。\n"
+        f"{ending_contract}"
+        f"必备元素需要按本批次因果自然使用：{required}。\n"
+        f"前情摘要：\n{previous}\n"
+        f"本批次锁定计划：\n{batch_plan}\n"
+        "已锁定故事状态：\n"
+        f"{locked_state}\n"
+        f"输出格式：\n第{start}集：...\n...\n第{end}集：...\n"
+    )
+
+
+def _episode_batch_token_cap(batch_indices, expected_episodes, schedule):
+    if batch_indices and batch_indices[-1] >= expected_episodes:
+        return schedule.get("final_episode_batch_max_tokens") or schedule["episode_batch_max_tokens"]
+    return schedule["episode_batch_max_tokens"]
+
+
+def _repair_prompt(case, locked_state, draft, reasons, schedule):
+    return (
+        "请保守修复下面剧本，只输出修复后的最终稿。\n"
+        f"用户任务：{case.to_prompt_block()}\n"
+        f"题型风险：{schedule['risks']}\n"
+        f"风险路由：{_risk_route_guidance(schedule['risks'])}\n"
+        f"修复原因：{reasons}\n"
+        f"{_episode_draft_guidance(case)}\n"
+        "只修硬约束、缺失必备元素、明显格式问题、过薄分集或偏离锁定状态的问题。"
+        "若修复原因包含 episode_plan_drift，按锁定状态的第N集锚点修正对应分集，不合并、不换序。"
+        "若修复原因包含 ending_maybe_truncated，只补全最后一集的结果、人物落点和责任/关系/规则收束，不重写前文。"
+        "保留锁定人物、主线因果、关键转折、规则/道具来源和结局承诺。"
+        "如果补写人物转变，只补触发物、犹豫代价和具体行动，不改剧情方向。"
+        "如果补写规则、道具或外部能力，只补来源、边界、失败风险和回收，不新增复杂谜题。"
+        "不要添加元说明。\n"
+        "已锁定故事状态：\n"
+        f"{locked_state}\n\n"
+        "待修复稿：\n"
+        f"{draft}\n"
+    )
+
+
+def _parse_tagged_items(text, tag):
+    items = []
+    pattern = re.compile(rf"\[{tag}:([^\]]+)\]\s*(.*?)\s*\[/{tag}\]", flags=re.S)
+    for match in pattern.finditer(text):
+        item_id = match.group(1).strip()
+        body = match.group(2).strip()
+        if body:
+            items.append({"id": item_id, "text": body})
+    if items:
+        return items
+
+    inner = _extract_tag(text, f"{tag}S") or text
+    anchor = "主冲突" if tag == "OUTLINE" else "人物表"
+    chunks = re.split(rf"\n\s*(?={anchor}[:：])", inner)
+    for idx, chunk in enumerate(chunks, start=1):
+        chunk = chunk.strip()
+        if anchor in chunk:
+            items.append({"id": f"chunk_{idx}", "text": chunk})
+    return items
+
+
+def _parse_single_tag(text, tag):
+    items = _parse_tagged_items(text, tag)
+    if items:
+        return items[0]["text"]
+    return _extract_tag(text, tag)
+
+
+def _score_outline(text, case, schedule):
+    score = 0.0
+    reasons = []
+    sections = [
+        "主冲突",
+        "人物需求",
+        "十集因果链",
+        "关键转折",
+        "必备元素嵌入",
+        "规则道具承诺",
+        "结局承诺",
+        "风险点",
+    ]
+    for section in sections:
+        if section in text:
+            score += 3.0
+            reasons.append(f"has:{section}")
+        else:
+            score -= 3.0
+            reasons.append(f"missing:{section}")
+
+    for item in case.required_elements:
+        if _required_satisfied(text, item):
+            score += 1.5
+            reasons.append(f"required:{item}")
+        else:
+            score -= 1.5
+            reasons.append(f"missing_required:{item}")
+
+    episode_hits = _episode_index_hits(text)
+    if schedule.get("episode_count") and episode_hits >= min(6, schedule["episode_count"]):
+        score += 5.0
+        reasons.append("outline_has_serial_chain")
+    else:
+        score -= 4.0
+        reasons.append("outline_serial_chain_thin")
+
+    causal_terms = ["压力", "选择", "后果", "升级", "反转", "承担", "误读", "边界", "代价", "修复"]
+    causal_hits = sum(1 for term in causal_terms if term in text)
+    score += min(8.0, causal_hits * 0.9)
+
+    if any(term in text for term in ["突然", "巧合", "直接解决", "万能", "一切都是"]):
+        score -= 5.0
+        reasons.append("outline_abrupt_or_convenient")
+    if len(text) < 260:
+        score -= 5.0
+        reasons.append("outline_too_thin_for_pruning")
+    if len(text) > 1800:
+        score -= 3.0
+        reasons.append("outline_too_expansive_for_pruning")
+
+    risk_score, risk_reasons = _score_risk_fit(text, schedule)
+    score += risk_score
+    reasons.extend(risk_reasons)
+    return score, reasons[:18]
+
+
+def _score_story_state(text, case, schedule):
+    score = 0.0
+    reasons = []
+    sections = [
+        "人物表",
+        "关系动机表",
+        "修订大纲",
+        "转折账本",
+        "证据规则道具账本",
+        "分集信息量计划",
+        "缺口修复记录",
+    ]
+    for section in sections:
+        if section in text:
+            score += 4.0
+            reasons.append(f"has:{section}")
+        else:
+            score -= 4.0
+            reasons.append(f"missing:{section}")
+
+    character_score, character_reasons = _score_character_table(text)
+    score += character_score
+    reasons.extend(character_reasons)
+
+    turn_score, turn_reasons = _score_turn_commitment_ledger(text, schedule)
+    score += turn_score
+    reasons.extend(turn_reasons)
+
+    episode_score, episode_reasons = _score_episode_information_plan(text, schedule)
+    score += episode_score
+    reasons.extend(episode_reasons)
+
+    for item in case.required_elements:
+        if _required_satisfied(text, item):
+            score += 1.0
+            reasons.append(f"required:{item}")
+        else:
+            score -= 2.0
+            reasons.append(f"missing_required:{item}")
+
+    if any(term in text for term in ["新增", "合并", "删除", "缺失角色", "角色重复", "动机缺口", "逻辑缺口"]):
+        score += 4.0
+        reasons.append("state_iterates_roles_and_outline")
+    else:
+        score -= 2.0
+        reasons.append("state_iteration_trace_thin")
+
+    risk_score, risk_reasons = _score_risk_fit(text, schedule)
+    score += risk_score
+    reasons.extend(risk_reasons)
+    return score, reasons[:24]
+
+
+def _score_character_table(text):
+    score = 0.0
+    reasons = []
+    terms = [
+        "身份",
+        "关系",
+        "外在目标",
+        "内在",
+        "欲望",
+        "恐惧",
+        "秘密",
+        "误解",
+        "性格",
+        "矛盾",
+        "转变",
+        "触发",
+        "代价",
+        "选择",
+    ]
+    hits = sum(1 for term in terms if term in text)
+    score += min(14.0, hits * 1.1)
+    if hits >= 9:
+        reasons.append("character_table_multidimensional")
+    else:
+        reasons.append("character_table_thin")
+        score -= 5.0
+
+    role_markers = len(re.findall(r"(?:^|\n)\s*(?:[-*]\s*)?[\u4e00-\u9fffA-Za-z0-9]{1,8}\s*[：:]", text))
+    if role_markers >= 3:
+        score += 4.0
+        reasons.append("character_table_has_multiple_roles")
+    elif role_markers:
+        score -= 2.0
+        reasons.append("character_table_too_few_roles")
+
+    if any(term in text for term in ["一句", "普通人", "配角", "工具人"]):
+        score -= 3.0
+        reasons.append("character_table_flat_role_risk")
+    return score, reasons
+
+
+def _score_turn_commitment_ledger(text, schedule):
+    score = 0.0
+    reasons = []
+    if "转折账本" not in text:
+        return -5.0, ["turn_ledger_missing"]
+    anchor_terms = ["前置", "信号", "伏笔", "观察", "犹豫", "代价", "后果", "行动"]
+    hits = sum(1 for term in anchor_terms if term in text)
+    score += min(9.0, hits * 1.2)
+    if hits >= 5:
+        reasons.append("turn_ledger_has_commitments")
+    else:
+        score -= 4.0
+        reasons.append("turn_ledger_thin")
+    transition_terms = ["坦白", "揭示", "转向", "选择", "修正", "和解", "承担"]
+    if any(term in text for term in transition_terms):
+        score += 2.0
+        reasons.append("turn_ledger_targets_late_turns")
+    if any(risk in schedule["risks"] for risk in ["professional_rule", "special_rule_payoff", "automation_or_delegation", "external_evidence"]):
+        rule_terms = ["规则", "边界", "例外", "限制", "授权", "流程", "制度"]
+        if sum(1 for term in rule_terms if term in text) >= 2:
+            score += 3.0
+            reasons.append("turn_ledger_rule_boundary")
+        else:
+            score -= 2.0
+            reasons.append("turn_ledger_rule_boundary_thin")
+    if any(term in text for term in ["突然", "直接", "立刻坦白", "忽然理解"]):
+        score -= 3.0
+        reasons.append("turn_ledger_abrupt_risk")
+    return score, reasons
+
+
+def _score_episode_information_plan(text, schedule):
+    expected = schedule.get("episode_count")
+    if not expected:
+        return 0.0, []
+    reasons = []
+    hits = _episode_index_hits(text)
+    score = 0.0
+    if hits >= expected:
+        score += 8.0
+        reasons.append("episode_plan_all_episodes")
+    elif hits >= max(1, expected // 2):
+        score += 2.0
+        reasons.append("episode_plan_partial")
+    else:
+        score -= 6.0
+        reasons.append("episode_plan_too_sparse")
+
+    density_terms = ["行动", "场面", "冲突", "选择", "新信息", "后果", "推进", "钩子"]
+    density_hits = sum(1 for term in density_terms if term in text)
+    if density_hits >= 5:
+        score += 5.0
+        reasons.append("episode_plan_has_event_density_contract")
+    else:
+        score -= 3.0
+        reasons.append("episode_plan_density_thin")
+
+    plan_section = _section_between(text, "分集信息量计划", "缺口修复记录")
+    plan_bodies = _episode_bodies(plan_section)
+    if plan_bodies:
+        checkable = sum(1 for _idx, body in plan_bodies[:expected] if len(_alignment_anchor_units(body)) >= 3)
+        if checkable >= max(1, int(expected * 0.7)):
+            score += 4.0
+            reasons.append("episode_plan_has_checkable_anchors")
+        else:
+            score -= 5.0
+            reasons.append("episode_plan_anchors_too_abstract")
+    return score, reasons
+
+
+def _score_risk_fit(text, schedule):
+    score = 0.0
+    reasons = []
+    risks = schedule["risks"]
+    if "long_serial" in risks and all(term in text for term in ["后果", "推进"]):
+        score += 2.0
+        reasons.append("risk_fit_long_serial")
+    if "single_scene_subtext" in risks:
+        if any(term in text for term in ["时序", "动作", "沉默", "视线", "声音"]):
+            score += 3.0
+            reasons.append("risk_fit_single_space")
+        if _has_negative_transfer(text, schedule):
+            score -= 6.0
+            reasons.append("negative_transfer_risk")
+    if "social_misunderstanding" in risks and any(term in text for term in ["误读", "升级", "澄清", "道歉", "修复"]):
+        score += 3.0
+        reasons.append("risk_fit_social_ladder")
+    if any(risk in risks for risk in ["external_evidence", "survival_pressure", "professional_rule", "special_rule_payoff", "automation_or_delegation"]):
+        if any(term in text for term in ["来源", "边界", "限制", "失败风险", "授权", "代价"]):
+            score += 3.0
+            reasons.append("risk_fit_rule_or_evidence_boundary")
+        else:
+            score -= 3.0
+            reasons.append("risk_fit_boundary_thin")
+    return score, reasons
+
+
+def _score_script_surface(script, case, schedule, locked_state=""):
+    score = 0.0
+    reasons = []
+    for heading in ["标题", "具体主题", "人物表", "故事大纲", "分集剧情"]:
+        if heading in script:
+            score += 4.0
+            reasons.append(f"has:{heading}")
+        else:
+            score -= 8.0
+            reasons.append(f"missing:{heading}")
+    for item in case.required_elements:
+        if _required_satisfied(script, item):
+            score += 2.0
+            reasons.append(f"required:{item}")
+        else:
+            score -= 5.0
+            reasons.append(f"missing_required:{item}")
+    if _has_meta_tail(script):
+        score -= 5.0
+        reasons.append("has_meta_tail")
+    if _has_negative_transfer(script, schedule):
+        score -= 6.0
+        reasons.append("negative_transfer_risk")
+    if _has_special_capability_source_missing(script, schedule):
+        score -= 4.0
+        reasons.append("special_capability_source_missing")
+    expected_episodes = schedule.get("episode_count")
+    if expected_episodes:
+        found = _episode_label_count(script)
+        if found >= expected_episodes:
+            score += 6.0
+            reasons.append(f"episode_count_ok:{found}")
+        else:
+            score -= 10.0
+            reasons.append(f"episode_count_short:{found}/{expected_episodes}")
+    density_reasons = _episode_density_reasons(script, schedule)
+    if density_reasons:
+        score -= 5.0 * len(density_reasons)
+        reasons.extend(density_reasons)
+    else:
+        score += 4.0
+        reasons.append("episode_density_surface_ok")
+    plan_alignment_reasons = _episode_plan_alignment_reasons(script, locked_state, schedule)
+    if plan_alignment_reasons:
+        score -= 6.0 * len(plan_alignment_reasons)
+        reasons.extend(plan_alignment_reasons)
+    elif _has_episode_plan(locked_state):
+        score += 4.0
+        reasons.append("episode_plan_alignment_ok")
+    alignment_reasons = _state_alignment_reasons(script, locked_state)
+    if alignment_reasons:
+        score -= 4.0 * len(alignment_reasons)
+        reasons.extend(alignment_reasons)
+    else:
+        score += 3.0
+        reasons.append("locked_state_alignment_ok")
+    ending_reasons = _ending_closure_reasons(script, schedule)
+    if ending_reasons:
+        score -= 7.0 * len(ending_reasons)
+        reasons.extend(ending_reasons)
+    elif expected_episodes:
+        score += 2.0
+        reasons.append("ending_closure_surface_ok")
+    return score, reasons
+
+
+def _needs_repair(script, case, schedule, locked_state=""):
+    reasons = []
+    for heading in ["标题", "具体主题", "人物表", "故事大纲", "分集剧情"]:
+        if heading not in script:
+            reasons.append(f"missing_heading:{heading}")
+    for item in case.required_elements:
+        if not _required_satisfied(script, item):
+            reasons.append(f"missing_required:{item}")
+    lower, upper = _length_bounds(case)
+    zh_chars = _zh_char_count(script)
+    if lower and zh_chars < lower:
+        reasons.append(f"too_short:{zh_chars}")
+    if upper and zh_chars > upper + 60:
+        reasons.append(f"too_long:{zh_chars}")
+    if _has_meta_tail(script):
+        reasons.append("meta_tail")
+    if _has_negative_transfer(script, schedule):
+        reasons.append("negative_transfer_risk")
+    if _has_special_capability_source_missing(script, schedule):
+        reasons.append("special_capability_source_missing")
+    expected_episodes = schedule.get("episode_count")
+    if expected_episodes:
+        found = _episode_label_count(script)
+        if found < expected_episodes:
+            reasons.append(f"episode_count_short:{found}/{expected_episodes}")
+    reasons.extend(_episode_density_reasons(script, schedule))
+    reasons.extend(_episode_plan_alignment_reasons(script, locked_state, schedule))
+    reasons.extend(_state_alignment_reasons(script, locked_state))
+    reasons.extend(_ending_closure_reasons(script, schedule))
+    return bool(reasons), reasons
+
+
+def _repair_decision(script, case, schedule, locked_state=""):
+    _needs, reasons = _needs_repair(script, case, schedule, locked_state)
+    hard_reasons = []
+    soft_reasons = []
+    for reason in reasons:
+        if reason.startswith("missing_required:"):
+            soft_reasons.append(reason)
+        else:
+            hard_reasons.append(reason)
+    return {
+        "repair": bool(hard_reasons),
+        "hard_reasons": hard_reasons,
+        "soft_reasons": soft_reasons,
+    }
+
+
+def _accept_repair(current, candidate, case, schedule, locked_state=""):
+    if not candidate.strip():
+        return False
+    return _hard_constraint_badness(candidate, case, schedule, locked_state) <= _hard_constraint_badness(
+        current,
+        case,
+        schedule,
+        locked_state,
+    )
+
+
+def _hard_constraint_badness(script, case, schedule, locked_state=""):
+    badness = 0
+    for heading in ["标题", "具体主题", "人物表", "故事大纲", "分集剧情"]:
+        if heading not in script:
+            badness += 200
+    lower, upper = _length_bounds(case)
+    zh_chars = _zh_char_count(script)
+    if lower and zh_chars < lower:
+        badness += lower - zh_chars
+    if upper and zh_chars > upper + 60:
+        badness += zh_chars - upper
+    if _has_meta_tail(script):
+        badness += 120
+    if _has_negative_transfer(script, schedule):
+        badness += 160
+    if _has_special_capability_source_missing(script, schedule):
+        badness += 160
+    expected_episodes = schedule.get("episode_count")
+    if expected_episodes:
+        found = _episode_label_count(script)
+        badness += max(0, expected_episodes - found) * 180
+    badness += len(_episode_density_reasons(script, schedule)) * 80
+    badness += len(_episode_plan_alignment_reasons(script, locked_state, schedule)) * 100
+    badness += len(_state_alignment_reasons(script, locked_state)) * 80
+    badness += len(_ending_closure_reasons(script, schedule)) * 160
+    return badness
+
+
+def _episode_density_reasons(script, schedule):
+    expected = schedule.get("episode_count")
+    if not expected:
+        return []
+    segment = _episode_segment(script)
+    bodies = _episode_bodies(segment)
+    if len(bodies) < expected:
+        return []
+    thin = []
+    density_terms = ["但", "却", "发现", "选择", "决定", "承认", "质疑", "后果", "因此", "只好", "转而"]
+    for idx, body in bodies[:expected]:
+        zh_chars = _zh_char_count(body)
+        density_hits = sum(1 for term in density_terms if term in body)
+        if zh_chars < 45 or density_hits < 1:
+            thin.append(idx)
+    if thin:
+        return [f"episode_density_thin:{','.join(str(idx) for idx in thin[:5])}"]
+    return []
+
+
+def _ending_closure_reasons(script, schedule):
+    expected = schedule.get("episode_count")
+    if not expected:
+        return []
+    bodies = dict(_episode_bodies(_episode_segment(script)))
+    final_body = bodies.get(expected, "").strip()
+    if not final_body:
+        return []
+    tail = re.sub(r"[\s`*_#>]+$", "", final_body)
+    if not tail:
+        return []
+    if not re.search(r"[。！？!?…）」』”’]$", tail):
+        return ["ending_maybe_truncated"]
+    return []
+
+
+def _episode_plan_alignment_reasons(script, locked_state, schedule):
+    expected = schedule.get("episode_count")
+    if not expected or not locked_state:
+        return []
+    plan_bodies = _episode_plan_bodies_from_state(locked_state)
+    script_bodies = _episode_bodies(_episode_segment(script))
+    if len(plan_bodies) < expected or len(script_bodies) < expected:
+        return []
+
+    script_by_index = {idx: body for idx, body in script_bodies}
+    drift = []
+    for idx, plan_body in plan_bodies[:expected]:
+        script_body = script_by_index.get(idx, "")
+        if not script_body:
+            continue
+        anchor_units = _alignment_anchor_units(plan_body)
+        if len(anchor_units) < 3:
+            continue
+        anchor_terms = _alignment_terms(plan_body)
+        if len(anchor_terms) < 3:
+            continue
+        script_terms = _alignment_terms(script_body)
+        hits = anchor_terms & script_terms
+        needed = 2 if len(anchor_terms) >= 8 else 1
+        if len(hits) < needed:
+            drift.append(idx)
+    if drift:
+        return [f"episode_plan_drift:{','.join(str(idx) for idx in drift[:5])}"]
+    return []
+
+
+def _has_episode_plan(locked_state):
+    return bool(_episode_plan_bodies_from_state(locked_state))
+
+
+def _episode_plan_bodies_from_state(locked_state):
+    section = _section_between(locked_state, "分集信息量计划", "缺口修复记录")
+    if not section:
+        return []
+    return _episode_bodies(section)
+
+
+def _alignment_anchor_units(text):
+    units = []
+    for raw in re.split(r"[；;，,。.\n/、：:>\-=\(\)（）]+", text):
+        unit = raw.strip()
+        unit = re.sub(r"^第\s*[0-9一二三四五六七八九十]+\s*集", "", unit).strip()
+        if not unit:
+            continue
+        if unit in _GENERIC_ALIGNMENT_TERMS:
+            continue
+        if _zh_char_count(unit) < 3 and len(unit) < 4:
+            continue
+        if not re.search(r"[\u4e00-\u9fffA-Za-z0-9]", unit):
+            continue
+        units.append(unit)
+    return units
+
+
+def _alignment_terms(text):
+    terms = set()
+    for segment in re.findall(r"[\u4e00-\u9fffA-Za-z0-9]+", text):
+        if segment.isdigit():
+            continue
+        if re.fullmatch(r"第?[0-9一二三四五六七八九十]+集?", segment):
+            continue
+        if re.search(r"[\u4e00-\u9fff]", segment):
+            for size in (2, 3, 4):
+                for idx in range(0, max(0, len(segment) - size + 1)):
+                    term = segment[idx : idx + size]
+                    if term not in _GENERIC_ALIGNMENT_TERMS:
+                        terms.add(term)
+        elif len(segment) >= 2 and segment not in _GENERIC_ALIGNMENT_TERMS:
+            terms.add(segment)
+    return terms
+
+
+_GENERIC_ALIGNMENT_TERMS = {
+    "人物",
+    "关系",
+    "动机",
+    "行动",
+    "场面",
+    "冲突",
+    "选择",
+    "新信",
+    "信息",
+    "新信息",
+    "后果",
+    "推进",
+    "下一",
+    "下集",
+    "下一集",
+    "钩子",
+    "转折",
+    "前置",
+    "信号",
+    "犹豫",
+    "代价",
+    "修正",
+    "承接",
+    "具体",
+    "主要",
+    "角色",
+}
+
+
+def _state_alignment_reasons(script, locked_state):
+    if not locked_state:
+        return []
+    names = _character_names_from_state(locked_state)
+    if len(names) < 3:
+        return []
+    hits = sum(1 for name in names if name in script)
+    if hits < max(2, len(names) // 2):
+        return [f"locked_state_character_drift:{hits}/{len(names)}"]
+    return []
+
+
+def _character_names_from_state(state):
+    section = _character_table_section(state) or _section_between(state, "人物表", "关系动机表") or state
+    names = []
+    for line in section.splitlines():
+        name = _character_name_from_line(line)
+        if name:
+            names.append(name)
+    deduped = []
+    for name in names:
+        if name not in deduped:
+            deduped.append(name)
+    return deduped[:8]
+
+
+def _character_table_section(state):
+    pattern = re.compile(
+        r"(?:^|\n)\s*(?:#{1,6}\s*)?(?:\*\*)?人物表(?:\*\*)?[：:]?\s*"
+        r"(.*?)"
+        r"(?=(?:^|\n)\s*(?:#{1,6}\s*)?(?:\*\*)?"
+        r"(?:关系动机表|修订大纲|故事大纲|转折账本|证据规则道具账本|分集信息量计划|缺口修复记录)"
+        r"(?:\*\*)?[：:]?|$)",
+        flags=re.S,
+    )
+    match = pattern.search(state)
+    return match.group(1).strip() if match else ""
+
+
+def _character_name_from_line(line):
+    line = str(line).strip()
+    if not line:
+        return ""
+    line = re.sub(r"^\s*#{1,6}\s*", "", line).strip()
+    line = re.sub(r"^\s*(?:[-*+]\s*)", "", line).strip()
+    line = re.sub(r"^\s*(?:[0-9]+|[一二三四五六七八九十]+)[\.、)）]\s*", "", line).strip()
+
+    labeled = re.match(r"^(?:人物|角色)\s*[0-9一二三四五六七八九十]+[：:]\s*(.+)$", line)
+    if labeled:
+        return _normalize_character_name(labeled.group(1))
+
+    bold = re.match(r"^\*\*\s*([^*\n：:]{1,30})\s*\*\*\s*(?:[：:]|$)", line)
+    if bold:
+        return _normalize_character_name(bold.group(1))
+
+    colon = re.match(r"^([^：:\n]{1,30})[：:]", line)
+    if colon:
+        return _normalize_character_name(colon.group(1))
+
+    bare = re.match(
+        r"^([\u4e00-\u9fffA-Za-z][\u4e00-\u9fffA-Za-z0-9·]{1,12}"
+        r"(?:[（(][^）)]{1,20}[）)])?)$",
+        line,
+    )
+    if bare:
+        return _normalize_character_name(bare.group(1))
+    return ""
+
+
+def _normalize_character_name(raw):
+    name = str(raw).strip().strip("*`[] ")
+    name = re.sub(r"^(?:[0-9]+|[一二三四五六七八九十]+)[\.、)）]\s*", "", name).strip()
+    name = re.sub(r"[（(].*?[）)]", "", name).strip()
+    name = re.split(r"[=＝/；;，,\s]", name, maxsplit=1)[0].strip("：:-—")
+    if not _is_character_name_candidate(name):
+        return ""
+    return name
+
+
+def _is_character_name_candidate(name):
+    if not name:
+        return False
+    if name in _CHARACTER_FIELD_LABELS:
+        return False
+    if re.fullmatch(r"第?[0-9一二三四五六七八九十]+集?", name):
+        return False
+    if len(name) < 2 or len(name) > 12:
+        return False
+    if not re.search(r"[\u4e00-\u9fffA-Za-z]", name):
+        return False
+    return True
+
+
+_CHARACTER_FIELD_LABELS = {
+    "人物",
+    "角色",
+    "人物表",
+    "主要人物",
+    "身份",
+    "职业",
+    "关系",
+    "与他人关系",
+    "目标",
+    "外在目标",
+    "动机",
+    "内在",
+    "内在欲望",
+    "内在恐惧",
+    "内在欲望或恐惧",
+    "欲望",
+    "恐惧",
+    "秘密",
+    "误解",
+    "隐瞒",
+    "隐瞒或误解",
+    "性格",
+    "性格矛盾",
+    "预期转变",
+    "转变",
+    "触发",
+    "代价",
+    "选择",
+    "功能",
+    "功能原因",
+    "姓名",
+    "关系动机表",
+    "修订大纲",
+    "故事大纲",
+    "转折账本",
+    "证据规则道具账本",
+    "分集信息量计划",
+    "缺口修复记录",
+}
+
+
+def _risk_route_guidance(risks):
+    guidance = ["通用质量门：人物动机、关系代价、转变凭证、规则来源不能缺席"]
+    if "long_serial" in risks:
+        guidance.append("长剧本要有集间因果递进：每集带来新压力、新信息或新选择")
+    if any(risk in risks for risk in ["external_evidence", "survival_pressure", "professional_rule"]):
+        guidance.append("外部证据、专业流程或生存压力可以进入核心因果，但必须前置来源和限制")
+    else:
+        guidance.append("不需要外部证据的题目，禁止把调查捷径或权限突破当核心解法")
+    if "single_scene_subtext" in risks:
+        guidance.append("固定空间用物件、沉默、视线、声音和动作时序推进，不靠外部调查")
+    if "social_misunderstanding" in risks:
+        guidance.append("误会按触发-误读-升级-澄清-规则更新推进")
+    if "special_rule_payoff" in risks:
+        guidance.append("特殊规则要有边界、代价和回收")
+    if "automation_or_delegation" in risks:
+        guidance.append("外部代理或委托动作要有授权边界、误读链条和最终责任归属")
+    return "；".join(guidance)
+
+
+def _state_draft_guidance(case):
+    count = _episode_count(case)
+    if count and count >= 8:
+        return "结构要求：人物表和故事大纲要足以支撑长线剧情，分集剧情承接锁定状态并持续推进。"
+    return "结构要求：人物表、故事大纲和正文必须互相一致，避免临时改主线。"
+
+
+def _episode_outline_guidance(case):
+    count = _episode_count(case)
+    if not count:
+        return "剧集约束：按用户要求安排分集。"
+    return f"剧集约束：大纲候选必须规划第1集至第{count}集的因果推进。"
+
+
+def _episode_draft_guidance(case):
+    count = _episode_count(case)
+    if not count:
+        return "分集要求：按用户要求安排分集。"
+    return f"分集要求：分集剧情必须包含第1集到第{count}集，共{count}集；每集不能只写一句梗概。"
+
+
+def _has_negative_transfer(text, schedule):
+    if any(
+        risk in schedule["risks"]
+        for risk in ["external_evidence", "survival_pressure", "professional_rule", "social_misunderstanding"]
+    ):
+        return False
+    risky_patterns = [
+        "权限突破",
+        "外部调查",
+        "设备记录",
+        "数据凭证",
+        "定位记录",
+        "影像记录",
+    ]
+    return any(term in text for term in risky_patterns)
+
+
+def _has_special_capability_source_missing(text, schedule):
+    risks = schedule["risks"]
+    source_terms = [
+        "来源",
+        "依据",
+        "训练",
+        "学习",
+        "历史",
+        "授权",
+        "同意",
+        "规则",
+        "边界",
+        "限制",
+        "代价",
+        "报告",
+        "认证",
+        "同步",
+        "前置",
+        "只能",
+        "不能",
+        "失败风险",
+    ]
+    capability_risk = any(
+        risk in risks
+        for risk in ["external_evidence", "professional_rule", "special_rule_payoff", "automation_or_delegation"]
+    )
+    if not capability_risk:
+        return False
+    return not any(term in text for term in source_terms)
+
+
+def _risk_profile(case):
+    text = " ".join([case.genre, case.theme, case.user_prompt, " ".join(case.required_elements)])
+    risks = []
+    if _has_any(text, ["单一场景", "同一场景", "固定场景", "场景限制", "始终限制", "限制在"]):
+        risks.append("single_scene_subtext")
+    if _has_any(text, ["求生", "生存", "脱险", "脱困", "救援", "被困", "有限资源", "身体压力"]):
+        risks.append("survival_pressure")
+    if _has_any(text, ["外部证据", "专业", "工具", "设备", "系统", "数据", "自动", "权限", "记录"]):
+        risks.append("external_evidence")
+    if _has_any(text, ["专业规则", "事实规则", "安全规则", "物理限制", "职业流程"]):
+        risks.append("professional_rule")
+    if _has_any(text, ["误会", "误读", "冷落", "沟通", "社交", "连续制造", "关系升级"]):
+        risks.append("social_misunderstanding")
+    if _has_any(text, ["特殊规则", "超现实", "规则反转", "能力边界", "代价回收"]):
+        risks.append("special_rule_payoff")
+    if _has_any(text, ["自动", "自主", "代办", "代理", "委托", "替人决定"]):
+        risks.append("automation_or_delegation")
+    return risks or ["general_character_causality"]
+
+
+def _has_any(text, terms):
+    return any(term in text for term in terms)
+
+
+def _required_satisfied(text, item):
+    if not item:
+        return True
+    if item in text:
+        return True
+    chunks = _semantic_chunks(item)
+    if not chunks:
+        return False
+    hits = sum(1 for chunk in chunks if _token_hit(text, chunk))
+    needed = max(1, min(4, (len(chunks) + 2) // 3))
+    return hits >= needed
+
+
+def _token_hit(text, chunk):
+    return chunk in text
+
+
+def _semantic_chunks(item):
+    item = re.sub(r"[^\u4e00-\u9fffA-Za-z0-9]", "", str(item))
+    if len(item) <= 2:
+        return [item] if item else []
+    if len(item) <= 4:
+        return [item[:2], item[-2:]]
+    grams = {item[idx : idx + 2] for idx in range(0, len(item) - 1)}
+    grams.update(item[idx : idx + 3] for idx in range(0, len(item) - 2))
+    return sorted(gram for gram in grams if gram)
+
+
+def _extract_tag(text, tag):
+    match = re.search(rf"<{tag}>\s*(.*?)\s*</{tag}>", text, flags=re.S)
+    if match:
+        return match.group(1).strip()
+    return ""
+
+
+def _section_between(text, start, end):
+    pattern = re.compile(rf"{re.escape(start)}[：:]?\s*(.*?)(?:\n\s*{re.escape(end)}[：:]|$)", flags=re.S)
+    match = pattern.search(text)
+    if match:
+        return match.group(1).strip()
+    return ""
+
+
+def _length_bounds(case):
+    raw = str(case.constraints.get("length_zh_chars", ""))
+    if "-" not in raw:
+        return None, None
+    left, right = raw.split("-", 1)
+    try:
+        return int(left), int(right)
+    except ValueError:
+        return None, None
+
+
+def _episode_count(case):
+    raw = str(case.constraints.get("episode_count", "")).strip()
+    if not raw:
+        return None
+    try:
+        count = int(raw)
+    except ValueError:
+        return None
+    return count if count > 0 else None
+
+
+def _episode_index_hits(text):
+    labels = set()
+    for match in re.finditer(r"第\s*([0-9一二三四五六七八九十]+)\s*集", text):
+        labels.add(_normalize_episode_number(match.group(1)))
+    return len(labels)
+
+
+def _episode_label_count(text):
+    segment = _episode_segment(text)
+    labels = _line_episode_labels(segment)
+    if labels:
+        return len(labels)
+    labels = set()
+    for match in re.finditer(r"第\s*([0-9一二三四五六七八九十]+)\s*集", text):
+        labels.add(_normalize_episode_number(match.group(1)))
+    return len(labels)
+
+
+def _episode_segment(text):
+    marker = text.find("分集剧情")
+    if marker >= 0:
+        return text[marker:]
+    return text
+
+
+def _line_episode_labels(text):
+    labels = set()
+    pattern = re.compile(
+        r"(?:^|\n)\s*(?:#{1,6}\s*)?(?:[-*]\s*)?(?:\*\*)?"
+        r"第\s*([0-9一二三四五六七八九十]+)\s*集"
+    )
+    for match in pattern.finditer(text):
+        labels.add(_normalize_episode_number(match.group(1)))
+    return labels
+
+
+def _episode_bodies(text):
+    pattern = re.compile(
+        r"(?:^|\n)\s*(?:#{1,6}\s*)?(?:[-*]\s*)?(?:\*\*)?"
+        r"第\s*([0-9一二三四五六七八九十]+)\s*集[^\n：:]*[：:]?"
+    )
+    matches = list(pattern.finditer(text))
+    bodies = []
+    for idx, match in enumerate(matches):
+        start = match.end()
+        end = matches[idx + 1].start() if idx + 1 < len(matches) else len(text)
+        bodies.append((_normalize_episode_number(match.group(1)), text[start:end].strip()))
+    return bodies
+
+
+def _normalize_episode_number(raw):
+    raw = str(raw).strip()
+    if raw.isdigit():
+        return int(raw)
+    numerals = {
+        "一": 1,
+        "二": 2,
+        "三": 3,
+        "四": 4,
+        "五": 5,
+        "六": 6,
+        "七": 7,
+        "八": 8,
+        "九": 9,
+        "十": 10,
+    }
+    if raw == "十":
+        return 10
+    if raw.startswith("十") and len(raw) == 2:
+        return 10 + numerals.get(raw[1], 0)
+    if raw.endswith("十") and len(raw) == 2:
+        return numerals.get(raw[0], 0) * 10
+    if "十" in raw:
+        left, right = raw.split("十", 1)
+        return numerals.get(left, 1) * 10 + numerals.get(right, 0)
+    return numerals.get(raw, -1)
+
+
+def _ensure_title_heading(text):
+    stripped = text.strip()
+    if _has_title_heading(stripped):
+        return stripped, False
+    first_line = stripped.splitlines()[0].strip() if stripped else ""
+    title = ""
+    match = re.search(r"《[^》]{1,60}》", first_line)
+    if match:
+        title = match.group(0)
+    elif first_line:
+        title = re.sub(r"^[#\s]*", "", first_line)
+        title = re.sub(r"^(?:最终稿|剧本|短剧)\s*[：:]\s*", "", title).strip()
+        title = title[:60]
+    if not title:
+        title = "未命名"
+    return f"## 标题\n{title}\n\n{stripped}", True
+
+
+def _has_title_heading(text):
+    return bool(re.search(r"(?:^|\n)\s*(?:#{1,6}\s*)?标题\s*(?:\n|[:：])", text))
+
+
+def _strip_meta_tail(text):
+    patterns = [
+        r"\n\s*字数统计[:：].*$",
+        r"\n\s*完成说明[:：].*$",
+        r"\n\s*原词清单[:：].*$",
+        r"\n\s*以上.*$",
+    ]
+    stripped = text.strip()
+    for pattern in patterns:
+        stripped = re.sub(pattern, "", stripped, flags=re.S)
+    return stripped.strip()
+
+
+def _strip_episode_section(text):
+    return re.sub(r"\n\s*(?:#{1,6}\s*)?分集剧情.*$", "", text.strip(), flags=re.S).strip()
+
+
+def _assemble_episode_rollout_script(header, episode_texts):
+    clean_header = _strip_episode_section(header).strip()
+    episodes = [episode.strip() for episode in episode_texts if episode.strip()]
+    return f"{clean_header}\n\n## 分集剧情\n" + "\n\n".join(episodes)
+
+
+def _ensure_episode_heading(episode_index, text):
+    text = text.strip()
+    extracted = _extract_episode_text(text, episode_index)
+    if extracted:
+        text = extracted
+    if re.match(
+        rf"^\s*(?:#{{1,6}}\s*)?(?:[-*]\s*)?(?:\*\*)?第\s*{episode_index}\s*集",
+        text,
+    ):
+        return text.strip()
+    return f"第{episode_index}集：{text}".strip()
+
+
+def _extract_episode_text(text, episode_index):
+    pattern = re.compile(
+        r"(?:^|\n)\s*(?:#{1,6}\s*)?(?:[-*]\s*)?(?:\*\*)?"
+        r"第\s*([0-9一二三四五六七八九十]+)\s*集[^\n：:]*[：:]?"
+    )
+    matches = list(pattern.finditer(text))
+    for idx, match in enumerate(matches):
+        if _normalize_episode_number(match.group(1)) != episode_index:
+            continue
+        end = matches[idx + 1].start() if idx + 1 < len(matches) else len(text)
+        return text[match.start() : end].strip()
+    return ""
+
+
+def _extract_batch_episode_texts(text, batch_indices):
+    episodes = {}
+    for episode_index in batch_indices:
+        extracted = _extract_episode_text(text, episode_index)
+        if extracted:
+            episodes[episode_index] = extracted
+    return episodes
+
+
+def _episode_memory(episode_index, episode):
+    compact = re.sub(r"\s+", " ", episode).strip()
+    if len(compact) > 180:
+        compact = compact[:180] + "..."
+    return f"第{episode_index}集摘要：{compact}"
+
+
+def _has_meta_tail(text):
+    tail = text[-240:]
+    return any(term in tail for term in ["字数统计", "完成说明", "原词清单", "以上就是", "希望这个"])
+
+
+def _zh_char_count(text):
+    return len(re.findall(r"[\u4e00-\u9fff]", text))
+
+
+def _preview(text, limit=420):
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= limit:
+        return text
+    return text[:limit] + "..."

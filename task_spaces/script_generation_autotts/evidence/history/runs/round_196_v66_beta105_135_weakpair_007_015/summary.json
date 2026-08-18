@@ -1,0 +1,56 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v66",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_196_v66_beta105_135_weakpair_007_015/candidate_reflective_blueprint_v66_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    1.05,
+    1.35
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 4,
+  "mean_quality": 62.75,
+  "mean_quality_valid_judges": 83.66666666666667,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 1,
+  "production_tokens": 35093,
+  "judge_tokens": 12268,
+  "direct_baseline_tokens": 35093,
+  "penalty_weight": 2.0,
+  "utility": 62.75,
+  "by_beta": {
+    "1.05": {
+      "case_count": 2,
+      "mean_quality": 42.5,
+      "mean_quality_valid_judges": 85.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 1,
+      "production_tokens": 10989,
+      "judge_tokens": 7656,
+      "utility": 42.5
+    },
+    "1.35": {
+      "case_count": 2,
+      "mean_quality": 83.0,
+      "mean_quality_valid_judges": 83.0,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 24104,
+      "judge_tokens": 4612,
+      "utility": 83.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_015",
+    "beta": 1.35,
+    "overall_score": 88.0,
+    "production_tokens": 13575,
+    "script_preview": "# 标题\nAI之笔\n\n# 具体主题\nAI生成作品的署名权争议——法院在工具性与创造性之间寻找边界，判定深度修改能否赋予人类作者署名资格。\n\n# 人物表\n- 赵明远：青年画师，使用AI生成底稿后历经73次手绘修改创作出《黎明》。他坚信艺术意志应获署名权，愿意为创作尊严而战。\n- 林雪：资深艺术评论家，认为AI作品署名会混淆原创价值。她主张只有纯手工创作才配获奖，但内心承认AI辅助的边界模糊。\n- 王法官：知识产权庭法官，冷静理性，关注举证细节。致力于在技术与艺术之间寻求折中判决，维护行业公信力。\n\n# 故事大纲\n赵明远用AI生成草图后，经73次修改完成《黎明》并获奖。林雪举报作品非纯手工，主办方取消奖项。赵明远诉至法院，要求恢复署名。庭审中双方围绕AI原始输出与修改记录展开激烈辩论。法官调取逐帧修改数据，确认实质修改幅度达70%，并结合赵明远一贯个人风格证据，最终判决：赵明远可署名，但必须标注“AI辅助创作”，双方均部分接受。\n\n# 分集剧情\n\n## 第一场：开庭争锋\n法庭内，赵明远陈述创作过程：“我用AI生成草图只用了十分钟，但之后用画笔修改了七十三个小时，每一笔都是我的选择。”他提交"
+  },
+  "issue_histogram": {
+    "critical": 1,
+    "minor": 4,
+    "major": 1
+  }
+}

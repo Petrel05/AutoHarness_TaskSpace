@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v44",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_116_candidate_v44_eval_001_repeats3/candidate_reflective_blueprint_v44_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 51.333333333333336,
+  "mean_quality_valid_judges": 77.0,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 1,
+  "production_tokens": 11208,
+  "judge_tokens": 10001,
+  "direct_baseline_tokens": 11208,
+  "penalty_weight": 2.0,
+  "utility": 51.333333333333336,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 51.333333333333336,
+      "mean_quality_valid_judges": 77.0,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 1,
+      "production_tokens": 11208,
+      "judge_tokens": 10001,
+      "utility": 51.333333333333336
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 82.0,
+    "production_tokens": 6513,
+    "script_preview": "标题：午夜订单\n\n具体主题：一个便利店夜班店员，因每日午夜的匿名订单陷入猜疑与追查，最终发现订单背后是一位失智老人对亡妻的执念。悬念来自日常的异常，误导来自表面的黑衣过客，真相则藏在被忽略的细节里。\n\n人物表：\n- 小陈：25岁，便利店夜班店员，经济窘迫，好奇心强，责任心重。\n- 张伯：70岁，独居老人，患有阿尔茨海默症，每晚坚持用白糖水与火柴祭奠亡妻。\n- 王姐：40岁，便利店店长，熟悉常客，性格务实，言语简洁。\n- 黑衣男：30岁，隔壁酒吧熟客，每晚午夜路过便利店，与小陈的追查产生偶然交叉。\n\n故事大纲：小陈发现每日午夜12点整打印出一份固定订单——白糖、火柴、矿泉水，货品总在无人取货的情况下消失，现金却如数出现在收银台。他怀疑有恶作剧或盗贼，锁定每天午夜空手进店的黑衣男子为嫌疑人。跟踪后发现对方只是醉汉，订单却仍在出现。小陈询问店长，得知张伯曾长期订同一组合，张伯已三个月未露面。小陈上门探访，发现张伯每晚用手机下单，并以幻觉中亡妻的仪式为动力取货。真相揭开后，小陈主动接替送单，在午夜的便利店外见证了一场无声的道别。\n\n分集剧情：\n1. 午夜12点，订单打印机突然响起，刺耳声划破寂"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 5,
+    "critical": 1
+  }
+}

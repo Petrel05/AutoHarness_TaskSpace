@@ -1,0 +1,51 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v15_final_state_schedule",
+    "script_path": "runs/long30_v15_script028b_blizzard_llm_semantic_ledger/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 0.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1335,
+      "completion_tokens": 361,
+      "total_tokens": 1696
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {
+        "task_following": 0.0,
+        "logic_causality": 0.0,
+        "theme_depth": 0.0,
+        "character_depth": 0.0,
+        "twist_suspense": 0.0,
+        "structure_completeness": 0.0,
+        "dialogue_scene": 0.0,
+        "originality": 0.0
+      },
+      "constraint_check": {
+        "format_complete": false,
+        "length_ok": false,
+        "required_elements_ok": false,
+        "notes": "提交剧本为空，未满足任何硬约束，未提供任何输出内容。"
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "全篇",
+          "description": "提交内容完全空白，没有标题、主题、人物表、大纲或任何分集剧情。",
+          "suggestion": "请提供完整的剧本内容，严格按要求的输出格式生成30集都市暴雪求生短剧。"
+        }
+      ],
+      "revision_advice": [
+        "提供完整的标题、具体主题、人物表（5-8人）、故事大纲和30集分集剧情。",
+        "确保暴雪环境、资源冲突、人物选择与社区秩序逐集递进，包含所有必备元素。",
+        "检查输出格式和硬约束，确保提交的是完整的剧本而非空文本。"
+      ],
+      "scoring_rationale": "提交文本为空，所有维度无评价基础，人物、主题、逻辑、结构、对白等均缺失，硬约束全部未满足，评分归零。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 0,\n  \"dimension_scores\": {\"task_following\":0,\"logic_causality\":0,\"theme_depth\":0,\"character_depth\":0,\"twist_suspense\":0,\"structure_completeness\":0,\"dialogue_scene\":0,\"originality\":0},\n  \"constraint_check\": {\"format_complete\": false, \"length_ok\": false, \"required_elements_ok\": false, \"notes\": \"提交剧本为空，未满足任何硬约束，未提供任何输出内容。\"},\n  \"strengths\": [],\n  \"issues\": [{\"severity\":\"critical\",\"location\":\"全篇\",\"description\":\"提交内容完全空白，没有标题、主题、人物表、大纲或任何分集剧情。\",\"suggestion\":\"请提供完整的剧本内容，严格按要求的输出格式生成30集都市暴雪求生短剧。\"}],\n  \"revision_advice\": [\"提供完整的标题、具体主题、人物表（5-8人）、故事大纲和30集分集剧情。\",\"确保暴雪环境、资源冲突、人物选择与社区秩序逐集递进，包含所有必备元素。\",\"检查输出格式和硬约束，确保提交的是完整的剧本而非空文本。\"],\n  \"scoring_rationale\": \"提交文本为空，所有维度无评价基础，人物、主题、逻辑、结构、对白等均缺失，硬约束全部未满足，评分归零。\"\n}"
+  }
+]

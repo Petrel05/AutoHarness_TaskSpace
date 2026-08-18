@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v48",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_138_candidate_v48_script019_repeats2/candidate_reflective_blueprint_v48_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 2,
+  "record_count": 2,
+  "mean_quality": 81.0,
+  "mean_quality_valid_judges": 81.0,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 7744,
+  "judge_tokens": 7516,
+  "direct_baseline_tokens": 7744,
+  "penalty_weight": 2.0,
+  "utility": 81.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 81.0,
+      "mean_quality_valid_judges": 81.0,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 7744,
+      "judge_tokens": 7516,
+      "utility": 81.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "overall_score": 84.0,
+    "production_tokens": 5458,
+    "script_preview": "# 标题：道歉宝典\n\n## 具体主题\n讽刺公司公关AI无论遇到什么危机都只会生成道歉声明，揭露企业用技术掩饰不作为的荒诞。\n\n## 人物表\n- 张总：美味佳食品公司CEO，唯利是图，只求快速平息舆论。\n- 李姐：公关总监，坚持真诚沟通，却被张总压制。\n- 小王：AI开发工程师，对自创的“道歉宝”盲目自信。\n- 小赵：调查记者，嗅觉敏锐，专挖企业黑幕。\n\n## 故事大纲\n美味佳泡面被爆致癌物超标，张总立刻启用AI“道歉宝”自动生成道歉声明。AI只会换词道歉，李姐反对无效。记者小赵发现话术雷同，深入调查。张总让AI升级话术库，但本质不变。小赵挖出公司早有预警却隐瞒，李姐辞职。最终AI提前发布空洞道歉，股价崩盘。张总被撤职，AI被弃用。\n\n## 分集剧情\n\n**第一场：危机降临**\n美味佳公司会议室，张总猛拍桌子：“泡面检测超标？马上道歉！”李姐递上写好的稿：“真诚承认错误，公布整改方案。”张总摆手：“太慢！用道歉宝！”小王得意展示AI界面：“已生成80种道歉模板，一键发布。每分钟可发三条，自动适配平台。”李姐急道：“机器道歉能掩盖问题吗？网友不是傻子！”张总冷笑：“只要够快，网友很快忘。热"
+  },
+  "issue_histogram": {
+    "minor": 3,
+    "major": 2
+  }
+}

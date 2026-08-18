@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v68",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_180_v68_script020_post_repair_topup/candidate_reflective_blueprint_v68_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 82.0,
+  "mean_quality_valid_judges": 82.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 10362,
+  "judge_tokens": 2448,
+  "direct_baseline_tokens": 10362,
+  "penalty_weight": 2.0,
+  "utility": 82.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 82.0,
+      "mean_quality_valid_judges": 82.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 10362,
+      "judge_tokens": 2448,
+      "utility": 82.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 82.0,
+    "production_tokens": 10362,
+    "script_preview": "# 标题\n窃梦之药\n\n# 具体主题\n当安眠药能让你拥有最想要的梦境，却以偷窃你最珍贵的记忆为代价——你会选择清醒的痛苦，还是虚幻的圆满？\n\n# 人物表\n程远 - 28岁，程序员，因长期失眠和现实挫败感从黑市购买“梦忆丸”。\n李姐 - 32岁，地下销售者，冷淡寡言，自己也在服药。\n医生 - 中年神经内科医生，替程远做检查，发现记忆异常。\n\n# 故事大纲\n程远因失眠服下“梦忆丸”，每次做完美梦后丢失一段记忆。他在追查中发现自己曾是这种药的开发者，却因试用而遗忘一切。面对记忆消失与戒断痛苦，他最终做出选择，结局悬而未决。\n\n# 分集剧情\n第一段：深夜，程远盯着崩溃的代码，怒火中烧。他吞下李姐给的白色药片，瞬间坠入梦境——他成功发布爆款游戏，被同行称赞，前女友流泪回到身边。黎明醒来，他嘴角带笑，却发现记事本上“母亲生日”的提醒毫无印象。他去洗手间，看到脸上有新刮的胡渣，却不记得自己何时刮过。他试图回忆昨夜梦境，却发现连梦中的脸都已模糊，只剩一丝满足感。\n\n第二段：程远翻遍手机相册，发现大量陌生合照：他和一群人在KTV大笑，和一个女孩牵手走在海边。他打电话问朋友，朋友笑他“上周聚会你喝吐了都忘啦"
+  },
+  "issue_histogram": {
+    "minor": 3
+  }
+}

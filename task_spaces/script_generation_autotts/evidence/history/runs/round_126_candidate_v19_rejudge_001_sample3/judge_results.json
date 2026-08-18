@@ -1,0 +1,179 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_126_candidate_v19_rejudge_001_sample3/scripts/script_001_beta_0p5_sample_01.md",
+    "overall_score": 72.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1909,
+      "completion_tokens": 1736,
+      "total_tokens": 3645
+    },
+    "judge": {
+      "overall_score": 72.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 65.0,
+        "theme_depth": 70.0,
+        "character_depth": 68.0,
+        "twist_suspense": 66.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 70.0,
+        "originality": 72.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "长度符合要求，必备元素齐全，输出格式完整。"
+      },
+      "strengths": [
+        "结构层次清晰，从引子到余韵收束完整，符合微电影规范。",
+        "利用便利店午夜订单营造悬念，初始设定有一定新意。",
+        "谎言保护真相的核心反转在情感层面具备感染力。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "真相反转与余韵收束",
+          "description": "林姐通过订单确认陈立安全的逻辑牵强，煎蛋代码‘不能多不能少’的解释缺乏前期铺垫，显得突然。",
+          "suggestion": "在前文通过对话或细节暗示煎蛋数量与安全信号的联系，让反转合理。"
+        },
+        {
+          "severity": "major",
+          "location": "人物深度：小周与林姐",
+          "description": "小周完全沦为工具人，其母亲住院的背景未与主线交织；林姐的动机未充分展开，行为说服力不足。",
+          "suggestion": "赋予小周知情或半知情的立场，增加他与林姐的秘密互动；补充林姐被迫隐瞒的处境细节。"
+        },
+        {
+          "severity": "minor",
+          "location": "冲突升级：质问小周场景",
+          "description": "陈立当面质问时，小周沉默离开，缺乏戏剧张力，未能展现双方的内心冲突。",
+          "suggestion": "让小周在压力下透露部分线索，或表现出挣扎，增强场景可看性。"
+        }
+      ],
+      "revision_advice": [
+        "提前在备注、对话或监控中埋下‘数量代码’的伏笔，让结尾揭示有迹可循。",
+        "增加一场林姐视角的戏，解释她选择匿名订单而非直接沟通的苦衷。",
+        "将小周塑造为知晓部分真相的协助者，在被怀疑时与陈立产生更有深度的对峙。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，但核心反转的逻辑支撑不足，部分人物扁平，导致整体悬疑与情感力度下降，属于合格但需打磨的剧本。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 72,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 65,\n    \"theme_depth\": 70,\n    \"character_depth\": 68,\n    \"twist_suspense\": 66,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 70,\n    \"originality\": 72\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"长度符合要求，必备元素齐全，输出格式完整。\"\n  },\n  \"strengths\": [\n    \"结构层次清晰，从引子到余韵收束完整，符合微电影规范。\",\n    \"利用便利店午夜订单营造悬念，初始设定有一定新意。\",\n    \"谎言保护真相的核心反转在情感层面具备感染力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"真相反转与余韵收束\",\n      \"description\": \"林姐通过订单确认陈立安全的逻辑牵强，煎蛋代码‘不能多不能少’的解释缺乏前期铺垫，显得突然。\",\n      \"suggestion\": \"在前文通过对话或细节暗示煎蛋数量与安全信号的联系，让反转合理。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"人物深度：小周与林姐\",\n      \"description\": \"小周完全沦为工具人，其母亲住院的背景未与主线交织；林姐的动机未充分展开，行为说服力不足。\",\n      \"suggestion\": \"赋予小周知情或半知情的立场，增加他与林姐的秘密互动；补充林姐被迫隐瞒的处境细节。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"冲突升级：质问小周场景\",\n      \"description\": \"陈立当面质问时，小周沉默离开，缺乏戏剧张力，未能展现双方的内心冲突。\",\n      \"suggestion\": \"让小周在压力下透露部分线索，或表现出挣扎，增强场景可看性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"提前在备注、对话或监控中埋下‘数量代码’的伏笔，让结尾揭示有迹可循。\",\n    \"增加一场林姐视角的戏，解释她选择匿名订单而非直接沟通的苦衷。\",\n    \"将小周塑造为知晓部分真相的协助者，在被怀疑时与陈立产生更有深度的对峙。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，但核心反转的逻辑支撑不足，部分人物扁平，导致整体悬疑与情感力度下降，属于合格但需打磨的剧本。\"\n}"
+  },
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_126_candidate_v19_rejudge_001_sample3/scripts/script_001_beta_0p5_sample_02.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2061,
+      "completion_tokens": 2229,
+      "total_tokens": 4290
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 80.0,
+        "theme_depth": 85.0,
+        "character_depth": 85.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "长度约1100字，包含所有必需元素，格式完整。"
+      },
+      "strengths": [
+        "悬念与温情反转结合自然，母亲训练听障女儿的真相既意外又合理。",
+        "场景细节丰富，如订单提示音、监控画面、纸条留言，画面感强。",
+        "人物设计有层次：林叔的焦虑、小陈的细腻、李姐的隐忍均推动情节。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "订单谜团解释（第一段、第五段）",
+          "description": "订单无人取导致店主损失，但李姐称已付款无损失，平台退款规则未说明，逻辑断层。",
+          "suggestion": "明确设定：密码输错多次则订单锁定且付款不退，或店家有“预下不取”罚款，使林叔损失成立。"
+        }
+      ],
+      "revision_advice": [
+        "补充平台订单规则，让李姐每次重下单都产生成本，避免财务矛盾。",
+        "增强林叔对损失的焦虑描写，如用具体金额和平台处罚加深动机。",
+        "在小陈查访中加入监控、订单记录等线索，让真相揭晓更细致。"
+      ],
+      "scoring_rationale": "剧本完整满足任务要求，主题与反转出色。主要扣分在订单损失逻辑未闭环，影响推理严密性，其他维度均衡。综合评分87。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 80,\n    \"theme_depth\": 85,\n    \"character_depth\": 85,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"长度约1100字，包含所有必需元素，格式完整。\"\n  },\n  \"strengths\": [\n    \"悬念与温情反转结合自然，母亲训练听障女儿的真相既意外又合理。\",\n    \"场景细节丰富，如订单提示音、监控画面、纸条留言，画面感强。\",\n    \"人物设计有层次：林叔的焦虑、小陈的细腻、李姐的隐忍均推动情节。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"订单谜团解释（第一段、第五段）\",\n      \"description\": \"订单无人取导致店主损失，但李姐称已付款无损失，平台退款规则未说明，逻辑断层。\",\n      \"suggestion\": \"明确设定：密码输错多次则订单锁定且付款不退，或店家有“预下不取”罚款，使林叔损失成立。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充平台订单规则，让李姐每次重下单都产生成本，避免财务矛盾。\",\n    \"增强林叔对损失的焦虑描写，如用具体金额和平台处罚加深动机。\",\n    \"在小陈查访中加入监控、订单记录等线索，让真相揭晓更细致。\"\n  ],\n  \"scoring_rationale\": \"剧本完整满足任务要求，主题与反转出色。主要扣分在订单损失逻辑未闭环，影响推理严密性，其他维度均衡。综合评分87。\"\n}"
+  },
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_126_candidate_v19_rejudge_001_sample3/scripts/script_001_beta_0p5_sample_03.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1787,
+      "completion_tokens": 1289,
+      "total_tokens": 3076
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 75.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "满足全部硬约束，格式、长度、元素均符合。"
+      },
+      "strengths": [
+        "心理动机真实，林姐的逃避现实与结局呼应，主题不流于表面。",
+        "误导线索引出前夫嫌疑，与梦游真相的反转铺垫合理，悬念保持到尾。",
+        "结构紧凑，分集推进有层次，从怀疑到揭露过程清晰。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "整体对白和场景描写",
+          "description": "剧本以叙述为主，缺少关键对话展开，场面调度和人物互动不够具体，可拍性受影响。",
+          "suggestion": "在仓库对峙、陈宇辞职等场景加入具张力对话，增强镜头感。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表与剧情衔接",
+          "description": "老周在第三集后消失，其提供线索后功能结束，略显工具化。",
+          "suggestion": "在结尾给老周一个简短镜头（如他点蜡烛），强化线索人物的贯穿感。"
+        }
+      ],
+      "revision_advice": [
+        "增加至少两场核心对话戏，如林姐质问陈宇、陈宇揭穿真相，用对白代替旁叙。",
+        "在前史铺垫中暗示林姐童年与蜡烛关联，避免结尾说明过于突兀。",
+        "考虑让老周在第四集稍作参与，避免人物功能性过强。"
+      ],
+      "scoring_rationale": "任务遵循度优秀，情节因果清晰，转折合理，主题有心理层次。人物立体度与对白可拍性稍弱，但结构完整。整体属良好剧本，少量改进后更具影像化潜力。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 75,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"满足全部硬约束，格式、长度、元素均符合。\"\n  },\n  \"strengths\": [\n    \"心理动机真实，林姐的逃避现实与结局呼应，主题不流于表面。\",\n    \"误导线索引出前夫嫌疑，与梦游真相的反转铺垫合理，悬念保持到尾。\",\n    \"结构紧凑，分集推进有层次，从怀疑到揭露过程清晰。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体对白和场景描写\",\n      \"description\": \"剧本以叙述为主，缺少关键对话展开，场面调度和人物互动不够具体，可拍性受影响。\",\n      \"suggestion\": \"在仓库对峙、陈宇辞职等场景加入具张力对话，增强镜头感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表与剧情衔接\",\n      \"description\": \"老周在第三集后消失，其提供线索后功能结束，略显工具化。\",\n      \"suggestion\": \"在结尾给老周一个简短镜头（如他点蜡烛），强化线索人物的贯穿感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加至少两场核心对话戏，如林姐质问陈宇、陈宇揭穿真相，用对白代替旁叙。\",\n    \"在前史铺垫中暗示林姐童年与蜡烛关联，避免结尾说明过于突兀。\",\n    \"考虑让老周在第四集稍作参与，避免人物功能性过强。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度优秀，情节因果清晰，转折合理，主题有心理层次。人物立体度与对白可拍性稍弱，但结构完整。整体属良好剧本，少量改进后更具影像化潜力。\"\n}"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v69",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_181_v69_script020_robust_topup/candidate_reflective_blueprint_v69_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 82.0,
+  "mean_quality_valid_judges": 82.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 2556,
+  "judge_tokens": 3830,
+  "direct_baseline_tokens": 2556,
+  "penalty_weight": 2.0,
+  "utility": 82.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 82.0,
+      "mean_quality_valid_judges": 82.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 2556,
+      "judge_tokens": 3830,
+      "utility": 82.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 82.0,
+    "production_tokens": 2556,
+    "script_preview": "标题：梦境借贷者\n\n具体主题：一个男人用安眠药在梦中与亡妻重聚，每次服药却失去一段现实记忆。当他终于能在梦中告别，现实中的他已不再记得她是谁。\n\n人物表：\n- 陈默：35岁，孤独的程序员，妻子因车祸去世两年。渴望在梦中再见她一次。\n- 林杉：32岁，陈默的同事兼好友，察觉到陈默的记忆异常，试图阻止他服药。\n- 苏晚（梦中）：陈默亡妻，温柔但带着疏离感，在梦中逐渐意识到自己只是记忆碎片。\n\n故事大纲：陈默服用了一款非法安眠药“梦忆”，据说能让人做最渴望的梦。每吃一次，他就能在梦中与亡妻苏晚共度时光，但醒来后会丢失一段现实记忆。陈默从最初的小心尝试，到沉迷服药，再到发觉苏晚在梦中的异样。林杉发现后予以警告，陈默选择继续。最终他在梦中完成了告别，却彻底忘记了苏晚的存在，只剩下无名空洞的幸福感。\n\n分集剧情：\n第一段：深夜的公寓，陈默盯着手中的银色药瓶，药名标签撕去了一半。他犹豫再三，还是服下一颗安眠药。梦中，他出现在雨夜的咖啡馆，苏晚正坐在角落等他，咖啡冒着热气。她说：“你来了，我等了好久。”陈默眼泪瞬间涌出。醒来后，他发现自己忘了上周公司年会安排了什么，手机里还存着同事提醒他发言的消息。他"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 2
+  }
+}

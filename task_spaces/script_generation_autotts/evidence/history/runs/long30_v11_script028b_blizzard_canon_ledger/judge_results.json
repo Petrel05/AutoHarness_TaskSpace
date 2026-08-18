@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v11_canon_ledger_anchor_timeline",
+    "script_path": "runs/long30_v11_script028b_blizzard_canon_ledger/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 55.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 47450,
+      "completion_tokens": 1546,
+      "total_tokens": 48996
+    },
+    "judge": {
+      "overall_score": 55.0,
+      "dimension_scores": {
+        "task_following": 25.0,
+        "logic_causality": 70.0,
+        "theme_depth": 80.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 40.0,
+        "dialogue_scene": 75.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "实际生成34集，超出要求的30集；最后一集内容不完整，未闭合。"
+      },
+      "strengths": [
+        "人物动机清晰，群像塑造较成功，转变弧线完整。",
+        "情节密度高，每集都包含环境变化、冲突与选择，节奏紧凑。",
+        "对暴雪末世氛围的描写具体，场景细节丰富，增强代入感。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "全局集数",
+          "description": "要求30集，实际生成34集，且最后一集截断未完成，严重违背任务硬约束。",
+          "suggestion": "严格按30集结构重新规划，删减冗余情节，确保每集完整闭合。"
+        },
+        {
+          "severity": "major",
+          "location": "第30集及结尾",
+          "description": "第30集内容不完整，故事未自然收束，结尾突兀。",
+          "suggestion": "明确结局：救援是否到达、主要人物命运、秩序重建结果，保证闭合。"
+        },
+        {
+          "severity": "minor",
+          "location": "部分转折（如假儿子）",
+          "description": "赵磊假儿子计划铺垫略显仓促，转折可信度稍弱。",
+          "suggestion": "提前伏笔赵磊准备假证据的细节，增强反转合理性。"
+        }
+      ],
+      "revision_advice": [
+        "压缩或合并冗余集数，确保总集数严格为30集，每集有完整起承转合。",
+        "补完第30集内容，给出明确结尾（救援或秩序确立），避免戛然而止。",
+        "精简部分对白和重复环境描写，强化压力递进的逻辑链。"
+      ],
+      "scoring_rationale": "剧本情节和人物塑造较好，但生成34集且结尾不完整，严重违背任务要求，属于不合格，故总分55。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 55,\n  \"dimension_scores\": {\n    \"task_following\": 25,\n    \"logic_causality\": 70,\n    \"theme_depth\": 80,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 40,\n    \"dialogue_scene\": 75,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"实际生成34集，超出要求的30集；最后一集内容不完整，未闭合。\"\n  },\n  \"strengths\": [\n    \"人物动机清晰，群像塑造较成功，转变弧线完整。\",\n    \"情节密度高，每集都包含环境变化、冲突与选择，节奏紧凑。\",\n    \"对暴雪末世氛围的描写具体，场景细节丰富，增强代入感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"全局集数\",\n      \"description\": \"要求30集，实际生成34集，且最后一集截断未完成，严重违背任务硬约束。\",\n      \"suggestion\": \"严格按30集结构重新规划，删减冗余情节，确保每集完整闭合。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第30集及结尾\",\n      \"description\": \"第30集内容不完整，故事未自然收束，结尾突兀。\",\n      \"suggestion\": \"明确结局：救援是否到达、主要人物命运、秩序重建结果，保证闭合。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"部分转折（如假儿子）\",\n      \"description\": \"赵磊假儿子计划铺垫略显仓促，转折可信度稍弱。\",\n      \"suggestion\": \"提前伏笔赵磊准备假证据的细节，增强反转合理性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"压缩或合并冗余集数，确保总集数严格为30集，每集有完整起承转合。\",\n    \"补完第30集内容，给出明确结尾（救援或秩序确立），避免戛然而止。\",\n    \"精简部分对白和重复环境描写，强化压力递进的逻辑链。\"\n  ],\n  \"scoring_rationale\": \"剧本情节和人物塑造较好，但生成34集且结尾不完整，严重违背任务要求，属于不合格，故总分55。\"\n}"
+  }
+]

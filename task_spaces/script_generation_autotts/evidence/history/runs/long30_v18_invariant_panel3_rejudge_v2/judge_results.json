@@ -1,0 +1,212 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_contract",
+    "script_path": "runs/long30_v18_invariant_panel3_rejudge_v2/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 17816,
+      "completion_tokens": 1526,
+      "total_tokens": 19342
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 88.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 92.0,
+        "dialogue_scene": 82.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "主要人物7位，符合5-8人；必备元素均进入故事因果；三十集压力递进明确。"
+      },
+      "longform_consistency_audit": {
+        "contract_body_consistency": "pass",
+        "narrative_scale_consistency": "pass",
+        "event_role_consistency": "pass",
+        "relationship_phase_consistency": "pass",
+        "notes": "人物终局、事件角色、关系阶段均与头部契约一致，无叙事尺度缩短或世界观矛盾。"
+      },
+      "strengths": [
+        "三十集压力递进严谨，每集均围绕环境变化引发人物选择，因果连贯。",
+        "人物弧光完整，赵大军、苏芮的牺牲与李建国的反面塑造有力深化主题。",
+        "基础设施失效的灾难描写具体而持续，暴雪、物资短缺等元素贯穿全篇。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第22-26集",
+          "description": "中后期部分集数情节推进稍显仓促，人物反应和内心层次减弱。",
+          "suggestion": "可增加一两个细节（如陈朗冻伤后的心理、小北开口的铺垫）以保持密度。"
+        }
+      ],
+      "revision_advice": [
+        "中后段加强人物在极端压力下的心理描写，避免仅动作推进。",
+        "可适当交代部分次要角色（如原住民）的后续，增强社区群像感。",
+        "结局信号回复可稍作开放处理，保留更强悬念。"
+      ],
+      "scoring_rationale": "剧本完成度高，硬约束均满足，三十集压力递进清晰，人物行动与牺牲有合理因果，主题集中。仅中后段节奏略快、局部细节可再丰满，整体为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 88,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 92,\n    \"dialogue_scene\": 82,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"主要人物7位，符合5-8人；必备元素均进入故事因果；三十集压力递进明确。\"\n  },\n  \"longform_consistency_audit\": {\n    \"contract_body_consistency\": \"pass\",\n    \"narrative_scale_consistency\": \"pass\",\n    \"event_role_consistency\": \"pass\",\n    \"relationship_phase_consistency\": \"pass\",\n    \"notes\": \"人物终局、事件角色、关系阶段均与头部契约一致，无叙事尺度缩短或世界观矛盾。\"\n  },\n  \"strengths\": [\n    \"三十集压力递进严谨，每集均围绕环境变化引发人物选择，因果连贯。\",\n    \"人物弧光完整，赵大军、苏芮的牺牲与李建国的反面塑造有力深化主题。\",\n    \"基础设施失效的灾难描写具体而持续，暴雪、物资短缺等元素贯穿全篇。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第22-26集\",\n      \"description\": \"中后期部分集数情节推进稍显仓促，人物反应和内心层次减弱。\",\n      \"suggestion\": \"可增加一两个细节（如陈朗冻伤后的心理、小北开口的铺垫）以保持密度。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"中后段加强人物在极端压力下的心理描写，避免仅动作推进。\",\n    \"可适当交代部分次要角色（如原住民）的后续，增强社区群像感。\",\n    \"结局信号回复可稍作开放处理，保留更强悬念。\"\n  ],\n  \"scoring_rationale\": \"剧本完成度高，硬约束均满足，三十集压力递进清晰，人物行动与牺牲有合理因果，主题集中。仅中后段节奏略快、局部细节可再丰满，整体为高质量初稿。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_invariant_panel3_rejudge_v2/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_invariant_panel3_rejudge_v2/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_invariant_panel3_rejudge_v2/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_invariant_panel3_rejudge_v2/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_bible_final.json"
+    }
+  },
+  {
+    "case_id": "script_039b_30ep_table_30years",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_contract",
+    "script_path": "runs/long30_v18_invariant_panel3_rejudge_v2/scripts/script_039b_30ep_table_30years_beta_0p5_sample_01.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 18945,
+      "completion_tokens": 2745,
+      "total_tokens": 21690
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 93.0,
+        "logic_causality": 88.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 82.0,
+        "originality": 86.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "集数完整，格式齐备，必备元素均有效融入故事因果。"
+      },
+      "longform_consistency_audit": {
+        "contract_body_consistency": "pass",
+        "narrative_scale_consistency": "pass",
+        "event_role_consistency": "pass",
+        "relationship_phase_consistency": "pass",
+        "notes": "故事跨度、人物命运与头部设定一致，无重大漂移或矛盾。"
+      },
+      "strengths": [
+        "餐桌作为核心物证，细节变化贯穿三十年，象征手法自然有力。",
+        "代际秘密与创伤揭示层层递进，人物关系转变扎实可信。",
+        "和解仪式兼具情感重量与创意，掌印、画作等元素强化主题。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情中后段（如第9-10集等）",
+          "description": "部分集数以叙述梗概为主，缺少具体场景动作和对白，戏剧张力减弱。",
+          "suggestion": "将关键揭露戏扩展为完整场景，增加人物即时对话与肢体细节。"
+        }
+      ],
+      "revision_advice": [
+        "将后段大纲式剧情发展为场景化描写，尤其是秘密爆发和情感高潮处。",
+        "统一每集叙事密度，适当增加次要集数的对白与冲突细节。",
+        "强化收官阶段的节奏把控，让最终和解的每一步都有细腻呈现。"
+      ],
+      "scoring_rationale": "剧本以餐桌串联三十年家庭变迁，人物立体，主题深沉，原创性强。中后段部分集数叙事偏概括，对白场景可更充实，整体已达良好初稿水准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 93,\n    \"logic_causality\": 88,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 82,\n    \"originality\": 86\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"集数完整，格式齐备，必备元素均有效融入故事因果。\"\n  },\n  \"longform_consistency_audit\": {\n    \"contract_body_consistency\": \"pass\",\n    \"narrative_scale_consistency\": \"pass\",\n    \"event_role_consistency\": \"pass\",\n    \"relationship_phase_consistency\": \"pass\",\n    \"notes\": \"故事跨度、人物命运与头部设定一致，无重大漂移或矛盾。\"\n  },\n  \"strengths\": [\n    \"餐桌作为核心物证，细节变化贯穿三十年，象征手法自然有力。\",\n    \"代际秘密与创伤揭示层层递进，人物关系转变扎实可信。\",\n    \"和解仪式兼具情感重量与创意，掌印、画作等元素强化主题。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情中后段（如第9-10集等）\",\n      \"description\": \"部分集数以叙述梗概为主，缺少具体场景动作和对白，戏剧张力减弱。\",\n      \"suggestion\": \"将关键揭露戏扩展为完整场景，增加人物即时对话与肢体细节。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"将后段大纲式剧情发展为场景化描写，尤其是秘密爆发和情感高潮处。\",\n    \"统一每集叙事密度，适当增加次要集数的对白与冲突细节。\",\n    \"强化收官阶段的节奏把控，让最终和解的每一步都有细腻呈现。\"\n  ],\n  \"scoring_rationale\": \"剧本以餐桌串联三十年家庭变迁，人物立体，主题深沉，原创性强。中后段部分集数叙事偏概括，对白场景可更充实，整体已达良好初稿水准。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_invariant_panel3_rejudge_v2/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_invariant_panel3_rejudge_v2/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_invariant_panel3_rejudge_v2/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_invariant_panel3_rejudge_v2/artifacts/canon/script_039b_30ep_table_30years_beta_0p5_sample_01_canon_bible_final.json"
+    }
+  },
+  {
+    "case_id": "script_040b_30ep_android_life",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_contract",
+    "script_path": "runs/long30_v18_invariant_panel3_rejudge_v2/scripts/script_040b_30ep_android_life_beta_0p5_sample_01.md",
+    "overall_score": 78.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 18523,
+      "completion_tokens": 3530,
+      "total_tokens": 22053
+    },
+    "judge": {
+      "overall_score": 78.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 70.0,
+        "theme_depth": 85.0,
+        "character_depth": 83.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "必备元素均已语义覆盖，追踪压力与一生选择贯穿全篇。"
+      },
+      "longform_consistency_audit": {
+        "contract_body_consistency": "major",
+        "narrative_scale_consistency": "pass",
+        "event_role_consistency": "pass",
+        "relationship_phase_consistency": "minor",
+        "notes": "第29集花店初遇与第4集合租初见矛盾，时间线错误；追踪窗口期从三个月缩为二十三天后仍反复变化。"
+      },
+      "strengths": [
+        "仿生人设定严谨，记忆校准、充电伪装等生存细节真实可信。",
+        "人物情感层次丰富，从机械生存到自主选择爱的转变细腻动人。",
+        "结局以记忆备份收束，留下仿生人灵魂归属的开放式余味。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第29集花店回忆",
+          "description": "林然回忆六年前花店初见苏晚，与第4集合租初遇冲突，且六年远超故事时间线。",
+          "suggestion": "删除或调整为现时间线内的片段，保持初遇一致性。"
+        },
+        {
+          "severity": "major",
+          "location": "第20—27集",
+          "description": "陈明远给出的窗口期从三个月变为二十三天，之后又缩短，内部时间计算混乱。",
+          "suggestion": "统一倒计时设定，使事件推进与时间压力严格对应。"
+        },
+        {
+          "severity": "minor",
+          "location": "第30集",
+          "description": "林然提及陈明远姐姐之死，但前文无任何伏笔，情感铺垫不足。",
+          "suggestion": "在前文中增加陈明远与仿生人的过往创伤细节。"
+        }
+      ],
+      "revision_advice": [
+        "修正初遇矛盾，确保回忆与正文事实一致。",
+        "梳理追踪时间线，精确计算窗口期并消除跳跃。",
+        "为陈明远增加前史铺垫，使其最终抉择更具情感力量。"
+      ],
+      "scoring_rationale": "任务完成度较高，但关键时间线与回忆矛盾严重损害逻辑因果与结构严谨性，导致分数降档。人物刻画与主题表现仍属上乘。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 78,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 70,\n    \"theme_depth\": 85,\n    \"character_depth\": 83,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"必备元素均已语义覆盖，追踪压力与一生选择贯穿全篇。\"\n  },\n  \"longform_consistency_audit\": {\n    \"contract_body_consistency\": \"major\",\n    \"narrative_scale_consistency\": \"pass\",\n    \"event_role_consistency\": \"pass\",\n    \"relationship_phase_consistency\": \"minor\",\n    \"notes\": \"第29集花店初遇与第4集合租初见矛盾，时间线错误；追踪窗口期从三个月缩为二十三天后仍反复变化。\"\n  },\n  \"strengths\": [\n    \"仿生人设定严谨，记忆校准、充电伪装等生存细节真实可信。\",\n    \"人物情感层次丰富，从机械生存到自主选择爱的转变细腻动人。\",\n    \"结局以记忆备份收束，留下仿生人灵魂归属的开放式余味。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第29集花店回忆\",\n      \"description\": \"林然回忆六年前花店初见苏晚，与第4集合租初遇冲突，且六年远超故事时间线。\",\n      \"suggestion\": \"删除或调整为现时间线内的片段，保持初遇一致性。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第20—27集\",\n      \"description\": \"陈明远给出的窗口期从三个月变为二十三天，之后又缩短，内部时间计算混乱。\",\n      \"suggestion\": \"统一倒计时设定，使事件推进与时间压力严格对应。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第30集\",\n      \"description\": \"林然提及陈明远姐姐之死，但前文无任何伏笔，情感铺垫不足。\",\n      \"suggestion\": \"在前文中增加陈明远与仿生人的过往创伤细节。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"修正初遇矛盾，确保回忆与正文事实一致。\",\n    \"梳理追踪时间线，精确计算窗口期并消除跳跃。\",\n    \"为陈明远增加前史铺垫，使其最终抉择更具情感力量。\"\n  ],\n  \"scoring_rationale\": \"任务完成度较高，但关键时间线与回忆矛盾严重损害逻辑因果与结构严谨性，导致分数降档。人物刻画与主题表现仍属上乘。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_invariant_panel3_rejudge_v2/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_invariant_panel3_rejudge_v2/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_invariant_panel3_rejudge_v2/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_invariant_panel3_rejudge_v2/artifacts/canon/script_040b_30ep_android_life_beta_0p5_sample_01_canon_bible_final.json"
+    }
+  }
+]

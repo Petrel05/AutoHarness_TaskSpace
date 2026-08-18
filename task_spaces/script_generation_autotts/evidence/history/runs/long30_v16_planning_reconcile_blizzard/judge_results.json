@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v16_role_sections_final_reconcile",
+    "script_path": "runs/long30_v16_planning_reconcile_blizzard/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 80.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 15756,
+      "completion_tokens": 1895,
+      "total_tokens": 17651
+    },
+    "judge": {
+      "overall_score": 80.0,
+      "dimension_scores": {
+        "task_following": 82.0,
+        "logic_causality": 75.0,
+        "theme_depth": 80.0,
+        "character_depth": 82.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "基础设施失效、生死选择、压力递进在情节中实质体现，仅表面词未完全命中。"
+      },
+      "strengths": [
+        "人物关系网络复杂且变化自然，生存处境下的选择凸显人性灰度。",
+        "场景动作描写细致，暴雪与室内环境形成强烈对比，可拍性强。",
+        "三十集压力层层升级，从局部停电到全面崩溃的结构完整连贯。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第27-30集角色终局",
+          "description": "李强死、赵德厚死、周磊失踪后社群情感反应缺失，部分承诺死亡未兑现，影响因果连贯。",
+          "suggestion": "补写死亡事件对幸存者的即时冲击，明确交代林远冻伤后续影响。"
+        },
+        {
+          "severity": "minor",
+          "location": "第9-10集物资冲突",
+          "description": "物资分配矛盾解决稍显仓促，李强私藏物资的惩罚缺乏后续交代。",
+          "suggestion": "增加一两句后续反应，或让李强行为埋下更深的伏笔。"
+        },
+        {
+          "severity": "minor",
+          "location": "第15-16集外出决策",
+          "description": "陈曦外出寻找女儿退烧药的动机充分，但团队冒险决策过程略显草率。",
+          "suggestion": "增加简短争论或林远的明确反对，强化风险与母爱的冲突。"
+        }
+      ],
+      "revision_advice": [
+        "完善主要角色死亡后的群体心理转变，避免情感线断裂。",
+        "强化基建失效的技术细节，如供暖管道崩溃的物理过程可更具体。",
+        "在关键抉择后添加1-2句反应镜头，巩固因果链和人物弧光。"
+      ],
+      "scoring_rationale": "任务遵循较好，人物立体内核扎实，结构完整且压力递进鲜明。但部分死亡情节衔接生硬，个别逻辑点有跳跃，原创性中规中矩。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 80,\n  \"dimension_scores\": {\n    \"task_following\": 82,\n    \"logic_causality\": 75,\n    \"theme_depth\": 80,\n    \"character_depth\": 82,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"基础设施失效、生死选择、压力递进在情节中实质体现，仅表面词未完全命中。\"\n  },\n  \"strengths\": [\n    \"人物关系网络复杂且变化自然，生存处境下的选择凸显人性灰度。\",\n    \"场景动作描写细致，暴雪与室内环境形成强烈对比，可拍性强。\",\n    \"三十集压力层层升级，从局部停电到全面崩溃的结构完整连贯。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第27-30集角色终局\",\n      \"description\": \"李强死、赵德厚死、周磊失踪后社群情感反应缺失，部分承诺死亡未兑现，影响因果连贯。\",\n      \"suggestion\": \"补写死亡事件对幸存者的即时冲击，明确交代林远冻伤后续影响。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第9-10集物资冲突\",\n      \"description\": \"物资分配矛盾解决稍显仓促，李强私藏物资的惩罚缺乏后续交代。\",\n      \"suggestion\": \"增加一两句后续反应，或让李强行为埋下更深的伏笔。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第15-16集外出决策\",\n      \"description\": \"陈曦外出寻找女儿退烧药的动机充分，但团队冒险决策过程略显草率。\",\n      \"suggestion\": \"增加简短争论或林远的明确反对，强化风险与母爱的冲突。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"完善主要角色死亡后的群体心理转变，避免情感线断裂。\",\n    \"强化基建失效的技术细节，如供暖管道崩溃的物理过程可更具体。\",\n    \"在关键抉择后添加1-2句反应镜头，巩固因果链和人物弧光。\"\n  ],\n  \"scoring_rationale\": \"任务遵循较好，人物立体内核扎实，结构完整且压力递进鲜明。但部分死亡情节衔接生硬，个别逻辑点有跳跃，原创性中规中矩。\"\n}"
+  }
+]

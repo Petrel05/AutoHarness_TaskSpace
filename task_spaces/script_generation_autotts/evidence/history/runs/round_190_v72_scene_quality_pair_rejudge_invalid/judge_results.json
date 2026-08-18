@@ -1,0 +1,114 @@
+[
+  {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v72",
+    "script_path": "runs/round_190_v72_scene_quality_pair_rejudge_invalid/scripts/script_007_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1914,
+      "completion_tokens": 2977,
+      "total_tokens": 4891
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 88.0,
+        "theme_depth": 87.0,
+        "character_depth": 84.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "全文字数约900字，符合800-1100字要求；人物4个，元素齐全，格式规范。"
+      },
+      "strengths": [
+        "结构完整清晰，起承转合流畅，完美遵循用户任务与硬约束。",
+        "主题温暖鲜明，用知识助人的设定与时空交错结合自然，结尾积极。",
+        "小文的成长线明确，从孤独到勇敢的转变通过具体行动体现。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四段李爷爷台词",
+          "description": "“监控”一词过于现代，破坏古雅奇幻氛围，易让儿童出戏。",
+          "suggestion": "改为“魔法镜”或“时空回影”等更贴合奇幻设定的说法。"
+        },
+        {
+          "severity": "minor",
+          "location": "故事大纲与分集剧情不一致",
+          "description": "大纲写“她决定留下朋友的信物”，但剧情中是小文被动收到信物。",
+          "suggestion": "调整大纲为“她珍藏信物”，或让剧情中小文主动留下毛笔等物。"
+        }
+      ],
+      "revision_advice": [
+        "将“监控”替换为奇幻观察方式，保持氛围统一。",
+        "增强小墨和小星的个人心愿或变化，使帮助有双向互动。",
+        "结尾增加小文主动留下信物的动作，强化成长闭环。"
+      ],
+      "scoring_rationale": "剧本完整回应用户要求，结构清晰，主题温暖，人物成长合理，但个别用词和细节一致性可改进，整体为良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 88,\n    \"theme_depth\": 87,\n    \"character_depth\": 84,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"全文字数约900字，符合800-1100字要求；人物4个，元素齐全，格式规范。\"\n  },\n  \"strengths\": [\n    \"结构完整清晰，起承转合流畅，完美遵循用户任务与硬约束。\",\n    \"主题温暖鲜明，用知识助人的设定与时空交错结合自然，结尾积极。\",\n    \"小文的成长线明确，从孤独到勇敢的转变通过具体行动体现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段李爷爷台词\",\n      \"description\": \"“监控”一词过于现代，破坏古雅奇幻氛围，易让儿童出戏。\",\n      \"suggestion\": \"改为“魔法镜”或“时空回影”等更贴合奇幻设定的说法。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"故事大纲与分集剧情不一致\",\n      \"description\": \"大纲写“她决定留下朋友的信物”，但剧情中是小文被动收到信物。\",\n      \"suggestion\": \"调整大纲为“她珍藏信物”，或让剧情中小文主动留下毛笔等物。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"将“监控”替换为奇幻观察方式，保持氛围统一。\",\n    \"增强小墨和小星的个人心愿或变化，使帮助有双向互动。\",\n    \"结尾增加小文主动留下信物的动作，强化成长闭环。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应用户要求，结构清晰，主题温暖，人物成长合理，但个别用词和细节一致性可改进，整体为良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_015",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v72",
+    "script_path": "runs/round_190_v72_scene_quality_pair_rejudge_invalid/scripts/script_015_beta_0p5_sample_01.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1957,
+      "completion_tokens": 1998,
+      "total_tokens": 3955
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 100.0,
+        "logic_causality": 88.0,
+        "theme_depth": 88.0,
+        "character_depth": 88.0,
+        "twist_suspense": 86.0,
+        "structure_completeness": 92.0,
+        "dialogue_scene": 88.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "无硬约束违反。"
+      },
+      "strengths": [
+        "主题争议呈现平衡，双方观点均有道理，价值冲突鲜明。",
+        "证据链递进清晰，从风格相似到权重证据层层深入。",
+        "对白兼具法律严谨与艺术激情，场景画面感强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第五场判决后对话",
+          "description": "结尾转折稍显仓促，人物反应可更丰富。",
+          "suggestion": "可增加林晓与陈启明庭后短暂交锋细节，深化情绪层次。"
+        }
+      ],
+      "revision_advice": [
+        "可深化林晓创作心路，增强观众共情。",
+        "加入更多技术细节，使AI训练过程更可信。",
+        "结尾可暗示未来立法或行业变化，扩大格局。"
+      ],
+      "scoring_rationale": "剧本完整扣题，辩论层次分明，逻辑因果严密，人物动机明确，结尾留白有余味，个别处情感转折可更细腻。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 100,\n    \"logic_causality\": 88,\n    \"theme_depth\": 88,\n    \"character_depth\": 88,\n    \"twist_suspense\": 86,\n    \"structure_completeness\": 92,\n    \"dialogue_scene\": 88,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"无硬约束违反。\"\n  },\n  \"strengths\": [\n    \"主题争议呈现平衡，双方观点均有道理，价值冲突鲜明。\",\n    \"证据链递进清晰，从风格相似到权重证据层层深入。\",\n    \"对白兼具法律严谨与艺术激情，场景画面感强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五场判决后对话\",\n      \"description\": \"结尾转折稍显仓促，人物反应可更丰富。\",\n      \"suggestion\": \"可增加林晓与陈启明庭后短暂交锋细节，深化情绪层次。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可深化林晓创作心路，增强观众共情。\",\n    \"加入更多技术细节，使AI训练过程更可信。\",\n    \"结尾可暗示未来立法或行业变化，扩大格局。\"\n  ],\n  \"scoring_rationale\": \"剧本完整扣题，辩论层次分明，逻辑因果严密，人物动机明确，结尾留白有余味，个别处情感转折可更细腻。\"\n}"
+  }
+]

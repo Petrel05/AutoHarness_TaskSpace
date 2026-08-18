@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v57",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_161_candidate_v57_script010_repeats3/candidate_reflective_blueprint_v57_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 54.0,
+  "mean_quality_valid_judges": 81.0,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 1,
+  "production_tokens": 9877,
+  "judge_tokens": 12301,
+  "direct_baseline_tokens": 9877,
+  "penalty_weight": 2.0,
+  "utility": 54.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 54.0,
+      "mean_quality_valid_judges": 81.0,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 1,
+      "production_tokens": 9877,
+      "judge_tokens": 12301,
+      "utility": 54.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "overall_score": 89.0,
+    "production_tokens": 2132,
+    "script_preview": "# 标题：镜像预言\n\n## 具体主题\n心理咨询师苏晚每晚在镜中看到“明天的自己”警告她危险，当她发现警告全部应验，开始怀疑医生周正的催眠治疗，最终在镜子前揭露真相——周正利用她潜意识反抗压力，制造了一场心理实验。\n\n## 人物表\n1. **苏晚**：28岁心理咨询师，因过度工作出现幻觉，在镜子中看到另一个自己发出警告。\n2. **周正**：45岁资深心理医生，苏晚的导师兼治疗师，表面温和可靠，实则暗中利用镜像条件反射操控苏晚。\n\n## 故事大纲\n苏晚每晚照镜子时，镜中倒影会突然变成明天的自己，说出具体警告。她发现警告全部成真，怀疑自己精神失常。周正声称这是压力幻觉，催眠治疗却让警告更频繁。苏晚在治疗录音中发现蹊跷——警告内容与她潜意识回避的线索吻合，最终她设局测试，揭露周正通过每周的镜像暴露疗法植入条件反射，制造了这场“预言”。\n\n## 分集剧情\n\n**第一段：镜子警告**\n深夜，苏晚在洗手间洗手，抬头看向镜子。镜中倒影忽然僵硬，开口说：“明天下午三点，别去公司。”苏晚后退一步，倒影恢复原状。她揉揉眼睛，认为是最近接诊自杀患者带来的压力。次日，她忘记警告，准时上班，却在大厅遇到前患者家"
+  },
+  "issue_histogram": {
+    "minor": 3,
+    "critical": 1,
+    "major": 1
+  }
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v16_role_sections_final_reconcile",
+    "script_path": "runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 68.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 42613,
+      "completion_tokens": 1861,
+      "total_tokens": 44474
+    },
+    "judge": {
+      "overall_score": 68.0,
+      "dimension_scores": {
+        "task_following": 60.0,
+        "logic_causality": 80.0,
+        "theme_depth": 85.0,
+        "character_depth": 85.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 50.0,
+        "dialogue_scene": 85.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": false,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "故事大纲缺失；第6、14集截断未完整。"
+      },
+      "strengths": [
+        "人物动机清晰，关系复杂，变化有弧光，特别是林医生与赵经理的冲突支撑主题。",
+        "环境压力与资源冲突层层递进，每集都有明确生存困境和选择。",
+        "场景描写具体细致，对白具有张力，适合影视呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "整体结构",
+          "description": "缺失故事大纲，未满足输出格式要求。",
+          "suggestion": "补充完整故事大纲，概括30集主要情节走向。"
+        },
+        {
+          "severity": "major",
+          "location": "第6集、第14集",
+          "description": "第6集末尾和第14集末尾剧情截断，句子不完整。",
+          "suggestion": "补全截断部分，确保每集剧情完整收尾。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情",
+          "description": "部分集数节奏稍显拖沓，可用更紧凑的冲突递进。",
+          "suggestion": "精简冗余描写，强化每集核心选择和后果。"
+        }
+      ],
+      "revision_advice": [
+        "增补故事大纲，明确30集起承转合。",
+        "修复第6集和第14集截断，确保每集独立完整。",
+        "强化必备元素如“社区秩序”的直接点题，避免表面未命中。"
+      ],
+      "scoring_rationale": "人物立体、主题深刻、场景可拍性强，但缺失大纲且两集截断，结构完整性不足，导致整体扣分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 68,\n  \"dimension_scores\": {\n    \"task_following\": 60,\n    \"logic_causality\": 80,\n    \"theme_depth\": 85,\n    \"character_depth\": 85,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 50,\n    \"dialogue_scene\": 85,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": false,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"故事大纲缺失；第6、14集截断未完整。\"\n  },\n  \"strengths\": [\n    \"人物动机清晰，关系复杂，变化有弧光，特别是林医生与赵经理的冲突支撑主题。\",\n    \"环境压力与资源冲突层层递进，每集都有明确生存困境和选择。\",\n    \"场景描写具体细致，对白具有张力，适合影视呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"整体结构\",\n      \"description\": \"缺失故事大纲，未满足输出格式要求。\",\n      \"suggestion\": \"补充完整故事大纲，概括30集主要情节走向。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第6集、第14集\",\n      \"description\": \"第6集末尾和第14集末尾剧情截断，句子不完整。\",\n      \"suggestion\": \"补全截断部分，确保每集剧情完整收尾。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情\",\n      \"description\": \"部分集数节奏稍显拖沓，可用更紧凑的冲突递进。\",\n      \"suggestion\": \"精简冗余描写，强化每集核心选择和后果。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增补故事大纲，明确30集起承转合。\",\n    \"修复第6集和第14集截断，确保每集独立完整。\",\n    \"强化必备元素如“社区秩序”的直接点题，避免表面未命中。\"\n  ],\n  \"scoring_rationale\": \"人物立体、主题深刻、场景可拍性强，但缺失大纲且两集截断，结构完整性不足，导致整体扣分。\"\n}"
+  }
+]

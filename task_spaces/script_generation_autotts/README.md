@@ -24,8 +24,10 @@ Other v18 comparison values are explicitly marked `report_only` in
 ```text
 task_spec.yaml                 campaign contract and unresolved approvals
 runtime/                       executable Python package, workflows, tests, tools
+runtime/workflows/history/     complete archived workflow source lineage
 evidence/candidate_records/    v18-v20 structured hypotheses and decisions
 evidence/archives/             lossless split archives of selected raw runs
+evidence/history/              compact all-version reasoning/evaluation trail
 evidence/restore_runs.py       checksum-verified safe archive restoration
 evidence/cost_ledger.csv       append-only imported token accounting
 evidence/iteration_log.md      decision history and next falsifiable experiment
@@ -33,9 +35,11 @@ benchmarks/                    machine-verifiable evidence registry
 docs/                          architecture, decision, API, and release notes
 ```
 
-Obvious non-evidence was intentionally excluded: `.env`, API keys, caches,
-`.DS_Store`, creator scratch jobs, duplicate failed v18 retries, and archive
-zip files.
+All available workflow source files and small decision artifacts are included.
+Large screenplay bodies and per-call payloads were intentionally excluded from
+the compact history: `.env`, API keys, caches, `.DS_Store`, creator scratch
+jobs, generated scripts, full records, most checkpoints, stage outputs, and
+event streams. The five selected continuation runs remain losslessly archived.
 
 ## Restore And Verify
 
@@ -43,6 +47,7 @@ From this directory:
 
 ```bash
 python3 evidence/restore_runs.py
+python3 evidence/build_history_manifest.py
 PYTHONPATH=runtime python3 -B -c "from autotts_script.workflow import load_workflow; print(load_workflow('runtime/workflows/long30_v18_invariant_workflow.py')[0])"
 python3 runtime/tools/verify_benchmark_registry.py --root .
 python3 -m unittest discover -s runtime/tests -p 'test_latest_clean.py'
@@ -53,6 +58,12 @@ resilient. The restore tool decodes parts in lexical order, verifies the SHA-256
 `evidence/archive_manifest.json`, rejects unsafe tar members, and recreates the
 original `evidence/runs/<run_id>/` directories. It never overwrites an existing
 run directory.
+
+For the intermediate workflow progression, open
+`runtime/workflows/README.md`, then follow
+`runtime/workflows/history/manifest.jsonl` into the matching compact evidence
+under `evidence/history/runs/`. The generated `evidence/history/manifest.json`
+provides hashes and a complete file inventory.
 
 ## Continue From A Checkpoint
 

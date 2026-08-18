@@ -1,0 +1,197 @@
+[
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v54",
+    "script_path": "runs/round_155_candidate_v54_script010_repeats3/scripts/script_010_beta_0p5_sample_01.md",
+    "overall_score": 78.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1396,
+      "completion_tokens": 2790,
+      "total_tokens": 4186
+    },
+    "judge": {
+      "overall_score": 78.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 70.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 70.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "汉字数约1080，在900-1300范围内；镜子、悬疑、心理压力、真假反转齐全。"
+      },
+      "strengths": [
+        "真假反转嵌套，从超自然到科技犯罪再到心理阴谋，层层递进，设计巧妙。",
+        "通过镜子日常物件营造悬疑，心理压力弥漫，氛围感强。",
+        "结尾镜中提问“你还敢相信谁？”开放且切题，深化信任崩塌主题。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第二集尾至第三集装置解释",
+          "description": "装置依赖神秘电话和投影触发，但林峰照镜时间不固定，无法保证每次看到预言，逻辑薄弱。",
+          "suggestion": "设定林峰因失眠需定时服药并照镜自检，将触发锚定在固定行为上，增强合理性。"
+        },
+        {
+          "severity": "major",
+          "location": "第四集王律师动机",
+          "description": "复仇计划过于曲折，利用镜子预言伪造谋杀，成本高且可控性差，动机说服力不足。",
+          "suggestion": "改为王律师想用预言制造心理压力，迫使林峰主动承认搭档死的失误，更简单有力。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三集陈雪行为线",
+          "description": "陈雪协助王律师的理由单薄，崩溃承认缺乏铺垫，人物转变突兀。",
+          "suggestion": "提前加入陈雪因林峰愧疚忽视感情而产生的怨恨台词或细节，为共谋埋下伏笔。"
+        }
+      ],
+      "revision_advice": [
+        "强化触发逻辑，为林峰设计固定夜间行为模式（如服药照镜），使装置作用条件成立。",
+        "铺垫王律师对弟弟死亡的深层痛苦，通过遗物或对话展现其偏执，增强复仇动机。",
+        "在前期陈雪询问林峰时加入反常表情或回避，暗示她对镜子预言知情。"
+      ],
+      "scoring_rationale": "格式正确、要素齐全，悬疑感营造成功，真假反转有巧思。但核心诡计依赖不可控触发，逻辑硬伤明显；王律师动机曲折牵强，陈雪行为欠铺垫。整体完成度高但因果关系需优化，综合78分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 78,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 70,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 70,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"汉字数约1080，在900-1300范围内；镜子、悬疑、心理压力、真假反转齐全。\"\n  },\n  \"strengths\": [\n    \"真假反转嵌套，从超自然到科技犯罪再到心理阴谋，层层递进，设计巧妙。\",\n    \"通过镜子日常物件营造悬疑，心理压力弥漫，氛围感强。\",\n    \"结尾镜中提问“你还敢相信谁？”开放且切题，深化信任崩塌主题。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第二集尾至第三集装置解释\",\n      \"description\": \"装置依赖神秘电话和投影触发，但林峰照镜时间不固定，无法保证每次看到预言，逻辑薄弱。\",\n      \"suggestion\": \"设定林峰因失眠需定时服药并照镜自检，将触发锚定在固定行为上，增强合理性。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第四集王律师动机\",\n      \"description\": \"复仇计划过于曲折，利用镜子预言伪造谋杀，成本高且可控性差，动机说服力不足。\",\n      \"suggestion\": \"改为王律师想用预言制造心理压力，迫使林峰主动承认搭档死的失误，更简单有力。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三集陈雪行为线\",\n      \"description\": \"陈雪协助王律师的理由单薄，崩溃承认缺乏铺垫，人物转变突兀。\",\n      \"suggestion\": \"提前加入陈雪因林峰愧疚忽视感情而产生的怨恨台词或细节，为共谋埋下伏笔。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化触发逻辑，为林峰设计固定夜间行为模式（如服药照镜），使装置作用条件成立。\",\n    \"铺垫王律师对弟弟死亡的深层痛苦，通过遗物或对话展现其偏执，增强复仇动机。\",\n    \"在前期陈雪询问林峰时加入反常表情或回避，暗示她对镜子预言知情。\"\n  ],\n  \"scoring_rationale\": \"格式正确、要素齐全，悬疑感营造成功，真假反转有巧思。但核心诡计依赖不可控触发，逻辑硬伤明显；王律师动机曲折牵强，陈雪行为欠铺垫。整体完成度高但因果关系需优化，综合78分。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v54",
+    "script_path": "runs/round_155_candidate_v54_script010_repeats3/scripts/script_010_beta_0p5_sample_02.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1245,
+      "completion_tokens": 2362,
+      "total_tokens": 3607
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 75.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约962符合要求，人物2人，必需元素齐全"
+      },
+      "strengths": [
+        "心理医生自身创伤与幻觉结合的设定富有张力，镜子作为意象连贯。",
+        "结构完整，四段分集起承转合清晰，反转解释合理。",
+        "母亲遗信增强情感层次，结尾和解场面有力量。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "人物表及林薇行为",
+          "description": "林薇形象工具化，仅为推动反转存在，动机单一，缺乏独立心理刻画。",
+          "suggestion": "增加她护信心态的内部冲突，如在分集中加入她犹豫交给陈默的细节。"
+        },
+        {
+          "severity": "minor",
+          "location": "故事大纲和结局解释",
+          "description": "“明日自己”警告的幻觉机制解释为“反向投射”，但为何以明日形象出现缺乏铺垫。",
+          "suggestion": "在第三夜前插入陈默回忆母亲曾用“镜子戏言”警告父亲的情节，强化心理逻辑。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情整体",
+          "description": "对白较少，悬疑感主要靠叙述堆叠，缺乏戏剧性对话交锋。",
+          "suggestion": "第二夜对峙增加林薇的辩解与陈默内心独白，增强场面张力。"
+        }
+      ],
+      "revision_advice": [
+        "丰富林薇角色弧度，让她的隐瞒出于参与母亲遗愿的愧疚。",
+        "在前两夜中加入陈默逐渐记起母亲曾用镜子预警的片段，使反转伏笔更足。",
+        "关键对峙场增加更多台词交互，用对话而非纯叙述推进冲突。"
+      ],
+      "scoring_rationale": "剧本完全遵循任务要求，格式完整，核心元素齐全。心理悬疑设定有吸引力，反转解释打通人物创伤。但人物立体度不足，林薇略显单薄，幻觉机制铺垫稍欠，对白场面比较贫弱。整体完成度较好，进一步提升人物深度和悬念铺垫会更出色。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 75,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约962符合要求，人物2人，必需元素齐全\"\n  },\n  \"strengths\": [\n    \"心理医生自身创伤与幻觉结合的设定富有张力，镜子作为意象连贯。\",\n    \"结构完整，四段分集起承转合清晰，反转解释合理。\",\n    \"母亲遗信增强情感层次，结尾和解场面有力量。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表及林薇行为\",\n      \"description\": \"林薇形象工具化，仅为推动反转存在，动机单一，缺乏独立心理刻画。\",\n      \"suggestion\": \"增加她护信心态的内部冲突，如在分集中加入她犹豫交给陈默的细节。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"故事大纲和结局解释\",\n      \"description\": \"“明日自己”警告的幻觉机制解释为“反向投射”，但为何以明日形象出现缺乏铺垫。\",\n      \"suggestion\": \"在第三夜前插入陈默回忆母亲曾用“镜子戏言”警告父亲的情节，强化心理逻辑。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"对白较少，悬疑感主要靠叙述堆叠，缺乏戏剧性对话交锋。\",\n      \"suggestion\": \"第二夜对峙增加林薇的辩解与陈默内心独白，增强场面张力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"丰富林薇角色弧度，让她的隐瞒出于参与母亲遗愿的愧疚。\",\n    \"在前两夜中加入陈默逐渐记起母亲曾用镜子预警的片段，使反转伏笔更足。\",\n    \"关键对峙场增加更多台词交互，用对话而非纯叙述推进冲突。\"\n  ],\n  \"scoring_rationale\": \"剧本完全遵循任务要求，格式完整，核心元素齐全。心理悬疑设定有吸引力，反转解释打通人物创伤。但人物立体度不足，林薇略显单薄，幻觉机制铺垫稍欠，对白场面比较贫弱。整体完成度较好，进一步提升人物深度和悬念铺垫会更出色。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v54",
+    "script_path": "runs/round_155_candidate_v54_script010_repeats3/scripts/script_010_beta_0p5_sample_03.md",
+    "overall_score": 77.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1930,
+      "completion_tokens": 1855,
+      "total_tokens": 3785
+    },
+    "judge": {
+      "overall_score": 77.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 65.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 75.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "格式完整，人物2-3，元素齐全，总字数约1100字，符合要求。"
+      },
+      "strengths": [
+        "结构完整，五段分集推进清晰，起承转合有力。",
+        "心理压力描写细腻，从怀疑到崩溃的过程有层次。",
+        "妻子设局的反转有新鲜感，打破超自然预期。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第二、四段妻子预测的合理性",
+          "description": "妻子如何精准预言次日事件缺乏合理解释，仅凭线索推测过于巧合。",
+          "suggestion": "增设妻子暗中监控或主动安排事件的细节，让预测更有依据。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段陌生号码",
+          "description": "苏敏与陌生号码通话线索未回收，造成悬疑断点。",
+          "suggestion": "明确该号码为录音笔控制设备或同谋，闭合逻辑。"
+        },
+        {
+          "severity": "minor",
+          "location": "结尾说教",
+          "description": "“真凶是自己贪念”点题稍显生硬，削弱余味。",
+          "suggestion": "通过动作或隐喻暗示，避免直接内心独白式总结。"
+        }
+      ],
+      "revision_advice": [
+        "强化妻子操作的可行性，例如通过监控或信息差制造预言。",
+        "增加妻子行为铺垫，让她的计划更早露出蛛丝马迹。",
+        "调整结局，用画面或对话含蓄传达主题，减少道德宣告。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，但核心反转的因果逻辑有裂痕，人物动机部分薄弱，主题呈现稍显刻意，整体完成度良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 77,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 65,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 75,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"格式完整，人物2-3，元素齐全，总字数约1100字，符合要求。\"\n  },\n  \"strengths\": [\n    \"结构完整，五段分集推进清晰，起承转合有力。\",\n    \"心理压力描写细腻，从怀疑到崩溃的过程有层次。\",\n    \"妻子设局的反转有新鲜感，打破超自然预期。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第二、四段妻子预测的合理性\",\n      \"description\": \"妻子如何精准预言次日事件缺乏合理解释，仅凭线索推测过于巧合。\",\n      \"suggestion\": \"增设妻子暗中监控或主动安排事件的细节，让预测更有依据。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段陌生号码\",\n      \"description\": \"苏敏与陌生号码通话线索未回收，造成悬疑断点。\",\n      \"suggestion\": \"明确该号码为录音笔控制设备或同谋，闭合逻辑。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"结尾说教\",\n      \"description\": \"“真凶是自己贪念”点题稍显生硬，削弱余味。\",\n      \"suggestion\": \"通过动作或隐喻暗示，避免直接内心独白式总结。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化妻子操作的可行性，例如通过监控或信息差制造预言。\",\n    \"增加妻子行为铺垫，让她的计划更早露出蛛丝马迹。\",\n    \"调整结局，用画面或对话含蓄传达主题，减少道德宣告。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，但核心反转的因果逻辑有裂痕，人物动机部分薄弱，主题呈现稍显刻意，整体完成度良好。\"\n}"
+  }
+]

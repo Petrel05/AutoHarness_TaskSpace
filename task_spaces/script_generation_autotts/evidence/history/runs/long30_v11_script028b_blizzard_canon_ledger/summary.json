@@ -1,0 +1,56 @@
+{
+  "workflow_name": "long30_v11_canon_ledger_anchor_timeline",
+  "workflow_path": "workflows/long30_v11_canon_ledger_workflow.py",
+  "workflow_snapshot": "runs/long30_v11_script028b_blizzard_canon_ledger/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v11_script028b_blizzard_canon_ledger/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 55.0,
+  "mean_quality_valid_judges": 55.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 336895,
+  "judge_tokens": 48996,
+  "records_path": "runs/long30_v11_script028b_blizzard_canon_ledger/records.jsonl",
+  "judge_results_path": "runs/long30_v11_script028b_blizzard_canon_ledger/judge_results.json",
+  "scripts_path": "runs/long30_v11_script028b_blizzard_canon_ledger/scripts",
+  "llm_checkpoint_path": "runs/long30_v11_script028b_blizzard_canon_ledger/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v11_script028b_blizzard_canon_ledger/reflection.md",
+  "reflection_template_path": "runs/long30_v11_script028b_blizzard_canon_ledger/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 55.0,
+      "mean_quality_valid_judges": 55.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 336895,
+      "judge_tokens": 48996,
+      "utility": 55.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 55.0,
+    "production_tokens": 336895,
+    "script_preview": "好的，根据您提供的已锁定故事状态和所有账本约束，以下是为任务ID `script_028b_30ep_blizzard_city` 生成的中文30集短剧头部信息。\n\n---\n\n### 标题：冰封三十日\n\n### 具体主题\n一场不期的毁灭性暴雪，将一座城市封冻成孤岛。水电断绝、通信中断、救援遥遥无期。在一栋普通的老旧公寓楼内，七位身份各异、心怀秘密与偏见的幸存者，从最初的猜忌与自保，到被迫建立秩序，再到信任崩塌与秩序重塑。他们必须直面城市基础设施的全面失效、不断加剧的物资短缺、在求生本能与道德底线间左冲右突，并做出一个个决定生死的选择。这不仅是与天灾的抗争，更是一场关于人性、信任与规则如何在暴雪重压下被考验、重组与再生的漫长试炼。压力从生存资源争抢，逐步演进到对领导权、信息权、乃至彼此生命的掌控之上，直至三十日，暴雪未停，但人心已定。\n\n### 人物表\n\n**主要人物（全程核心出场）：**\n\n1.  **林永昌（工程师）**\n    *   **身份：** 65岁，退休市政工程监理，独居。儿子林浩（33岁）在城西物流中心打工，失联中。\n    *   **关系：** 视公寓为据点，对所有"
+  },
+  "issue_histogram": {
+    "critical": 1,
+    "major": 1,
+    "minor": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

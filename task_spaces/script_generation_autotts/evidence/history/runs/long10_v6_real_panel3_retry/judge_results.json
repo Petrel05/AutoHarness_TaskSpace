@@ -1,0 +1,172 @@
+[
+  {
+    "case_id": "script_028_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v6",
+    "script_path": "runs/long10_v6_real_panel3_retry/scripts/script_028_10ep_beta_0p5_sample_01.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3041,
+      "completion_tokens": 2055,
+      "total_tokens": 5096
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 92.0,
+        "theme_depth": 88.0,
+        "character_depth": 90.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 88.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本实际包含电梯被困、人物冲突、合作脱险等要素，本地统计未命中可能因关键词匹配偏差。"
+      },
+      "strengths": [
+        "十集压力递进设计紧凑，每集都有新冲突或转折，节奏把控到位。",
+        "人物转变自然，赵总因女儿照片牺牲制造了人性反转的泪点。",
+        "细节丰富，如工具包发现、面板残电利用，增强了逃生过程的真实感。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第3集",
+          "description": "工具包内列出螺丝刀，但前文已用螺丝刀撬开箱子，逻辑有重复。",
+          "suggestion": "统一工具包内容，避免物件重复出现。"
+        },
+        {
+          "severity": "minor",
+          "location": "第9集",
+          "description": "刹车释放后电梯升至15楼，动力来源未明确，可能让读者困惑。",
+          "suggestion": "增加一句利用备用电源复位导致的短暂上升，或改为电梯滑落。"
+        }
+      ],
+      "revision_advice": [
+        "可适当增加氧气消耗与人物生理反应的物理细节，增强科学可信度。",
+        "赵总转变前可增加更多内心挣扎的铺垫，使转折更细腻。"
+      ],
+      "scoring_rationale": "剧本出色完成所有硬约束，十集压力递进清晰，人物转变与工具利用富有层次，情感高潮有力，仅细节有微小可润色处，整体为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 92,\n    \"theme_depth\": 88,\n    \"character_depth\": 90,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 88,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本实际包含电梯被困、人物冲突、合作脱险等要素，本地统计未命中可能因关键词匹配偏差。\"\n  },\n  \"strengths\": [\n    \"十集压力递进设计紧凑，每集都有新冲突或转折，节奏把控到位。\",\n    \"人物转变自然，赵总因女儿照片牺牲制造了人性反转的泪点。\",\n    \"细节丰富，如工具包发现、面板残电利用，增强了逃生过程的真实感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第3集\",\n      \"description\": \"工具包内列出螺丝刀，但前文已用螺丝刀撬开箱子，逻辑有重复。\",\n      \"suggestion\": \"统一工具包内容，避免物件重复出现。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第9集\",\n      \"description\": \"刹车释放后电梯升至15楼，动力来源未明确，可能让读者困惑。\",\n      \"suggestion\": \"增加一句利用备用电源复位导致的短暂上升，或改为电梯滑落。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可适当增加氧气消耗与人物生理反应的物理细节，增强科学可信度。\",\n    \"赵总转变前可增加更多内心挣扎的铺垫，使转折更细腻。\"\n  ],\n  \"scoring_rationale\": \"剧本出色完成所有硬约束，十集压力递进清晰，人物转变与工具利用富有层次，情感高潮有力，仅细节有微小可润色处，整体为高质量初稿。\"\n}"
+  },
+  {
+    "case_id": "script_039_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v6",
+    "script_path": "runs/long10_v6_real_panel3_retry/scripts/script_039_10ep_beta_0p5_sample_01.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3017,
+      "completion_tokens": 1576,
+      "total_tokens": 4593
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 90.0,
+        "character_depth": 92.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 88.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "必备元素均在实际内容中体现，如单一场景、沉默、细节暗示、微动作与克制结尾。"
+      },
+      "strengths": [
+        "场景限制贯彻始终，餐桌成为秘密揭露的绝佳舞台。",
+        "细节道具（药瓶、信、照片）推动递进，转折合理且意外。",
+        "人物内心冲突通过微动作精准外化，结尾留白克制有力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第6集",
+          "description": "赵磊仅通过信息引入，缺乏直接互动，略显功能化。",
+          "suggestion": "可安排赵磊在幕间短暂出场，强化其旁观者视角。"
+        },
+        {
+          "severity": "minor",
+          "location": "第1集药瓶",
+          "description": "药瓶字迹模糊，后续直接揭示为抗癌药，辨识逻辑稍牵强。",
+          "suggestion": "可增加后期辨认环节，或让字迹部分可辨。"
+        }
+      ],
+      "revision_advice": [
+        "加强关键道具的线索连贯性，避免信息跳跃。",
+        "丰富赵磊角色层次，使其在场时也能推动微妙变化。",
+        "可为每集增设小标题，强化结构闭环感。"
+      ],
+      "scoring_rationale": "严格遵循任务约束，场景集中，细节递进自然，人物弧光清晰，结尾克制有力，整体达到高质量初稿标准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 90,\n    \"character_depth\": 92,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 88,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"必备元素均在实际内容中体现，如单一场景、沉默、细节暗示、微动作与克制结尾。\"\n  },\n  \"strengths\": [\n    \"场景限制贯彻始终，餐桌成为秘密揭露的绝佳舞台。\",\n    \"细节道具（药瓶、信、照片）推动递进，转折合理且意外。\",\n    \"人物内心冲突通过微动作精准外化，结尾留白克制有力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第6集\",\n      \"description\": \"赵磊仅通过信息引入，缺乏直接互动，略显功能化。\",\n      \"suggestion\": \"可安排赵磊在幕间短暂出场，强化其旁观者视角。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第1集药瓶\",\n      \"description\": \"药瓶字迹模糊，后续直接揭示为抗癌药，辨识逻辑稍牵强。\",\n      \"suggestion\": \"可增加后期辨认环节，或让字迹部分可辨。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"加强关键道具的线索连贯性，避免信息跳跃。\",\n    \"丰富赵磊角色层次，使其在场时也能推动微妙变化。\",\n    \"可为每集增设小标题，强化结构闭环感。\"\n  ],\n  \"scoring_rationale\": \"严格遵循任务约束，场景集中，细节递进自然，人物弧光清晰，结尾克制有力，整体达到高质量初稿标准。\"\n}"
+  },
+  {
+    "case_id": "script_040_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v6",
+    "script_path": "runs/long10_v6_real_panel3_retry/scripts/script_040_10ep_beta_0p5_sample_01.md",
+    "overall_score": 68.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2832,
+      "completion_tokens": 1408,
+      "total_tokens": 4240
+    },
+    "judge": {
+      "overall_score": 68.0,
+      "dimension_scores": {
+        "task_following": 40.0,
+        "logic_causality": 80.0,
+        "theme_depth": 70.0,
+        "character_depth": 75.0,
+        "twist_suspense": 70.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "总中文字符数1969，未达2200下限；但情节中自主决策、连锁误会、喜剧反差和轻松反思均已体现。"
+      },
+      "strengths": [
+        "人物形象鲜明，郑远社恐与二号机械效率形成强烈反差，喜剧效果到位。",
+        "误会设计环环相扣，从双约撞车到生日名单曝光，层层递进引爆冲突。",
+        "结尾反思自然不做作，郑远重置规则并主动担责，轻松中带着成长。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "整体长度",
+          "description": "剧本总中文字符数1969，低于要求的2200-4200，未满足核心长度约束。",
+          "suggestion": "适当扩充场景细节或增加1-2个误会桥段，使总字符数达标。"
+        }
+      ],
+      "revision_advice": [
+        "可为每集增加开场过渡或环境描写，提升画面感同时补足长度。",
+        "在中期误会中加入更多内心独白，强化郑远的焦虑与喜剧反差。",
+        "确保每集字符数150-400，当前分集偏短，需细化人物动作与对话。"
+      ],
+      "scoring_rationale": "情节完整、人物鲜明、喜剧节奏好，但硬性长度不足拉低了任务遵循评分，整体勉强可用，需扩充内容。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 68,\n  \"dimension_scores\": {\n    \"task_following\": 40,\n    \"logic_causality\": 80,\n    \"theme_depth\": 70,\n    \"character_depth\": 75,\n    \"twist_suspense\": 70,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"总中文字符数1969，未达2200下限；但情节中自主决策、连锁误会、喜剧反差和轻松反思均已体现。\"\n  },\n  \"strengths\": [\n    \"人物形象鲜明，郑远社恐与二号机械效率形成强烈反差，喜剧效果到位。\",\n    \"误会设计环环相扣，从双约撞车到生日名单曝光，层层递进引爆冲突。\",\n    \"结尾反思自然不做作，郑远重置规则并主动担责，轻松中带着成长。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"整体长度\",\n      \"description\": \"剧本总中文字符数1969，低于要求的2200-4200，未满足核心长度约束。\",\n      \"suggestion\": \"适当扩充场景细节或增加1-2个误会桥段，使总字符数达标。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可为每集增加开场过渡或环境描写，提升画面感同时补足长度。\",\n    \"在中期误会中加入更多内心独白，强化郑远的焦虑与喜剧反差。\",\n    \"确保每集字符数150-400，当前分集偏短，需细化人物动作与对话。\"\n  ],\n  \"scoring_rationale\": \"情节完整、人物鲜明、喜剧节奏好，但硬性长度不足拉低了任务遵循评分，整体勉强可用，需扩充内容。\"\n}"
+  }
+]

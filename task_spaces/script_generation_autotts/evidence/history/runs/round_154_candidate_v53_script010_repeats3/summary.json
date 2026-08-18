@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v53",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_154_candidate_v53_script010_repeats3/candidate_reflective_blueprint_v53_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 81.33333333333333,
+  "mean_quality_valid_judges": 81.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 6664,
+  "judge_tokens": 11438,
+  "direct_baseline_tokens": 6664,
+  "penalty_weight": 2.0,
+  "utility": 81.33333333333333,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 81.33333333333333,
+      "mean_quality_valid_judges": 81.33333333333333,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 6664,
+      "judge_tokens": 11438,
+      "utility": 81.33333333333333
+    }
+  },
+  "best_record": {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "overall_score": 85.0,
+    "production_tokens": 2210,
+    "script_preview": "标题：第七夜的预言\n\n具体主题：一个舞者的镜子预言，在真假反转中揭示自我分裂的真相，关于心理压力与身份的迷失。\n\n人物表：\n- 林越：28岁，现代舞团首席舞者，因长期竞争压力濒临崩溃，渴望掌控命运。\n- 苏晴：27岁，舞团替补舞者，表面友善实则深藏心机，暗中操纵林越的心理。\n- 镜子里的林越：林越深夜在镜中看到的自己的倒影，警告她关于明天的事，实则是苏晴诱导林越产生幻觉的产物。\n\n故事大纲：林越每晚在镜中看到明天的自己警告她不要参加演出。她听从警告，导致角色被苏晴取代。当她想重返舞台时，镜子里的自己开始让她相信苏晴要毁掉她。最终林越发现，镜子里的自己其实是苏晴通过心理暗示和一面特制镜子制造出的幻觉，目的是让林越自我毁灭。\n\n分集剧情：\n第一段：深夜，舞团排练厅。林越独自对着镜子练习旋转，突然镜子中的倒影没有跟随她的动作，而是静止不动。“不要参加明天的试镜。”镜子里的林越开口说话，声音与林越一模一样。林越惊恐后退，镜子恢复常态。她擦掉冷汗，告诉自己只是太累。第二天试镜前，她因恐惧假戏真做踩空楼梯，脚踝扭伤，角色自动落在苏晴身上。林越在医院盯着天花板，心中充满疑虑：镜子里的自己是真的吗？\n"
+  },
+  "issue_histogram": {
+    "major": 4,
+    "minor": 2
+  }
+}

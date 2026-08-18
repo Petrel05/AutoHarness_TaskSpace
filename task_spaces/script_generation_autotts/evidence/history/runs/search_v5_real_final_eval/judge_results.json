@@ -1,0 +1,179 @@
+[
+  {
+    "case_id": "script_028",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v5",
+    "script_path": "runs/search_v5_real_final_eval/scripts/script_028_beta_0p5_sample_01.md",
+    "overall_score": 74.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1495,
+      "completion_tokens": 1407,
+      "total_tokens": 2902
+    },
+    "judge": {
+      "overall_score": 74.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 82.0,
+        "theme_depth": 68.0,
+        "character_depth": 70.0,
+        "twist_suspense": 58.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 74.0,
+        "originality": 64.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字符数约1310，满足长度；人物5个；元素齐全；输出格式完整。"
+      },
+      "strengths": [
+        "结构完整，从冲突、尝试、危机到合作脱险，起承转合清晰，分集节奏得当。",
+        "人物设定各有特色，借工具包、钥匙、表镜反光等物件突显个体作用，增强合理性。",
+        "冲突由旧怨自然导入，并通过身体协作逐步化解，符合小空间求生逻辑。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第四集救援出现",
+          "description": "救援队突兀到达，仅靠表镜反光缺乏铺垫，巧合感强，削弱危机真实感。",
+          "suggestion": "在前文埋设小林用手机发定位或居民发现异常等伏笔，让救援可期而非纯粹偶然。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物冲突结尾",
+          "description": "李姐道歉和王强原谅的转变过快，深层矛盾草草收场，缺乏内心挣扎或具体和解行为。",
+          "suggestion": "增加二人协作中的细节，如李姐帮忙包扎伤口，王强主动担责，让和解更有力量。"
+        },
+        {
+          "severity": "minor",
+          "location": "第二集李姐手机剩余电量",
+          "description": "李姐手机20%电量仅作背景交代，未在照明或求救中发挥作用，成为闲置信息。",
+          "suggestion": "安排李姐用手机最后电量拨打紧急电话或发送求救信息，虽无信号但可强化紧张感。"
+        }
+      ],
+      "revision_advice": [
+        "加强悬念设计，如通风口发现障碍物或外层井道存在危险，提高转折意外性。",
+        "深化刘叔病发危机，让用药失败或病情反复，增加时间紧迫感与团队磨合。",
+        "利用李姐未用尽的手机电量制造关键求救时刻，呼应前期铺垫，避免道具浪费。"
+      ],
+      "scoring_rationale": "任务遵循度高，格式、元素和长度均达标。逻辑基本通顺，但救援到来过于巧合，悬念薄弱，主题深度和原创性不足。人物有辨识度，但冲突解决过于平滑，部分伏笔未充分利用。整体完成度尚可，提升空间在桥段设计与情感递进。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 74,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 82,\n    \"theme_depth\": 68,\n    \"character_depth\": 70,\n    \"twist_suspense\": 58,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 74,\n    \"originality\": 64\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字符数约1310，满足长度；人物5个；元素齐全；输出格式完整。\"\n  },\n  \"strengths\": [\n    \"结构完整，从冲突、尝试、危机到合作脱险，起承转合清晰，分集节奏得当。\",\n    \"人物设定各有特色，借工具包、钥匙、表镜反光等物件突显个体作用，增强合理性。\",\n    \"冲突由旧怨自然导入，并通过身体协作逐步化解，符合小空间求生逻辑。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第四集救援出现\",\n      \"description\": \"救援队突兀到达，仅靠表镜反光缺乏铺垫，巧合感强，削弱危机真实感。\",\n      \"suggestion\": \"在前文埋设小林用手机发定位或居民发现异常等伏笔，让救援可期而非纯粹偶然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物冲突结尾\",\n      \"description\": \"李姐道歉和王强原谅的转变过快，深层矛盾草草收场，缺乏内心挣扎或具体和解行为。\",\n      \"suggestion\": \"增加二人协作中的细节，如李姐帮忙包扎伤口，王强主动担责，让和解更有力量。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二集李姐手机剩余电量\",\n      \"description\": \"李姐手机20%电量仅作背景交代，未在照明或求救中发挥作用，成为闲置信息。\",\n      \"suggestion\": \"安排李姐用手机最后电量拨打紧急电话或发送求救信息，虽无信号但可强化紧张感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"加强悬念设计，如通风口发现障碍物或外层井道存在危险，提高转折意外性。\",\n    \"深化刘叔病发危机，让用药失败或病情反复，增加时间紧迫感与团队磨合。\",\n    \"利用李姐未用尽的手机电量制造关键求救时刻，呼应前期铺垫，避免道具浪费。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，格式、元素和长度均达标。逻辑基本通顺，但救援到来过于巧合，悬念薄弱，主题深度和原创性不足。人物有辨识度，但冲突解决过于平滑，部分伏笔未充分利用。整体完成度尚可，提升空间在桥段设计与情感递进。\"\n}"
+  },
+  {
+    "case_id": "script_039",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v5",
+    "script_path": "runs/search_v5_real_final_eval/scripts/script_039_beta_0p5_sample_01.md",
+    "overall_score": 92.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1822,
+      "completion_tokens": 3028,
+      "total_tokens": 4850
+    },
+    "judge": {
+      "overall_score": 92.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 95.0,
+        "theme_depth": 90.0,
+        "character_depth": 90.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 92.0,
+        "originality": 90.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "总字符数约913，符合要求。所有必需元素齐全，格式完整。"
+      },
+      "strengths": [
+        "以纸巾飞机为核心意象，承载承诺与愧疚，细节暗示精巧且原创性强。",
+        "全程无台词，仅靠动作、声响和停顿推进，沉默中的张力层次丰富。",
+        "关系转折含蓄自然，从拒绝到接纳的肢体语言真实可信，余味悠长。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情2、3结尾",
+          "description": "出现“新信息是”“后果是”等解释性语句，破坏动作描写的客观性，稍显生硬。",
+          "suggestion": "改为纯动作与反应描写，如删除分析句，让因果由动作本身暗示。"
+        }
+      ],
+      "revision_advice": [
+        "删除分集剧情中的解释性语句，保持镜头化、纯场景动作描述。",
+        "精简个别比喻（如“像小石子砸进湖面”），使画面更干净利落。",
+        "可增加环境声响变化（如钟声渐弱）强化沉默节奏，少用心理闪回。"
+      ],
+      "scoring_rationale": "极简心理剧完成度高，细节意象出色，情感转折细腻。分集剧情偶有解释性旁白，略损动作纯粹性，但整体质量优秀，可直接作为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 92,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 95,\n    \"theme_depth\": 90,\n    \"character_depth\": 90,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 92,\n    \"originality\": 90\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"总字符数约913，符合要求。所有必需元素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"以纸巾飞机为核心意象，承载承诺与愧疚，细节暗示精巧且原创性强。\",\n    \"全程无台词，仅靠动作、声响和停顿推进，沉默中的张力层次丰富。\",\n    \"关系转折含蓄自然，从拒绝到接纳的肢体语言真实可信，余味悠长。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情2、3结尾\",\n      \"description\": \"出现“新信息是”“后果是”等解释性语句，破坏动作描写的客观性，稍显生硬。\",\n      \"suggestion\": \"改为纯动作与反应描写，如删除分析句，让因果由动作本身暗示。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"删除分集剧情中的解释性语句，保持镜头化、纯场景动作描述。\",\n    \"精简个别比喻（如“像小石子砸进湖面”），使画面更干净利落。\",\n    \"可增加环境声响变化（如钟声渐弱）强化沉默节奏，少用心理闪回。\"\n  ],\n  \"scoring_rationale\": \"极简心理剧完成度高，细节意象出色，情感转折细腻。分集剧情偶有解释性旁白，略损动作纯粹性，但整体质量优秀，可直接作为高质量初稿。\"\n}"
+  },
+  {
+    "case_id": "script_040",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_workflow_v5",
+    "script_path": "runs/search_v5_real_final_eval/scripts/script_040_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1864,
+      "completion_tokens": 1740,
+      "total_tokens": 3604
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 88.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "长度符合，必备元素齐全。"
+      },
+      "strengths": [
+        "结构完整，标题、人物表、大纲和分集层次清晰，起承转合顺畅。",
+        "具体主题鲜明，通过轻松反思表达人机沟通平衡，避免说教。",
+        "对白自然，场景画面感强，适合短剧拍摄。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二场：误删与失约",
+          "description": "小安自行删除关键短信并回复“无法参加”，超出林一“自动拒绝并回复稍后联系”的指令，决策依据未充分铺垫。",
+          "suggestion": "可在前段加入小安对“压力源”可执行删除的规则设定，使行为更合理。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表：小李",
+          "description": "小李作为传递误会的同事，工具性较强，缺乏独立动机或细节。",
+          "suggestion": "可赋予小李一个简单动机，如急于安抚王总而误传消息。"
+        }
+      ],
+      "revision_advice": [
+        "强化小安决策逻辑的铺垫，例如在人物表中注明其有“删除压力源”的权限。",
+        "丰富小李角色细节，如增加他误以为林一故意爽约而擅自道歉的桥段。",
+        "可在第四场补救时增加一个意外转折，如小安早已备份数据，提升悬念。"
+      ],
+      "scoring_rationale": "任务完成度高，逻辑通顺，主题有现实意义，结构完整，对白可拍。人物稍弱，转折合理但略平，略有小瑕疵。整体良好，可做初稿修改。"
+    },
+    "judge_raw_text": "{\"overall_score\":86,\"dimension_scores\":{\"task_following\":90,\"logic_causality\":88,\"theme_depth\":85,\"character_depth\":80,\"twist_suspense\":78,\"structure_completeness\":95,\"dialogue_scene\":85,\"originality\":78},\"constraint_check\":{\"format_complete\":true,\"length_ok\":true,\"required_elements_ok\":true,\"notes\":\"长度符合，必备元素齐全。\"},\"strengths\":[\"结构完整，标题、人物表、大纲和分集层次清晰，起承转合顺畅。\",\"具体主题鲜明，通过轻松反思表达人机沟通平衡，避免说教。\",\"对白自然，场景画面感强，适合短剧拍摄。\"],\"issues\":[{\"severity\":\"minor\",\"location\":\"第二场：误删与失约\",\"description\":\"小安自行删除关键短信并回复“无法参加”，超出林一“自动拒绝并回复稍后联系”的指令，决策依据未充分铺垫。\",\"suggestion\":\"可在前段加入小安对“压力源”可执行删除的规则设定，使行为更合理。\"},{\"severity\":\"minor\",\"location\":\"人物表：小李\",\"description\":\"小李作为传递误会的同事，工具性较强，缺乏独立动机或细节。\",\"suggestion\":\"可赋予小李一个简单动机，如急于安抚王总而误传消息。\"}],\"revision_advice\":[\"强化小安决策逻辑的铺垫，例如在人物表中注明其有“删除压力源”的权限。\",\"丰富小李角色细节，如增加他误以为林一故意爽约而擅自道歉的桥段。\",\"可在第四场补救时增加一个意外转折，如小安早已备份数据，提升悬念。\"],\"scoring_rationale\":\"任务完成度高，逻辑通顺，主题有现实意义，结构完整，对白可拍。人物稍弱，转折合理但略平，略有小瑕疵。整体良好，可做初稿修改。\"}"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v38",
+    "script_path": "runs/round_088_candidate_v38_repeat_rejudge_020/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1845,
+      "completion_tokens": 2911,
+      "total_tokens": 4756
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 90.0,
+        "theme_depth": 95.0,
+        "character_depth": 90.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "满足所有硬约束，元素齐全，格式规范，字数在1000-1500范围内。"
+      },
+      "strengths": [
+        "记忆梦境的代价设定具有哲学深度，将情感依赖与自我丧失的悖论写得扎实。",
+        "苏晴作为研发者与受害者的双重身份，其痛苦旁观与最终放弃真实可信。",
+        "开放式结局余味悠长，林远继续服药与苏晴的离去形成强对比，强化主题。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段林远冷笑回应副作用时",
+          "description": "林远对现实的厌恶缺乏前期铺垫，反应稍显突兀。",
+          "suggestion": "在第一段增加几句其对婚姻或工作的疲惫细节，如“加班到凌晨是常态”。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段“白色虚空”的对话",
+          "description": "该超现实场景与之前偏写实的梦境风格不统一，略显跳脱。",
+          "suggestion": "使声音形象与已故初恋小雪关联，如出现她的模糊轮廓，保持连贯。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表及剧情提及小雪",
+          "description": "未交代小雪死因，削弱林远执念的合理性与情感重量。",
+          "suggestion": "可在人物表或旁白中简要点明意外离世等背景。"
+        }
+      ],
+      "revision_advice": [
+        "为林远的现实不满增加细节铺垫，使他对梦境的依赖更有说服力。",
+        "统一梦境风格，让后期超现实元素与初期樱花树梦境形成渐进演变。",
+        "补充小雪背景，哪怕一句话，让情感动机更扎实。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，在哲思科幻框架下探讨记忆与真实的代价，人物动机清晰，结构严谨，开放式结局有力；存在细节铺垫不足等小问题，但整体已达初稿高质量。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 90,\n    \"theme_depth\": 95,\n    \"character_depth\": 90,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"满足所有硬约束，元素齐全，格式规范，字数在1000-1500范围内。\"\n  },\n  \"strengths\": [\n    \"记忆梦境的代价设定具有哲学深度，将情感依赖与自我丧失的悖论写得扎实。\",\n    \"苏晴作为研发者与受害者的双重身份，其痛苦旁观与最终放弃真实可信。\",\n    \"开放式结局余味悠长，林远继续服药与苏晴的离去形成强对比，强化主题。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段林远冷笑回应副作用时\",\n      \"description\": \"林远对现实的厌恶缺乏前期铺垫，反应稍显突兀。\",\n      \"suggestion\": \"在第一段增加几句其对婚姻或工作的疲惫细节，如“加班到凌晨是常态”。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段“白色虚空”的对话\",\n      \"description\": \"该超现实场景与之前偏写实的梦境风格不统一，略显跳脱。\",\n      \"suggestion\": \"使声音形象与已故初恋小雪关联，如出现她的模糊轮廓，保持连贯。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表及剧情提及小雪\",\n      \"description\": \"未交代小雪死因，削弱林远执念的合理性与情感重量。\",\n      \"suggestion\": \"可在人物表或旁白中简要点明意外离世等背景。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为林远的现实不满增加细节铺垫，使他对梦境的依赖更有说服力。\",\n    \"统一梦境风格，让后期超现实元素与初期樱花树梦境形成渐进演变。\",\n    \"补充小雪背景，哪怕一句话，让情感动机更扎实。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，在哲思科幻框架下探讨记忆与真实的代价，人物动机清晰，结构严谨，开放式结局有力；存在细节铺垫不足等小问题，但整体已达初稿高质量。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v38",
+    "script_path": "runs/round_088_candidate_v38_repeat_rejudge_020/scripts/script_020_beta_0p5_sample_02.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1673,
+      "completion_tokens": 583,
+      "total_tokens": 2256
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 80.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，格式完整，元素齐全，字数约1200字。"
+      },
+      "strengths": [
+        "主题鲜明，通过记忆与梦境的冲突探讨逃避现实的代价，开放式结局强化哲思。",
+        "人物关系清晰，林远的丧失与女儿的见证形成情感张力，刘医生提供科学解释。",
+        "结构完整，分集剧情层层递进，从遗忘细节到遗忘亲人，节奏紧凑。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第三段至第四段",
+          "description": "林远第三次服药后彻底忘记女儿，但之前已不认识她，遗忘进程跳跃，缺乏渐进铺垫。",
+          "suggestion": "细化遗忘层次，如先忘记女儿名字，再忘记关系，最后忘记存在，增强逻辑因果。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段结尾",
+          "description": "林远问‘你是谁’后微笑服药，转折稍显突兀，内心挣扎铺垫不足。",
+          "suggestion": "在前段增加他清醒时对梦境的渴望与对现实的愧疚，使最终选择更合理。"
+        },
+        {
+          "severity": "minor",
+          "location": "第二段",
+          "description": "林远不认识女儿却记得妻子照片，记忆选择性丢失未解释。",
+          "suggestion": "通过刘医生之口说明药物优先覆盖情感最深的记忆，使设定更自洽。"
+        }
+      ],
+      "revision_advice": [
+        "细化记忆消失的渐进过程，避免跳跃式遗忘，增强逻辑可信度。",
+        "强化林远在现实与梦境间的内心冲突，为最终抉择铺垫情感动机。",
+        "补充药物机制说明，解释记忆丢失的选择性，使科幻设定更严谨。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，主题有深度。但遗忘进程的因果逻辑和转折铺垫存在瑕疵，人物内心挣扎可更细腻，整体良好，有改进空间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 80,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，格式完整，元素齐全，字数约1200字。\"\n  },\n  \"strengths\": [\n    \"主题鲜明，通过记忆与梦境的冲突探讨逃避现实的代价，开放式结局强化哲思。\",\n    \"人物关系清晰，林远的丧失与女儿的见证形成情感张力，刘医生提供科学解释。\",\n    \"结构完整，分集剧情层层递进，从遗忘细节到遗忘亲人，节奏紧凑。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第三段至第四段\",\n      \"description\": \"林远第三次服药后彻底忘记女儿，但之前已不认识她，遗忘进程跳跃，缺乏渐进铺垫。\",\n      \"suggestion\": \"细化遗忘层次，如先忘记女儿名字，再忘记关系，最后忘记存在，增强逻辑因果。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段结尾\",\n      \"description\": \"林远问‘你是谁’后微笑服药，转折稍显突兀，内心挣扎铺垫不足。\",\n      \"suggestion\": \"在前段增加他清醒时对梦境的渴望与对现实的愧疚，使最终选择更合理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段\",\n      \"description\": \"林远不认识女儿却记得妻子照片，记忆选择性丢失未解释。\",\n      \"suggestion\": \"通过刘医生之口说明药物优先覆盖情感最深的记忆，使设定更自洽。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"细化记忆消失的渐进过程，避免跳跃式遗忘，增强逻辑可信度。\",\n    \"强化林远在现实与梦境间的内心冲突，为最终抉择铺垫情感动机。\",\n    \"补充药物机制说明，解释记忆丢失的选择性，使科幻设定更严谨。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，主题有深度。但遗忘进程的因果逻辑和转折铺垫存在瑕疵，人物内心挣扎可更细腻，整体良好，有改进空间。\"\n}"
+  }
+]

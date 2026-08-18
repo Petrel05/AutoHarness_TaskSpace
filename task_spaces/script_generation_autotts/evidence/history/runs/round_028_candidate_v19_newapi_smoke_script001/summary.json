@@ -1,0 +1,42 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v19",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_028_candidate_v19_newapi_smoke_script001/candidate_reflective_blueprint_v19_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "record_count": 1,
+  "mean_quality": 82.0,
+  "mean_quality_valid_judges": 82.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 5169,
+  "judge_tokens": 3840,
+  "direct_baseline_tokens": 5169,
+  "penalty_weight": 2.0,
+  "utility": 82.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 82.0,
+      "mean_quality_valid_judges": 82.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 5169,
+      "judge_tokens": 3840,
+      "utility": 82.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 82.0,
+    "production_tokens": 5169,
+    "script_preview": "标题：午夜订单\n\n具体主题：便利店的午夜神秘订单背后，是一起利用技术漏洞掩盖盗窃的阴谋，揭示人性贪婪与信任的裂痕。\n\n人物表：\n- 老陈：45岁，便利店老板，固执但敏锐，发现订单异常后决心追查到底。\n- 小李：22岁，店员，精通电脑和网络，协助老陈分析线索并布设陷阱。\n- 小刘：35岁，隔壁仓库管理员，表面老实木讷，实则利用订单制造混乱以盗窃货物。\n\n故事大纲：老陈的便利店连续一周每晚午夜出现匿名订单，商品却从未被取走。他怀疑恶作剧，却发现监控总在订单前后失灵。小李追踪IP发现异常来自隔壁仓库。老陈设伏，在修改路由器密码后订单停止，小刘现身仓库企图修复旧网络。真相大白：小刘用订单触发WiFi干扰，使监控短暂掉线，趁机盗窃仓库货物。最终小刘被警方带走，便利店恢复平静。\n\n分集剧情：\n第一段：午夜零时，便利店自动结算系统响起“订单已接收”。老陈正低头整理货架，抬头看到屏幕显示一份关东煮加啤酒，但收银台前空无一人。他走到门口，推开门张望，街道寂静无声。小李从后台揉着眼睛出来抱怨：“又来了，这周第五次，每次都不取货。”老陈调出监控，发现22:59画面出现跳帧，整段掉线两分钟。他检查库存，发现货"
+  },
+  "issue_histogram": {
+    "minor": 2
+  }
+}

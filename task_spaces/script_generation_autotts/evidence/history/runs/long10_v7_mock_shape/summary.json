@@ -1,0 +1,42 @@
+{
+  "workflow_name": "long10_v7",
+  "workflow_path": "workflows/long10_workflow.py",
+  "workflow_snapshot": "runs/long10_v7_mock_shape/long10_v7_snapshot.py",
+  "stage": "full",
+  "betas": [
+    0.5
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "production_tokens": 25149,
+  "by_case_beta": {
+    "script_028_10ep|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 8260,
+      "mean_production_tokens": 8260.0,
+      "min_production_tokens": 8260,
+      "max_production_tokens": 8260
+    },
+    "script_039_10ep|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 8420,
+      "mean_production_tokens": 8420.0,
+      "min_production_tokens": 8420,
+      "max_production_tokens": 8420
+    },
+    "script_040_10ep|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 8469,
+      "mean_production_tokens": 8469.0,
+      "min_production_tokens": 8469,
+      "max_production_tokens": 8469
+    }
+  },
+  "records_path": "runs/long10_v7_mock_shape/records.jsonl",
+  "artifacts_path": "runs/long10_v7_mock_shape/artifacts",
+  "note": "Generator-only sample; no judge score is produced."
+}

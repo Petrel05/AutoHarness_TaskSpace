@@ -1,0 +1,65 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v1",
+    "script_path": "runs/candidate_real_smoke/scripts/script_001_beta_0p5.md",
+    "overall_score": 25.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 839,
+      "completion_tokens": 1827,
+      "total_tokens": 2666
+    },
+    "judge": {
+      "overall_score": 25.0,
+      "dimension_scores": {
+        "task_following": 30.0,
+        "logic_causality": 25.0,
+        "theme_depth": 35.0,
+        "character_depth": 30.0,
+        "twist_suspense": 40.0,
+        "structure_completeness": 20.0,
+        "dialogue_scene": 10.0,
+        "originality": 45.0
+      },
+      "constraint_check": {
+        "format_complete": false,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "缺失分集剧情；正文字数约500字，远低于900-1300字要求。"
+      },
+      "strengths": [
+        "主题设定温暖，以误解与微小善举为核心，有一定情感张力。",
+        "神秘男子梦游喂猫的转折具备轻度意外性，悬疑氛围铺垫尚可。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "全篇格式",
+          "description": "缺少任务明确要求的分集剧情，仅故事大纲，格式严重不符。",
+          "suggestion": "增加分集剧情，细化场景、对白与镜头，展现午夜订单的逐步解谜。"
+        },
+        {
+          "severity": "critical",
+          "location": "全文长度",
+          "description": "正文不足500字，未达900-1300字限制，内容过于粗略。",
+          "suggestion": "扩充细节，增加人物互动、心理描写和误导事件，充实对白与场景。"
+        },
+        {
+          "severity": "major",
+          "location": "故事大纲结尾与人物设定",
+          "description": "订单为牛奶和罐头，解谜却为猫粮，逻辑矛盾；梦游下单无解释。",
+          "suggestion": "统一订单物品为猫粮，并交代梦游者如何完成线上操作，消除矛盾。"
+        }
+      ],
+      "revision_advice": [
+        "补充分集剧情，按起承转合展开调查、跟踪、报警、解密等关键阶段。",
+        "修正逻辑硬伤，使订单内容与喂猫行为一致，并给梦游下单合理技术依托。",
+        "丰富人物对话与场面描写，用环境细节和互动提升悬疑氛围与人物立体感。"
+      ],
+      "scoring_rationale": "严重偏离格式与字数要求，结构缺失；故事逻辑存在明显断裂，核心解释与情节铺垫矛盾；人物单薄、无对白场面，总体完成度极低。虽有悬念铺垫，但执行层面需大规模重构。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 25,\n  \"dimension_scores\": {\n    \"task_following\": 30,\n    \"logic_causality\": 25,\n    \"theme_depth\": 35,\n    \"character_depth\": 30,\n    \"twist_suspense\": 40,\n    \"structure_completeness\": 20,\n    \"dialogue_scene\": 10,\n    \"originality\": 45\n  },\n  \"constraint_check\": {\n    \"format_complete\": false,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"缺失分集剧情；正文字数约500字，远低于900-1300字要求。\"\n  },\n  \"strengths\": [\n    \"主题设定温暖，以误解与微小善举为核心，有一定情感张力。\",\n    \"神秘男子梦游喂猫的转折具备轻度意外性，悬疑氛围铺垫尚可。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"全篇格式\",\n      \"description\": \"缺少任务明确要求的分集剧情，仅故事大纲，格式严重不符。\",\n      \"suggestion\": \"增加分集剧情，细化场景、对白与镜头，展现午夜订单的逐步解谜。\"\n    },\n    {\n      \"severity\": \"critical\",\n      \"location\": \"全文长度\",\n      \"description\": \"正文不足500字，未达900-1300字限制，内容过于粗略。\",\n      \"suggestion\": \"扩充细节，增加人物互动、心理描写和误导事件，充实对白与场景。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"故事大纲结尾与人物设定\",\n      \"description\": \"订单为牛奶和罐头，解谜却为猫粮，逻辑矛盾；梦游下单无解释。\",\n      \"suggestion\": \"统一订单物品为猫粮，并交代梦游者如何完成线上操作，消除矛盾。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充分集剧情，按起承转合展开调查、跟踪、报警、解密等关键阶段。\",\n    \"修正逻辑硬伤，使订单内容与喂猫行为一致，并给梦游下单合理技术依托。\",\n    \"丰富人物对话与场面描写，用环境细节和互动提升悬疑氛围与人物立体感。\"\n  ],\n  \"scoring_rationale\": \"严重偏离格式与字数要求，结构缺失；故事逻辑存在明显断裂，核心解释与情节铺垫矛盾；人物单薄、无对白场面，总体完成度极低。虽有悬念铺垫，但执行层面需大规模重构。\"\n}"
+  }
+]

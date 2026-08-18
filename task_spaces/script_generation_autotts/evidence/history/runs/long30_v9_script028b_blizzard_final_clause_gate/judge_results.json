@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v9_final_clause_tail_repair_anchor_timeline",
+    "script_path": "runs/long30_v9_script028b_blizzard_final_clause_gate/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 79.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 43688,
+      "completion_tokens": 2392,
+      "total_tokens": 46080
+    },
+    "judge": {
+      "overall_score": 79.0,
+      "dimension_scores": {
+        "task_following": 75.0,
+        "logic_causality": 78.0,
+        "theme_depth": 80.0,
+        "character_depth": 85.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 82.0,
+        "dialogue_scene": 80.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": false,
+        "notes": "分集剧情检测到33集，超出要求的30集。必备元素'基础设施失效'与'三十集压力递进'表现不充分，'生死选择'关键情节未见，最后一集未闭合。"
+      },
+      "strengths": [
+        "人物立体丰满，赵德柱从囤积者到责任者的转变弧光完整，苏敏、小叶等均有清晰的内在动机与成长路径。",
+        "将对白与场景紧密结合，多集通过冻伤、用药、争吵等细节呈现末日生存的压力，视觉感与紧张感强。",
+        "跨集因果链设计成熟，如体育馆失败导致领导权更迭，王东背叛引发老陈接入，前因后果环环相扣。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "全局硬约束",
+          "description": "分集剧情共33集，超出要求的30集，且最后一集未真正闭合，绿区抵达未完成，造成结构不完整。",
+          "suggestion": "压缩或合并冗余集，确保精确30集；增补第30集完整结尾，明确绿区到达或最终结局。"
+        },
+        {
+          "severity": "major",
+          "location": "分集剧情多集",
+          "description": "必备元素'基础设施失效'仅在少数集数通过水压、断电等勉强体现，缺少供水、通信、交通等系统逐级崩溃的完整呈现。",
+          "suggestion": "增加每集明确的基础设施阶段性失效描写，如通信基站彻底断电、城市主干道桥梁坍塌、集中供暖管道爆裂等。"
+        },
+        {
+          "severity": "minor",
+          "location": "第14、25集及第29-30集",
+          "description": "第14集、第25集疑似截断或内容不完整；第30集结尾停在徒步途中，未给予故事闭合。",
+          "suggestion": "补齐截断集内容，重写第30集，使绿区或生还结局完整呈现，确保每集有完整的戏剧弧线。"
+        }
+      ],
+      "revision_advice": [
+        "精准校对集数，删减至30集并完善结尾，确保每个关键元素都有完整展开与回收。",
+        "强化基础设施失效的递进描写，可设计供电、供水、通信、交通、医疗五大系统逐集崩溃的线索。",
+        "增加明确的生死选择情境，如资源分配投票、放弃伤者等关键情节，让主题更具力量感。"
+      ],
+      "scoring_rationale": "剧本在人物深度、主题表达和场景可拍性方面达到良好水平，赵德柱、苏敏等角色转变可信。但因集数超标、关键元素缺失、结尾未闭合等硬约束问题，导致任务遵循度和完整性下降，整体分数被拉低至合格区间上沿，距离优秀仍有改进空间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 79,\n  \"dimension_scores\": {\n    \"task_following\": 75,\n    \"logic_causality\": 78,\n    \"theme_depth\": 80,\n    \"character_depth\": 85,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 82,\n    \"dialogue_scene\": 80,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": false,\n    \"notes\": \"分集剧情检测到33集，超出要求的30集。必备元素'基础设施失效'与'三十集压力递进'表现不充分，'生死选择'关键情节未见，最后一集未闭合。\"\n  },\n  \"strengths\": [\n    \"人物立体丰满，赵德柱从囤积者到责任者的转变弧光完整，苏敏、小叶等均有清晰的内在动机与成长路径。\",\n    \"将对白与场景紧密结合，多集通过冻伤、用药、争吵等细节呈现末日生存的压力，视觉感与紧张感强。\",\n    \"跨集因果链设计成熟，如体育馆失败导致领导权更迭，王东背叛引发老陈接入，前因后果环环相扣。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"全局硬约束\",\n      \"description\": \"分集剧情共33集，超出要求的30集，且最后一集未真正闭合，绿区抵达未完成，造成结构不完整。\",\n      \"suggestion\": \"压缩或合并冗余集，确保精确30集；增补第30集完整结尾，明确绿区到达或最终结局。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"分集剧情多集\",\n      \"description\": \"必备元素'基础设施失效'仅在少数集数通过水压、断电等勉强体现，缺少供水、通信、交通等系统逐级崩溃的完整呈现。\",\n      \"suggestion\": \"增加每集明确的基础设施阶段性失效描写，如通信基站彻底断电、城市主干道桥梁坍塌、集中供暖管道爆裂等。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第14、25集及第29-30集\",\n      \"description\": \"第14集、第25集疑似截断或内容不完整；第30集结尾停在徒步途中，未给予故事闭合。\",\n      \"suggestion\": \"补齐截断集内容，重写第30集，使绿区或生还结局完整呈现，确保每集有完整的戏剧弧线。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"精准校对集数，删减至30集并完善结尾，确保每个关键元素都有完整展开与回收。\",\n    \"强化基础设施失效的递进描写，可设计供电、供水、通信、交通、医疗五大系统逐集崩溃的线索。\",\n    \"增加明确的生死选择情境，如资源分配投票、放弃伤者等关键情节，让主题更具力量感。\"\n  ],\n  \"scoring_rationale\": \"剧本在人物深度、主题表达和场景可拍性方面达到良好水平，赵德柱、苏敏等角色转变可信。但因集数超标、关键元素缺失、结尾未闭合等硬约束问题，导致任务遵循度和完整性下降，整体分数被拉低至合格区间上沿，距离优秀仍有改进空间。\"\n}"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "workflow_name": "long10_v17_candidate",
+  "workflow_path": "workflows/long10_candidate_workflow.py",
+  "workflow_snapshot": "runs/long10_v17_real_samples_rerun_028_042/long10_v17_candidate_snapshot.py",
+  "stage": "full",
+  "betas": [
+    0.5
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 2,
+  "production_tokens": 119132,
+  "by_case_beta": {
+    "script_028_10ep|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 70249,
+      "mean_production_tokens": 70249.0,
+      "min_production_tokens": 70249,
+      "max_production_tokens": 70249
+    },
+    "script_042_10ep|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 48883,
+      "mean_production_tokens": 48883.0,
+      "min_production_tokens": 48883,
+      "max_production_tokens": 48883
+    }
+  },
+  "records_path": "runs/long10_v17_real_samples_rerun_028_042/records.jsonl",
+  "artifacts_path": "runs/long10_v17_real_samples_rerun_028_042/artifacts",
+  "note": "Generator-only sample; no judge score is produced."
+}

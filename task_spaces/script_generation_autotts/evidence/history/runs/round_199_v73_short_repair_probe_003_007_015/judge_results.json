@@ -1,0 +1,197 @@
+[
+  {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v73",
+    "script_path": "runs/round_199_v73_short_repair_probe_003_007_015/scripts/script_003_beta_0p5_sample_01.md",
+    "overall_score": 78.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1311,
+      "completion_tokens": 632,
+      "total_tokens": 1943
+    },
+    "judge": {
+      "overall_score": 78.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 75.0,
+        "theme_depth": 80.0,
+        "character_depth": 70.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1100字，符合800-1200要求；人物3人，符合3-4人；所有必需元素均已包含。"
+      },
+      "strengths": [
+        "主题贯穿始终，旧手机作为情感载体从争执到和解的转变自然，结尾温暖有力。",
+        "分集剧情结构清晰，五段式推进从冲突到和解，节奏紧凑，情感递进合理。",
+        "对白简洁有力，如父亲吼叫与母亲录音形成强烈对比，增强情感冲击。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第三段深夜揭露秘密",
+          "description": "陈浩用录音笔播放母亲语音，但前文设定秘密在旧手机里，录音笔出现突兀，缺乏铺垫。",
+          "suggestion": "改为陈浩直接拿旧手机播放录音，或在前文暗示他复制了录音，增强逻辑连贯。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四段陈薇下跪道歉",
+          "description": "陈薇下跪动作过于戏剧化，与职场经理人设略有脱节，削弱人物一致性。",
+          "suggestion": "改为她紧握父亲手或低头哽咽，保持情感强度但更符合现代成年子女表达方式。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段结尾",
+          "description": "父亲说“一个装着回忆，一个装着未来”稍显说教，削弱含蓄美感。",
+          "suggestion": "改为父亲轻抚两部手机，无声微笑，让动作传达寓意，更留白。"
+        }
+      ],
+      "revision_advice": [
+        "统一秘密载体：删除录音笔，让陈浩直接展示旧手机录音，避免道具混乱。",
+        "调整陈薇道歉方式，用更内敛的动作替代下跪，保持人物性格一致性。",
+        "结尾用视觉意象替代台词，如父亲摆放两部手机的特写，增强余韵。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务要求，主题明确，结构工整，情感真挚。但转折依赖录音笔道具略显生硬，人物行为偶有夸张，削弱真实感。整体完成度高，细节打磨后可更自然。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 78,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 75,\n    \"theme_depth\": 80,\n    \"character_depth\": 70,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1100字，符合800-1200要求；人物3人，符合3-4人；所有必需元素均已包含。\"\n  },\n  \"strengths\": [\n    \"主题贯穿始终，旧手机作为情感载体从争执到和解的转变自然，结尾温暖有力。\",\n    \"分集剧情结构清晰，五段式推进从冲突到和解，节奏紧凑，情感递进合理。\",\n    \"对白简洁有力，如父亲吼叫与母亲录音形成强烈对比，增强情感冲击。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第三段深夜揭露秘密\",\n      \"description\": \"陈浩用录音笔播放母亲语音，但前文设定秘密在旧手机里，录音笔出现突兀，缺乏铺垫。\",\n      \"suggestion\": \"改为陈浩直接拿旧手机播放录音，或在前文暗示他复制了录音，增强逻辑连贯。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段陈薇下跪道歉\",\n      \"description\": \"陈薇下跪动作过于戏剧化，与职场经理人设略有脱节，削弱人物一致性。\",\n      \"suggestion\": \"改为她紧握父亲手或低头哽咽，保持情感强度但更符合现代成年子女表达方式。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段结尾\",\n      \"description\": \"父亲说“一个装着回忆，一个装着未来”稍显说教，削弱含蓄美感。\",\n      \"suggestion\": \"改为父亲轻抚两部手机，无声微笑，让动作传达寓意，更留白。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"统一秘密载体：删除录音笔，让陈浩直接展示旧手机录音，避免道具混乱。\",\n    \"调整陈薇道歉方式，用更内敛的动作替代下跪，保持人物性格一致性。\",\n    \"结尾用视觉意象替代台词，如父亲摆放两部手机的特写，增强余韵。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务要求，主题明确，结构工整，情感真挚。但转折依赖录音笔道具略显生硬，人物行为偶有夸张，削弱真实感。整体完成度高，细节打磨后可更自然。\"\n}"
+  },
+  {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v73",
+    "script_path": "runs/round_199_v73_short_repair_probe_003_007_015/scripts/script_007_beta_0p5_sample_01.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1737,
+      "completion_tokens": 2028,
+      "total_tokens": 3765
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 98.0,
+        "logic_causality": 98.0,
+        "theme_depth": 85.0,
+        "character_depth": 85.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 98.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "格式完整，字数约950，人物3名，必需元素齐全，结尾温暖积极。"
+      },
+      "strengths": [
+        "积极治愈的主题与儿童视角契合，帮助他人获得成长的脉络清晰。",
+        "人物动机真实，小晴内向到主动的变化有现实依据。",
+        "四段分集结构完整，起承转合自然，场景画面感强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "转折与悬念设置",
+          "description": "穿越后任务直接，缺少意外阻碍或紧迫时限，戏剧张力偏弱。",
+          "suggestion": "增加倒计时或需收集特定物品才能回家的设定，提升紧张感。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物深度·陈爷爷",
+          "description": "陈爷爷仅作引导，缺乏独特性格与背景，功能化明显。",
+          "suggestion": "赋予其与旧书相关的遗憾故事，让引导更有情感厚度。"
+        },
+        {
+          "severity": "minor",
+          "location": "原创性",
+          "description": "穿越帮助古代伙伴的桥段较常见，时空图书馆设定未充分展开。",
+          "suggestion": "加入不同时代读者同处一室、互动影响的独特创意。"
+        }
+      ],
+      "revision_advice": [
+        "在第二段增加时间限制或意外阻碍，强化回家任务的紧迫感。",
+        "补充陈爷爷的背景故事，使其行动更有情感动机。",
+        "拓展图书馆的时空交错特性，让不同时代角色产生互动。"
+      ],
+      "scoring_rationale": "完全遵循任务要求，结构完整，因果清晰，主题温暖。人物和转折略显平淡，原创性一般，但作为儿童短剧基础良好，可优化戏剧张力。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 98,\n    \"logic_causality\": 98,\n    \"theme_depth\": 85,\n    \"character_depth\": 85,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 98,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"格式完整，字数约950，人物3名，必需元素齐全，结尾温暖积极。\"\n  },\n  \"strengths\": [\n    \"积极治愈的主题与儿童视角契合，帮助他人获得成长的脉络清晰。\",\n    \"人物动机真实，小晴内向到主动的变化有现实依据。\",\n    \"四段分集结构完整，起承转合自然，场景画面感强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"转折与悬念设置\",\n      \"description\": \"穿越后任务直接，缺少意外阻碍或紧迫时限，戏剧张力偏弱。\",\n      \"suggestion\": \"增加倒计时或需收集特定物品才能回家的设定，提升紧张感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物深度·陈爷爷\",\n      \"description\": \"陈爷爷仅作引导，缺乏独特性格与背景，功能化明显。\",\n      \"suggestion\": \"赋予其与旧书相关的遗憾故事，让引导更有情感厚度。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"原创性\",\n      \"description\": \"穿越帮助古代伙伴的桥段较常见，时空图书馆设定未充分展开。\",\n      \"suggestion\": \"加入不同时代读者同处一室、互动影响的独特创意。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在第二段增加时间限制或意外阻碍，强化回家任务的紧迫感。\",\n    \"补充陈爷爷的背景故事，使其行动更有情感动机。\",\n    \"拓展图书馆的时空交错特性，让不同时代角色产生互动。\"\n  ],\n  \"scoring_rationale\": \"完全遵循任务要求，结构完整，因果清晰，主题温暖。人物和转折略显平淡，原创性一般，但作为儿童短剧基础良好，可优化戏剧张力。\"\n}"
+  },
+  {
+    "case_id": "script_015",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v73",
+    "script_path": "runs/round_199_v73_short_repair_probe_003_007_015/scripts/script_015_beta_0p5_sample_01.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1890,
+      "completion_tokens": 1954,
+      "total_tokens": 3844
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 88.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 100.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束满足，结构完整，法庭场景具体，双方观点合理，价值冲突鲜明。"
+      },
+      "strengths": [
+        "主题聚焦AI署名权争议，双方论证均具合理性，价值冲突深刻。",
+        "人物动机清晰，李薇的艺术坚持与张总的商业逻辑形成有效对立。",
+        "五场结构完整，从开庭到判决余韵，起承转合流畅，可拍性强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第五场判决与余韵",
+          "description": "从激烈辩论到主动提议合作转折略快，缺乏情感铺垫。",
+          "suggestion": "在前场增加两人旧识或共同利益的伏笔，使和解更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四场专家证言",
+          "description": "净创作比例数据解释不足，影响证据说服力。",
+          "suggestion": "加入算法具体说明，如如何区分修正与净创作。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体辩论设计",
+          "description": "双方论点过于均衡，结局缺乏关键反转让意外感不足。",
+          "suggestion": "可增加一项证据反转，如发现AI训练数据含李薇前期作品。"
+        }
+      ],
+      "revision_advice": [
+        "增加关键证据反转，例如在第四场揭露AI模型曾用李薇旧作训练。",
+        "铺垫和解动机，在前场对话中暗示两人曾有合作经历或共同目标。",
+        "细化周博士的贡献度算法，给出净创作比例的具体计算依据。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，双方观点均衡，逻辑清晰，主题有深度。人物立体，结构严谨，场面可拍。转折略平，结尾和解稍快，数据解释可加强，但不影响整体质量，属良好偏上作品。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 88,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 100,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束满足，结构完整，法庭场景具体，双方观点合理，价值冲突鲜明。\"\n  },\n  \"strengths\": [\n    \"主题聚焦AI署名权争议，双方论证均具合理性，价值冲突深刻。\",\n    \"人物动机清晰，李薇的艺术坚持与张总的商业逻辑形成有效对立。\",\n    \"五场结构完整，从开庭到判决余韵，起承转合流畅，可拍性强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五场判决与余韵\",\n      \"description\": \"从激烈辩论到主动提议合作转折略快，缺乏情感铺垫。\",\n      \"suggestion\": \"在前场增加两人旧识或共同利益的伏笔，使和解更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四场专家证言\",\n      \"description\": \"净创作比例数据解释不足，影响证据说服力。\",\n      \"suggestion\": \"加入算法具体说明，如如何区分修正与净创作。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体辩论设计\",\n      \"description\": \"双方论点过于均衡，结局缺乏关键反转让意外感不足。\",\n      \"suggestion\": \"可增加一项证据反转，如发现AI训练数据含李薇前期作品。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加关键证据反转，例如在第四场揭露AI模型曾用李薇旧作训练。\",\n    \"铺垫和解动机，在前场对话中暗示两人曾有合作经历或共同目标。\",\n    \"细化周博士的贡献度算法，给出净创作比例的具体计算依据。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，双方观点均衡，逻辑清晰，主题有深度。人物立体，结构严谨，场面可拍。转折略平，结尾和解稍快，数据解释可加强，但不影响整体质量，属良好偏上作品。\"\n}"
+  }
+]

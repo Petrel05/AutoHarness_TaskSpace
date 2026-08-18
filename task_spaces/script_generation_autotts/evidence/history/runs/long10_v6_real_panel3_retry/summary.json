@@ -1,0 +1,44 @@
+{
+  "workflow_name": "long10_v6",
+  "workflow_path": "workflows/long10_workflow.py",
+  "workflow_snapshot": "runs/long10_v6_real_panel3_retry/long10_v6_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 3,
+  "mean_quality": 82.66666666666667,
+  "mean_quality_valid_judges": 82.66666666666667,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 31509,
+  "judge_tokens": 13929,
+  "direct_baseline_tokens": 38438,
+  "penalty_weight": 2.0,
+  "utility": 82.66666666666667,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 82.66666666666667,
+      "mean_quality_valid_judges": 82.66666666666667,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 31509,
+      "judge_tokens": 13929,
+      "utility": 82.66666666666667
+    }
+  },
+  "best_record": {
+    "case_id": "script_028_10ep",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 10545,
+    "script_preview": "标题：《困梯求生》\n\n具体主题：电梯因雷击停电，五名被困者在氧气递减与信任危机中，通过发现工具、直面恐惧和人性转变，最终合作手动释放刹车脱险。十集压力递进：从被困恐慌到氧气报警抢氧，再到老人昏厥、工具发现、商人藏氧、照片触发动摇、合力撬门、电控复位、脱险坠梯，每集带来新生理威胁或人际抉择。\n\n人物表：\n- 林刚（消防员，34岁）：指挥果断，急躁，有机械知识。\n- 赵总（商人，45岁）：自私，携带氧气瓶，因女儿照片转而牺牲。\n- 苏晴（孕妇，28岁）：冷静，体力弱，担心胎儿。\n- 陈伯（老人，68岁）：慢性肺病，缺氧易昏厥，带哮喘喷剂。\n- 小刘（程序员，26岁）：观察力强，发现面板残电与隐藏接口。\n\n故事大纲：电梯停电后，氧气报警触发抢氧冲突，老人昏厥；林刚在角落发现被行李箱压住的工具包，赵总私藏氧气瓶被揭穿，女儿照片掉落促使他交出氧。众人合力撬开通风口、调出面板、手动释放制动，在氧气耗尽前从15楼缝隙爬出，电梯随即坠落。\n\n分集剧情：\n第1集：雷雨夜，写字楼电梯突然急停，照明熄灭。林刚按紧急按钮无回应，小刘手机信号消失。赵总皱眉抱怨耽误生意，苏晴扶着墙缓缓蹲下，陈伯深呼吸捂住胸口。林"
+  },
+  "issue_histogram": {
+    "minor": 4,
+    "major": 1
+  }
+}

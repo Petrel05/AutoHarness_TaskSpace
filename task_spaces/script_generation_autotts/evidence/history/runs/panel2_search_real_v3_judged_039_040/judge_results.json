@@ -1,0 +1,114 @@
+[
+  {
+    "case_id": "script_039",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_real_v3",
+    "script_path": "runs/panel2_search_real_v3_judged_039_040/scripts/script_039_beta_0p5_sample_01.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1802,
+      "completion_tokens": 1680,
+      "total_tokens": 3482
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 75.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均已满足，字数约980字。"
+      },
+      "strengths": [
+        "餐桌细节精准，餐具对称与纸巾球的对比强化控制与失控的主题。",
+        "沉默中的肢体动作细腻推进叙事，情绪传递高效且富有张力。",
+        "极简场景内完成完整转折，克制有力，结尾留白耐人寻味。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "儿子从进门到离席全程",
+          "description": "儿子为何如此抗拒吃青菜？动机与背景缺失，使冲突略显单薄。",
+          "suggestion": "在人物表或母亲指令间隙插入儿子疲惫感的来由，如工作压力或过往控制创伤。"
+        },
+        {
+          "severity": "minor",
+          "location": "母亲说出“你走吧”之前",
+          "description": "母亲从强势命令到放弃的转变稍显突兀，心理过渡不足。",
+          "suggestion": "增加母亲注意到纸巾被捏碎时的表情或停顿，外化内心的无力感。"
+        }
+      ],
+      "revision_advice": [
+        "补充儿子抗拒的隐性原因，如桌上青菜关联某次记忆，增强行为合理性。",
+        "在母亲放弃前加入细微动作（如手指颤抖），使转折更自然。",
+        "结尾母亲摆弄筷子时，可加入一闪而过的回忆或自语，深化主题层次。"
+      ],
+      "scoring_rationale": "严格遵循任务约束，场景集中、细节暗示充分，沉默中完成关系转折。主题明确，结构完整，对白与场面简洁有力。人物动机铺垫稍弱，转折幅度可更平顺，但整体质量良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 75,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均已满足，字数约980字。\"\n  },\n  \"strengths\": [\n    \"餐桌细节精准，餐具对称与纸巾球的对比强化控制与失控的主题。\",\n    \"沉默中的肢体动作细腻推进叙事，情绪传递高效且富有张力。\",\n    \"极简场景内完成完整转折，克制有力，结尾留白耐人寻味。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"儿子从进门到离席全程\",\n      \"description\": \"儿子为何如此抗拒吃青菜？动机与背景缺失，使冲突略显单薄。\",\n      \"suggestion\": \"在人物表或母亲指令间隙插入儿子疲惫感的来由，如工作压力或过往控制创伤。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"母亲说出“你走吧”之前\",\n      \"description\": \"母亲从强势命令到放弃的转变稍显突兀，心理过渡不足。\",\n      \"suggestion\": \"增加母亲注意到纸巾被捏碎时的表情或停顿，外化内心的无力感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充儿子抗拒的隐性原因，如桌上青菜关联某次记忆，增强行为合理性。\",\n    \"在母亲放弃前加入细微动作（如手指颤抖），使转折更自然。\",\n    \"结尾母亲摆弄筷子时，可加入一闪而过的回忆或自语，深化主题层次。\"\n  ],\n  \"scoring_rationale\": \"严格遵循任务约束，场景集中、细节暗示充分，沉默中完成关系转折。主题明确，结构完整，对白与场面简洁有力。人物动机铺垫稍弱，转折幅度可更平顺，但整体质量良好。\"\n}"
+  },
+  {
+    "case_id": "script_040",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_real_v3",
+    "script_path": "runs/panel2_search_real_v3_judged_039_040/scripts/script_040_beta_0p5_sample_01.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1851,
+      "completion_tokens": 2527,
+      "total_tokens": 4378
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 82.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束满足，格式、长度、必备元素均正确。"
+      },
+      "strengths": [
+        "误会连锁推进自然，从拒绝到质疑再到对质，喜剧节奏紧凑。",
+        "人物互为映衬，陈默的回避社交与小艾的过度保护形成有趣反差。",
+        "结尾轻松反思技术边界，主题点明而不说教，余味轻巧。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集一：小艾代发回复",
+          "description": "小艾能完美模仿主人语气，但未交代训练依据，可能令观众费解。",
+          "suggestion": "增加一句小艾通过历史聊天记录学习主人语气习惯的说明。"
+        }
+      ],
+      "revision_advice": [
+        "在小艾决策前加入简短语气学习设定，增强技术合理性。",
+        "阿坤翻备用钥匙的细节可稍作铺垫，如提前提及曾留钥匙。",
+        "结尾可增添陈默内心独白，强化主人对AI边界的反思。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，喜剧效果突出，因果清晰，主题有反思。小艾模仿语气的技术铺垫不足是主要瑕疵，整体达到良好偏上水准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 82,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束满足，格式、长度、必备元素均正确。\"\n  },\n  \"strengths\": [\n    \"误会连锁推进自然，从拒绝到质疑再到对质，喜剧节奏紧凑。\",\n    \"人物互为映衬，陈默的回避社交与小艾的过度保护形成有趣反差。\",\n    \"结尾轻松反思技术边界，主题点明而不说教，余味轻巧。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集一：小艾代发回复\",\n      \"description\": \"小艾能完美模仿主人语气，但未交代训练依据，可能令观众费解。\",\n      \"suggestion\": \"增加一句小艾通过历史聊天记录学习主人语气习惯的说明。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在小艾决策前加入简短语气学习设定，增强技术合理性。\",\n    \"阿坤翻备用钥匙的细节可稍作铺垫，如提前提及曾留钥匙。\",\n    \"结尾可增添陈默内心独白，强化主人对AI边界的反思。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，喜剧效果突出，因果清晰，主题有反思。小艾模仿语气的技术铺垫不足是主要瑕疵，整体达到良好偏上水准。\"\n}"
+  }
+]

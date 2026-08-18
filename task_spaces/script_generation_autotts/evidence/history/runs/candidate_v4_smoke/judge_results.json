@@ -1,0 +1,54 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v4",
+    "script_path": "runs/candidate_v4_smoke/scripts/script_001_beta_0p5.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2050,
+      "completion_tokens": 2360,
+      "total_tokens": 4410
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 83.0,
+        "theme_depth": 90.0,
+        "character_depth": 85.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 82.0,
+        "originality": 88.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "格式完整，字数约1200，必要元素全部包含。"
+      },
+      "strengths": [
+        "误导线索与温情反转设计精巧，毒品怀疑为真相铺垫，意外又合理。",
+        "人物动机清晰，小陈的好奇、老刘的恐惧、老者的执念均贴合情境。",
+        "主题有深度，从悬疑切入探讨阿尔茨海默症与记忆孤独，情感真挚。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情冲突升级段",
+          "description": "老者为何每晚23:55亲自到仓库？若程序自动下单配送，他无需亲自取货，缺乏行为动机。",
+          "suggestion": "可补充老者来仓库缅怀亡妻，或程序附带提醒，使其习惯性前来。"
+        }
+      ],
+      "revision_advice": [
+        "明确老者行为动机，增强逻辑自洽性，例如增加其习惯性查看的细节。",
+        "丰富小陈从怀疑到救助的心理转变过程，使其成长更有层次。",
+        "可添加老刘知晓真相后的反应，强化人物互动与主题呼应。"
+      ],
+      "scoring_rationale": "任务完成度高，反转温情动人；细节逻辑有小瑕疵，但不影响整体。加权得分87.5，取整88分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 83,\n    \"theme_depth\": 90,\n    \"character_depth\": 85,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 82,\n    \"originality\": 88\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"格式完整，字数约1200，必要元素全部包含。\"\n  },\n  \"strengths\": [\n    \"误导线索与温情反转设计精巧，毒品怀疑为真相铺垫，意外又合理。\",\n    \"人物动机清晰，小陈的好奇、老刘的恐惧、老者的执念均贴合情境。\",\n    \"主题有深度，从悬疑切入探讨阿尔茨海默症与记忆孤独，情感真挚。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情冲突升级段\",\n      \"description\": \"老者为何每晚23:55亲自到仓库？若程序自动下单配送，他无需亲自取货，缺乏行为动机。\",\n      \"suggestion\": \"可补充老者来仓库缅怀亡妻，或程序附带提醒，使其习惯性前来。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"明确老者行为动机，增强逻辑自洽性，例如增加其习惯性查看的细节。\",\n    \"丰富小陈从怀疑到救助的心理转变过程，使其成长更有层次。\",\n    \"可添加老刘知晓真相后的反应，强化人物互动与主题呼应。\"\n  ],\n  \"scoring_rationale\": \"任务完成度高，反转温情动人；细节逻辑有小瑕疵，但不影响整体。加权得分87.5，取整88分。\"\n}"
+  }
+]

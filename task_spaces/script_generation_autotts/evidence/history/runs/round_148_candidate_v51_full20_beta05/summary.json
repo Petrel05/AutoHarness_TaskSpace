@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v51",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_148_candidate_v51_full20_beta05/candidate_reflective_blueprint_v51_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 20,
+  "repeats": 1,
+  "record_count": 20,
+  "mean_quality": 75.75,
+  "mean_quality_valid_judges": 84.16666666666667,
+  "valid_judge_count": 18,
+  "invalid_judge_count": 2,
+  "production_tokens": 91049,
+  "judge_tokens": 73033,
+  "direct_baseline_tokens": 91049,
+  "penalty_weight": 2.0,
+  "utility": 75.75,
+  "by_beta": {
+    "0.5": {
+      "case_count": 20,
+      "mean_quality": 75.75,
+      "mean_quality_valid_judges": 84.16666666666667,
+      "valid_judge_count": 18,
+      "invalid_judge_count": 2,
+      "production_tokens": 91049,
+      "judge_tokens": 73033,
+      "utility": 75.75
+    }
+  },
+  "best_record": {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 5067,
+    "script_preview": "标题：旧手机的秘密\n\n具体主题：一部被女儿视为过时废铁的旧手机，藏着父亲对亡妻的承诺与未送达的母爱讯息，代际误会揭开后，怨恨让位于和解。\n\n人物表：\n- 张建国：50岁，退休工人，沉默寡言，保留着妻子生前用过的旧手机，每晚都会听录音。\n- 张琳：25岁，城市白领，性格急躁，想帮父亲“向前看”，却因此引发家庭争执。\n- 张浩：18岁，高三学生，温柔敏感，理解父亲的固执，在冲突中充当调解者。\n\n故事大纲：张琳回家看到父亲仍用旧手机，指责他活在过去并抢走手机要扔掉。张浩劝阻无效，张琳在格式化前发现一段名为“给琳琳”的未读录音。听到母亲临终前录下的生日祝福，她才知道父亲保留是为了替母亲记住她最爱的女儿。张琳哭着归还手机，父女相拥和解，旧手机成为家庭情感纽带。\n\n分集剧情：\n1. 家庭争执：张琳推开家门，见父亲张建国正对着旧手机出神。她一把夺过手机大吼：“这破东西早该扔了，妈走了五年你还没醒？”父亲护住手机，手在抖：“你懂什么！这是你妈留给你的！”张浩冲过来拉架，张琳冷笑：“你守着一堆废铁，就是不让我往前走。”她摔门回房，父亲攥着手机低声说：“你妈最怕你哭，怕你忘了她。”\n\n2. 隐藏记忆浮现："
+  },
+  "issue_histogram": {
+    "minor": 38,
+    "major": 5,
+    "critical": 2
+  }
+}

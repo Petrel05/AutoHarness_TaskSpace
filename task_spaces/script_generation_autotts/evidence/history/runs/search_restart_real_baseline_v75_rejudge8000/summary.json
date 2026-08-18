@@ -1,0 +1,12 @@
+{
+  "source_records": "runs/search_restart_real_baseline_v75_sample/records.jsonl",
+  "record_count": 3,
+  "mean_quality": 80.33333333333333,
+  "mean_quality_valid_judges": 80.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 18358,
+  "judge_tokens": 13228,
+  "records_path": "runs/search_restart_real_baseline_v75_rejudge8000/records.jsonl",
+  "judge_results_path": "runs/search_restart_real_baseline_v75_rejudge8000/judge_results.json"
+}

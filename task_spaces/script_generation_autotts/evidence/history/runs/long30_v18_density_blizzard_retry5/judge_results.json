@@ -1,0 +1,76 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v18_invariant_fact_assertion",
+    "script_path": "runs/long30_v18_density_blizzard_retry5/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 19085,
+      "completion_tokens": 1874,
+      "total_tokens": 20959
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 82.0,
+        "theme_depth": 88.0,
+        "character_depth": 85.0,
+        "twist_suspense": 83.0,
+        "structure_completeness": 86.0,
+        "dialogue_scene": 80.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "基础设施失效、物资短缺、生死选择、压力递进在剧情中获得充分体现，并非表面缺失。"
+      },
+      "longform_consistency_audit": {
+        "contract_body_consistency": "minor",
+        "narrative_scale_consistency": "pass",
+        "event_role_consistency": "pass",
+        "relationship_phase_consistency": "pass",
+        "notes": "正文时间线与固定世界观有轻微出入（如暴雪天数标注），但主干事实未变更，人物终局基本兑现。"
+      },
+      "strengths": [
+        "人物群像丰满，六位主角各有清晰动机与成长弧线，关系递进可信；",
+        "压力曲线层层加码，从资源短缺到道德抉择，生存紧迫感贯穿始终；",
+        "对极端环境下人性灰度刻画细腻，牺牲与利己的冲突具有现实投射。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情时间线标注",
+          "description": "部分集数实际天数与固定世界观时间表不一致（如第1集暴雪已持续两天），虽不影响主干但可能混淆节奏。",
+          "suggestion": "统一暴雪初始日期表述，或在世界观中明确“暴雪前两日为序幕”，避免读者计算偏差。"
+        },
+        {
+          "severity": "minor",
+          "location": "第15集、第28集等",
+          "description": "个别集数剧情密度偏低，以场景速写或过渡性交代为主，动作与对白展开不足。",
+          "suggestion": "可添加关键抉择时的内心冲突或简短对话，增强即时感染力。"
+        }
+      ],
+      "revision_advice": [
+        "校准时间线表述，确保每集日期与世界观列表一致，强化整体严谨性；",
+        "适当扩充第15、23等过渡集的场面描写，使信息增量与情感张力更均衡；",
+        "可增加一次团队决策失误导致的惨痛代价，进一步夯实“选择后果”的主题表达。"
+      ],
+      "scoring_rationale": "任务要求全面满足，人物与压力推进扎实，主题厚重；局部时间线轻微矛盾及少数集数密度下降，不影响整体品质，属高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 82,\n    \"theme_depth\": 88,\n    \"character_depth\": 85,\n    \"twist_suspense\": 83,\n    \"structure_completeness\": 86,\n    \"dialogue_scene\": 80,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"基础设施失效、物资短缺、生死选择、压力递进在剧情中获得充分体现，并非表面缺失。\"\n  },\n  \"longform_consistency_audit\": {\n    \"contract_body_consistency\": \"minor\",\n    \"narrative_scale_consistency\": \"pass\",\n    \"event_role_consistency\": \"pass\",\n    \"relationship_phase_consistency\": \"pass\",\n    \"notes\": \"正文时间线与固定世界观有轻微出入（如暴雪天数标注），但主干事实未变更，人物终局基本兑现。\"\n  },\n  \"strengths\": [\n    \"人物群像丰满，六位主角各有清晰动机与成长弧线，关系递进可信；\",\n    \"压力曲线层层加码，从资源短缺到道德抉择，生存紧迫感贯穿始终；\",\n    \"对极端环境下人性灰度刻画细腻，牺牲与利己的冲突具有现实投射。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情时间线标注\",\n      \"description\": \"部分集数实际天数与固定世界观时间表不一致（如第1集暴雪已持续两天），虽不影响主干但可能混淆节奏。\",\n      \"suggestion\": \"统一暴雪初始日期表述，或在世界观中明确“暴雪前两日为序幕”，避免读者计算偏差。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第15集、第28集等\",\n      \"description\": \"个别集数剧情密度偏低，以场景速写或过渡性交代为主，动作与对白展开不足。\",\n      \"suggestion\": \"可添加关键抉择时的内心冲突或简短对话，增强即时感染力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"校准时间线表述，确保每集日期与世界观列表一致，强化整体严谨性；\",\n    \"适当扩充第15、23等过渡集的场面描写，使信息增量与情感张力更均衡；\",\n    \"可增加一次团队决策失误导致的惨痛代价，进一步夯实“选择后果”的主题表达。\"\n  ],\n  \"scoring_rationale\": \"任务要求全面满足，人物与压力推进扎实，主题厚重；局部时间线轻微矛盾及少数集数密度下降，不影响整体品质，属高质量初稿。\"\n}",
+    "canon_artifacts": {
+      "global_invariants": "runs/long30_v18_density_blizzard_retry5/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_global_invariants.json",
+      "canon_bible_initial": "runs/long30_v18_density_blizzard_retry5/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_bible_initial.json",
+      "canon_delta_log": "runs/long30_v18_density_blizzard_retry5/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_delta_log.json",
+      "canon_bible_final": "runs/long30_v18_density_blizzard_retry5/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_canon_bible_final.json",
+      "fact_assertion_index": "runs/long30_v18_density_blizzard_retry5/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_fact_assertion_index.json",
+      "immutable_fact_register": "runs/long30_v18_density_blizzard_retry5/artifacts/canon/script_028b_30ep_blizzard_city_beta_0p5_sample_01_immutable_fact_register.json"
+    }
+  }
+]

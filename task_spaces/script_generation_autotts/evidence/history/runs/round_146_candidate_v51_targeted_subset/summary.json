@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v51",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_146_candidate_v51_targeted_subset/candidate_reflective_blueprint_v51_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 7,
+  "repeats": 1,
+  "record_count": 7,
+  "mean_quality": 85.57142857142857,
+  "mean_quality_valid_judges": 85.57142857142857,
+  "valid_judge_count": 7,
+  "invalid_judge_count": 0,
+  "production_tokens": 19453,
+  "judge_tokens": 23907,
+  "direct_baseline_tokens": 19453,
+  "penalty_weight": 2.0,
+  "utility": 85.57142857142857,
+  "by_beta": {
+    "0.5": {
+      "case_count": 7,
+      "mean_quality": 85.57142857142857,
+      "mean_quality_valid_judges": 85.57142857142857,
+      "valid_judge_count": 7,
+      "invalid_judge_count": 0,
+      "production_tokens": 19453,
+      "judge_tokens": 23907,
+      "utility": 85.57142857142857
+    }
+  },
+  "best_record": {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "overall_score": 91.0,
+    "production_tokens": 4453,
+    "script_preview": "# 标题\n旧手机里的秘密\n\n## 具体主题\n围绕母亲保留父亲旧手机的误解，展现女儿从怨恨到理解的过程，最终揭示隐藏记忆，达成代际和解。\n\n## 人物表\n- 小雅（28岁，女儿）：性格急躁好强，因父亲早逝，对母亲近年来的“沉溺过去”积攒了三年怨气，认定母亲忽视自己与弟弟。\n- 林母（60岁，母亲）：寡居五年，沉默固执，不懂现代电子设备，却把丈夫遗物——一部旧手机视若珍宝，内有无法开口的秘密。\n- 小杰（25岁，弟弟）：在母亲和姐姐间充当调停者，既心疼母亲独自学手机，也明白姐姐的委屈。\n\n## 故事大纲\n旧手机引发母女激烈争执，屏幕损坏后小雅离家。弟弟小杰透露母亲最近正偷偷学手机操作，似乎想找回某个“文件”。小雅借故回家，撞见母亲输错密码，终于发现隐藏文件夹内的父亲临终视频——一段录给她的生日祝福。误会消融，母女相拥，小雅教母亲用新手机沟通，旧手机被修复装框，成为家庭勋章。\n\n## 分集剧情\n\n### 第一集：旧手机风波\n林家客厅，小雅回家看见母亲正对着裂屏旧手机出神。她压抑的火气瞬间爆发：“爸都走五年了，你还抱着这破东西当宝？”林母低声：“里面有东西，我不能忘。”小雅冷笑：“不就是老照片"
+  },
+  "issue_histogram": {
+    "minor": 15,
+    "major": 1
+  }
+}

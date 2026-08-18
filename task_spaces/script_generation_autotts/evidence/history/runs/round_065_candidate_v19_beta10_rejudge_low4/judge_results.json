@@ -1,0 +1,228 @@
+[
+  {
+    "case_id": "script_002",
+    "beta": 1.0,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_065_candidate_v19_beta10_rejudge_low4/scripts/script_002_beta_1p0.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1772,
+      "completion_tokens": 2881,
+      "total_tokens": 4653
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 78.0,
+        "theme_depth": 82.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 80.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束满足，格式完整，要素齐全。"
+      },
+      "strengths": [
+        "结构严谨，分集剧情起承转合完整，节奏紧凑。",
+        "反转铺垫到位，悬念设置合理，解释意外但可信。",
+        "主题积极，通过具体事件传递批判性思维，避免空泛说教。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "分集4真相反转",
+          "description": "老师预设错误模式与李小明入侵是两个独立事件，反转依赖巧合，因果跳跃。",
+          "suggestion": "提前铺垫老师故意留下漏洞引诱李小明，让入侵成为实验预设的一部分。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集3冲突升级",
+          "description": "李小明指控‘用AI压分逼买高价资料’于前文无铺垫，动机突兀。",
+          "suggestion": "在人物介绍或前情中暗示教师有绩效压力或资料推销背景，使指控合理。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集5余韵收束",
+          "description": "结尾张老师大段独白直接说理，稍显刻意。",
+          "suggestion": "改用李小明解题的动作或师生会心一笑等含蓄表达，减少说教感。"
+        }
+      ],
+      "revision_advice": [
+        "加强老师布置陷阱的铺垫，使反转因果更紧密，避免巧合感。",
+        "删去突兀的‘高价资料’指控，或在前文埋下设点，保持冲突聚焦AI判分。",
+        "结尾用场面或动作收束，替代大段说理，提升含蓄与影像感。"
+      ],
+      "scoring_rationale": "剧本硬约束全部满足，结构完整，反转意外合理，主题鲜明。但关键因果依赖巧合，人物动机局部突兀，说教略直白，故综合为良好偏上水平。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 78,\n    \"theme_depth\": 82,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 80,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束满足，格式完整，要素齐全。\"\n  },\n  \"strengths\": [\n    \"结构严谨，分集剧情起承转合完整，节奏紧凑。\",\n    \"反转铺垫到位，悬念设置合理，解释意外但可信。\",\n    \"主题积极，通过具体事件传递批判性思维，避免空泛说教。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"分集4真相反转\",\n      \"description\": \"老师预设错误模式与李小明入侵是两个独立事件，反转依赖巧合，因果跳跃。\",\n      \"suggestion\": \"提前铺垫老师故意留下漏洞引诱李小明，让入侵成为实验预设的一部分。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集3冲突升级\",\n      \"description\": \"李小明指控‘用AI压分逼买高价资料’于前文无铺垫，动机突兀。\",\n      \"suggestion\": \"在人物介绍或前情中暗示教师有绩效压力或资料推销背景，使指控合理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集5余韵收束\",\n      \"description\": \"结尾张老师大段独白直接说理，稍显刻意。\",\n      \"suggestion\": \"改用李小明解题的动作或师生会心一笑等含蓄表达，减少说教感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"加强老师布置陷阱的铺垫，使反转因果更紧密，避免巧合感。\",\n    \"删去突兀的‘高价资料’指控，或在前文埋下设点，保持冲突聚焦AI判分。\",\n    \"结尾用场面或动作收束，替代大段说理，提升含蓄与影像感。\"\n  ],\n  \"scoring_rationale\": \"剧本硬约束全部满足，结构完整，反转意外合理，主题鲜明。但关键因果依赖巧合，人物动机局部突兀，说教略直白，故综合为良好偏上水平。\"\n}"
+  },
+  {
+    "case_id": "script_009",
+    "beta": 1.0,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_065_candidate_v19_beta10_rejudge_low4/scripts/script_009_beta_1p0.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1839,
+      "completion_tokens": 1566,
+      "total_tokens": 3405
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 85.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有必备元素均包含，长度符合要求。"
+      },
+      "strengths": [
+        "人物关系鲜明对立又合作，幽默对白自然生动。",
+        "反转铺垫合理，陈老师揭秘呼应前文，意外又合理。",
+        "结构紧凑，五集完整展现从争夺到公平竞争的转变。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情三、四",
+          "description": "张浩书被挪走与陈老师换编号的因果连接稍模糊，陌生人未交代。",
+          "suggestion": "可明确陈老师也清理了占座物品，或删去陌生人，使逻辑更严密。"
+        }
+      ],
+      "revision_advice": [
+        "加强细节连接，明确陈老师挪走占座书，完善反转因果。",
+        "可去掉或解释第三集的陌生人，避免分散注意力。",
+        "适当增加张浩与林晓的互动，深化从竞争到合作的友情线。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，情节逻辑通顺，反转合理，人物生动，结构清晰，幽默到位，整体质量良好，稍加打磨可更趋完善。"
+    },
+    "judge_raw_text": "{\"overall_score\":85,\"dimension_scores\":{\"task_following\":90,\"logic_causality\":85,\"theme_depth\":80,\"character_depth\":85,\"twist_suspense\":85,\"structure_completeness\":90,\"dialogue_scene\":80,\"originality\":80},\"constraint_check\":{\"format_complete\":true,\"length_ok\":true,\"required_elements_ok\":true,\"notes\":\"所有必备元素均包含，长度符合要求。\"},\"strengths\":[\"人物关系鲜明对立又合作，幽默对白自然生动。\",\"反转铺垫合理，陈老师揭秘呼应前文，意外又合理。\",\"结构紧凑，五集完整展现从争夺到公平竞争的转变。\"],\"issues\":[{\"severity\":\"minor\",\"location\":\"分集剧情三、四\",\"description\":\"张浩书被挪走与陈老师换编号的因果连接稍模糊，陌生人未交代。\",\"suggestion\":\"可明确陈老师也清理了占座物品，或删去陌生人，使逻辑更严密。\"}],\"revision_advice\":[\"加强细节连接，明确陈老师挪走占座书，完善反转因果。\",\"可去掉或解释第三集的陌生人，避免分散注意力。\",\"适当增加张浩与林晓的互动，深化从竞争到合作的友情线。\"],\"scoring_rationale\":\"剧本完整遵循任务，情节逻辑通顺，反转合理，人物生动，结构清晰，幽默到位，整体质量良好，稍加打磨可更趋完善。\"}"
+  },
+  {
+    "case_id": "script_017",
+    "beta": 1.0,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_065_candidate_v19_beta10_rejudge_low4/scripts/script_017_beta_1p0.md",
+    "overall_score": 65.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2094,
+      "completion_tokens": 3229,
+      "total_tokens": 5323
+    },
+    "judge": {
+      "overall_score": 65.0,
+      "dimension_scores": {
+        "task_following": 60.0,
+        "logic_causality": 85.0,
+        "theme_depth": 88.0,
+        "character_depth": 85.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 88.0,
+        "originality": 90.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "总长度约1900字，超过1300字上限，需删减。"
+      },
+      "strengths": [
+        "时间循环设定巧妙，与毕业答辩结合，笑点自然，成长主题不落俗套。",
+        "人物鲜明，焦虑型完美主义与乐天室友对比生动，互动增添喜剧效果。",
+        "结尾收束有力，放弃修改反而通过答辩，错字闪烁消失的细节富有韵味。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "整体长度",
+          "description": "剧本总字符数约1900，远超用户要求的900-1300字范围，严重违反硬约束。",
+          "suggestion": "大幅精简分集剧情，合并循环情节，削减描写性句子，使总字数控制在1300以内。"
+        }
+      ],
+      "revision_advice": [
+        "删除重复的环境和心理描写，快速推进每次循环的意外结果。",
+        "将五次循环压缩为三次核心循环，保留最具戏剧性和成长转折的段落。",
+        "提前铺垫屏幕小字提示，如在前一次循环插入一闪而过的系统弹窗。"
+      ],
+      "scoring_rationale": "剧本创意和完成度良好，但长度严重超标，违背硬性要求，导致任务遵循维度大幅扣分。其他维度表现优秀，整体勉强可用但需删改。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 65,\n  \"dimension_scores\": {\n    \"task_following\": 60,\n    \"logic_causality\": 85,\n    \"theme_depth\": 88,\n    \"character_depth\": 85,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 88,\n    \"originality\": 90\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"总长度约1900字，超过1300字上限，需删减。\"\n  },\n  \"strengths\": [\n    \"时间循环设定巧妙，与毕业答辩结合，笑点自然，成长主题不落俗套。\",\n    \"人物鲜明，焦虑型完美主义与乐天室友对比生动，互动增添喜剧效果。\",\n    \"结尾收束有力，放弃修改反而通过答辩，错字闪烁消失的细节富有韵味。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"整体长度\",\n      \"description\": \"剧本总字符数约1900，远超用户要求的900-1300字范围，严重违反硬约束。\",\n      \"suggestion\": \"大幅精简分集剧情，合并循环情节，削减描写性句子，使总字数控制在1300以内。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"删除重复的环境和心理描写，快速推进每次循环的意外结果。\",\n    \"将五次循环压缩为三次核心循环，保留最具戏剧性和成长转折的段落。\",\n    \"提前铺垫屏幕小字提示，如在前一次循环插入一闪而过的系统弹窗。\"\n  ],\n  \"scoring_rationale\": \"剧本创意和完成度良好，但长度严重超标，违背硬性要求，导致任务遵循维度大幅扣分。其他维度表现优秀，整体勉强可用但需删改。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 1.0,
+    "workflow_name": "candidate_reflective_blueprint_v19",
+    "script_path": "runs/round_065_candidate_v19_beta10_rejudge_low4/scripts/script_020_beta_1p0.md",
+    "overall_score": 83.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1879,
+      "completion_tokens": 2670,
+      "total_tokens": 4549
+    },
+    "judge": {
+      "overall_score": 83.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 80.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "正文约1280字，人物2人，安眠药、做梦、记忆、开放式结局均已包含，格式完整。"
+      },
+      "strengths": [
+        "记忆与梦境的设定巧妙融合科幻与哲思，引发对逃避现实的深度思考。",
+        "苏晴作为记忆守护者，人物关系刻画细腻，情感张力充足。",
+        "开放式结局含蓄有力，以药瓶和语音消息留下余味，激发解读空间。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集第4集",
+          "description": "药物研发公司信息出现较晚，前期缺少相关伏笔或铺垫，转折略显生硬。",
+          "suggestion": "可在药店场景或药品说明中加入暗示，如提及研发争议或新闻背景。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集第5集",
+          "description": "女儿最后的语音消息虽强化悬念，但手法稍显刻意，削弱了含蓄感。",
+          "suggestion": "改为更隐晦的线索，如空白的相框或未接来电记录，保持韵味。"
+        }
+      ],
+      "revision_advice": [
+        "提前通过对话或细节暗示药物来源与潜在危机，增强逻辑铺垫。",
+        "丰富林远内心的矛盾层次，如添加短暂清醒时的痛苦挣扎，深化人物。",
+        "强化梦境与现实场景的视听对比，用镜头语言突出记忆空洞的视觉表现。"
+      ],
+      "scoring_rationale": "任务约束完全满足，主题深刻，逻辑因果清晰，结构与人物完整；开放式结局有张力。少量转折铺垫不足，局部细节可优化。整体为良好初稿。"
+    },
+    "judge_raw_text": "{\"overall_score\":83,\"dimension_scores\":{\"task_following\":90,\"logic_causality\":85,\"theme_depth\":80,\"character_depth\":80,\"twist_suspense\":80,\"structure_completeness\":85,\"dialogue_scene\":80,\"originality\":80},\"constraint_check\":{\"format_complete\":true,\"length_ok\":true,\"required_elements_ok\":true,\"notes\":\"正文约1280字，人物2人，安眠药、做梦、记忆、开放式结局均已包含，格式完整。\"},\"strengths\":[\"记忆与梦境的设定巧妙融合科幻与哲思，引发对逃避现实的深度思考。\",\"苏晴作为记忆守护者，人物关系刻画细腻，情感张力充足。\",\"开放式结局含蓄有力，以药瓶和语音消息留下余味，激发解读空间。\"],\"issues\":[{\"severity\":\"minor\",\"location\":\"分集第4集\",\"description\":\"药物研发公司信息出现较晚，前期缺少相关伏笔或铺垫，转折略显生硬。\",\"suggestion\":\"可在药店场景或药品说明中加入暗示，如提及研发争议或新闻背景。\"},{\"severity\":\"minor\",\"location\":\"分集第5集\",\"description\":\"女儿最后的语音消息虽强化悬念，但手法稍显刻意，削弱了含蓄感。\",\"suggestion\":\"改为更隐晦的线索，如空白的相框或未接来电记录，保持韵味。\"}],\"revision_advice\":[\"提前通过对话或细节暗示药物来源与潜在危机，增强逻辑铺垫。\",\"丰富林远内心的矛盾层次，如添加短暂清醒时的痛苦挣扎，深化人物。\",\"强化梦境与现实场景的视听对比，用镜头语言突出记忆空洞的视觉表现。\"],\"scoring_rationale\":\"任务约束完全满足，主题深刻，逻辑因果清晰，结构与人物完整；开放式结局有张力。少量转折铺垫不足，局部细节可优化。整体为良好初稿。\"}"
+  }
+]

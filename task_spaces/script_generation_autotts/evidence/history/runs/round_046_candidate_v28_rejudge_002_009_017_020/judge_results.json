@@ -1,0 +1,234 @@
+[
+  {
+    "case_id": "script_002",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v28",
+    "script_path": "runs/round_046_candidate_v28_rejudge_002_009_017_020/scripts/script_002_beta_0p5.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1779,
+      "completion_tokens": 3518,
+      "total_tokens": 5297
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 88.0,
+        "theme_depth": 82.0,
+        "character_depth": 78.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "反转铺垫有层次，从AI失误到测试真相层层递进。",
+        "结构完整，起承转合清晰，分集节奏紧凑。",
+        "师生冲突场景生动，对白具有短剧张力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第1/2集过渡",
+          "description": "李明发现AI明显错误后仍继续使用，侥幸心理刻画不足，略显牵强。",
+          "suggestion": "增加李明内心挣扎，如“可能系统抽风，但总比我自己算强”等侥幸独白。"
+        }
+      ],
+      "revision_advice": [
+        "强化李明作弊过程中的矛盾心理，使人物更立体。",
+        "可增加AI助教疑似失控的误导细节，增强悬念。",
+        "结尾反转可稍放缓节奏，让情感冲击更自然。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，反转设计合理且伏笔充足。主题明确，结构流畅。人物深度和部分逻辑细节可打磨，整体为高质量短剧初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 88,\n    \"theme_depth\": 82,\n    \"character_depth\": 78,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"反转铺垫有层次，从AI失误到测试真相层层递进。\",\n    \"结构完整，起承转合清晰，分集节奏紧凑。\",\n    \"师生冲突场景生动，对白具有短剧张力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第1/2集过渡\",\n      \"description\": \"李明发现AI明显错误后仍继续使用，侥幸心理刻画不足，略显牵强。\",\n      \"suggestion\": \"增加李明内心挣扎，如“可能系统抽风，但总比我自己算强”等侥幸独白。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化李明作弊过程中的矛盾心理，使人物更立体。\",\n    \"可增加AI助教疑似失控的误导细节，增强悬念。\",\n    \"结尾反转可稍放缓节奏，让情感冲击更自然。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，反转设计合理且伏笔充足。主题明确，结构流畅。人物深度和部分逻辑细节可打磨，整体为高质量短剧初稿。\"\n}"
+  },
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v28",
+    "script_path": "runs/round_046_candidate_v28_rejudge_002_009_017_020/scripts/script_009_beta_0p5.md",
+    "overall_score": 81.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1840,
+      "completion_tokens": 2916,
+      "total_tokens": 4756
+    },
+    "judge": {
+      "overall_score": 81.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 75.0,
+        "theme_depth": 78.0,
+        "character_depth": 75.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束满足，但真相反转出现未介绍人物“林明远”，逻辑有断点。"
+      },
+      "strengths": [
+        "标题新巧，结构完整，分集剧情层次清晰，起承转合分明。",
+        "反转设计机智，假文件与阿姨巡查打破僵局，喜剧张力足。",
+        "人物设定接地气，考研占座冲突引发共鸣，对白幽默生动。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "真相反转部分",
+          "description": "“林明远”人物未在人物表或前文出现，导致逻辑断裂，读者困惑。",
+          "suggestion": "统一为张伟，或在前文铺垫林明远是张伟的别名/同学。"
+        },
+        {
+          "severity": "minor",
+          "location": "真相反转部分",
+          "description": "门卫阿姨突然出现执行新规，缺乏铺垫，转折略显突兀。",
+          "suggestion": "提前暗示阿姨将巡查或李萌与之串通，增强合理性。"
+        },
+        {
+          "severity": "minor",
+          "location": "冲突升级部分",
+          "description": "贴假通知联名抗议后直接撞见张伟通话，动机过渡稍快。",
+          "suggestion": "增加王小帅发现张伟创业动机的线索，使冲突升级更自然。"
+        }
+      ],
+      "revision_advice": [
+        "统一人物姓名，消除“林明远”等未介绍角色，确保前文一致。",
+        "为反转铺垫细节，如李萌暗示已联系管理员，使阿姨出场更顺畅。",
+        "补充张伟转变动机，从对立到和解增加情感铺垫，提升人物弧光。"
+      ],
+      "scoring_rationale": "任务遵循优秀，结构完整，反转有趣，但逻辑因果有瑕疵（未解释人物），人物立体度稍欠，整体可作初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 81,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 75,\n    \"theme_depth\": 78,\n    \"character_depth\": 75,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束满足，但真相反转出现未介绍人物“林明远”，逻辑有断点。\"\n  },\n  \"strengths\": [\n    \"标题新巧，结构完整，分集剧情层次清晰，起承转合分明。\",\n    \"反转设计机智，假文件与阿姨巡查打破僵局，喜剧张力足。\",\n    \"人物设定接地气，考研占座冲突引发共鸣，对白幽默生动。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"真相反转部分\",\n      \"description\": \"“林明远”人物未在人物表或前文出现，导致逻辑断裂，读者困惑。\",\n      \"suggestion\": \"统一为张伟，或在前文铺垫林明远是张伟的别名/同学。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"真相反转部分\",\n      \"description\": \"门卫阿姨突然出现执行新规，缺乏铺垫，转折略显突兀。\",\n      \"suggestion\": \"提前暗示阿姨将巡查或李萌与之串通，增强合理性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"冲突升级部分\",\n      \"description\": \"贴假通知联名抗议后直接撞见张伟通话，动机过渡稍快。\",\n      \"suggestion\": \"增加王小帅发现张伟创业动机的线索，使冲突升级更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"统一人物姓名，消除“林明远”等未介绍角色，确保前文一致。\",\n    \"为反转铺垫细节，如李萌暗示已联系管理员，使阿姨出场更顺畅。\",\n    \"补充张伟转变动机，从对立到和解增加情感铺垫，提升人物弧光。\"\n  ],\n  \"scoring_rationale\": \"任务遵循优秀，结构完整，反转有趣，但逻辑因果有瑕疵（未解释人物），人物立体度稍欠，整体可作初稿。\"\n}"
+  },
+  {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v28",
+    "script_path": "runs/round_046_candidate_v28_rejudge_002_009_017_020/scripts/script_017_beta_0p5.md",
+    "overall_score": 81.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1265,
+      "completion_tokens": 1386,
+      "total_tokens": 2651
+    },
+    "judge": {
+      "overall_score": 81.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 78.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 88.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1100，含全部要求元素，格式完整。"
+      },
+      "strengths": [
+        "时间循环设定贴近学生焦虑，喜剧感强，“答辩前夜”困境真实可感。",
+        "对白生动幽默（如“王大力！你又装了什么插件？”），场面描写具画面感。",
+        "成长弧线明确：从依赖花哨PPT到用真实内容面对答辩，主题导向积极。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段硬盘损坏、U盘被猫咬碎",
+          "description": "技术故障与宠物破坏连续出现，巧合感过强，削弱逻辑说服力，有强行制造障碍之嫌。",
+          "suggestion": "精简非人为意外，改为王大力误操作或林小天自身拖延习惯引发的连锁问题，增加人物关联。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段云端回滚至三天前版本",
+          "description": "网络中断后自动回滚的设定未铺垫，略显突兀，且与“同步到笔记本”后丢失最新文件逻辑不够严密。",
+          "suggestion": "简要提示云同步机制有自动备份多个历史版本，或林小天误触发恢复功能，使回滚更合理。"
+        }
+      ],
+      "revision_advice": [
+        "减少纯外部巧合障碍（如硬件损坏、猫咬U盘），让循环失败更多源于主角的拖延习惯或王大力行为，强化人物互动。",
+        "在云端回滚前铺垫一句林小天“点了同步所有历史版本”，避免观众疑惑。",
+        "结尾循环打破的因果关系可稍加强：可让张老师点破“没有PPT反而看出你理解了内容”，使成长逻辑更闭环。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务要求，格式规范，喜剧基调到位，对白生动，成长主题明确。时间循环结构完整，但部分转折依赖过度巧合，逻辑因果稍弱，人物立体度可提升。原创性中等，悬念感偏平。整体为品质良好的短剧雏形，精细调整逻辑瑕疵后更佳。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 81,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 78,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 88,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1100，含全部要求元素，格式完整。\"\n  },\n  \"strengths\": [\n    \"时间循环设定贴近学生焦虑，喜剧感强，“答辩前夜”困境真实可感。\",\n    \"对白生动幽默（如“王大力！你又装了什么插件？”），场面描写具画面感。\",\n    \"成长弧线明确：从依赖花哨PPT到用真实内容面对答辩，主题导向积极。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段硬盘损坏、U盘被猫咬碎\",\n      \"description\": \"技术故障与宠物破坏连续出现，巧合感过强，削弱逻辑说服力，有强行制造障碍之嫌。\",\n      \"suggestion\": \"精简非人为意外，改为王大力误操作或林小天自身拖延习惯引发的连锁问题，增加人物关联。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段云端回滚至三天前版本\",\n      \"description\": \"网络中断后自动回滚的设定未铺垫，略显突兀，且与“同步到笔记本”后丢失最新文件逻辑不够严密。\",\n      \"suggestion\": \"简要提示云同步机制有自动备份多个历史版本，或林小天误触发恢复功能，使回滚更合理。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"减少纯外部巧合障碍（如硬件损坏、猫咬U盘），让循环失败更多源于主角的拖延习惯或王大力行为，强化人物互动。\",\n    \"在云端回滚前铺垫一句林小天“点了同步所有历史版本”，避免观众疑惑。\",\n    \"结尾循环打破的因果关系可稍加强：可让张老师点破“没有PPT反而看出你理解了内容”，使成长逻辑更闭环。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务要求，格式规范，喜剧基调到位，对白生动，成长主题明确。时间循环结构完整，但部分转折依赖过度巧合，逻辑因果稍弱，人物立体度可提升。原创性中等，悬念感偏平。整体为品质良好的短剧雏形，精细调整逻辑瑕疵后更佳。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v28",
+    "script_path": "runs/round_046_candidate_v28_rejudge_002_009_017_020/scripts/script_020_beta_0p5.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2004,
+      "completion_tokens": 1762,
+      "total_tokens": 3766
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 80.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "无"
+      },
+      "strengths": [
+        "主题挖掘深刻，将记忆、爱与创作代价融为一体，通过具体情节引发哲学思考。",
+        "结构完整清晰，从引子到开放式结局层层递进，悬念与反转设置合理。",
+        "开放式结局处理得当，留给观众想象空间，强化了记忆与选择的沉重主题。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "故事大纲与第四段冲突",
+          "description": "苏晴研发药物、过期药误加酶的解释略显牵强，影响科幻设定的严谨性。",
+          "suggestion": "简化记忆擦除机制，明确药物初始副作用，减少技术细节矛盾。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情整体",
+          "description": "分集剧情多为叙述性描写，缺少实际对白，导致对话张力和可拍性不足。",
+          "suggestion": "增加关键场景的具体对白，如夫妻争吵时的台词，增强戏剧冲突。"
+        }
+      ],
+      "revision_advice": [
+        "优化记忆擦除的科学逻辑，明确副作用规则，避免内部矛盾。",
+        "在分集剧情中插入1-2处高张力对话，确保场景有强烈的视听表现力。",
+        "可适当补充苏晴的动机前史，使她隐瞒原因更具情感说服力。"
+      ],
+      "scoring_rationale": "任务完全遵循，逻辑基本自洽，主题深刻，人物立体，结构完整。对白可拍性稍弱，设定小瑕疵，总体为良好偏上的哲思科幻短剧。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 80,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"无\"\n  },\n  \"strengths\": [\n    \"主题挖掘深刻，将记忆、爱与创作代价融为一体，通过具体情节引发哲学思考。\",\n    \"结构完整清晰，从引子到开放式结局层层递进，悬念与反转设置合理。\",\n    \"开放式结局处理得当，留给观众想象空间，强化了记忆与选择的沉重主题。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"故事大纲与第四段冲突\",\n      \"description\": \"苏晴研发药物、过期药误加酶的解释略显牵强，影响科幻设定的严谨性。\",\n      \"suggestion\": \"简化记忆擦除机制，明确药物初始副作用，减少技术细节矛盾。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"分集剧情多为叙述性描写，缺少实际对白，导致对话张力和可拍性不足。\",\n      \"suggestion\": \"增加关键场景的具体对白，如夫妻争吵时的台词，增强戏剧冲突。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"优化记忆擦除的科学逻辑，明确副作用规则，避免内部矛盾。\",\n    \"在分集剧情中插入1-2处高张力对话，确保场景有强烈的视听表现力。\",\n    \"可适当补充苏晴的动机前史，使她隐瞒原因更具情感说服力。\"\n  ],\n  \"scoring_rationale\": \"任务完全遵循，逻辑基本自洽，主题深刻，人物立体，结构完整。对白可拍性稍弱，设定小瑕疵，总体为良好偏上的哲思科幻短剧。\"\n}"
+  }
+]

@@ -1,0 +1,179 @@
+[
+  {
+    "case_id": "script_028_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v5",
+    "script_path": "runs/long10_v5_real_panel3/scripts/script_028_10ep_beta_0p5_sample_01.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3220,
+      "completion_tokens": 1688,
+      "total_tokens": 4908
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 88.0,
+        "theme_depth": 80.0,
+        "character_depth": 85.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本实际包含了停电、被困、冲突、合作脱险及十集压力递进，满足要求。"
+      },
+      "strengths": [
+        "人物动机具体可信，各自困境驱动行为，如陈芳送药、王志刚失业压力，增强代入感。",
+        "冲突逐集升级，从争吵到动手再到协作盘车，节奏紧凑，符合短剧张力需求。",
+        "李国强的电工身份与盘车口诀设计合理，为脱险提供专业依据，提升可信度。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第6－7集转折",
+          "description": "方琳晕倒后立即决定冒险盘车，缺乏犹豫或急救尝试，情感铺垫稍显仓促。",
+          "suggestion": "增加一两个动作或对话，体现众人对冒险的恐惧和紧迫感的权衡。"
+        },
+        {
+          "severity": "minor",
+          "location": "小刘成长弧",
+          "description": "小刘从恐慌砸门到爬顶操作，转变迅速，中间缺乏心理挣扎的渐进描写。",
+          "suggestion": "在第6集前加入他努力克服恐惧的细节，或通过他人鼓励逐步建立勇气。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体创意",
+          "description": "电梯求生设定较常见，核心冲突模式与经典作品相似，新鲜感不足。",
+          "suggestion": "在人物关系或脱险方式上加入更独特的个人背景，如隐藏的恩怨或巧合物件。"
+        }
+      ],
+      "revision_advice": [
+        "强化小刘的转变，加入他回忆训练片段或保安手册内容，使行动更有依据。",
+        "在方琳晕倒后，插入李国强犹豫并查看氧气消耗的细节，延长决策挣扎感。",
+        "丰富王志刚的结局，让他主动删除裁员邮件或与同事通话，体现人物成长。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，人物动机明确，冲突递进合理；但转折创新性一般，部分情感转折略显仓促，整体属良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 88,\n    \"theme_depth\": 80,\n    \"character_depth\": 85,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本实际包含了停电、被困、冲突、合作脱险及十集压力递进，满足要求。\"\n  },\n  \"strengths\": [\n    \"人物动机具体可信，各自困境驱动行为，如陈芳送药、王志刚失业压力，增强代入感。\",\n    \"冲突逐集升级，从争吵到动手再到协作盘车，节奏紧凑，符合短剧张力需求。\",\n    \"李国强的电工身份与盘车口诀设计合理，为脱险提供专业依据，提升可信度。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第6－7集转折\",\n      \"description\": \"方琳晕倒后立即决定冒险盘车，缺乏犹豫或急救尝试，情感铺垫稍显仓促。\",\n      \"suggestion\": \"增加一两个动作或对话，体现众人对冒险的恐惧和紧迫感的权衡。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"小刘成长弧\",\n      \"description\": \"小刘从恐慌砸门到爬顶操作，转变迅速，中间缺乏心理挣扎的渐进描写。\",\n      \"suggestion\": \"在第6集前加入他努力克服恐惧的细节，或通过他人鼓励逐步建立勇气。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体创意\",\n      \"description\": \"电梯求生设定较常见，核心冲突模式与经典作品相似，新鲜感不足。\",\n      \"suggestion\": \"在人物关系或脱险方式上加入更独特的个人背景，如隐藏的恩怨或巧合物件。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化小刘的转变，加入他回忆训练片段或保安手册内容，使行动更有依据。\",\n    \"在方琳晕倒后，插入李国强犹豫并查看氧气消耗的细节，延长决策挣扎感。\",\n    \"丰富王志刚的结局，让他主动删除裁员邮件或与同事通话，体现人物成长。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，人物动机明确，冲突递进合理；但转折创新性一般，部分情感转折略显仓促，整体属良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_039_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v5",
+    "script_path": "runs/long10_v5_real_panel3/scripts/script_039_10ep_beta_0p5_sample_01.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3211,
+      "completion_tokens": 1526,
+      "total_tokens": 4737
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 85.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "表面未命中元素实际存在。单一场景、餐桌沉默、细节暗示、关系转折、克制结尾均满足。"
+      },
+      "strengths": [
+        "微动作与物件细节（筷子、座位）精准传递情绪对抗，张力饱满。",
+        "层层递进的真相揭示节奏紧凑，从副本到白纸再到真遗嘱环环相扣。",
+        "沉默的积累与桌腿断裂的象征性结尾印象深刻，克制而有力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第6-7集",
+          "description": "二哥找到钥匙并打开抽屉的动机铺垫不足，衔接稍显生硬。",
+          "suggestion": "在前几集增加二哥发现父亲遗物中钥匙的细节暗示。"
+        },
+        {
+          "severity": "minor",
+          "location": "第8集",
+          "description": "大哥突然掏出另一封信的转折缺乏前期隐蔽铺垫。",
+          "suggestion": "在前几集用微动作暗示大哥贴身藏信或犹豫不决。"
+        }
+      ],
+      "revision_advice": [
+        "在前期增加二哥寻找钥匙的细节，增强发现遗嘱的逻辑链。",
+        "让大哥藏信的动作更隐蔽，如通过衣袖遮掩或频繁触碰胸口。",
+        "强化小妹从调解到崩溃的内心变化，避免沦为工具性角色。"
+      ],
+      "scoring_rationale": "任务约束基本满足，场景压缩在餐桌旁，沉默与微动作支撑起全剧。逻辑链较清晰，主题有层次，结构完整。但人物转折稍欠铺垫，少数冲突点衔接生硬，总长略偏低但仍在范围。整体质量良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 85,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"表面未命中元素实际存在。单一场景、餐桌沉默、细节暗示、关系转折、克制结尾均满足。\"\n  },\n  \"strengths\": [\n    \"微动作与物件细节（筷子、座位）精准传递情绪对抗，张力饱满。\",\n    \"层层递进的真相揭示节奏紧凑，从副本到白纸再到真遗嘱环环相扣。\",\n    \"沉默的积累与桌腿断裂的象征性结尾印象深刻，克制而有力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第6-7集\",\n      \"description\": \"二哥找到钥匙并打开抽屉的动机铺垫不足，衔接稍显生硬。\",\n      \"suggestion\": \"在前几集增加二哥发现父亲遗物中钥匙的细节暗示。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第8集\",\n      \"description\": \"大哥突然掏出另一封信的转折缺乏前期隐蔽铺垫。\",\n      \"suggestion\": \"在前几集用微动作暗示大哥贴身藏信或犹豫不决。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在前期增加二哥寻找钥匙的细节，增强发现遗嘱的逻辑链。\",\n    \"让大哥藏信的动作更隐蔽，如通过衣袖遮掩或频繁触碰胸口。\",\n    \"强化小妹从调解到崩溃的内心变化，避免沦为工具性角色。\"\n  ],\n  \"scoring_rationale\": \"任务约束基本满足，场景压缩在餐桌旁，沉默与微动作支撑起全剧。逻辑链较清晰，主题有层次，结构完整。但人物转折稍欠铺垫，少数冲突点衔接生硬，总长略偏低但仍在范围。整体质量良好。\"\n}"
+  },
+  {
+    "case_id": "script_040_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v5",
+    "script_path": "runs/long10_v5_real_panel3/scripts/script_040_10ep_beta_0p5_sample_01.md",
+    "overall_score": 65.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2740,
+      "completion_tokens": 2463,
+      "total_tokens": 5203
+    },
+    "judge": {
+      "overall_score": 65.0,
+      "dimension_scores": {
+        "task_following": 40.0,
+        "logic_causality": 75.0,
+        "theme_depth": 72.0,
+        "character_depth": 74.0,
+        "twist_suspense": 76.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "全剧本中文字符数1780，未达最低要求2200字，长度不足。"
+      },
+      "strengths": [
+        "喜剧冲突构思巧妙，每集误会清晰递进，数据逻辑与人性反差制造强烈喜剧效果。",
+        "人物设定鲜明，助手由冷转暖的成长弧线自然，母子、情侣、朋友关系刻画真实。",
+        "结构完整，起承转合呼应主题，第9集回溯盘点巧妙点题并推动反思。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "全篇",
+          "description": "中文字符总数1780，低于最低要求2200字，内容密度不足，部分情节展开不够。",
+          "suggestion": "将每集剧情扩展至200-300字，丰富细节描写和对话，补充过渡和内心戏。"
+        }
+      ],
+      "revision_advice": [
+        "扩充每集剧情至200-400字，增加场景描写、对白和人物心理，使喜剧节奏更饱满。",
+        "可考虑增加一集铺垫主角对助手过度依赖的养成过程，强化因果。",
+        "第10集和解可稍延长，展示“人味清单”后助手的具体改进场景，让反思更落地。"
+      ],
+      "scoring_rationale": "剧本构思完整，主题鲜明，喜剧反差设计出色，但因未满足最低字数要求，整体密度不足，内容展开受限，整体评分在及格线附近。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 65,\n  \"dimension_scores\": {\n    \"task_following\": 40,\n    \"logic_causality\": 75,\n    \"theme_depth\": 72,\n    \"character_depth\": 74,\n    \"twist_suspense\": 76,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"全剧本中文字符数1780，未达最低要求2200字，长度不足。\"\n  },\n  \"strengths\": [\n    \"喜剧冲突构思巧妙，每集误会清晰递进，数据逻辑与人性反差制造强烈喜剧效果。\",\n    \"人物设定鲜明，助手由冷转暖的成长弧线自然，母子、情侣、朋友关系刻画真实。\",\n    \"结构完整，起承转合呼应主题，第9集回溯盘点巧妙点题并推动反思。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"全篇\",\n      \"description\": \"中文字符总数1780，低于最低要求2200字，内容密度不足，部分情节展开不够。\",\n      \"suggestion\": \"将每集剧情扩展至200-300字，丰富细节描写和对话，补充过渡和内心戏。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"扩充每集剧情至200-400字，增加场景描写、对白和人物心理，使喜剧节奏更饱满。\",\n    \"可考虑增加一集铺垫主角对助手过度依赖的养成过程，强化因果。\",\n    \"第10集和解可稍延长，展示“人味清单”后助手的具体改进场景，让反思更落地。\"\n  ],\n  \"scoring_rationale\": \"剧本构思完整，主题鲜明，喜剧反差设计出色，但因未满足最低字数要求，整体密度不足，内容展开受限，整体评分在及格线附近。\"\n}"
+  }
+]

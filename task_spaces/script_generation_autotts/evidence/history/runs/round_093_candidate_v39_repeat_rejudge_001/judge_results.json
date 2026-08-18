@@ -1,0 +1,132 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v39",
+    "script_path": "runs/round_093_candidate_v39_repeat_rejudge_001/scripts/script_001_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1952,
+      "completion_tokens": 602,
+      "total_tokens": 2554
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 78.0,
+        "character_depth": 82.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，格式完整，元素齐全。"
+      },
+      "strengths": [
+        "误导线索设置巧妙，充电宝未少与库存扣除形成有效误导，指向小杰的嫌疑。",
+        "反转解释合理，系统误触与每日取消的循环逻辑自洽，情感落点温暖。",
+        "人物关系有层次，老陈从怀疑到愧疚的转变自然，小杰的沉默与行动形成张力。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第三段冲突升级",
+          "description": "老陈追踪IP并当众指责的动机稍显突兀，缺乏他此前积累的恐惧与经济损失的具体铺垫。",
+          "suggestion": "在前段增加老陈因订单亏损的具体细节，如库存积压或财务压力，使爆发更合理。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四段真相反转",
+          "description": "系统日志的发现过程过于依赖巧合，老陈查看日志的触发点不够明确。",
+          "suggestion": "可让小杰离开时掉落手机或留下操作记录，自然引导老陈发现真相。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段余韵收束",
+          "description": "结尾和解略显仓促，老陈的慷慨转变缺少内心挣扎的过渡。",
+          "suggestion": "增加一句老陈的内心独白或动作细节，如他握紧充电宝的犹豫，强化情感层次。"
+        }
+      ],
+      "revision_advice": [
+        "强化老陈的经济压力描写，为冲突爆发提供更扎实的动机基础。",
+        "优化真相揭露的触发机制，避免依赖被动查看日志的巧合感。",
+        "在结尾增加老陈的心理过渡细节，使和解更富感染力。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务要求，结构清晰，反转合理且情感真挚。主要问题在于冲突升级的动机铺垫稍弱，部分转折依赖巧合，但整体逻辑自洽，人物立体，具备良好可拍性。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 78,\n    \"character_depth\": 82,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，格式完整，元素齐全。\"\n  },\n  \"strengths\": [\n    \"误导线索设置巧妙，充电宝未少与库存扣除形成有效误导，指向小杰的嫌疑。\",\n    \"反转解释合理，系统误触与每日取消的循环逻辑自洽，情感落点温暖。\",\n    \"人物关系有层次，老陈从怀疑到愧疚的转变自然，小杰的沉默与行动形成张力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第三段冲突升级\",\n      \"description\": \"老陈追踪IP并当众指责的动机稍显突兀，缺乏他此前积累的恐惧与经济损失的具体铺垫。\",\n      \"suggestion\": \"在前段增加老陈因订单亏损的具体细节，如库存积压或财务压力，使爆发更合理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段真相反转\",\n      \"description\": \"系统日志的发现过程过于依赖巧合，老陈查看日志的触发点不够明确。\",\n      \"suggestion\": \"可让小杰离开时掉落手机或留下操作记录，自然引导老陈发现真相。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段余韵收束\",\n      \"description\": \"结尾和解略显仓促，老陈的慷慨转变缺少内心挣扎的过渡。\",\n      \"suggestion\": \"增加一句老陈的内心独白或动作细节，如他握紧充电宝的犹豫，强化情感层次。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化老陈的经济压力描写，为冲突爆发提供更扎实的动机基础。\",\n    \"优化真相揭露的触发机制，避免依赖被动查看日志的巧合感。\",\n    \"在结尾增加老陈的心理过渡细节，使和解更富感染力。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务要求，结构清晰，反转合理且情感真挚。主要问题在于冲突升级的动机铺垫稍弱，部分转折依赖巧合，但整体逻辑自洽，人物立体，具备良好可拍性。\"\n}"
+  },
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v39",
+    "script_path": "runs/round_093_candidate_v39_repeat_rejudge_001/scripts/script_001_beta_0p5_sample_02.md",
+    "overall_score": 62.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1589,
+      "completion_tokens": 2075,
+      "total_tokens": 3664
+    },
+    "judge": {
+      "overall_score": 62.0,
+      "dimension_scores": {
+        "task_following": 40.0,
+        "logic_causality": 65.0,
+        "theme_depth": 75.0,
+        "character_depth": 65.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 55.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "全文字数约1500字，超出900-1300字硬约束，需大幅精简。"
+      },
+      "strengths": [
+        "主题聚焦生存困境与误解，从追贼到共情的弧光完成度高。",
+        "结构完整，引子、误导、冲突、反转、余韵层层推进。",
+        "结尾补回商品与监控画面的细节，形成情感闭环。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "全文整体",
+          "description": "总字符数超限约200字，未遵守900-1300硬约束，严重违反任务要求。",
+          "suggestion": "删除冗余叙述（如调查过程的过度描写），精简引子与冲突段落，压缩至1300字内。"
+        },
+        {
+          "severity": "major",
+          "location": "真相反转段",
+          "description": "程序延迟三天扣减库存与闹钟准时0点相遇的巧合过于机械，缺乏铺垫，逻辑说服力不足。",
+          "suggestion": "提前埋下系统卡顿或时间偏差的细节，让巧合看似自然，减少读者质疑。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情全篇",
+          "description": "对白稀缺，大多为叙述性描写，缺乏现场感与交互张力，不符合微电影剧本的场面要求。",
+          "suggestion": "增加张伟与小雅、李姐间的对话段落，将心理活动转化为视听对白与动作。"
+        }
+      ],
+      "revision_advice": [
+        "严格压缩字数至1300，保留核心事件，删减环境与心理叙述冗余。",
+        "在程序设定中增加时间延迟的伏笔，用环境细节（如电脑时钟不准）提前暗示巧合。",
+        "将关键转折处的叙述改为对话交锋，强化场面感与人物情绪反差。"
+      ],
+      "scoring_rationale": "剧本主题明确、结构完整，反转设计有一定巧思，但严重违反长度硬约束，且逻辑巧合处理机械，对白不足导致剧本叙事性过强。人物转变略生硬，整体任务遵循扣分较多，综合评定62分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 62,\n  \"dimension_scores\": {\n    \"task_following\": 40,\n    \"logic_causality\": 65,\n    \"theme_depth\": 75,\n    \"character_depth\": 65,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 55,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"全文字数约1500字，超出900-1300字硬约束，需大幅精简。\"\n  },\n  \"strengths\": [\n    \"主题聚焦生存困境与误解，从追贼到共情的弧光完成度高。\",\n    \"结构完整，引子、误导、冲突、反转、余韵层层推进。\",\n    \"结尾补回商品与监控画面的细节，形成情感闭环。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"全文整体\",\n      \"description\": \"总字符数超限约200字，未遵守900-1300硬约束，严重违反任务要求。\",\n      \"suggestion\": \"删除冗余叙述（如调查过程的过度描写），精简引子与冲突段落，压缩至1300字内。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"真相反转段\",\n      \"description\": \"程序延迟三天扣减库存与闹钟准时0点相遇的巧合过于机械，缺乏铺垫，逻辑说服力不足。\",\n      \"suggestion\": \"提前埋下系统卡顿或时间偏差的细节，让巧合看似自然，减少读者质疑。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情全篇\",\n      \"description\": \"对白稀缺，大多为叙述性描写，缺乏现场感与交互张力，不符合微电影剧本的场面要求。\",\n      \"suggestion\": \"增加张伟与小雅、李姐间的对话段落，将心理活动转化为视听对白与动作。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"严格压缩字数至1300，保留核心事件，删减环境与心理叙述冗余。\",\n    \"在程序设定中增加时间延迟的伏笔，用环境细节（如电脑时钟不准）提前暗示巧合。\",\n    \"将关键转折处的叙述改为对话交锋，强化场面感与人物情绪反差。\"\n  ],\n  \"scoring_rationale\": \"剧本主题明确、结构完整，反转设计有一定巧思，但严重违反长度硬约束，且逻辑巧合处理机械，对白不足导致剧本叙事性过强。人物转变略生硬，整体任务遵循扣分较多，综合评定62分。\"\n}"
+  }
+]

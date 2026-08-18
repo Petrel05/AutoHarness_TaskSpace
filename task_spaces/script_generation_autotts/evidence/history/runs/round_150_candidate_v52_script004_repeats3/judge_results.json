@@ -1,0 +1,161 @@
+[
+  {
+    "case_id": "script_004",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v52",
+    "script_path": "runs/round_150_candidate_v52_script004_repeats3/scripts/script_004_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1778,
+      "completion_tokens": 2573,
+      "total_tokens": 4351
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 94.0,
+        "logic_causality": 85.0,
+        "theme_depth": 73.0,
+        "character_depth": 75.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1174字，符合范围；人物4名；必需元素齐全；格式完整。"
+      },
+      "strengths": [
+        "结构清晰，起承转合完整，分集节奏控制得当，轻松结尾氛围到位。",
+        "误会层层递进，从系统异常到怀疑主管，悬念设置合理。",
+        "对白和场景生活化，喜剧感自然，适合短剧拍摄。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情二（调查与误导）",
+          "description": "小米看到张主管修改参数，但真相揭示只解释系统bug，未说明主管行为，逻辑有缺口。",
+          "suggestion": "可改为小米误以为修改，实为主管例行检查或测试，或在结尾补充解释。"
+        }
+      ],
+      "revision_advice": [
+        "补全张主管异常行为的合理解释，确保逻辑闭环。",
+        "可适当丰富李小米的内心转变，让和解更有情感厚度。",
+        "在反转前埋下更明显的时区异常伏笔，增强转折铺垫。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，喜剧氛围良好；逻辑主线清晰但存在微小断裂，主题和人物略显单薄，可拍性强，整体质量良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 94,\n    \"logic_causality\": 85,\n    \"theme_depth\": 73,\n    \"character_depth\": 75,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1174字，符合范围；人物4名；必需元素齐全；格式完整。\"\n  },\n  \"strengths\": [\n    \"结构清晰，起承转合完整，分集节奏控制得当，轻松结尾氛围到位。\",\n    \"误会层层递进，从系统异常到怀疑主管，悬念设置合理。\",\n    \"对白和场景生活化，喜剧感自然，适合短剧拍摄。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情二（调查与误导）\",\n      \"description\": \"小米看到张主管修改参数，但真相揭示只解释系统bug，未说明主管行为，逻辑有缺口。\",\n      \"suggestion\": \"可改为小米误以为修改，实为主管例行检查或测试，或在结尾补充解释。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补全张主管异常行为的合理解释，确保逻辑闭环。\",\n    \"可适当丰富李小米的内心转变，让和解更有情感厚度。\",\n    \"在反转前埋下更明显的时区异常伏笔，增强转折铺垫。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，喜剧氛围良好；逻辑主线清晰但存在微小断裂，主题和人物略显单薄，可拍性强，整体质量良好。\"\n}"
+  },
+  {
+    "case_id": "script_004",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v52",
+    "script_path": "runs/round_150_candidate_v52_script004_repeats3/scripts/script_004_beta_0p5_sample_02.md",
+    "overall_score": 80.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2071,
+      "completion_tokens": 2086,
+      "total_tokens": 4157
+    },
+    "judge": {
+      "overall_score": 80.0,
+      "dimension_scores": {
+        "task_following": 70.0,
+        "logic_causality": 85.0,
+        "theme_depth": 75.0,
+        "character_depth": 80.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "剧本总字数约1500字，超出900-1300字的硬约束上限。"
+      },
+      "strengths": [
+        "时区错误引发误会的设定新颖，职场喜剧基调保持良好，轻松结尾不落俗套。",
+        "人物动机清晰，小张的坚持、李经理的固执到和解都自然合理，互动有真实感。",
+        "分集剧情结构完整，起承转合分明，打卡、调查、冲突、反转、解决层层推进。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "整体剧本",
+          "description": "全文字数约1500中文字符，超过硬约束上限1300字，违反长度要求。",
+          "suggestion": "删减非核心对白和心理描写，合并第五段结尾部分，使总字数控制在1300以内。"
+        }
+      ],
+      "revision_advice": [
+        "压缩第三段晨会场景和小刘的插话，用简短叙述代替部分对白。",
+        "合并第四、五段部分重复信息，如撤销处罚的交代可一笔带过。",
+        "第五段结尾笑点可保留，但精简小张与小王约定扫厕所的闲笔。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，职场喜剧风格鲜明，逻辑清晰，人物有动机，结构完整。但长度明显超标，影响任务遵循得分；主题深度稍浅，但无硬伤。综合估分80。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 80,\n  \"dimension_scores\": {\n    \"task_following\": 70,\n    \"logic_causality\": 85,\n    \"theme_depth\": 75,\n    \"character_depth\": 80,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本总字数约1500字，超出900-1300字的硬约束上限。\"\n  },\n  \"strengths\": [\n    \"时区错误引发误会的设定新颖，职场喜剧基调保持良好，轻松结尾不落俗套。\",\n    \"人物动机清晰，小张的坚持、李经理的固执到和解都自然合理，互动有真实感。\",\n    \"分集剧情结构完整，起承转合分明，打卡、调查、冲突、反转、解决层层推进。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"整体剧本\",\n      \"description\": \"全文字数约1500中文字符，超过硬约束上限1300字，违反长度要求。\",\n      \"suggestion\": \"删减非核心对白和心理描写，合并第五段结尾部分，使总字数控制在1300以内。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"压缩第三段晨会场景和小刘的插话，用简短叙述代替部分对白。\",\n    \"合并第四、五段部分重复信息，如撤销处罚的交代可一笔带过。\",\n    \"第五段结尾笑点可保留，但精简小张与小王约定扫厕所的闲笔。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，职场喜剧风格鲜明，逻辑清晰，人物有动机，结构完整。但长度明显超标，影响任务遵循得分；主题深度稍浅，但无硬伤。综合估分80。\"\n}"
+  },
+  {
+    "case_id": "script_004",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v52",
+    "script_path": "runs/round_150_candidate_v52_script004_repeats3/scripts/script_004_beta_0p5_sample_03.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1849,
+      "completion_tokens": 2602,
+      "total_tokens": 4451
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 80.0,
+        "character_depth": 78.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 88.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "满足所有约束，中文字符约924字，人物4个，必备元素齐全。"
+      },
+      "strengths": [
+        "核心设定清晰，误会层层递进，从个体迟到扩展到群体疑点。",
+        "结尾轻松幽默，各人物和解自然，双保险提议强化主题。",
+        "结构完整，分集五段节奏紧凑，人物职责分明。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段监控故障的引入",
+          "description": "监控上周坏了，巧合感略强，稍显刻意，削弱李经理的严谨形象。",
+          "suggestion": "可提前在开场暗示监控近期不稳，或让小刘无意提到检修。"
+        }
+      ],
+      "revision_advice": [
+        "增加小刘不敢承认的心理细节，如操作日志被忽略的伏笔。",
+        "让监控故障更早铺垫，与系统上线时间点关联更自然。",
+        "李经理从固执到道歉的转折可稍拉长，展现其内心矛盾。"
+      ],
+      "scoring_rationale": "完全遵循任务约束，误会因果链清晰，结构完整，对白有画面感。主题和人物稍显功能化，小转折略有巧合，但整体轻快合理，属于良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 80,\n    \"character_depth\": 78,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 88,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"满足所有约束，中文字符约924字，人物4个，必备元素齐全。\"\n  },\n  \"strengths\": [\n    \"核心设定清晰，误会层层递进，从个体迟到扩展到群体疑点。\",\n    \"结尾轻松幽默，各人物和解自然，双保险提议强化主题。\",\n    \"结构完整，分集五段节奏紧凑，人物职责分明。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段监控故障的引入\",\n      \"description\": \"监控上周坏了，巧合感略强，稍显刻意，削弱李经理的严谨形象。\",\n      \"suggestion\": \"可提前在开场暗示监控近期不稳，或让小刘无意提到检修。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加小刘不敢承认的心理细节，如操作日志被忽略的伏笔。\",\n    \"让监控故障更早铺垫，与系统上线时间点关联更自然。\",\n    \"李经理从固执到道歉的转折可稍拉长，展现其内心矛盾。\"\n  ],\n  \"scoring_rationale\": \"完全遵循任务约束，误会因果链清晰，结构完整，对白有画面感。主题和人物稍显功能化，小转折略有巧合，但整体轻快合理，属于良好初稿。\"\n}"
+  }
+]

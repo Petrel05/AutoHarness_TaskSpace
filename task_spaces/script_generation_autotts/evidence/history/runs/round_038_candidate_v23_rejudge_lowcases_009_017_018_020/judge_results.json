@@ -1,0 +1,246 @@
+[
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v23",
+    "script_path": "runs/round_038_candidate_v23_rejudge_lowcases_009_017_018_020/scripts/script_009_beta_0p5.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1873,
+      "completion_tokens": 7125,
+      "total_tokens": 8998
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "总字符数约1091，符合800-1200；自习室、座位争夺、策略反转、幽默对白齐全；标题、主题、人物表、大纲、分集剧情完整。"
+      },
+      "strengths": [
+        "反转设计层层递进，从假蟑螂到规则利用再到考研专座，意外合理。",
+        "对白幽默生动，如“腿短怪谁”“相爱相杀”等增强喜剧效果。",
+        "结构完整，起承转合清晰，结局促成和解，余味温馨。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "具体主题表达",
+          "description": "直接点明“揭示规则公平与智慧的真谛”，略显说教，与喜剧调性不融合。",
+          "suggestion": "主题可更含蓄地通过人物行动和调侃语气流露。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物刻画：张伟转变",
+          "description": "从霸道占座到主动和解，转折稍快，缺乏过渡。",
+          "suggestion": "在前文铺垫张伟对规则的不满，使其后期和解更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段策略升级",
+          "description": "移走物品后请刘老师清理，但张伟物品为何被视为无人占座？细节略简。",
+          "suggestion": "补充张伟离开过久或新规针对长时间占座的说明，增强可信度。"
+        }
+      ],
+      "revision_advice": [
+        "弱化主题直接揭示，通过人物互动自然流露。",
+        "丰富人物背景，如加入学业压力细节，增强冲突共鸣。",
+        "在每段增加自习室环境描写，提升校园沉浸感。"
+      ],
+      "scoring_rationale": "任务遵循度高，反转巧妙，对白幽默，结构完整；但主题表达稍显生硬，人物转变略突兀，个别细节逻辑可加强。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"总字符数约1091，符合800-1200；自习室、座位争夺、策略反转、幽默对白齐全；标题、主题、人物表、大纲、分集剧情完整。\"\n  },\n  \"strengths\": [\n    \"反转设计层层递进，从假蟑螂到规则利用再到考研专座，意外合理。\",\n    \"对白幽默生动，如“腿短怪谁”“相爱相杀”等增强喜剧效果。\",\n    \"结构完整，起承转合清晰，结局促成和解，余味温馨。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"具体主题表达\",\n      \"description\": \"直接点明“揭示规则公平与智慧的真谛”，略显说教，与喜剧调性不融合。\",\n      \"suggestion\": \"主题可更含蓄地通过人物行动和调侃语气流露。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物刻画：张伟转变\",\n      \"description\": \"从霸道占座到主动和解，转折稍快，缺乏过渡。\",\n      \"suggestion\": \"在前文铺垫张伟对规则的不满，使其后期和解更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段策略升级\",\n      \"description\": \"移走物品后请刘老师清理，但张伟物品为何被视为无人占座？细节略简。\",\n      \"suggestion\": \"补充张伟离开过久或新规针对长时间占座的说明，增强可信度。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"弱化主题直接揭示，通过人物互动自然流露。\",\n    \"丰富人物背景，如加入学业压力细节，增强冲突共鸣。\",\n    \"在每段增加自习室环境描写，提升校园沉浸感。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，反转巧妙，对白幽默，结构完整；但主题表达稍显生硬，人物转变略突兀，个别细节逻辑可加强。\"\n}"
+  },
+  {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v23",
+    "script_path": "runs/round_038_candidate_v23_rejudge_lowcases_009_017_018_020/scripts/script_017_beta_0p5.md",
+    "overall_score": 81.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1913,
+      "completion_tokens": 2374,
+      "total_tokens": 4287
+    },
+    "judge": {
+      "overall_score": 81.0,
+      "dimension_scores": {
+        "task_following": 80.0,
+        "logic_causality": 65.0,
+        "theme_depth": 90.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "全约束满足，喜剧感略弱但可接受"
+      },
+      "strengths": [
+        "结构完整清晰，五段式起承转合层次分明。",
+        "画面描写细致，对白有张力，适合拍摄。",
+        "主题从完美主义转向诚实，有现实成长意义。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "真相反转段落",
+          "description": "循环终止因果模糊：答辩现场闹钟响起惊醒即结束，未铺垫规则，解释生硬。",
+          "suggestion": "在前文加入循环规则暗示，如每次循环因逃避问题重来，真正面对时自然终止。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体",
+          "description": "喜剧元素较单薄，大多为小意外，缺乏错位笑料。",
+          "suggestion": "增加林晓与赵思因循环产生的误会或时间差幽默，强化喜剧标签。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表·赵思",
+          "description": "赵思动机单一，作为室友缺乏深层关系变化。",
+          "suggestion": "让赵思在循环中也意识到异常，或通过帮助林晓实现自身成长。"
+        }
+      ],
+      "revision_advice": [
+        "强化时间循环的规则暗示，让终止条件自然揭晓。",
+        "增加反复失败中的夸张笑料，提升喜剧效果。",
+        "为赵思添加微小变化弧光，使人物关系更立体。"
+      ],
+      "scoring_rationale": "逻辑因果有断裂，喜剧感不足，但结构、主题和画面性较好，整体中等偏上。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 81,\n  \"dimension_scores\": {\n    \"task_following\": 80,\n    \"logic_causality\": 65,\n    \"theme_depth\": 90,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"全约束满足，喜剧感略弱但可接受\"\n  },\n  \"strengths\": [\n    \"结构完整清晰，五段式起承转合层次分明。\",\n    \"画面描写细致，对白有张力，适合拍摄。\",\n    \"主题从完美主义转向诚实，有现实成长意义。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"真相反转段落\",\n      \"description\": \"循环终止因果模糊：答辩现场闹钟响起惊醒即结束，未铺垫规则，解释生硬。\",\n      \"suggestion\": \"在前文加入循环规则暗示，如每次循环因逃避问题重来，真正面对时自然终止。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体\",\n      \"description\": \"喜剧元素较单薄，大多为小意外，缺乏错位笑料。\",\n      \"suggestion\": \"增加林晓与赵思因循环产生的误会或时间差幽默，强化喜剧标签。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表·赵思\",\n      \"description\": \"赵思动机单一，作为室友缺乏深层关系变化。\",\n      \"suggestion\": \"让赵思在循环中也意识到异常，或通过帮助林晓实现自身成长。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化时间循环的规则暗示，让终止条件自然揭晓。\",\n    \"增加反复失败中的夸张笑料，提升喜剧效果。\",\n    \"为赵思添加微小变化弧光，使人物关系更立体。\"\n  ],\n  \"scoring_rationale\": \"逻辑因果有断裂，喜剧感不足，但结构、主题和画面性较好，整体中等偏上。\"\n}"
+  },
+  {
+    "case_id": "script_018",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v23",
+    "script_path": "runs/round_038_candidate_v23_rejudge_lowcases_009_017_018_020/scripts/script_018_beta_0p5.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1907,
+      "completion_tokens": 3212,
+      "total_tokens": 5119
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束满足，格式完整，字符数在1000-1400范围内，人物2-4，必备元素齐全，结局为现实解释。"
+      },
+      "strengths": [
+        "选题聚焦学术道德，主题有现实批判深度，避免空泛说教。",
+        "悬念设置层层递进，从缺页、乱码文件到焚烧观察，节奏紧凑。",
+        "结局以学术造假收束，非超自然解释合理，闭环完整。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四段天台对质",
+          "description": "周教授认罪转变稍显仓促，前段仅表现慌乱，缺乏渐进心理铺垫。",
+          "suggestion": "增补周教授独处时的内心挣扎，如焚烧笔记时的自语或回忆。"
+        },
+        {
+          "severity": "minor",
+          "location": "第一段、第三段",
+          "description": "陈默为何留下乱码文件而非直接揭露，动机未交代，稍降低合理性。",
+          "suggestion": "添加林晓推测：陈默希望有人发现但不敢公开，或因技术所限。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段",
+          "description": "误导线索“练习册”利用较浅，对质仅凭照片，证据链稍显单薄。",
+          "suggestion": "设计林晓误判后重新取证，或练习册内藏关键残页。"
+        }
+      ],
+      "revision_advice": [
+        "强化周教授心理层次，可增加其私下销毁证据时的矛盾独白。",
+        "明确陈默遗留线索的动机，如通过隐藏文件夹命名暗示其矛盾。",
+        "深化练习册误导线索，增加林晓拆解后发现新线索的转折。"
+      ],
+      "scoring_rationale": "剧本严格遵循任务要求，逻辑因果清晰，主题鲜明，结构完整。人物与转折略显平实，周教授转变和个别细节铺垫稍弱，但整体属良好初稿，具有可拍性。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束满足，格式完整，字符数在1000-1400范围内，人物2-4，必备元素齐全，结局为现实解释。\"\n  },\n  \"strengths\": [\n    \"选题聚焦学术道德，主题有现实批判深度，避免空泛说教。\",\n    \"悬念设置层层递进，从缺页、乱码文件到焚烧观察，节奏紧凑。\",\n    \"结局以学术造假收束，非超自然解释合理，闭环完整。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段天台对质\",\n      \"description\": \"周教授认罪转变稍显仓促，前段仅表现慌乱，缺乏渐进心理铺垫。\",\n      \"suggestion\": \"增补周教授独处时的内心挣扎，如焚烧笔记时的自语或回忆。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第一段、第三段\",\n      \"description\": \"陈默为何留下乱码文件而非直接揭露，动机未交代，稍降低合理性。\",\n      \"suggestion\": \"添加林晓推测：陈默希望有人发现但不敢公开，或因技术所限。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段\",\n      \"description\": \"误导线索“练习册”利用较浅，对质仅凭照片，证据链稍显单薄。\",\n      \"suggestion\": \"设计林晓误判后重新取证，或练习册内藏关键残页。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化周教授心理层次，可增加其私下销毁证据时的矛盾独白。\",\n    \"明确陈默遗留线索的动机，如通过隐藏文件夹命名暗示其矛盾。\",\n    \"深化练习册误导线索，增加林晓拆解后发现新线索的转折。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循任务要求，逻辑因果清晰，主题鲜明，结构完整。人物与转折略显平实，周教授转变和个别细节铺垫稍弱，但整体属良好初稿，具有可拍性。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v23",
+    "script_path": "runs/round_038_candidate_v23_rejudge_lowcases_009_017_018_020/scripts/script_020_beta_0p5.md",
+    "overall_score": 93.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2009,
+      "completion_tokens": 2477,
+      "total_tokens": 4486
+    },
+    "judge": {
+      "overall_score": 93.0,
+      "dimension_scores": {
+        "task_following": 98.0,
+        "logic_causality": 90.0,
+        "theme_depth": 95.0,
+        "character_depth": 93.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 96.0,
+        "dialogue_scene": 92.0,
+        "originality": 90.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "全部硬约束满足，字符数约1200，所有必需元素齐全。"
+      },
+      "strengths": [
+        "主题深刻：通过记忆与梦境交易，探讨真实与幸福的哲思，情感层次丰富。",
+        "人物立体：林深的愧疚与苏晚的绝望形成强烈冲突，选择与动机真实可信。",
+        "结局开放：监护仪停止与梦境画面交融，留白引人回味，增强哲思意味。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第二、三场",
+          "description": "记忆丢失规则欠明确，苏晚在梦中记得林深是医生但醒来忘记其身份，梦境自我认知与失忆的联系需解释。",
+          "suggestion": "设定记忆丢失与梦境内容对应，或明确梦境内保留基础认知的规则，以增强逻辑自洽。"
+        }
+      ],
+      "revision_advice": [
+        "强化记忆丢失的因果：让每次丢失的记忆与当次梦境内容直接相关，增强悲剧性。",
+        "铺垫林深的研发动机与伦理困境，深化其作为科学家的内心挣扎。",
+        "结局前可增加一瞬现实暗示，让开放式更富层次而不显突兀。"
+      ],
+      "scoring_rationale": "剧本严格遵循任务与格式，情节因果紧密，主题深刻，人物情感真挚，开放式结局富有哲思。局部记忆规则轻微模糊但整体逻辑流畅，为优秀初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 93,\n  \"dimension_scores\": {\n    \"task_following\": 98,\n    \"logic_causality\": 90,\n    \"theme_depth\": 95,\n    \"character_depth\": 93,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 96,\n    \"dialogue_scene\": 92,\n    \"originality\": 90\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"全部硬约束满足，字符数约1200，所有必需元素齐全。\"\n  },\n  \"strengths\": [\n    \"主题深刻：通过记忆与梦境交易，探讨真实与幸福的哲思，情感层次丰富。\",\n    \"人物立体：林深的愧疚与苏晚的绝望形成强烈冲突，选择与动机真实可信。\",\n    \"结局开放：监护仪停止与梦境画面交融，留白引人回味，增强哲思意味。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第二、三场\",\n      \"description\": \"记忆丢失规则欠明确，苏晚在梦中记得林深是医生但醒来忘记其身份，梦境自我认知与失忆的联系需解释。\",\n      \"suggestion\": \"设定记忆丢失与梦境内容对应，或明确梦境内保留基础认知的规则，以增强逻辑自洽。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化记忆丢失的因果：让每次丢失的记忆与当次梦境内容直接相关，增强悲剧性。\",\n    \"铺垫林深的研发动机与伦理困境，深化其作为科学家的内心挣扎。\",\n    \"结局前可增加一瞬现实暗示，让开放式更富层次而不显突兀。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循任务与格式，情节因果紧密，主题深刻，人物情感真挚，开放式结局富有哲思。局部记忆规则轻微模糊但整体逻辑流畅，为优秀初稿。\"\n}"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v39",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_092_candidate_v39_repeat_sample_001/candidate_reflective_blueprint_v39_snapshot.py",
+  "stage": "full",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 2,
+  "record_count": 2,
+  "production_tokens": 5005,
+  "by_case_beta": {
+    "script_001|beta=0.5": {
+      "record_count": 2,
+      "success_count": 2,
+      "production_tokens": 5005,
+      "mean_production_tokens": 2502.5,
+      "min_production_tokens": 2464,
+      "max_production_tokens": 2541
+    }
+  },
+  "records_path": "runs/round_092_candidate_v39_repeat_sample_001/records.jsonl",
+  "artifacts_path": "runs/round_092_candidate_v39_repeat_sample_001/artifacts",
+  "note": "Generator-only sample; no judge score is produced."
+}

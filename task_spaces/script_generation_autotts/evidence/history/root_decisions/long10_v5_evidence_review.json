@@ -1,0 +1,392 @@
+{
+  "records_path": "runs/long10_v5_real_panel3/records.jsonl",
+  "workflow_names": [
+    "long10_v5"
+  ],
+  "record_count": 3,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "include_invalid": false,
+  "min_case_support": 2,
+  "families": [
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 3,
+      "case_count": 2,
+      "case_ids": [
+        "script_028_10ep",
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 3
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6－7集转折",
+          "description": "方琳晕倒后立即决定冒险盘车，缺乏犹豫或急救尝试，情感铺垫稍显仓促。",
+          "suggestion": "增加一两个动作或对话，体现众人对冒险的恐惧和紧迫感的权衡。"
+        },
+        {
+          "case_id": "script_039_10ep",
+          "score": 89.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6-7集",
+          "description": "二哥找到钥匙并打开抽屉的动机铺垫不足，衔接稍显生硬。",
+          "suggestion": "在前几集增加二哥发现父亲遗物中钥匙的细节暗示。"
+        },
+        {
+          "case_id": "script_039_10ep",
+          "score": 89.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第8集",
+          "description": "大哥突然掏出另一封信的转折缺乏前期隐蔽铺垫。",
+          "suggestion": "在前几集用微动作暗示大哥贴身藏信或犹豫不决。"
+        }
+      ]
+    },
+    {
+      "family": "length_constraint",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 65.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "全篇",
+          "description": "中文字符总数1780，低于最低要求2200字，内容密度不足，部分情节展开不够。",
+          "suggestion": "将每集剧情扩展至200-300字，丰富细节描写和对话，补充过渡和内心戏。"
+        }
+      ]
+    },
+    {
+      "family": "pressure_sustain",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6－7集转折",
+          "description": "方琳晕倒后立即决定冒险盘车，缺乏犹豫或急救尝试，情感铺垫稍显仓促。",
+          "suggestion": "增加一两个动作或对话，体现众人对冒险的恐惧和紧迫感的权衡。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6－7集转折",
+          "description": "方琳晕倒后立即决定冒险盘车，缺乏犹豫或急救尝试，情感铺垫稍显仓促。",
+          "suggestion": "增加一两个动作或对话，体现众人对冒险的恐惧和紧迫感的权衡。"
+        }
+      ]
+    },
+    {
+      "family": "turn_pacing",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "小刘成长弧",
+          "description": "小刘从恐慌砸门到爬顶操作，转变迅速，中间缺乏心理挣扎的渐进描写。",
+          "suggestion": "在第6集前加入他努力克服恐惧的细节，或通过他人鼓励逐步建立勇气。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "整体创意",
+          "description": "电梯求生设定较常见，核心冲突模式与经典作品相似，新鲜感不足。",
+          "suggestion": "在人物关系或脱险方式上加入更独特的个人背景，如隐藏的恩怨或巧合物件。"
+        }
+      ]
+    },
+    {
+      "family": "character_depth",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "整体创意",
+          "description": "电梯求生设定较常见，核心冲突模式与经典作品相似，新鲜感不足。",
+          "suggestion": "在人物关系或脱险方式上加入更独特的个人背景，如隐藏的恩怨或巧合物件。"
+        }
+      ]
+    }
+  ],
+  "mechanism_candidates": [
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 3,
+      "case_count": 2,
+      "case_ids": [
+        "script_028_10ep",
+        "script_039_10ep"
+      ],
+      "severity_counts": {
+        "minor": 3
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6－7集转折",
+          "description": "方琳晕倒后立即决定冒险盘车，缺乏犹豫或急救尝试，情感铺垫稍显仓促。",
+          "suggestion": "增加一两个动作或对话，体现众人对冒险的恐惧和紧迫感的权衡。"
+        },
+        {
+          "case_id": "script_039_10ep",
+          "score": 89.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6-7集",
+          "description": "二哥找到钥匙并打开抽屉的动机铺垫不足，衔接稍显生硬。",
+          "suggestion": "在前几集增加二哥发现父亲遗物中钥匙的细节暗示。"
+        },
+        {
+          "case_id": "script_039_10ep",
+          "score": 89.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第8集",
+          "description": "大哥突然掏出另一封信的转折缺乏前期隐蔽铺垫。",
+          "suggestion": "在前几集用微动作暗示大哥贴身藏信或犹豫不决。"
+        }
+      ]
+    }
+  ],
+  "evaluation_infrastructure_candidates": [],
+  "single_case_observations": [
+    {
+      "family": "length_constraint",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_040_10ep"
+      ],
+      "severity_counts": {
+        "major": 1
+      },
+      "severity_weight": 2,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 65.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "全篇",
+          "description": "中文字符总数1780，低于最低要求2200字，内容密度不足，部分情节展开不够。",
+          "suggestion": "将每集剧情扩展至200-300字，丰富细节描写和对话，补充过渡和内心戏。"
+        }
+      ]
+    },
+    {
+      "family": "pressure_sustain",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6－7集转折",
+          "description": "方琳晕倒后立即决定冒险盘车，缺乏犹豫或急救尝试，情感铺垫稍显仓促。",
+          "suggestion": "增加一两个动作或对话，体现众人对冒险的恐惧和紧迫感的权衡。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第6－7集转折",
+          "description": "方琳晕倒后立即决定冒险盘车，缺乏犹豫或急救尝试，情感铺垫稍显仓促。",
+          "suggestion": "增加一两个动作或对话，体现众人对冒险的恐惧和紧迫感的权衡。"
+        }
+      ]
+    },
+    {
+      "family": "turn_pacing",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "小刘成长弧",
+          "description": "小刘从恐慌砸门到爬顶操作，转变迅速，中间缺乏心理挣扎的渐进描写。",
+          "suggestion": "在第6集前加入他努力克服恐惧的细节，或通过他人鼓励逐步建立勇气。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "整体创意",
+          "description": "电梯求生设定较常见，核心冲突模式与经典作品相似，新鲜感不足。",
+          "suggestion": "在人物关系或脱险方式上加入更独特的个人背景，如隐藏的恩怨或巧合物件。"
+        }
+      ]
+    },
+    {
+      "family": "character_depth",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "minor": 1
+      },
+      "severity_weight": 1,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "整体创意",
+          "description": "电梯求生设定较常见，核心冲突模式与经典作品相似，新鲜感不足。",
+          "suggestion": "在人物关系或脱险方式上加入更独特的个人背景，如隐藏的恩怨或巧合物件。"
+        }
+      ]
+    }
+  ]
+}

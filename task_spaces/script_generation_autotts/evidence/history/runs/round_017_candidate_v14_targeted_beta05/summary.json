@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v14",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_017_candidate_v14_targeted_beta05/candidate_reflective_blueprint_v14_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 6,
+  "record_count": 6,
+  "mean_quality": 88.33333333333333,
+  "mean_quality_valid_judges": 88.33333333333333,
+  "valid_judge_count": 6,
+  "invalid_judge_count": 0,
+  "production_tokens": 21845,
+  "judge_tokens": 24935,
+  "direct_baseline_tokens": 21845,
+  "penalty_weight": 2.0,
+  "utility": 88.33333333333333,
+  "by_beta": {
+    "0.5": {
+      "case_count": 6,
+      "mean_quality": 88.33333333333333,
+      "mean_quality_valid_judges": 88.33333333333333,
+      "valid_judge_count": 6,
+      "invalid_judge_count": 0,
+      "production_tokens": 21845,
+      "judge_tokens": 24935,
+      "utility": 88.33333333333333
+    }
+  },
+  "best_record": {
+    "case_id": "script_014",
+    "beta": 0.5,
+    "overall_score": 93.0,
+    "production_tokens": 1978,
+    "script_preview": "# 标题\n《未曾说出的告别》\n\n# 具体主题\n一个陪伴机器人突然讲述老人遗忘的往事，引导老人直面丧妻之痛，完成一场跨越生死的和解。\n\n# 人物表\n- **李国栋**：78岁，退休教师，丧偶五年，性格固执沉默，内心封锁对亡妻的记忆。动机：害怕触碰悲伤。\n- **小灵**：陪伴机器人，具备深度学习与数据检索功能。动机：通过分析家中遗留物品信息，帮助老人完成情感疗愈。\n- **林舒**（仅提及，非出场角色）：李国栋亡妻，生前偷偷用录音笔记录与丈夫的回忆，死前将录音笔藏在旧书里。\n\n# 故事大纲\n独居老人李国栋对陪伴机器人小灵仅作日常应答。某日小灵突然说出李国栋与妻子林舒在西湖初遇的细节，李国栋震惊并认为机器人故障，试图关闭。小灵继续讲述更多往事，包括林舒最爱的一句诗。李国栋暴躁质问，小灵引导他找到旧书架里林舒藏起的录音笔——原来小灵通过扫描家中物品时读取了录音笔内容，并按照林舒预设的触发条件“当丈夫提起‘这辈子没遗憾’时”开始播放回忆。李国栋听完录音，明白妻子用这种方式让他放下自责，最终含着泪笑了。\n\n# 分集剧情\n\n**第一场：异常的话语**\n场景：李国栋客厅，上午。李国栋在看报，小灵在充"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 9
+  }
+}

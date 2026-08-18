@@ -1,0 +1,126 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v72",
+    "script_path": "runs/round_194_v72_base_pair_rejudge_invalid/scripts/script_001_beta_0p5_sample_01.md",
+    "overall_score": 80.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1827,
+      "completion_tokens": 1958,
+      "total_tokens": 3785
+    },
+    "judge": {
+      "overall_score": 80.0,
+      "dimension_scores": {
+        "task_following": 88.0,
+        "logic_causality": 80.0,
+        "theme_depth": 75.0,
+        "character_depth": 75.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 75.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "基本满足约束，但老周获取小陈电话的方式未交代，影响逻辑完整。"
+      },
+      "strengths": [
+        "结构完整，标题、人物表、大纲、分集剧情清晰，起承转合流畅。",
+        "人物动机明确，小陈从好奇到关怀的转变自然，老周的情感内核有感染力。",
+        "订单谜团与阿尔茨海默症设定结合，温情结局有现实关照，避免廉价反转。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "分集4中老周拨打小陈电话",
+          "description": "老周如何获得小陈电话未做铺垫，显得突兀，削弱情节可信度。",
+          "suggestion": "在前文增加小陈留电话号码纸条或老周通过便利店名片获取的细节。"
+        },
+        {
+          "severity": "minor",
+          "location": "误导线索部分",
+          "description": "李姐的竞争对手猜测被迅速推翻，误导力度不足，悬念铺陈较仓促。",
+          "suggestion": "可延长李姐的怀疑，加入更多干扰证据，让小陈从中排除干扰的过程更丰富。"
+        },
+        {
+          "severity": "minor",
+          "location": "主题深化",
+          "description": "温情结局虽完整但流于常见，对阿尔茨海默症和孤独感的挖掘不够深入。",
+          "suggestion": "可增加老周清醒时的心理挣扎或小陈更具体的关怀行动，增强现实质感。"
+        }
+      ],
+      "revision_advice": [
+        "补充老周联系小陈的合理方式，如纸条留电话或便利店的会员信息。",
+        "强化误导线索的复杂度，让李姐的怀疑持续更久，增强悬疑张力。",
+        "深化老周的人物背景，增加其清醒时与妻子的回忆片段，提升情感层次。"
+      ],
+      "scoring_rationale": "剧本完整回应用户任务，结构清晰，核心谜团与解释合理。但人物电话获取逻辑缺失，误导处理稍弱，主题深度可进一步挖掘。整体良好，评为80分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 80,\n  \"dimension_scores\": {\n    \"task_following\": 88,\n    \"logic_causality\": 80,\n    \"theme_depth\": 75,\n    \"character_depth\": 75,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 75,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"基本满足约束，但老周获取小陈电话的方式未交代，影响逻辑完整。\"\n  },\n  \"strengths\": [\n    \"结构完整，标题、人物表、大纲、分集剧情清晰，起承转合流畅。\",\n    \"人物动机明确，小陈从好奇到关怀的转变自然，老周的情感内核有感染力。\",\n    \"订单谜团与阿尔茨海默症设定结合，温情结局有现实关照，避免廉价反转。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"分集4中老周拨打小陈电话\",\n      \"description\": \"老周如何获得小陈电话未做铺垫，显得突兀，削弱情节可信度。\",\n      \"suggestion\": \"在前文增加小陈留电话号码纸条或老周通过便利店名片获取的细节。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"误导线索部分\",\n      \"description\": \"李姐的竞争对手猜测被迅速推翻，误导力度不足，悬念铺陈较仓促。\",\n      \"suggestion\": \"可延长李姐的怀疑，加入更多干扰证据，让小陈从中排除干扰的过程更丰富。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"主题深化\",\n      \"description\": \"温情结局虽完整但流于常见，对阿尔茨海默症和孤独感的挖掘不够深入。\",\n      \"suggestion\": \"可增加老周清醒时的心理挣扎或小陈更具体的关怀行动，增强现实质感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充老周联系小陈的合理方式，如纸条留电话或便利店的会员信息。\",\n    \"强化误导线索的复杂度，让李姐的怀疑持续更久，增强悬疑张力。\",\n    \"深化老周的人物背景，增加其清醒时与妻子的回忆片段，提升情感层次。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应用户任务，结构清晰，核心谜团与解释合理。但人物电话获取逻辑缺失，误导处理稍弱，主题深度可进一步挖掘。整体良好，评为80分。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v72",
+    "script_path": "runs/round_194_v72_base_pair_rejudge_invalid/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1896,
+      "completion_tokens": 2657,
+      "total_tokens": 4553
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 70.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 85.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "全文字数约944字，略低于1000字要求，开放式结局完整。"
+      },
+      "strengths": [
+        "记忆换梦的设定新颖，主题深刻，哲思性强。",
+        "人物动机明确，林远的情感驱动与苏晴的理性阻止形成张力。",
+        "开放式结局留白恰当，余味悠长。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第三段",
+          "description": "妻子角色突然出现，但人物表未列出，造成人物关系混乱。",
+          "suggestion": "提前交代妻子身份或直接用苏晴代替，保持人物一致性。"
+        },
+        {
+          "severity": "minor",
+          "location": "全篇",
+          "description": "总字数约944字，未达到1000字最低要求。",
+          "suggestion": "适当扩充梦境细节或医生调查过程，使篇幅达标。"
+        }
+      ],
+      "revision_advice": [
+        "删除不必要的妻子线，集中刻画林远与苏晴的冲突。",
+        "增加100字左右内容，如补充一次典型梦境场景的细节描写。",
+        "强化药瓶存货的细节铺垫，让开放式结局更有力。"
+      ],
+      "scoring_rationale": "任务基本完成，要素齐全，人物立体，转折合理，但字数略不足且出现未交代角色，整体质量良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 70,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 85,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"全文字数约944字，略低于1000字要求，开放式结局完整。\"\n  },\n  \"strengths\": [\n    \"记忆换梦的设定新颖，主题深刻，哲思性强。\",\n    \"人物动机明确，林远的情感驱动与苏晴的理性阻止形成张力。\",\n    \"开放式结局留白恰当，余味悠长。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第三段\",\n      \"description\": \"妻子角色突然出现，但人物表未列出，造成人物关系混乱。\",\n      \"suggestion\": \"提前交代妻子身份或直接用苏晴代替，保持人物一致性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"全篇\",\n      \"description\": \"总字数约944字，未达到1000字最低要求。\",\n      \"suggestion\": \"适当扩充梦境细节或医生调查过程，使篇幅达标。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"删除不必要的妻子线，集中刻画林远与苏晴的冲突。\",\n    \"增加100字左右内容，如补充一次典型梦境场景的细节描写。\",\n    \"强化药瓶存货的细节铺垫，让开放式结局更有力。\"\n  ],\n  \"scoring_rationale\": \"任务基本完成，要素齐全，人物立体，转折合理，但字数略不足且出现未交代角色，整体质量良好。\"\n}"
+  }
+]

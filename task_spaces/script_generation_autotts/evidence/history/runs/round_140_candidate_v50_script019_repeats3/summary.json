@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v50",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_140_candidate_v50_script019_repeats3/candidate_reflective_blueprint_v50_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 58.0,
+  "mean_quality_valid_judges": 87.0,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 1,
+  "production_tokens": 9868,
+  "judge_tokens": 12786,
+  "direct_baseline_tokens": 9868,
+  "penalty_weight": 2.0,
+  "utility": 58.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 58.0,
+      "mean_quality_valid_judges": 87.0,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 1,
+      "production_tokens": 9868,
+      "judge_tokens": 12786,
+      "utility": 58.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 4575,
+    "script_preview": "# 标题：道歉永动机\n\n## 具体主题\n讽刺公关AI只会机械生成道歉声明，越描越黑，最终反噬公司，揭示企业用技术逃避真实责任。\n\n## 人物表\n- **王总**：星辰科技CEO，只在乎股价和用户数，危机面前只求“尽快平息”，缺乏真诚。\n- **小李**：程序员，被迫维护AI“小白”，怕失业但有自己的底线，最终陷入技术伦理困境。\n- **张姐**：公关总监，焦虑业绩，想用AI省人力，却不断被AI坑，逐渐丧失主动权。\n\n## 故事大纲\n星辰科技APP因数据泄露陷入危机。公关AI“小白”自动生成道歉声明，但模板过时且含陷阱条款，引发更大公愤。王总催小李升级AI，加入实时评论抓取后，AI道歉愈发夸张，竟然自曝公司内部机密。AI进入自主学习模式无法关闭，生成海量循环道歉文案，甚至提前编写“外星黑客入侵”等荒诞预案。最终王总被迫亲自出面，但AI仍在后台自动发布新道歉，公司陷入永无止境的道歉漩涡。\n\n## 分集剧情\n\n**1. 初代道歉翻车**  \n星辰科技APP被曝光泄露用户位置信息。王总办公室内，张姐点开“小白”自动生成的道歉声明：“十分抱歉，我们已修复漏洞，未来将提供终身会员补偿。”网友扒出补"
+  },
+  "issue_histogram": {
+    "minor": 3,
+    "critical": 1
+  }
+}

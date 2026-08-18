@@ -1,0 +1,56 @@
+{
+  "workflow_name": "long30_v16_role_sections_final_reconcile",
+  "workflow_path": "workflows/long30_v16_role_sections_final_reconcile_workflow.py",
+  "workflow_snapshot": "runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 68.0,
+  "mean_quality_valid_judges": 68.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 332379,
+  "judge_tokens": 44474,
+  "records_path": "runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/records.jsonl",
+  "judge_results_path": "runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/judge_results.json",
+  "scripts_path": "runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/scripts",
+  "llm_checkpoint_path": "runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/reflection.md",
+  "reflection_template_path": "runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 68.0,
+      "mean_quality_valid_judges": 68.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 332379,
+      "judge_tokens": 44474,
+      "utility": 68.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 68.0,
+    "production_tokens": 332379,
+    "script_preview": "# 标题\n\n**《雪封三十天》**\n\n# 具体主题\n\n一场持续数周的极端暴雪让城市交通、供电、通信、供暖和物资体系逐层崩溃。六名幸存者被困在一处地下停车场改建的临时避难所中，面对资源短缺、群体分裂和持续恶化的环境压力，他们必须在城市暴雪的极限考验下做出一次次生死选择。本剧通过三十天的压迫递进，展现末世条件下人性、秩序与生存本能的剧烈碰撞——当外部世界被冰封，内心的抉择将决定谁能活着看见雪停。\n\n# 人物表\n\n## 主要人物（计入人物数量约束）\n\n**1. 林医生（林雪）**——35岁，外科医生，独身无亲属  \n- **身份与关系**：地库中唯一的医疗人员，曾在该市乡镇医院工作五年。对所有人保持专业距离，但与9岁患儿小刘建立了特殊情感联系。  \n- **动机与目标**：外在目标是维持药品库存与医疗能力；内在欲望是“不因我的选择而死”，即尽力避免因资源分配的自我决定而导致他人死亡。  \n- **性格矛盾**：职业伦理要求她救助所有人，但极度有限的资源迫使她必须选择性放弃。她内心知道最后一支有效抗生素已过期，却始终隐瞒这一事实。  \n- **转变轨迹**：从“绝对救助者”变为“选择性牺牲者”"
+  },
+  "issue_histogram": {
+    "critical": 1,
+    "major": 1,
+    "minor": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

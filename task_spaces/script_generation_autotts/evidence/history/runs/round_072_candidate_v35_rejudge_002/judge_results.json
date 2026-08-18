@@ -1,0 +1,60 @@
+[
+  {
+    "case_id": "script_002",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v35",
+    "script_path": "runs/round_072_candidate_v35_rejudge_002/scripts/script_002_beta_0p5.md",
+    "overall_score": 79.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1764,
+      "completion_tokens": 3369,
+      "total_tokens": 5133
+    },
+    "judge": {
+      "overall_score": 79.0,
+      "dimension_scores": {
+        "task_following": 68.0,
+        "logic_causality": 85.0,
+        "theme_depth": 75.0,
+        "character_depth": 75.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "剧本正文字数约750字，低于800字下限，需补充至规定范围。"
+      },
+      "strengths": [
+        "反转铺垫充分，老师异常行为的细节自然融入情节，结尾数据支撑使意外合理。",
+        "五集结构完整，从悬念建立到冲突升级再和解，起承转合清晰。",
+        "师生冲突设计有张力，从误会到对峙的过程推进了主题表达。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "全篇长度",
+          "description": "剧本总字数约750字，未达到800-1200字的硬约束，情节展开受限。",
+          "suggestion": "在冲突或反转部分增加细节，如补充学生私下讨论或老师内心挣扎的场面。"
+        },
+        {
+          "severity": "minor",
+          "location": "第5集收束",
+          "description": "结尾反思“如果真靠自己努力”略显直白说教，削弱了余韵。",
+          "suggestion": "通过行动或含蓄对话展现成长，如学生自发组织学习小组，替代口号式发言。"
+        }
+      ],
+      "revision_advice": [
+        "扩展分集剧情对话和场景细节，将字数补足至800字以上，同时强化人物行动。",
+        "深化主题表达，将“信任与误解”通过具体行为或象征性细节呈现，避免直接点题。",
+        "在关键场景增加更多的对白和动作描写，提升画面感和戏剧张力，如对峙时的肢体语言。"
+      ],
+      "scoring_rationale": "剧本基本满足任务要求，反转合理，结构完整。但字数不足硬约束，影响任务遵循度评分；主题收束略显直白。整体质量良好，稍加修改可进入优秀档。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 79,\n  \"dimension_scores\": {\n    \"task_following\": 68,\n    \"logic_causality\": 85,\n    \"theme_depth\": 75,\n    \"character_depth\": 75,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本正文字数约750字，低于800字下限，需补充至规定范围。\"\n  },\n  \"strengths\": [\n    \"反转铺垫充分，老师异常行为的细节自然融入情节，结尾数据支撑使意外合理。\",\n    \"五集结构完整，从悬念建立到冲突升级再和解，起承转合清晰。\",\n    \"师生冲突设计有张力，从误会到对峙的过程推进了主题表达。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"全篇长度\",\n      \"description\": \"剧本总字数约750字，未达到800-1200字的硬约束，情节展开受限。\",\n      \"suggestion\": \"在冲突或反转部分增加细节，如补充学生私下讨论或老师内心挣扎的场面。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第5集收束\",\n      \"description\": \"结尾反思“如果真靠自己努力”略显直白说教，削弱了余韵。\",\n      \"suggestion\": \"通过行动或含蓄对话展现成长，如学生自发组织学习小组，替代口号式发言。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"扩展分集剧情对话和场景细节，将字数补足至800字以上，同时强化人物行动。\",\n    \"深化主题表达，将“信任与误解”通过具体行为或象征性细节呈现，避免直接点题。\",\n    \"在关键场景增加更多的对白和动作描写，提升画面感和戏剧张力，如对峙时的肢体语言。\"\n  ],\n  \"scoring_rationale\": \"剧本基本满足任务要求，反转合理，结构完整。但字数不足硬约束，影响任务遵循度评分；主题收束略显直白。整体质量良好，稍加修改可进入优秀档。\"\n}"
+  }
+]

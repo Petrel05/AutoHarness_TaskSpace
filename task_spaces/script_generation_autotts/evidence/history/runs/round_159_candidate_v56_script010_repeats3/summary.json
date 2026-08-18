@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v56",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_159_candidate_v56_script010_repeats3/candidate_reflective_blueprint_v56_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 55.666666666666664,
+  "mean_quality_valid_judges": 83.5,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 1,
+  "production_tokens": 11459,
+  "judge_tokens": 13038,
+  "direct_baseline_tokens": 11459,
+  "penalty_weight": 2.0,
+  "utility": 55.666666666666664,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 55.666666666666664,
+      "mean_quality_valid_judges": 83.5,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 1,
+      "production_tokens": 11459,
+      "judge_tokens": 13038,
+      "utility": 55.666666666666664
+    }
+  },
+  "best_record": {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "overall_score": 85.0,
+    "production_tokens": 4472,
+    "script_preview": "标题：《镜中人》\n\n具体主题：创业者林牧每晚在镜中看到明天的自己发出警告，他以为能借此规避风险，却不知执迷于“完美预知”反而亲手推开了真相，最终发现镜中的警告正是自己潜意识中早已窥见却被忽略的危机。\n\n人物表：\n林牧：28岁，智能穿戴公司创业者，自信但偏执，近期因资金链断裂与投资人决裂，每晚镜中看见“明天自己”警告未发生的事。\n张诚：32岁，林牧的大学同学兼合伙人，沉稳务实，暗中搜集证据欲阻止林牧的孤注一掷，却因林牧的怀疑而陷入被动。\n\n故事大纲：连续三晚，镜子里的林牧警告他“不要签风投协议”“小心张诚”“调包检测样品”，林牧相信先发制人：拒绝风投、与张诚翻脸、私下调换样品。然而他以为的“规避”，恰恰触发张诚向投资人举报、生产批次报废、公司账户被冻结。最终林牧在空荡办公室砸碎镜子，才发现背后碎胶片——镜中警告全是自己前一夜被迫签下的承诺书的投影。\n\n分集剧情：\n第一段：凌晨3点，林牧家浴室镜面骤然模糊，雾气中浮现另一个自己，面色惨白：“明天下午三点，别签华跃风投的协议！否则公司会死！”林牧惊醒，心跳如鼓。他冲进公司时，正撞见张诚在会议室与华跃代表握手。林牧一把撕毁合同，当着所有人怒吼："
+  },
+  "issue_histogram": {
+    "critical": 1,
+    "major": 2,
+    "minor": 4
+  }
+}

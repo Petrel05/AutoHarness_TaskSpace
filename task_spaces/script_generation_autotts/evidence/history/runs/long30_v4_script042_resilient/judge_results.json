@@ -1,0 +1,55 @@
+[
+  {
+    "case_id": "script_042_30ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v4_resilient_obligation_ledger",
+    "script_path": "runs/long30_v4_script042_resilient/scripts/script_042_30ep_beta_0p5_sample_01.md",
+    "overall_score": 91.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 37882,
+      "completion_tokens": 1436,
+      "total_tokens": 39318
+    },
+    "judge": {
+      "overall_score": 91.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 90.0,
+        "character_depth": 92.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "最后一集已闭合，本地统计标记可能有误；格式、长度、元素均满足要求。"
+      },
+      "strengths": [
+        "人物立体，动机与转变清晰，赵寒舟从追捕到守护、沈默从失忆到承担，情感真实。",
+        "悬疑层层递进，笔迹模仿、账本日期、药方暗语等线索铺陈细致，反转合理。",
+        "风雪封闭环境与情感纠葛、旧案追查紧密结合，氛围营造出色。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第30集结尾",
+          "description": "结尾部分众人物散场略仓促，情感收放稍欠余韵。",
+          "suggestion": "可增加一两个细节强化各人物新开始，如赵寒舟回望客栈的瞬间。"
+        }
+      ],
+      "revision_advice": [
+        "部分集信息量较大，可适当减缓节奏，让关键转折有更长情感释放。",
+        "个别配角如陈说，前期铺垫可更充分，使其后期行动更自然。",
+        "每集结尾的悬念可强化，增加观众期待感。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务要求，情节层层递进，人物立体，主题深刻，反转设计合理，结构严谨，对白与场面可拍性强，少量节奏瑕疵。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 91,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 90,\n    \"character_depth\": 92,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"最后一集已闭合，本地统计标记可能有误；格式、长度、元素均满足要求。\"\n  },\n  \"strengths\": [\n    \"人物立体，动机与转变清晰，赵寒舟从追捕到守护、沈默从失忆到承担，情感真实。\",\n    \"悬疑层层递进，笔迹模仿、账本日期、药方暗语等线索铺陈细致，反转合理。\",\n    \"风雪封闭环境与情感纠葛、旧案追查紧密结合，氛围营造出色。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第30集结尾\",\n      \"description\": \"结尾部分众人物散场略仓促，情感收放稍欠余韵。\",\n      \"suggestion\": \"可增加一两个细节强化各人物新开始，如赵寒舟回望客栈的瞬间。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"部分集信息量较大，可适当减缓节奏，让关键转折有更长情感释放。\",\n    \"个别配角如陈说，前期铺垫可更充分，使其后期行动更自然。\",\n    \"每集结尾的悬念可强化，增加观众期待感。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务要求，情节层层递进，人物立体，主题深刻，反转设计合理，结构严谨，对白与场面可拍性强，少量节奏瑕疵。\"\n}"
+  }
+]

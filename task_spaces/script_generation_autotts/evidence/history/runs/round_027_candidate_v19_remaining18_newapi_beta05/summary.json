@@ -1,0 +1,42 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v19",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_027_candidate_v19_remaining18_newapi_beta05/candidate_reflective_blueprint_v19_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 18,
+  "record_count": 18,
+  "mean_quality": 0.0,
+  "mean_quality_valid_judges": 0.0,
+  "valid_judge_count": 0,
+  "invalid_judge_count": 18,
+  "production_tokens": 0,
+  "judge_tokens": 0,
+  "direct_baseline_tokens": 0,
+  "penalty_weight": 2.0,
+  "utility": 0.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 18,
+      "mean_quality": 0.0,
+      "mean_quality_valid_judges": 0.0,
+      "valid_judge_count": 0,
+      "invalid_judge_count": 18,
+      "production_tokens": 0,
+      "judge_tokens": 0,
+      "utility": 0.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 0.0,
+    "production_tokens": 0,
+    "script_preview": ""
+  },
+  "issue_histogram": {
+    "critical": 18
+  }
+}

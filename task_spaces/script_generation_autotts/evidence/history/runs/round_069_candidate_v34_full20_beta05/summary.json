@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v34",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_069_candidate_v34_full20_beta05/candidate_reflective_blueprint_v34_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 20,
+  "record_count": 20,
+  "mean_quality": 79.1,
+  "mean_quality_valid_judges": 83.26315789473684,
+  "valid_judge_count": 19,
+  "invalid_judge_count": 1,
+  "production_tokens": 80713,
+  "judge_tokens": 66628,
+  "direct_baseline_tokens": 80713,
+  "penalty_weight": 2.0,
+  "utility": 79.1,
+  "by_beta": {
+    "0.5": {
+      "case_count": 20,
+      "mean_quality": 79.1,
+      "mean_quality_valid_judges": 83.26315789473684,
+      "valid_judge_count": 19,
+      "invalid_judge_count": 1,
+      "production_tokens": 80713,
+      "judge_tokens": 66628,
+      "utility": 79.1
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 89.0,
+    "production_tokens": 4818,
+    "script_preview": "标题：《遗忘梦境》\n\n具体主题：一款承诺美梦的安眠药，用记忆交换虚幻的幸福。失眠者每服一片，就失去一段真实回忆。主角在“忘记痛苦”与“记住真相”之间被迫选择，却发现制造者自己也深陷遗忘，最终只剩药瓶与一声叹息。\n\n人物表：\n- 林晓：30岁，失眠症患者，丈夫意外去世后靠安眠药入睡。渴望在梦中重逢，却逐渐失去关于丈夫的细节。\n- 王医生：45岁，神经科研究员，安眠药“梦忆”的发明者。为逃避对亡妻的愧疚而服药，如今已忘记药方和妻子的名字。\n\n故事大纲：林晓服用新型安眠药后，每晚做美梦，但醒来总丢失一段记忆。她发现丢失的全是关于丈夫的细节，于是追查药源。王医生承认药从近期记忆中提取情感碎片来编织美梦，每片药消耗一段记忆。林晓愤怒质问时，发现王医生自己也在服药，且已忘记如何制作解药。最终她面临选择：继续服药活在虚幻幸福中，还是停药面对遗忘的代价和找回记忆的希望。\n\n分集剧情：\n第一场：深夜两点，林晓盯着天花板，桌上摆着丈夫的遗照和一瓶安眠药。她翻身拿起丈夫的围巾，残留的气息让她失眠加剧。犹豫再三，她吞下药片，闭眼。梦中阳光洒满厨房，丈夫正在煎蛋，回头朝她微笑。闹钟响起时她幸福地流泪，但头痛欲裂"
+  },
+  "issue_histogram": {
+    "major": 11,
+    "minor": 35,
+    "critical": 2
+  }
+}

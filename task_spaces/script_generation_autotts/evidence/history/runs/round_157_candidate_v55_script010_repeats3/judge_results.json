@@ -1,0 +1,179 @@
+[
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v55",
+    "script_path": "runs/round_157_candidate_v55_script010_repeats3/scripts/script_010_beta_0p5_sample_01.md",
+    "overall_score": 78.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1326,
+      "completion_tokens": 617,
+      "total_tokens": 1943
+    },
+    "judge": {
+      "overall_score": 78.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 75.0,
+        "theme_depth": 80.0,
+        "character_depth": 70.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 72.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1100字，符合要求；包含镜子、悬疑、心理压力、真假反转；输出格式完整。"
+      },
+      "strengths": [
+        "真假反转设计巧妙，将未来警告转化为过去罪责的投射，悬疑感强。",
+        "心理压力层层递进，从怀疑理智到崩溃坦白，情绪弧线完整。",
+        "结构紧凑，五集剧情环环相扣，结局自首收束有力。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "分集剧情2",
+          "description": "陈远迟到手术导致并发症，但未解释为何林镜强迫改道会直接造成此后果，因果链断裂。",
+          "suggestion": "补充细节：如陈远因绕路错过关键术前准备，或手术团队因等待他而延误时机。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表与分集剧情",
+          "description": "陈远作为神经外科医生，其专业背景在剧情中仅用于关联老人身份，未深化人物矛盾。",
+          "suggestion": "增加陈远用医学知识质疑林镜幻觉的场面，强化理性与心理悬疑的冲突。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情3",
+          "description": "林镜突然翻查行车记录仪并调取陈远工作日志，动机转折稍显突兀。",
+          "suggestion": "在前文埋下伏笔，如林镜发现旧物或无意听到对话，触发调查行为。"
+        }
+      ],
+      "revision_advice": [
+        "强化因果逻辑，确保每个情节转折有合理铺垫，避免关键事件依赖巧合。",
+        "深化陈远人物功能，利用其医生身份制造专业与情感的双重冲突。",
+        "在前期增加细节暗示，让林镜的调查行为更自然，提升叙事可信度。"
+      ],
+      "scoring_rationale": "剧本完成度高，核心反转有力，心理悬疑氛围营造成功。但部分因果链薄弱，人物互动深度不足，对白场面缺乏张力。整体符合任务要求，细节打磨后可进一步提升。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 78,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 75,\n    \"theme_depth\": 80,\n    \"character_depth\": 70,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 72,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1100字，符合要求；包含镜子、悬疑、心理压力、真假反转；输出格式完整。\"\n  },\n  \"strengths\": [\n    \"真假反转设计巧妙，将未来警告转化为过去罪责的投射，悬疑感强。\",\n    \"心理压力层层递进，从怀疑理智到崩溃坦白，情绪弧线完整。\",\n    \"结构紧凑，五集剧情环环相扣，结局自首收束有力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"分集剧情2\",\n      \"description\": \"陈远迟到手术导致并发症，但未解释为何林镜强迫改道会直接造成此后果，因果链断裂。\",\n      \"suggestion\": \"补充细节：如陈远因绕路错过关键术前准备，或手术团队因等待他而延误时机。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表与分集剧情\",\n      \"description\": \"陈远作为神经外科医生，其专业背景在剧情中仅用于关联老人身份，未深化人物矛盾。\",\n      \"suggestion\": \"增加陈远用医学知识质疑林镜幻觉的场面，强化理性与心理悬疑的冲突。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情3\",\n      \"description\": \"林镜突然翻查行车记录仪并调取陈远工作日志，动机转折稍显突兀。\",\n      \"suggestion\": \"在前文埋下伏笔，如林镜发现旧物或无意听到对话，触发调查行为。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化因果逻辑，确保每个情节转折有合理铺垫，避免关键事件依赖巧合。\",\n    \"深化陈远人物功能，利用其医生身份制造专业与情感的双重冲突。\",\n    \"在前期增加细节暗示，让林镜的调查行为更自然，提升叙事可信度。\"\n  ],\n  \"scoring_rationale\": \"剧本完成度高，核心反转有力，心理悬疑氛围营造成功。但部分因果链薄弱，人物互动深度不足，对白场面缺乏张力。整体符合任务要求，细节打磨后可进一步提升。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v55",
+    "script_path": "runs/round_157_candidate_v55_script010_repeats3/scripts/script_010_beta_0p5_sample_02.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1808,
+      "completion_tokens": 1250,
+      "total_tokens": 3058
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 80.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均已满足，结构完整，元素齐全。"
+      },
+      "strengths": [
+        "反转铺垫充分，笔迹、倒影不同步等细节让“镜中人即自我”的真相合理且意外。",
+        "心理压力层层递进，从依赖警告到崩溃砸镜，情绪弧线清晰有力。",
+        "结构完整，标题、主题、人物表、大纲、分集剧情层次分明，起承转合完整。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第五段揭示阿杰故意制造灾难",
+          "description": "阿杰无意识制造车祸、火灾等行为在前文毫无铺垫，突然解释为巧合显得生硬，削弱逻辑可信度。",
+          "suggestion": "在前几段增加阿杰无意识行为的暗示，如他经过中山路时莫名停留、在办公室无意识摆弄打火机等。"
+        }
+      ],
+      "revision_advice": [
+        "在前期剧情中埋下阿杰无意识行为的伏笔，让真相揭示更自然。",
+        "丰富阿杰砸镜前的心理挣扎，强化他面对自我分裂的恐惧与抗拒。",
+        "调整第五段解释的节奏，避免信息集中倾倒，可穿插在心理治疗对话中逐步展开。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，反转有铺垫且心理压力刻画细腻。但逻辑因果在真相揭示时跳跃，阿杰制造灾难缺乏铺垫，影响整体可信度。综合得分86，属良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 80,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均已满足，结构完整，元素齐全。\"\n  },\n  \"strengths\": [\n    \"反转铺垫充分，笔迹、倒影不同步等细节让“镜中人即自我”的真相合理且意外。\",\n    \"心理压力层层递进，从依赖警告到崩溃砸镜，情绪弧线清晰有力。\",\n    \"结构完整，标题、主题、人物表、大纲、分集剧情层次分明，起承转合完整。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第五段揭示阿杰故意制造灾难\",\n      \"description\": \"阿杰无意识制造车祸、火灾等行为在前文毫无铺垫，突然解释为巧合显得生硬，削弱逻辑可信度。\",\n      \"suggestion\": \"在前几段增加阿杰无意识行为的暗示，如他经过中山路时莫名停留、在办公室无意识摆弄打火机等。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在前期剧情中埋下阿杰无意识行为的伏笔，让真相揭示更自然。\",\n    \"丰富阿杰砸镜前的心理挣扎，强化他面对自我分裂的恐惧与抗拒。\",\n    \"调整第五段解释的节奏，避免信息集中倾倒，可穿插在心理治疗对话中逐步展开。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，反转有铺垫且心理压力刻画细腻。但逻辑因果在真相揭示时跳跃，阿杰制造灾难缺乏铺垫，影响整体可信度。综合得分86，属良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "candidate_reflective_blueprint_v55",
+    "script_path": "runs/round_157_candidate_v55_script010_repeats3/scripts/script_010_beta_0p5_sample_03.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1765,
+      "completion_tokens": 2444,
+      "total_tokens": 4209
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "无"
+      },
+      "strengths": [
+        "主题鲜明，将镜子警告与心理操控结合，揭示复仇真相，层次丰富。",
+        "分集剧情四幕结构清晰，起承转合完整，节奏紧凑，适合短剧呈现。",
+        "反转设计意外合理，用催眠指令解释预言，与人物身份紧密关联。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第一幕楼梯间事件",
+          "description": "未说明楼梯间灯坏和摔伤是否苏晴安排，留下巧合感，削弱因果可信度。",
+          "suggestion": "可暗示苏晴提前破坏线路并安排人故意摔伤，使警告验证更严密。"
+        },
+        {
+          "severity": "minor",
+          "location": "催眠铺垫",
+          "description": "催眠植入警告指令的机制仅在结尾说明，前期缺少伏笔，观众可能感到突转。",
+          "suggestion": "在治疗场景中加入催眠暗示细节，如林宇对特定时间或词语的反应。"
+        }
+      ],
+      "revision_advice": [
+        "补充前两次警告的幕后操纵细节，让巧合变为精心策划，强化逻辑闭环。",
+        "增加催眠过程的视觉或对白伏笔，如镜子出现前林宇接受治疗的闪回。",
+        "林宇人物立体性可加强，赋予其更主动的抵抗行为，增强情感共鸣。"
+      ],
+      "scoring_rationale": "任务遵循度极高，结构完整，主题有深度。逻辑因果因部分事件解释不足稍显薄弱，反转铺垫可优化，但整体完成度良好，属高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"无\"\n  },\n  \"strengths\": [\n    \"主题鲜明，将镜子警告与心理操控结合，揭示复仇真相，层次丰富。\",\n    \"分集剧情四幕结构清晰，起承转合完整，节奏紧凑，适合短剧呈现。\",\n    \"反转设计意外合理，用催眠指令解释预言，与人物身份紧密关联。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第一幕楼梯间事件\",\n      \"description\": \"未说明楼梯间灯坏和摔伤是否苏晴安排，留下巧合感，削弱因果可信度。\",\n      \"suggestion\": \"可暗示苏晴提前破坏线路并安排人故意摔伤，使警告验证更严密。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"催眠铺垫\",\n      \"description\": \"催眠植入警告指令的机制仅在结尾说明，前期缺少伏笔，观众可能感到突转。\",\n      \"suggestion\": \"在治疗场景中加入催眠暗示细节，如林宇对特定时间或词语的反应。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充前两次警告的幕后操纵细节，让巧合变为精心策划，强化逻辑闭环。\",\n    \"增加催眠过程的视觉或对白伏笔，如镜子出现前林宇接受治疗的闪回。\",\n    \"林宇人物立体性可加强，赋予其更主动的抵抗行为，增强情感共鸣。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度极高，结构完整，主题有深度。逻辑因果因部分事件解释不足稍显薄弱，反转铺垫可优化，但整体完成度良好，属高质量初稿。\"\n}"
+  }
+]

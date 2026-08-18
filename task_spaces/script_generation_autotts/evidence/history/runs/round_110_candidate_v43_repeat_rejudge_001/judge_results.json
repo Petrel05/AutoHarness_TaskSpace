@@ -1,0 +1,132 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v43",
+    "script_path": "runs/round_110_candidate_v43_repeat_rejudge_001/scripts/script_001_beta_0p5_sample_01.md",
+    "overall_score": 70.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1344,
+      "completion_tokens": 2303,
+      "total_tokens": 3647
+    },
+    "judge": {
+      "overall_score": 70.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 90.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 40.0,
+        "originality": 65.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本整体为叙述性大纲，缺少对白与场景细节，人物稍显扁平。"
+      },
+      "strengths": [
+        "故事结构完整，起承转合清晰，从神秘订单到冲突爆发再和解，叙事脉络流畅。",
+        "误导线索设计合理，利用监控时间差制造赵姐嫌疑，逻辑严密且自然反转。",
+        "主题积极，通过微小事件强调沟通与求证，结局温暖，符合微电影调性。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "分集剧情整体",
+          "description": "全篇为纯叙述性梗概，无一句对白或场景动作说明，完全不符合剧本格式，无法直接用于拍摄。",
+          "suggestion": "改为标准剧本格式，添加人物对白、舞台指示、场景转换，并分场次写作。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集3-5",
+          "description": "谜底在第三集过早揭晓，剩余两集仅为收尾，悬疑张力骤降，高潮未充分延展。",
+          "suggestion": "将系统故障线索推迟至第四集揭示，让误会升级引发实质后果，延长紧张感。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表及行为描写",
+          "description": "人物刻画停留在标签式性格，缺少心理和习惯细节，行为较为功能化。",
+          "suggestion": "增加标志性口头禅、小动作或内在矛盾，使角色在冲突中展现更丰富的层次。"
+        }
+      ],
+      "revision_advice": [
+        "将分集剧情全面改写为包含对白、动作、场景的标准剧本，增强可拍性。",
+        "调整情节节奏，将真相揭示后置，加入误导后果的逐步升级，强化悬疑弧线。",
+        "为人物增加个性化细节和内在动机，通过对话展现性格对比，提升人物立体度。"
+      ],
+      "scoring_rationale": "剧本框架完整，逻辑通顺，符合格式要求，但严重缺乏对白和场景描写，无法作为微电影分镜脚本使用，对白场面维度极低；人物平淡、悬念过早消散也削弱了表现力，综合评定得分受限。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 70,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 90,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 40,\n    \"originality\": 65\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本整体为叙述性大纲，缺少对白与场景细节，人物稍显扁平。\"\n  },\n  \"strengths\": [\n    \"故事结构完整，起承转合清晰，从神秘订单到冲突爆发再和解，叙事脉络流畅。\",\n    \"误导线索设计合理，利用监控时间差制造赵姐嫌疑，逻辑严密且自然反转。\",\n    \"主题积极，通过微小事件强调沟通与求证，结局温暖，符合微电影调性。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"全篇为纯叙述性梗概，无一句对白或场景动作说明，完全不符合剧本格式，无法直接用于拍摄。\",\n      \"suggestion\": \"改为标准剧本格式，添加人物对白、舞台指示、场景转换，并分场次写作。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集3-5\",\n      \"description\": \"谜底在第三集过早揭晓，剩余两集仅为收尾，悬疑张力骤降，高潮未充分延展。\",\n      \"suggestion\": \"将系统故障线索推迟至第四集揭示，让误会升级引发实质后果，延长紧张感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表及行为描写\",\n      \"description\": \"人物刻画停留在标签式性格，缺少心理和习惯细节，行为较为功能化。\",\n      \"suggestion\": \"增加标志性口头禅、小动作或内在矛盾，使角色在冲突中展现更丰富的层次。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"将分集剧情全面改写为包含对白、动作、场景的标准剧本，增强可拍性。\",\n    \"调整情节节奏，将真相揭示后置，加入误导后果的逐步升级，强化悬疑弧线。\",\n    \"为人物增加个性化细节和内在动机，通过对话展现性格对比，提升人物立体度。\"\n  ],\n  \"scoring_rationale\": \"剧本框架完整，逻辑通顺，符合格式要求，但严重缺乏对白和场景描写，无法作为微电影分镜脚本使用，对白场面维度极低；人物平淡、悬念过早消散也削弱了表现力，综合评定得分受限。\"\n}"
+  },
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v43",
+    "script_path": "runs/round_110_candidate_v43_repeat_rejudge_001/scripts/script_001_beta_0p5_sample_02.md",
+    "overall_score": 75.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1996,
+      "completion_tokens": 2803,
+      "total_tokens": 4799
+    },
+    "judge": {
+      "overall_score": 75.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 70.0,
+        "theme_depth": 70.0,
+        "character_depth": 68.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 78.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "全部硬约束满足，结构完整。"
+      },
+      "strengths": [
+        "结构完整清晰，起承转合流畅，微电影节奏把握得当。",
+        "午夜便利店氛围和悬念营造成功，画面感强。",
+        "结局情感收束有回味，信任主题处理不刻意。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "真相反转与订单细节",
+          "description": "系统故障自动下单却显示“已支付”，支付状态未解释，库存减少与报废箱关联生硬。",
+          "suggestion": "添加系统绑定预付款账户或更清晰的库存错误解释，让逻辑无漏洞。"
+        },
+        {
+          "severity": "minor",
+          "location": "调查与误导段",
+          "description": "陈姐信中内容“给便利店那位总在半夜忙碌的年轻人”被当成恶作剧误导，转折牵强。",
+          "suggestion": "修改信的内容，使其看起来更像威胁或神秘指令，合理化主角的怀疑。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表与故事大纲",
+          "description": "陈姐关心林宇的动机缺乏铺垫，突然写信和投诉显得突兀。",
+          "suggestion": "在前置场景加入陈姐对林宇细微观察的细节，铺垫其孤独和善意。"
+        }
+      ],
+      "revision_advice": [
+        "为自动续订系统增加合理的支付绑定设定，消除逻辑硬伤。",
+        "强化误导线索的可信度，让信的内容更具悬疑感。",
+        "丰富陈姐的行为细节，使其动机自然浮现而非强行解释。"
+      ],
+      "scoring_rationale": "剧本结构完整，悬念和氛围不错，但核心解释存在逻辑缺陷，误导线索牵强，人物动机铺垫不足，整体可信度受影响，属合格但需修改。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 75,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 70,\n    \"theme_depth\": 70,\n    \"character_depth\": 68,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 78,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"全部硬约束满足，结构完整。\"\n  },\n  \"strengths\": [\n    \"结构完整清晰，起承转合流畅，微电影节奏把握得当。\",\n    \"午夜便利店氛围和悬念营造成功，画面感强。\",\n    \"结局情感收束有回味，信任主题处理不刻意。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"真相反转与订单细节\",\n      \"description\": \"系统故障自动下单却显示“已支付”，支付状态未解释，库存减少与报废箱关联生硬。\",\n      \"suggestion\": \"添加系统绑定预付款账户或更清晰的库存错误解释，让逻辑无漏洞。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"调查与误导段\",\n      \"description\": \"陈姐信中内容“给便利店那位总在半夜忙碌的年轻人”被当成恶作剧误导，转折牵强。\",\n      \"suggestion\": \"修改信的内容，使其看起来更像威胁或神秘指令，合理化主角的怀疑。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表与故事大纲\",\n      \"description\": \"陈姐关心林宇的动机缺乏铺垫，突然写信和投诉显得突兀。\",\n      \"suggestion\": \"在前置场景加入陈姐对林宇细微观察的细节，铺垫其孤独和善意。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为自动续订系统增加合理的支付绑定设定，消除逻辑硬伤。\",\n    \"强化误导线索的可信度，让信的内容更具悬疑感。\",\n    \"丰富陈姐的行为细节，使其动机自然浮现而非强行解释。\"\n  ],\n  \"scoring_rationale\": \"剧本结构完整，悬念和氛围不错，但核心解释存在逻辑缺陷，误导线索牵强，人物动机铺垫不足，整体可信度受影响，属合格但需修改。\"\n}"
+  }
+]

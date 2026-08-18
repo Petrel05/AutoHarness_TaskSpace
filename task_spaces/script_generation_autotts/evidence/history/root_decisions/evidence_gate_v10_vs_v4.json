@@ -1,0 +1,24 @@
+{
+  "baseline_workflow": "panel5_search_real_v4_samples",
+  "candidate_workflow": "search_review_v10",
+  "baseline_summary": "runs/panel5_search_real_v4_judged/summary.json",
+  "candidate_summary": "runs/search_review_v10_real_panel5/summary.json",
+  "passed": false,
+  "reasons": [
+    "quality_delta<0"
+  ],
+  "baseline_quality": 85.6,
+  "candidate_quality": 83.2,
+  "quality_delta": -2.3999999999999915,
+  "baseline_production_tokens": 38987,
+  "candidate_production_tokens": 33851,
+  "token_ratio": 0.8682637802344371,
+  "baseline_valid_judge_count": 5,
+  "candidate_valid_judge_count": 5,
+  "baseline_invalid_judge_count": 0,
+  "candidate_invalid_judge_count": 0,
+  "min_valid_count": 5,
+  "max_invalid_count": 0,
+  "min_quality_delta": 0.0,
+  "max_token_ratio": 1.05
+}

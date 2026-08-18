@@ -1,0 +1,175 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v12_operational_canon_ledger",
+    "script_path": "runs/long30_v12_script028b_blizzard_operational_canon/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 44752,
+      "completion_tokens": 2747,
+      "total_tokens": 47499
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 85.0,
+        "character_depth": 88.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 82.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "实际集数30集，检测32集因分段误识别；必备元素均充分体现。"
+      },
+      "strengths": [
+        "人物塑造立体，老陈、赵姐等角色动机清晰，转变自然，行为贴合处境。",
+        "情节因果逻辑严密，暴雪环境压力与人物选择、冲突层层递进。",
+        "对白与场面细节丰富，画面感强，适合短剧拍摄。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第11集末尾",
+          "description": "出现“第11集正文结束”等冗余标记，与整体叙述风格不统一。",
+          "suggestion": "删除此类标记，保持每集连续叙述即可。"
+        },
+        {
+          "severity": "minor",
+          "location": "第2集和第15集标题",
+          "description": "两集均使用“垂直的裂痕”作为标题，可能引起混淆。",
+          "suggestion": "确保每集标题唯一性，或通过剧情侧重加以区分。"
+        },
+        {
+          "severity": "minor",
+          "location": "第22集合结尾",
+          "description": "结尾停在“因为她在三楼”，疑似截断，与下集衔接突兀。",
+          "suggestion": "补充完整转场或增加闭合暗示，使叙事更流畅。"
+        }
+      ],
+      "revision_advice": [
+        "统一分集格式，去除“第X集正文结束”等标记。",
+        "为每集设计独特标题，避免重复。",
+        "检查各集结尾，确保剧情段落完整闭合。"
+      ],
+      "scoring_rationale": "剧本完整回应用户要求，人物立体、逻辑连贯，主题有层次，对白与场景可拍性强。局部标题重复和格式瑕疵属小问题，整体可作高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 85,\n    \"character_depth\": 88,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 82,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"实际集数30集，检测32集因分段误识别；必备元素均充分体现。\"\n  },\n  \"strengths\": [\n    \"人物塑造立体，老陈、赵姐等角色动机清晰，转变自然，行为贴合处境。\",\n    \"情节因果逻辑严密，暴雪环境压力与人物选择、冲突层层递进。\",\n    \"对白与场面细节丰富，画面感强，适合短剧拍摄。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第11集末尾\",\n      \"description\": \"出现“第11集正文结束”等冗余标记，与整体叙述风格不统一。\",\n      \"suggestion\": \"删除此类标记，保持每集连续叙述即可。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第2集和第15集标题\",\n      \"description\": \"两集均使用“垂直的裂痕”作为标题，可能引起混淆。\",\n      \"suggestion\": \"确保每集标题唯一性，或通过剧情侧重加以区分。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第22集合结尾\",\n      \"description\": \"结尾停在“因为她在三楼”，疑似截断，与下集衔接突兀。\",\n      \"suggestion\": \"补充完整转场或增加闭合暗示，使叙事更流畅。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"统一分集格式，去除“第X集正文结束”等标记。\",\n    \"为每集设计独特标题，避免重复。\",\n    \"检查各集结尾，确保剧情段落完整闭合。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应用户要求，人物立体、逻辑连贯，主题有层次，对白与场景可拍性强。局部标题重复和格式瑕疵属小问题，整体可作高质量初稿。\"\n}"
+  },
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 2,
+    "workflow_name": "long30_v12_operational_canon_ledger",
+    "script_path": "runs/long30_v12_script028b_blizzard_operational_canon/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_02.md",
+    "overall_score": 0.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1346,
+      "completion_tokens": 935,
+      "total_tokens": 2281
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {
+        "task_following": 0.0,
+        "logic_causality": 0.0,
+        "theme_depth": 0.0,
+        "character_depth": 0.0,
+        "twist_suspense": 0.0,
+        "structure_completeness": 0.0,
+        "dialogue_scene": 0.0,
+        "originality": 0.0
+      },
+      "constraint_check": {
+        "format_complete": false,
+        "length_ok": false,
+        "required_elements_ok": false,
+        "notes": "未提供任何剧本内容，所有约束失败。"
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "全文",
+          "description": "剧本内容完全缺失，无标题、主题、人物、大纲和分集剧情。",
+          "suggestion": "请根据任务要求生成完整的城市暴雪末日求生30集短剧。"
+        }
+      ],
+      "revision_advice": [
+        "确保输出包含标题、具体主题、人物表、故事大纲和30集分集剧情。",
+        "每集需要明确环境压力变化、资源冲突、人物选择、信息增量和后果。",
+        "检查必备元素：城市暴雪、基础设施失效、物资短缺、社区秩序、生死选择、三十集压力递进。"
+      ],
+      "scoring_rationale": "剧本为空，未满足任何任务要求，所有维度无法评估，整体评分0分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 0,\n  \"dimension_scores\": {\n    \"task_following\": 0,\n    \"logic_causality\": 0,\n    \"theme_depth\": 0,\n    \"character_depth\": 0,\n    \"twist_suspense\": 0,\n    \"structure_completeness\": 0,\n    \"dialogue_scene\": 0,\n    \"originality\": 0\n  },\n  \"constraint_check\": {\n    \"format_complete\": false,\n    \"length_ok\": false,\n    \"required_elements_ok\": false,\n    \"notes\": \"未提供任何剧本内容，所有约束失败。\"\n  },\n  \"strengths\": [],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"全文\",\n      \"description\": \"剧本内容完全缺失，无标题、主题、人物、大纲和分集剧情。\",\n      \"suggestion\": \"请根据任务要求生成完整的城市暴雪末日求生30集短剧。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"确保输出包含标题、具体主题、人物表、故事大纲和30集分集剧情。\",\n    \"每集需要明确环境压力变化、资源冲突、人物选择、信息增量和后果。\",\n    \"检查必备元素：城市暴雪、基础设施失效、物资短缺、社区秩序、生死选择、三十集压力递进。\"\n  ],\n  \"scoring_rationale\": \"剧本为空，未满足任何任务要求，所有维度无法评估，整体评分0分。\"\n}"
+  },
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 3,
+    "workflow_name": "long30_v12_operational_canon_ledger",
+    "script_path": "runs/long30_v12_script028b_blizzard_operational_canon/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_03.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 51604,
+      "completion_tokens": 2844,
+      "total_tokens": 54448
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 88.0,
+        "theme_depth": 88.0,
+        "character_depth": 92.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 92.0,
+        "dialogue_scene": 88.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "压力递进在剧情中体现，但未单独列出；部分集内容疑似截断（第16、28集）。"
+      },
+      "strengths": [
+        "人物塑造立体，每个角色都有完整的动机弧光和转变，行为符合背景与处境。",
+        "多线叙事严密，暴雪环境压力与基础设施失效递进清晰，规则冲突层层升级。",
+        "主题深刻，通过分配公式、投票等情节探讨极端情境下的人性与规则，具有现实反思。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第16集、第28集分集剧情",
+          "description": "第16集在程朗低体温症描述时截断，第28集剧情未完整展开，影响连续性和完整性。",
+          "suggestion": "补全截断内容，确保每集情节完整闭合，避免关键场景中断。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体",
+          "description": "部分对白和内心描写稍显冗长，可能影响节奏，但适合文学性阅读。",
+          "suggestion": "适当精简描述性文字，增强戏剧节奏感，更贴合短剧呈现。"
+        }
+      ],
+      "revision_advice": [
+        "检查并补全第16、28集截断剧情，确保每集完整闭合。",
+        "在剧本开头或大纲中明确标注压力递进阶段，满足“三十集压力递进”的硬约束。",
+        "适度凝练人物内心独白和环境描写，使剧本更适合影视化拍摄。"
+      ],
+      "scoring_rationale": "剧本完成度高，人物立体，逻辑严密，主题深刻；但个别剧集内容疑似截断，影响完整性。整体质量良好，属于高分初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 88,\n    \"theme_depth\": 88,\n    \"character_depth\": 92,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 92,\n    \"dialogue_scene\": 88,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"压力递进在剧情中体现，但未单独列出；部分集内容疑似截断（第16、28集）。\"\n  },\n  \"strengths\": [\n    \"人物塑造立体，每个角色都有完整的动机弧光和转变，行为符合背景与处境。\",\n    \"多线叙事严密，暴雪环境压力与基础设施失效递进清晰，规则冲突层层升级。\",\n    \"主题深刻，通过分配公式、投票等情节探讨极端情境下的人性与规则，具有现实反思。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第16集、第28集分集剧情\",\n      \"description\": \"第16集在程朗低体温症描述时截断，第28集剧情未完整展开，影响连续性和完整性。\",\n      \"suggestion\": \"补全截断内容，确保每集情节完整闭合，避免关键场景中断。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体\",\n      \"description\": \"部分对白和内心描写稍显冗长，可能影响节奏，但适合文学性阅读。\",\n      \"suggestion\": \"适当精简描述性文字，增强戏剧节奏感，更贴合短剧呈现。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"检查并补全第16、28集截断剧情，确保每集完整闭合。\",\n    \"在剧本开头或大纲中明确标注压力递进阶段，满足“三十集压力递进”的硬约束。\",\n    \"适度凝练人物内心独白和环境描写，使剧本更适合影视化拍摄。\"\n  ],\n  \"scoring_rationale\": \"剧本完成度高，人物立体，逻辑严密，主题深刻；但个别剧集内容疑似截断，影响完整性。整体质量良好，属于高分初稿。\"\n}"
+  }
+]

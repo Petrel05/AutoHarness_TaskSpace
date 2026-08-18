@@ -1,0 +1,46 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v5",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_002_candidate_v5_smoke3_real/candidate_reflective_blueprint_v5_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5,
+    1.0
+  ],
+  "case_count": 3,
+  "record_count": 6,
+  "mean_quality": 71.16666666666667,
+  "production_tokens": 32793,
+  "judge_tokens": 21535,
+  "direct_baseline_tokens": 32793,
+  "penalty_weight": 2.0,
+  "utility": 71.16666666666667,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 57.333333333333336,
+      "production_tokens": 13576,
+      "judge_tokens": 10470,
+      "utility": 57.333333333333336
+    },
+    "1.0": {
+      "case_count": 3,
+      "mean_quality": 85.0,
+      "production_tokens": 19217,
+      "judge_tokens": 11065,
+      "utility": 85.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_003",
+    "beta": 1.0,
+    "overall_score": 89.0,
+    "production_tokens": 7053,
+    "script_preview": "标题\n《母亲的留言》\n\n具体主题\n通过一部旧手机引发的父女冲突，展现两代人面对丧亲的不同情感方式——一方逃避回忆，一方追寻记忆，最终在理解中达成和解：爱的延续不在于忘记或沉溺，而在于共同铭记。\n\n人物表\n- 陈建国（45岁，工厂工人）—— 内向寡言，深爱亡妻却怕触景伤情，将妻子旧手机锁起，假装生活正常。动机：保护女儿不被悲伤吞噬。\n- 陈小雨（20岁，大学生）—— 敏感倔强，认为父亲冷漠无情，想用旧手机找回母亲的声音与温暖。动机：渴望记忆被承认。\n- 李奶奶（70岁，小雨外婆）—— 冷静旁观者，知晓手机秘密，最终化解父女僵局。动机：促成和解。\n\n故事大纲\n小雨暑假回家翻出母亲旧手机，被父亲粗暴锁起，两人激烈争吵。小雨认定父亲要抹去母亲痕迹，偷手机时再次冲突后离家。外婆追出，告诉小雨：父亲每晚听手机里母亲为小雨录的成长寄语，因怕她过早悲伤才隐瞒。临终母亲嘱托“等小雨能面对时再给她”。小雨回家听留言：“要替我好好爱爸爸。”父亲下班，两人对坐播放录音，无声拥抱。\n\n分集剧情\n\n### 1. 引子/谜团出现\n小雨回家翻抽屉，发现母亲旧手机。她激动充电，屏幕亮起。陈建国冲进来夺走手机：“谁让你动"
+  },
+  "issue_histogram": {
+    "minor": 13,
+    "critical": 1,
+    "major": 1
+  }
+}

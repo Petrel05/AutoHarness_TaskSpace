@@ -1,0 +1,784 @@
+{
+  "records_path": "runs/long10_v4_real_panel10_relaxed/records.jsonl",
+  "workflow_names": [
+    "long10_v4"
+  ],
+  "record_count": 10,
+  "valid_judge_count": 10,
+  "invalid_judge_count": 0,
+  "include_invalid": false,
+  "min_case_support": 2,
+  "families": [
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 4,
+      "case_count": 4,
+      "case_ids": [
+        "script_039_10ep",
+        "script_044_10ep",
+        "script_046_10ep",
+        "script_047_10ep"
+      ],
+      "severity_counts": {
+        "minor": 4
+      },
+      "severity_weight": 4,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 92.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第5集",
+          "description": "林秀直接吃花椒作为权力宣告，转变略显突然，削弱了前期铺垫的细腻感。",
+          "suggestion": "在前一、二集可加入林秀对花椒的更多观察或犹豫的瞬间，使人物行动更自然。"
+        },
+        {
+          "case_id": "script_044_10ep",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "叶国平线（第7-9集）",
+          "description": "叶国平从隐瞒到坦白的心理转变略快，前期铺垫不足。",
+          "suggestion": "前集中增加他的矛盾言行，如反复查看旧文件或回避某些话题，让坦白更有力。"
+        },
+        {
+          "case_id": "script_046_10ep",
+          "score": 75.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第5-7集陈默转变",
+          "description": "陈默从隐瞒到公开扛责的转变略显突兀，内心挣扎铺垫较少。",
+          "suggestion": "增加其回忆、他人影响或自我对话，强化转变合理性。"
+        },
+        {
+          "case_id": "script_047_10ep",
+          "score": 79.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第8-9集",
+          "description": "姚劲身份揭露略突兀，与前面铺垫衔接稍弱。",
+          "suggestion": "增加前几集对姚劲背景的伏笔。"
+        }
+      ]
+    },
+    {
+      "family": "scene_voice_genre_fit",
+      "issue_count": 4,
+      "case_count": 4,
+      "case_ids": [
+        "script_040_10ep",
+        "script_042_10ep",
+        "script_043_10ep",
+        "script_046_10ep"
+      ],
+      "severity_counts": {
+        "minor": 4
+      },
+      "severity_weight": 4,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "部分对白",
+          "description": "个别台词如“你助理比你妈还横”稍显刻意，生活感可加强。",
+          "suggestion": "调整措辞，让对白更贴合人物性格与自然语境。"
+        },
+        {
+          "case_id": "script_042_10ep",
+          "score": 85.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第八集秦川台词",
+          "description": "“我今年三十，职位没动过——但罪动不了”表达稍显文艺，略脱离口语。",
+          "suggestion": "简化为更贴近人物语境的表达，如“职位没升，罪却一直跟着”。"
+        },
+        {
+          "case_id": "script_043_10ep",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情",
+          "description": "部分集数对白和动作描述较简略，可拍性稍弱。",
+          "suggestion": "丰富场景细节和人物互动，增强画面感。"
+        },
+        {
+          "case_id": "script_046_10ep",
+          "score": 75.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第3集技术排查",
+          "description": "依赖Git日志、IP等技术细节推动关键转折，可能降低普通观众理解度。",
+          "suggestion": "通过角色对话简化技术解释，增强情感冲击代替纯技术推理。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 4,
+      "case_count": 3,
+      "case_ids": [
+        "script_040_10ep",
+        "script_043_10ep",
+        "script_045_10ep"
+      ],
+      "severity_counts": {
+        "minor": 2,
+        "major": 2
+      },
+      "severity_weight": 6,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集反思过程",
+          "description": "主角重写规则与和解略嫌仓促，反思深度不足。",
+          "suggestion": "可加入主角测试新规则时再遇小波折，让领悟更自然。"
+        },
+        {
+          "case_id": "script_043_10ep",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "整体",
+          "description": "必备元素'情绪数据'、'隐私边界'、'邻里关系'、'规则修正'未充分展开，仅部分提及。",
+          "suggestion": "增加情绪数据收集细节，强化隐私争议场景，深化邻里互动，明确规则修正过程。"
+        },
+        {
+          "case_id": "script_045_10ep",
+          "score": 87.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "第6集",
+          "description": "规则要求同一人全程撑伞，但三人轮流背邮差时可能换手撑伞，导致裂缝变长，与规则冲突。",
+          "suggestion": "明确小明始终撑伞，其他人协助背邮差而不碰伞，或调整规则说明允许短暂换手但代价更大。"
+        },
+        {
+          "case_id": "script_045_10ep",
+          "score": 87.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集",
+          "description": "小明在书里将伞递给书外的小美，物理传递逻辑不清，削弱可信度。",
+          "suggestion": "改为小明将伞通过书页缝隙递出，或小美伸手接住，保持奇幻逻辑一致性。"
+        }
+      ]
+    },
+    {
+      "family": "character_depth",
+      "issue_count": 3,
+      "case_count": 3,
+      "case_ids": [
+        "script_039_10ep",
+        "script_046_10ep",
+        "script_047_10ep"
+      ],
+      "severity_counts": {
+        "minor": 2,
+        "major": 1
+      },
+      "severity_weight": 4,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 92.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第5集",
+          "description": "林秀直接吃花椒作为权力宣告，转变略显突然，削弱了前期铺垫的细腻感。",
+          "suggestion": "在前一、二集可加入林秀对花椒的更多观察或犹豫的瞬间，使人物行动更自然。"
+        },
+        {
+          "case_id": "script_046_10ep",
+          "score": 75.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "全篇总字符数",
+          "description": "总中文字符数1388，未达到最低1500字要求，部分情节展开不足。",
+          "suggestion": "扩充场景细节、人物心理和对话，使总字符数增至1500以上。"
+        },
+        {
+          "case_id": "script_047_10ep",
+          "score": 79.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "徐晓蓉线",
+          "description": "伤病选择展现不足，多为他人决定。",
+          "suggestion": "让徐晓蓉自己做带伤上阵的决定，增强人物主动性。"
+        }
+      ]
+    },
+    {
+      "family": "turn_pacing",
+      "issue_count": 3,
+      "case_count": 3,
+      "case_ids": [
+        "script_039_10ep",
+        "script_044_10ep",
+        "script_046_10ep"
+      ],
+      "severity_counts": {
+        "minor": 3
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 92.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第5集",
+          "description": "林秀直接吃花椒作为权力宣告，转变略显突然，削弱了前期铺垫的细腻感。",
+          "suggestion": "在前一、二集可加入林秀对花椒的更多观察或犹豫的瞬间，使人物行动更自然。"
+        },
+        {
+          "case_id": "script_044_10ep",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "叶国平线（第7-9集）",
+          "description": "叶国平从隐瞒到坦白的心理转变略快，前期铺垫不足。",
+          "suggestion": "前集中增加他的矛盾言行，如反复查看旧文件或回避某些话题，让坦白更有力。"
+        },
+        {
+          "case_id": "script_046_10ep",
+          "score": 75.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第5-7集陈默转变",
+          "description": "陈默从隐瞒到公开扛责的转变略显突兀，内心挣扎铺垫较少。",
+          "suggestion": "增加其回忆、他人影响或自我对话，强化转变合理性。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 3,
+      "case_count": 3,
+      "case_ids": [
+        "script_040_10ep",
+        "script_041_10ep",
+        "script_044_10ep"
+      ],
+      "severity_counts": {
+        "minor": 3
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集反思过程",
+          "description": "主角重写规则与和解略嫌仓促，反思深度不足。",
+          "suggestion": "可加入主角测试新规则时再遇小波折，让领悟更自然。"
+        },
+        {
+          "case_id": "script_041_10ep",
+          "score": 92.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集结尾",
+          "description": "制度改进的呈现略显仓促，情感高潮后收束太快。",
+          "suggestion": "增加一小段护士或家属对新制度的反应，让伦理反思的落地更具体。"
+        },
+        {
+          "case_id": "script_044_10ep",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "整体节奏",
+          "description": "部分剧集证据推进较平缓，缺乏强悬念钩子，削弱了追看性。",
+          "suggestion": "在每集结尾增加关键证据突然浮现或发言引发的新疑问，制造更强悬念。"
+        }
+      ]
+    },
+    {
+      "family": "other",
+      "issue_count": 5,
+      "case_count": 5,
+      "case_ids": [
+        "script_040_10ep",
+        "script_041_10ep",
+        "script_043_10ep",
+        "script_044_10ep",
+        "script_047_10ep"
+      ],
+      "severity_counts": {
+        "minor": 5
+      },
+      "severity_weight": 5,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第2-5集部分误会",
+          "description": "AI取消聚会、静音回复、送错礼物等桥段模式相近，易产生重复感。",
+          "suggestion": "可增加不同类型的误会，如AI误读语气、自动生成尴尬内容，丰富喜剧维度。"
+        },
+        {
+          "case_id": "script_041_10ep",
+          "score": 92.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第8集何磊崩溃场景",
+          "description": "何磊的内心戏较单薄，仅蹲地不敢抬头。",
+          "suggestion": "添加一个细节动作，如反复翻看病历或与林超的简短对视，强化愧疚层次。"
+        },
+        {
+          "case_id": "script_043_10ep",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "结构",
+          "description": "缺少标题，不符合输出格式要求。",
+          "suggestion": "添加一个简洁有力的标题。"
+        },
+        {
+          "case_id": "script_044_10ep",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "郝一诚、张红英角色",
+          "description": "物业经理和楼下邻居后期作用弱化，未充分参与反转和多方博弈。",
+          "suggestion": "让郝一诚也面临巡检记录被质疑的压力，或张红英意外提供关键新证据。"
+        },
+        {
+          "case_id": "script_047_10ep",
+          "score": 79.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "整体",
+          "description": "必备元素表面未命中，虽实际包含但未用明显关键词。",
+          "suggestion": "在分集标题或描述中明确嵌入'集训压力'等词。"
+        }
+      ]
+    },
+    {
+      "family": "length_constraint",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "critical": 1
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 63.0,
+          "judge_valid_json": true,
+          "severity": "critical",
+          "location": "全剧",
+          "description": "总长度1357字，未满足1500字最低要求；分集剧情每集平均不足120字，内容单薄。",
+          "suggestion": "扩充每集细节，增加对话、动作和心理描写，确保每集120-400字，总长1500以上。"
+        }
+      ]
+    }
+  ],
+  "mechanism_candidates": [
+    {
+      "family": "foreshadow_payoff",
+      "issue_count": 4,
+      "case_count": 4,
+      "case_ids": [
+        "script_039_10ep",
+        "script_044_10ep",
+        "script_046_10ep",
+        "script_047_10ep"
+      ],
+      "severity_counts": {
+        "minor": 4
+      },
+      "severity_weight": 4,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 92.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第5集",
+          "description": "林秀直接吃花椒作为权力宣告，转变略显突然，削弱了前期铺垫的细腻感。",
+          "suggestion": "在前一、二集可加入林秀对花椒的更多观察或犹豫的瞬间，使人物行动更自然。"
+        },
+        {
+          "case_id": "script_044_10ep",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "叶国平线（第7-9集）",
+          "description": "叶国平从隐瞒到坦白的心理转变略快，前期铺垫不足。",
+          "suggestion": "前集中增加他的矛盾言行，如反复查看旧文件或回避某些话题，让坦白更有力。"
+        },
+        {
+          "case_id": "script_046_10ep",
+          "score": 75.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第5-7集陈默转变",
+          "description": "陈默从隐瞒到公开扛责的转变略显突兀，内心挣扎铺垫较少。",
+          "suggestion": "增加其回忆、他人影响或自我对话，强化转变合理性。"
+        },
+        {
+          "case_id": "script_047_10ep",
+          "score": 79.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第8-9集",
+          "description": "姚劲身份揭露略突兀，与前面铺垫衔接稍弱。",
+          "suggestion": "增加前几集对姚劲背景的伏笔。"
+        }
+      ]
+    },
+    {
+      "family": "scene_voice_genre_fit",
+      "issue_count": 4,
+      "case_count": 4,
+      "case_ids": [
+        "script_040_10ep",
+        "script_042_10ep",
+        "script_043_10ep",
+        "script_046_10ep"
+      ],
+      "severity_counts": {
+        "minor": 4
+      },
+      "severity_weight": 4,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "部分对白",
+          "description": "个别台词如“你助理比你妈还横”稍显刻意，生活感可加强。",
+          "suggestion": "调整措辞，让对白更贴合人物性格与自然语境。"
+        },
+        {
+          "case_id": "script_042_10ep",
+          "score": 85.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第八集秦川台词",
+          "description": "“我今年三十，职位没动过——但罪动不了”表达稍显文艺，略脱离口语。",
+          "suggestion": "简化为更贴近人物语境的表达，如“职位没升，罪却一直跟着”。"
+        },
+        {
+          "case_id": "script_043_10ep",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "分集剧情",
+          "description": "部分集数对白和动作描述较简略，可拍性稍弱。",
+          "suggestion": "丰富场景细节和人物互动，增强画面感。"
+        },
+        {
+          "case_id": "script_046_10ep",
+          "score": 75.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第3集技术排查",
+          "description": "依赖Git日志、IP等技术细节推动关键转折，可能降低普通观众理解度。",
+          "suggestion": "通过角色对话简化技术解释，增强情感冲击代替纯技术推理。"
+        }
+      ]
+    },
+    {
+      "family": "logic_or_rule_consistency",
+      "issue_count": 4,
+      "case_count": 3,
+      "case_ids": [
+        "script_040_10ep",
+        "script_043_10ep",
+        "script_045_10ep"
+      ],
+      "severity_counts": {
+        "minor": 2,
+        "major": 2
+      },
+      "severity_weight": 6,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集反思过程",
+          "description": "主角重写规则与和解略嫌仓促，反思深度不足。",
+          "suggestion": "可加入主角测试新规则时再遇小波折，让领悟更自然。"
+        },
+        {
+          "case_id": "script_043_10ep",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "整体",
+          "description": "必备元素'情绪数据'、'隐私边界'、'邻里关系'、'规则修正'未充分展开，仅部分提及。",
+          "suggestion": "增加情绪数据收集细节，强化隐私争议场景，深化邻里互动，明确规则修正过程。"
+        },
+        {
+          "case_id": "script_045_10ep",
+          "score": 87.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "第6集",
+          "description": "规则要求同一人全程撑伞，但三人轮流背邮差时可能换手撑伞，导致裂缝变长，与规则冲突。",
+          "suggestion": "明确小明始终撑伞，其他人协助背邮差而不碰伞，或调整规则说明允许短暂换手但代价更大。"
+        },
+        {
+          "case_id": "script_045_10ep",
+          "score": 87.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集",
+          "description": "小明在书里将伞递给书外的小美，物理传递逻辑不清，削弱可信度。",
+          "suggestion": "改为小明将伞通过书页缝隙递出，或小美伸手接住，保持奇幻逻辑一致性。"
+        }
+      ]
+    },
+    {
+      "family": "character_depth",
+      "issue_count": 3,
+      "case_count": 3,
+      "case_ids": [
+        "script_039_10ep",
+        "script_046_10ep",
+        "script_047_10ep"
+      ],
+      "severity_counts": {
+        "minor": 2,
+        "major": 1
+      },
+      "severity_weight": 4,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 92.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第5集",
+          "description": "林秀直接吃花椒作为权力宣告，转变略显突然，削弱了前期铺垫的细腻感。",
+          "suggestion": "在前一、二集可加入林秀对花椒的更多观察或犹豫的瞬间，使人物行动更自然。"
+        },
+        {
+          "case_id": "script_046_10ep",
+          "score": 75.0,
+          "judge_valid_json": true,
+          "severity": "major",
+          "location": "全篇总字符数",
+          "description": "总中文字符数1388，未达到最低1500字要求，部分情节展开不足。",
+          "suggestion": "扩充场景细节、人物心理和对话，使总字符数增至1500以上。"
+        },
+        {
+          "case_id": "script_047_10ep",
+          "score": 79.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "徐晓蓉线",
+          "description": "伤病选择展现不足，多为他人决定。",
+          "suggestion": "让徐晓蓉自己做带伤上阵的决定，增强人物主动性。"
+        }
+      ]
+    },
+    {
+      "family": "turn_pacing",
+      "issue_count": 3,
+      "case_count": 3,
+      "case_ids": [
+        "script_039_10ep",
+        "script_044_10ep",
+        "script_046_10ep"
+      ],
+      "severity_counts": {
+        "minor": 3
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_039_10ep",
+          "score": 92.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第5集",
+          "description": "林秀直接吃花椒作为权力宣告，转变略显突然，削弱了前期铺垫的细腻感。",
+          "suggestion": "在前一、二集可加入林秀对花椒的更多观察或犹豫的瞬间，使人物行动更自然。"
+        },
+        {
+          "case_id": "script_044_10ep",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "叶国平线（第7-9集）",
+          "description": "叶国平从隐瞒到坦白的心理转变略快，前期铺垫不足。",
+          "suggestion": "前集中增加他的矛盾言行，如反复查看旧文件或回避某些话题，让坦白更有力。"
+        },
+        {
+          "case_id": "script_046_10ep",
+          "score": 75.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第5-7集陈默转变",
+          "description": "陈默从隐瞒到公开扛责的转变略显突兀，内心挣扎铺垫较少。",
+          "suggestion": "增加其回忆、他人影响或自我对话，强化转变合理性。"
+        }
+      ]
+    },
+    {
+      "family": "ending_resolution",
+      "issue_count": 3,
+      "case_count": 3,
+      "case_ids": [
+        "script_040_10ep",
+        "script_041_10ep",
+        "script_044_10ep"
+      ],
+      "severity_counts": {
+        "minor": 3
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": true,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集反思过程",
+          "description": "主角重写规则与和解略嫌仓促，反思深度不足。",
+          "suggestion": "可加入主角测试新规则时再遇小波折，让领悟更自然。"
+        },
+        {
+          "case_id": "script_041_10ep",
+          "score": 92.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第10集结尾",
+          "description": "制度改进的呈现略显仓促，情感高潮后收束太快。",
+          "suggestion": "增加一小段护士或家属对新制度的反应，让伦理反思的落地更具体。"
+        },
+        {
+          "case_id": "script_044_10ep",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "整体节奏",
+          "description": "部分剧集证据推进较平缓，缺乏强悬念钩子，削弱了追看性。",
+          "suggestion": "在每集结尾增加关键证据突然浮现或发言引发的新疑问，制造更强悬念。"
+        }
+      ]
+    }
+  ],
+  "evaluation_infrastructure_candidates": [],
+  "single_case_observations": [
+    {
+      "family": "other",
+      "issue_count": 5,
+      "case_count": 5,
+      "case_ids": [
+        "script_040_10ep",
+        "script_041_10ep",
+        "script_043_10ep",
+        "script_044_10ep",
+        "script_047_10ep"
+      ],
+      "severity_counts": {
+        "minor": 5
+      },
+      "severity_weight": 5,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_040_10ep",
+          "score": 84.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第2-5集部分误会",
+          "description": "AI取消聚会、静音回复、送错礼物等桥段模式相近，易产生重复感。",
+          "suggestion": "可增加不同类型的误会，如AI误读语气、自动生成尴尬内容，丰富喜剧维度。"
+        },
+        {
+          "case_id": "script_041_10ep",
+          "score": 92.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "第8集何磊崩溃场景",
+          "description": "何磊的内心戏较单薄，仅蹲地不敢抬头。",
+          "suggestion": "添加一个细节动作，如反复翻看病历或与林超的简短对视，强化愧疚层次。"
+        },
+        {
+          "case_id": "script_043_10ep",
+          "score": 72.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "结构",
+          "description": "缺少标题，不符合输出格式要求。",
+          "suggestion": "添加一个简洁有力的标题。"
+        },
+        {
+          "case_id": "script_044_10ep",
+          "score": 86.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "郝一诚、张红英角色",
+          "description": "物业经理和楼下邻居后期作用弱化，未充分参与反转和多方博弈。",
+          "suggestion": "让郝一诚也面临巡检记录被质疑的压力，或张红英意外提供关键新证据。"
+        },
+        {
+          "case_id": "script_047_10ep",
+          "score": 79.0,
+          "judge_valid_json": true,
+          "severity": "minor",
+          "location": "整体",
+          "description": "必备元素表面未命中，虽实际包含但未用明显关键词。",
+          "suggestion": "在分集标题或描述中明确嵌入'集训压力'等词。"
+        }
+      ]
+    },
+    {
+      "family": "length_constraint",
+      "issue_count": 1,
+      "case_count": 1,
+      "case_ids": [
+        "script_028_10ep"
+      ],
+      "severity_counts": {
+        "critical": 1
+      },
+      "severity_weight": 3,
+      "mechanism_candidate": false,
+      "examples": [
+        {
+          "case_id": "script_028_10ep",
+          "score": 63.0,
+          "judge_valid_json": true,
+          "severity": "critical",
+          "location": "全剧",
+          "description": "总长度1357字，未满足1500字最低要求；分集剧情每集平均不足120字，内容单薄。",
+          "suggestion": "扩充每集细节，增加对话、动作和心理描写，确保每集120-400字，总长1500以上。"
+        }
+      ]
+    }
+  ]
+}

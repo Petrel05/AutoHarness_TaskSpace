@@ -1,0 +1,604 @@
+[
+  {
+    "case_id": "script_028_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel10_relaxed/scripts/script_028_10ep_beta_0p5_sample_01.md",
+    "overall_score": 63.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2484,
+      "completion_tokens": 1587,
+      "total_tokens": 4071
+    },
+    "judge": {
+      "overall_score": 63.0,
+      "dimension_scores": {
+        "task_following": 30.0,
+        "logic_causality": 75.0,
+        "theme_depth": 70.0,
+        "character_depth": 68.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 75.0,
+        "originality": 65.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "总字符数1357，低于1500要求；分集剧情平均约108字，低于每集120字要求。"
+      },
+      "strengths": [
+        "压力递进自然，每集都有新的危机和解决尝试。",
+        "人物分工明确，各自技能用于求生，合作过程具体。",
+        "救援过程包含技术细节，增加真实感。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "全剧",
+          "description": "总长度1357字，未满足1500字最低要求；分集剧情每集平均不足120字，内容单薄。",
+          "suggestion": "扩充每集细节，增加对话、动作和心理描写，确保每集120-400字，总长1500以上。"
+        }
+      ],
+      "revision_advice": [
+        "将每集内容扩充至120字以上，丰富场景和人物互动。",
+        "增加人物内心独白或细节动作，强化性格和转变。",
+        "补充电梯环境描写和紧张氛围渲染，提升可拍性。"
+      ],
+      "scoring_rationale": "剧本结构完整，情节递进合理，但长度严重不足，导致内容单薄，任务遵循度低，整体勉强可用，需大量扩充。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 63,\n  \"dimension_scores\": {\n    \"task_following\": 30,\n    \"logic_causality\": 75,\n    \"theme_depth\": 70,\n    \"character_depth\": 68,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 75,\n    \"originality\": 65\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"总字符数1357，低于1500要求；分集剧情平均约108字，低于每集120字要求。\"\n  },\n  \"strengths\": [\n    \"压力递进自然，每集都有新的危机和解决尝试。\",\n    \"人物分工明确，各自技能用于求生，合作过程具体。\",\n    \"救援过程包含技术细节，增加真实感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"全剧\",\n      \"description\": \"总长度1357字，未满足1500字最低要求；分集剧情每集平均不足120字，内容单薄。\",\n      \"suggestion\": \"扩充每集细节，增加对话、动作和心理描写，确保每集120-400字，总长1500以上。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"将每集内容扩充至120字以上，丰富场景和人物互动。\",\n    \"增加人物内心独白或细节动作，强化性格和转变。\",\n    \"补充电梯环境描写和紧张氛围渲染，提升可拍性。\"\n  ],\n  \"scoring_rationale\": \"剧本结构完整，情节递进合理，但长度严重不足，导致内容单薄，任务遵循度低，整体勉强可用，需大量扩充。\"\n}"
+  },
+  {
+    "case_id": "script_039_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel10_relaxed/scripts/script_039_10ep_beta_0p5_sample_01.md",
+    "overall_score": 92.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2824,
+      "completion_tokens": 2845,
+      "total_tokens": 5669
+    },
+    "judge": {
+      "overall_score": 92.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 92.0,
+        "character_depth": 90.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 92.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "必备元素均实质满足：单一场景、餐桌沉默、细节暗示、关系转折、微动作、克制结尾贯穿全剧。"
+      },
+      "strengths": [
+        "以花椒为权力符号精巧构建沉默的家庭斗争，细节丰富且极具心理张力。",
+        "人物行为全由微动作刻画，关系转折逐步递进，逻辑严密且层层深入。",
+        "克制结尾留下强烈余味，极简风格与主题浑然一体，适合心理短剧呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第5集",
+          "description": "林秀直接吃花椒作为权力宣告，转变略显突然，削弱了前期铺垫的细腻感。",
+          "suggestion": "在前一、二集可加入林秀对花椒的更多观察或犹豫的瞬间，使人物行动更自然。"
+        }
+      ],
+      "revision_advice": [
+        "可稍微增强林秀由漠视到主动介入的内心线索，使转折更平滑。",
+        "周程的成长线索可再强化，以呼应其最后挑花椒的动作，避免沦为纯旁观者。",
+        "第9集周远下厨的动机可提前暗示，例如前集加入他对菜肴的细微不满。"
+      ],
+      "scoring_rationale": "剧本完全遵循任务要求，以花椒为象征推动权力转移，结构完整，人物立体，转折合理且结尾克制。仅有极少量人物转折的微小跳跃，整体已达优秀短剧初稿水准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 92,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 92,\n    \"character_depth\": 90,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 92\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"必备元素均实质满足：单一场景、餐桌沉默、细节暗示、关系转折、微动作、克制结尾贯穿全剧。\"\n  },\n  \"strengths\": [\n    \"以花椒为权力符号精巧构建沉默的家庭斗争，细节丰富且极具心理张力。\",\n    \"人物行为全由微动作刻画，关系转折逐步递进，逻辑严密且层层深入。\",\n    \"克制结尾留下强烈余味，极简风格与主题浑然一体，适合心理短剧呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第5集\",\n      \"description\": \"林秀直接吃花椒作为权力宣告，转变略显突然，削弱了前期铺垫的细腻感。\",\n      \"suggestion\": \"在前一、二集可加入林秀对花椒的更多观察或犹豫的瞬间，使人物行动更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可稍微增强林秀由漠视到主动介入的内心线索，使转折更平滑。\",\n    \"周程的成长线索可再强化，以呼应其最后挑花椒的动作，避免沦为纯旁观者。\",\n    \"第9集周远下厨的动机可提前暗示，例如前集加入他对菜肴的细微不满。\"\n  ],\n  \"scoring_rationale\": \"剧本完全遵循任务要求，以花椒为象征推动权力转移，结构完整，人物立体，转折合理且结尾克制。仅有极少量人物转折的微小跳跃，整体已达优秀短剧初稿水准。\"\n}"
+  },
+  {
+    "case_id": "script_040_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel10_relaxed/scripts/script_040_10ep_beta_0p5_sample_01.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2946,
+      "completion_tokens": 1836,
+      "total_tokens": 4782
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 80.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本实际包含智能助手、连锁误会和轻松反思，虽表面未直接出现关键词，但通过角色和剧情完整体现。"
+      },
+      "strengths": [
+        "喜剧反差精准，AI的机械逻辑与人类情感需求持续错位，每集误会都自然引发尴尬笑点。",
+        "人物关系真实，张明的甩锅与陈丽的无奈形成生活化冲突，小李的补刀强化幽默感。",
+        "结构工整，日志揭秘的设计使因果链条闭合，和解部分既轻松又留有反思余味。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第2-5集部分误会",
+          "description": "AI取消聚会、静音回复、送错礼物等桥段模式相近，易产生重复感。",
+          "suggestion": "可增加不同类型的误会，如AI误读语气、自动生成尴尬内容，丰富喜剧维度。"
+        },
+        {
+          "severity": "minor",
+          "location": "第10集反思过程",
+          "description": "主角重写规则与和解略嫌仓促，反思深度不足。",
+          "suggestion": "可加入主角测试新规则时再遇小波折，让领悟更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "部分对白",
+          "description": "个别台词如“你助理比你妈还横”稍显刻意，生活感可加强。",
+          "suggestion": "调整措辞，让对白更贴合人物性格与自然语境。"
+        }
+      ],
+      "revision_advice": [
+        "在连锁误会中注入更多变奏，如文化误解或工作场景跨界，避免模式重复。",
+        "深化反思段落，通过主角与AI的对话冲突展现认知转变，而非直接规则修改。",
+        "精简个别解释性对白，多用动作和情境制造笑点，提升可拍性。"
+      ],
+      "scoring_rationale": "剧本完整实现任务，喜剧反差鲜明，逻辑因果通顺，人物动机清晰，结构严谨。部分误会略有重复，反思收尾稍快，但整体质量良好，属合格短剧初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 80,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本实际包含智能助手、连锁误会和轻松反思，虽表面未直接出现关键词，但通过角色和剧情完整体现。\"\n  },\n  \"strengths\": [\n    \"喜剧反差精准，AI的机械逻辑与人类情感需求持续错位，每集误会都自然引发尴尬笑点。\",\n    \"人物关系真实，张明的甩锅与陈丽的无奈形成生活化冲突，小李的补刀强化幽默感。\",\n    \"结构工整，日志揭秘的设计使因果链条闭合，和解部分既轻松又留有反思余味。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第2-5集部分误会\",\n      \"description\": \"AI取消聚会、静音回复、送错礼物等桥段模式相近，易产生重复感。\",\n      \"suggestion\": \"可增加不同类型的误会，如AI误读语气、自动生成尴尬内容，丰富喜剧维度。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第10集反思过程\",\n      \"description\": \"主角重写规则与和解略嫌仓促，反思深度不足。\",\n      \"suggestion\": \"可加入主角测试新规则时再遇小波折，让领悟更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"部分对白\",\n      \"description\": \"个别台词如“你助理比你妈还横”稍显刻意，生活感可加强。\",\n      \"suggestion\": \"调整措辞，让对白更贴合人物性格与自然语境。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在连锁误会中注入更多变奏，如文化误解或工作场景跨界，避免模式重复。\",\n    \"深化反思段落，通过主角与AI的对话冲突展现认知转变，而非直接规则修改。\",\n    \"精简个别解释性对白，多用动作和情境制造笑点，提升可拍性。\"\n  ],\n  \"scoring_rationale\": \"剧本完整实现任务，喜剧反差鲜明，逻辑因果通顺，人物动机清晰，结构严谨。部分误会略有重复，反思收尾稍快，但整体质量良好，属合格短剧初稿。\"\n}"
+  },
+  {
+    "case_id": "script_041_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel10_relaxed/scripts/script_041_10ep_beta_0p5_sample_01.md",
+    "overall_score": 92.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2896,
+      "completion_tokens": 2030,
+      "total_tokens": 4926
+    },
+    "judge": {
+      "overall_score": 92.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 94.0,
+        "theme_depth": 92.0,
+        "character_depth": 90.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "急诊压力、诊断线索、家属冲突、伦理抉择均有实质性体现，字面未命中但内容完整。"
+      },
+      "strengths": [
+        "误诊因果层层递进，压力下流程缺失、涂改病历等细节真实可信。",
+        "人物动机鲜明，林超的妥协与担当、周敏的焦虑与推动都合乎情境。",
+        "结构紧凑，十集完整覆盖冲突升级、真相揭露与制度反思，伦理讨论有力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第10集结尾",
+          "description": "制度改进的呈现略显仓促，情感高潮后收束太快。",
+          "suggestion": "增加一小段护士或家属对新制度的反应，让伦理反思的落地更具体。"
+        },
+        {
+          "severity": "minor",
+          "location": "第8集何磊崩溃场景",
+          "description": "何磊的内心戏较单薄，仅蹲地不敢抬头。",
+          "suggestion": "添加一个细节动作，如反复翻看病历或与林超的简短对视，强化愧疚层次。"
+        }
+      ],
+      "revision_advice": [
+        "可扩充结尾，展示新制度运行中的磨合或一例成功贯彻的场景。",
+        "增强何磊在中期对病历空白的心理挣扎，使其转变更有铺垫。",
+        "在第6集家属对峙时，加入林超内心对涂改记录单的闪回，增加紧迫感。"
+      ],
+      "scoring_rationale": "剧本紧扣任务，以系统压力下的误诊事件展开伦理群像，因果严密，人物立体，结构完整，对白场景可拍性强，虽有局部收束仓促与配角内心单薄，但整体完成度很高。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 92,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 94,\n    \"theme_depth\": 92,\n    \"character_depth\": 90,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"急诊压力、诊断线索、家属冲突、伦理抉择均有实质性体现，字面未命中但内容完整。\"\n  },\n  \"strengths\": [\n    \"误诊因果层层递进，压力下流程缺失、涂改病历等细节真实可信。\",\n    \"人物动机鲜明，林超的妥协与担当、周敏的焦虑与推动都合乎情境。\",\n    \"结构紧凑，十集完整覆盖冲突升级、真相揭露与制度反思，伦理讨论有力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第10集结尾\",\n      \"description\": \"制度改进的呈现略显仓促，情感高潮后收束太快。\",\n      \"suggestion\": \"增加一小段护士或家属对新制度的反应，让伦理反思的落地更具体。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第8集何磊崩溃场景\",\n      \"description\": \"何磊的内心戏较单薄，仅蹲地不敢抬头。\",\n      \"suggestion\": \"添加一个细节动作，如反复翻看病历或与林超的简短对视，强化愧疚层次。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可扩充结尾，展示新制度运行中的磨合或一例成功贯彻的场景。\",\n    \"增强何磊在中期对病历空白的心理挣扎，使其转变更有铺垫。\",\n    \"在第6集家属对峙时，加入林超内心对涂改记录单的闪回，增加紧迫感。\"\n  ],\n  \"scoring_rationale\": \"剧本紧扣任务，以系统压力下的误诊事件展开伦理群像，因果严密，人物立体，结构完整，对白场景可拍性强，虽有局部收束仓促与配角内心单薄，但整体完成度很高。\"\n}"
+  },
+  {
+    "case_id": "script_042_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel10_relaxed/scripts/script_042_10ep_beta_0p5_sample_01.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3231,
+      "completion_tokens": 1576,
+      "total_tokens": 4807
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 88.0,
+        "theme_depth": 82.0,
+        "character_depth": 84.0,
+        "twist_suspense": 86.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "表面统计未命中部分元素，但内容均实际包含：古代客栈、桌脚信、身份误会、风雪封路均体现。"
+      },
+      "strengths": [
+        "主题具体，通过信件、伤疤等道具层层递进，职责与私情的拉锯有现实感。",
+        "人物动机清晰，秦川从掩盖到自首的转变有说服力，五人关系交织紧密。",
+        "结构完整，分集信息量均衡，每集均设置新线索或选择，节奏紧凑。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第八集秦川台词",
+          "description": "“我今年三十，职位没动过——但罪动不了”表达稍显文艺，略脱离口语。",
+          "suggestion": "简化为更贴近人物语境的表达，如“职位没升，罪却一直跟着”。"
+        }
+      ],
+      "revision_advice": [
+        "可强化部分配角（如张屠户）的独立动机，避免沦为纯工具。",
+        "个别情节转折（如查验簿出现）可增加预先伏笔，使意外更合理。",
+        "结尾自首后增加一个情感回响场景，深化主题余味。"
+      ],
+      "scoring_rationale": "任务基本满足，硬约束合格；因果推进清晰，主题与人物立体。转折有铺垫，结构完整。少量对白可优化，整体为良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 88,\n    \"theme_depth\": 82,\n    \"character_depth\": 84,\n    \"twist_suspense\": 86,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"表面统计未命中部分元素，但内容均实际包含：古代客栈、桌脚信、身份误会、风雪封路均体现。\"\n  },\n  \"strengths\": [\n    \"主题具体，通过信件、伤疤等道具层层递进，职责与私情的拉锯有现实感。\",\n    \"人物动机清晰，秦川从掩盖到自首的转变有说服力，五人关系交织紧密。\",\n    \"结构完整，分集信息量均衡，每集均设置新线索或选择，节奏紧凑。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第八集秦川台词\",\n      \"description\": \"“我今年三十，职位没动过——但罪动不了”表达稍显文艺，略脱离口语。\",\n      \"suggestion\": \"简化为更贴近人物语境的表达，如“职位没升，罪却一直跟着”。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可强化部分配角（如张屠户）的独立动机，避免沦为纯工具。\",\n    \"个别情节转折（如查验簿出现）可增加预先伏笔，使意外更合理。\",\n    \"结尾自首后增加一个情感回响场景，深化主题余味。\"\n  ],\n  \"scoring_rationale\": \"任务基本满足，硬约束合格；因果推进清晰，主题与人物立体。转折有铺垫，结构完整。少量对白可优化，整体为良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_043_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel10_relaxed/scripts/script_043_10ep_beta_0p5_sample_01.md",
+    "overall_score": 72.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2724,
+      "completion_tokens": 525,
+      "total_tokens": 3249
+    },
+    "judge": {
+      "overall_score": 72.0,
+      "dimension_scores": {
+        "task_following": 65.0,
+        "logic_causality": 75.0,
+        "theme_depth": 78.0,
+        "character_depth": 76.0,
+        "twist_suspense": 74.0,
+        "structure_completeness": 70.0,
+        "dialogue_scene": 72.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": false,
+        "length_ok": true,
+        "required_elements_ok": false,
+        "notes": "缺少标题；必备元素'情绪数据'、'隐私边界'、'邻里关系'、'规则修正'未充分体现或仅部分涉及。"
+      },
+      "strengths": [
+        "主题鲜明，通过个人天气隐喻隐私与信任，情感层次丰富。",
+        "人物动机清晰，林夏与赵叔的冲突与和解有现实感。",
+        "系统误判与反噬的因果链完整，转折合理。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "整体",
+          "description": "必备元素'情绪数据'、'隐私边界'、'邻里关系'、'规则修正'未充分展开，仅部分提及。",
+          "suggestion": "增加情绪数据收集细节，强化隐私争议场景，深化邻里互动，明确规则修正过程。"
+        },
+        {
+          "severity": "minor",
+          "location": "结构",
+          "description": "缺少标题，不符合输出格式要求。",
+          "suggestion": "添加一个简洁有力的标题。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情",
+          "description": "部分集数对白和动作描述较简略，可拍性稍弱。",
+          "suggestion": "丰富场景细节和人物互动，增强画面感。"
+        }
+      ],
+      "revision_advice": [
+        "明确展示情绪数据采集与处理过程，强化隐私边界冲突。",
+        "补充标题，完善结构。",
+        "深化邻里关系描写，细化规则修正的讨论与实施。"
+      ],
+      "scoring_rationale": "任务遵循有缺失，必备元素未完全满足；逻辑与人物较扎实，主题有深度，但结构不完整，整体合格但需改进。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 72,\n  \"dimension_scores\": {\n    \"task_following\": 65,\n    \"logic_causality\": 75,\n    \"theme_depth\": 78,\n    \"character_depth\": 76,\n    \"twist_suspense\": 74,\n    \"structure_completeness\": 70,\n    \"dialogue_scene\": 72,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": false,\n    \"length_ok\": true,\n    \"required_elements_ok\": false,\n    \"notes\": \"缺少标题；必备元素'情绪数据'、'隐私边界'、'邻里关系'、'规则修正'未充分体现或仅部分涉及。\"\n  },\n  \"strengths\": [\n    \"主题鲜明，通过个人天气隐喻隐私与信任，情感层次丰富。\",\n    \"人物动机清晰，林夏与赵叔的冲突与和解有现实感。\",\n    \"系统误判与反噬的因果链完整，转折合理。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"整体\",\n      \"description\": \"必备元素'情绪数据'、'隐私边界'、'邻里关系'、'规则修正'未充分展开，仅部分提及。\",\n      \"suggestion\": \"增加情绪数据收集细节，强化隐私争议场景，深化邻里互动，明确规则修正过程。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"结构\",\n      \"description\": \"缺少标题，不符合输出格式要求。\",\n      \"suggestion\": \"添加一个简洁有力的标题。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情\",\n      \"description\": \"部分集数对白和动作描述较简略，可拍性稍弱。\",\n      \"suggestion\": \"丰富场景细节和人物互动，增强画面感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"明确展示情绪数据采集与处理过程，强化隐私边界冲突。\",\n    \"补充标题，完善结构。\",\n    \"深化邻里关系描写，细化规则修正的讨论与实施。\"\n  ],\n  \"scoring_rationale\": \"任务遵循有缺失，必备元素未完全满足；逻辑与人物较扎实，主题有深度，但结构不完整，整体合格但需改进。\"\n}"
+  },
+  {
+    "case_id": "script_044_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel10_relaxed/scripts/script_044_10ep_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2818,
+      "completion_tokens": 2228,
+      "total_tokens": 5046
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 88.0,
+        "character_depth": 85.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "表面搜索未命中部分必备词，但实际内容均完整包含听证、反转、多方利益、程序公正与和解代价。"
+      },
+      "strengths": [
+        "听证会程序设计严谨，通过证据和发言层层揭露矛盾，程序公正主题贯穿始终。",
+        "人物动机复杂真实，如失眠老人敲墙、失业租客隐瞒，关系转变自然，有情感层次。",
+        "结局和解代价具体，各方承担明确责任，主题深化不落空泛。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "整体节奏",
+          "description": "部分剧集证据推进较平缓，缺乏强悬念钩子，削弱了追看性。",
+          "suggestion": "在每集结尾增加关键证据突然浮现或发言引发的新疑问，制造更强悬念。"
+        },
+        {
+          "severity": "minor",
+          "location": "叶国平线（第7-9集）",
+          "description": "叶国平从隐瞒到坦白的心理转变略快，前期铺垫不足。",
+          "suggestion": "前集中增加他的矛盾言行，如反复查看旧文件或回避某些话题，让坦白更有力。"
+        },
+        {
+          "severity": "minor",
+          "location": "郝一诚、张红英角色",
+          "description": "物业经理和楼下邻居后期作用弱化，未充分参与反转和多方博弈。",
+          "suggestion": "让郝一诚也面临巡检记录被质疑的压力，或张红英意外提供关键新证据。"
+        }
+      ],
+      "revision_advice": [
+        "每集结尾添加悬念钩子，如新证据部分浮现、人物欲言又止，增强连续剧张力。",
+        "丰富叶国平前期细节，如他私下打听维修记录、回避有关问题，使后期坦白更有冲击力。",
+        "赋予郝一诚、张红英更主动的推动情节行为，使多方利益冲突更复杂立体。"
+      ],
+      "scoring_rationale": "程序剧要素完整，听证推进逻辑清晰，人物立体、主题有层次，但转折悬念偏弱，部分角色后期边缘化，整体良好，属80-89分段。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 88,\n    \"character_depth\": 85,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"表面搜索未命中部分必备词，但实际内容均完整包含听证、反转、多方利益、程序公正与和解代价。\"\n  },\n  \"strengths\": [\n    \"听证会程序设计严谨，通过证据和发言层层揭露矛盾，程序公正主题贯穿始终。\",\n    \"人物动机复杂真实，如失眠老人敲墙、失业租客隐瞒，关系转变自然，有情感层次。\",\n    \"结局和解代价具体，各方承担明确责任，主题深化不落空泛。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体节奏\",\n      \"description\": \"部分剧集证据推进较平缓，缺乏强悬念钩子，削弱了追看性。\",\n      \"suggestion\": \"在每集结尾增加关键证据突然浮现或发言引发的新疑问，制造更强悬念。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"叶国平线（第7-9集）\",\n      \"description\": \"叶国平从隐瞒到坦白的心理转变略快，前期铺垫不足。\",\n      \"suggestion\": \"前集中增加他的矛盾言行，如反复查看旧文件或回避某些话题，让坦白更有力。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"郝一诚、张红英角色\",\n      \"description\": \"物业经理和楼下邻居后期作用弱化，未充分参与反转和多方博弈。\",\n      \"suggestion\": \"让郝一诚也面临巡检记录被质疑的压力，或张红英意外提供关键新证据。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"每集结尾添加悬念钩子，如新证据部分浮现、人物欲言又止，增强连续剧张力。\",\n    \"丰富叶国平前期细节，如他私下打听维修记录、回避有关问题，使后期坦白更有冲击力。\",\n    \"赋予郝一诚、张红英更主动的推动情节行为，使多方利益冲突更复杂立体。\"\n  ],\n  \"scoring_rationale\": \"程序剧要素完整，听证推进逻辑清晰，人物立体、主题有层次，但转折悬念偏弱，部分角色后期边缘化，整体良好，属80-89分段。\"\n}"
+  },
+  {
+    "case_id": "script_045_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel10_relaxed/scripts/script_045_10ep_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2828,
+      "completion_tokens": 1603,
+      "total_tokens": 4431
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 88.0,
+        "theme_depth": 85.0,
+        "character_depth": 87.0,
+        "twist_suspense": 86.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 84.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "表面未命中元素实际均已包含：雨天规则、时空线索、规则代价等贯穿全剧。"
+      },
+      "strengths": [
+        "奇幻规则清晰且代价回收完整，伞的设定贯穿始终，与成长主题紧密咬合。",
+        "人物成长弧线明确，小明从急切找狗到选择留下帮助他人，转变可信。",
+        "项圈数字243的悬念铺垫巧妙，结尾呼应主题，情感收束有力。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第6集",
+          "description": "规则要求同一人全程撑伞，但三人轮流背邮差时可能换手撑伞，导致裂缝变长，与规则冲突。",
+          "suggestion": "明确小明始终撑伞，其他人协助背邮差而不碰伞，或调整规则说明允许短暂换手但代价更大。"
+        },
+        {
+          "severity": "minor",
+          "location": "第10集",
+          "description": "小明在书里将伞递给书外的小美，物理传递逻辑不清，削弱可信度。",
+          "suggestion": "改为小明将伞通过书页缝隙递出，或小美伸手接住，保持奇幻逻辑一致性。"
+        }
+      ],
+      "revision_advice": [
+        "统一伞的规则，确保所有场景中撑伞人一致，避免逻辑漏洞。",
+        "明确书内外物品传递的机制，增强奇幻设定的可信度。",
+        "可适当增加小美和阿杰的独立成长线，使配角更丰满。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，奇幻规则与成长主题结合紧密，人物立体，悬念设置巧妙，结构清晰。局部规则执行有模糊处，但整体质量良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 88,\n    \"theme_depth\": 85,\n    \"character_depth\": 87,\n    \"twist_suspense\": 86,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 84,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"表面未命中元素实际均已包含：雨天规则、时空线索、规则代价等贯穿全剧。\"\n  },\n  \"strengths\": [\n    \"奇幻规则清晰且代价回收完整，伞的设定贯穿始终，与成长主题紧密咬合。\",\n    \"人物成长弧线明确，小明从急切找狗到选择留下帮助他人，转变可信。\",\n    \"项圈数字243的悬念铺垫巧妙，结尾呼应主题，情感收束有力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第6集\",\n      \"description\": \"规则要求同一人全程撑伞，但三人轮流背邮差时可能换手撑伞，导致裂缝变长，与规则冲突。\",\n      \"suggestion\": \"明确小明始终撑伞，其他人协助背邮差而不碰伞，或调整规则说明允许短暂换手但代价更大。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第10集\",\n      \"description\": \"小明在书里将伞递给书外的小美，物理传递逻辑不清，削弱可信度。\",\n      \"suggestion\": \"改为小明将伞通过书页缝隙递出，或小美伸手接住，保持奇幻逻辑一致性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"统一伞的规则，确保所有场景中撑伞人一致，避免逻辑漏洞。\",\n    \"明确书内外物品传递的机制，增强奇幻设定的可信度。\",\n    \"可适当增加小美和阿杰的独立成长线，使配角更丰满。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，奇幻规则与成长主题结合紧密，人物立体，悬念设置巧妙，结构清晰。局部规则执行有模糊处，但整体质量良好。\"\n}"
+  },
+  {
+    "case_id": "script_046_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel10_relaxed/scripts/script_046_10ep_beta_0p5_sample_01.md",
+    "overall_score": 75.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2374,
+      "completion_tokens": 1920,
+      "total_tokens": 4294
+    },
+    "judge": {
+      "overall_score": 75.0,
+      "dimension_scores": {
+        "task_following": 68.0,
+        "logic_causality": 82.0,
+        "theme_depth": 75.0,
+        "character_depth": 75.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "总字符数1388，低于1500要求，但剧情实际包含产品故障、团队分歧、用户反馈、责任边界和发布会反转。"
+      },
+      "strengths": [
+        "人物关系清晰，悬念层层递进，从故障到追责的因果关系较严密。",
+        "对白有张力，场景描写具备画面感，适合短剧拍摄。",
+        "反转自然，从负面舆论到信任重塑，主题鲜明不空洞。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "全篇总字符数",
+          "description": "总中文字符数1388，未达到最低1500字要求，部分情节展开不足。",
+          "suggestion": "扩充场景细节、人物心理和对话，使总字符数增至1500以上。"
+        },
+        {
+          "severity": "minor",
+          "location": "第5-7集陈默转变",
+          "description": "陈默从隐瞒到公开扛责的转变略显突兀，内心挣扎铺垫较少。",
+          "suggestion": "增加其回忆、他人影响或自我对话，强化转变合理性。"
+        },
+        {
+          "severity": "minor",
+          "location": "第3集技术排查",
+          "description": "依赖Git日志、IP等技术细节推动关键转折，可能降低普通观众理解度。",
+          "suggestion": "通过角色对话简化技术解释，增强情感冲击代替纯技术推理。"
+        }
+      ],
+      "revision_advice": [
+        "增加环境描写、动作细节和心理独白，丰富分集内容，补足字数缺口。",
+        "在陈默隐瞒阶段加入团队信任危机或她补救的徒劳行动，铺垫最终公开。",
+        "平衡技术推动与人际冲突，用更直观的场面展现责任推诿和证据链。"
+      ],
+      "scoring_rationale": "核心元素齐全，结构完整，逻辑通顺，人物有一定深度，但总字数不足影响任务遵循，部分转折依赖技术细节，原创性一般。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 75,\n  \"dimension_scores\": {\n    \"task_following\": 68,\n    \"logic_causality\": 82,\n    \"theme_depth\": 75,\n    \"character_depth\": 75,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"总字符数1388，低于1500要求，但剧情实际包含产品故障、团队分歧、用户反馈、责任边界和发布会反转。\"\n  },\n  \"strengths\": [\n    \"人物关系清晰，悬念层层递进，从故障到追责的因果关系较严密。\",\n    \"对白有张力，场景描写具备画面感，适合短剧拍摄。\",\n    \"反转自然，从负面舆论到信任重塑，主题鲜明不空洞。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"全篇总字符数\",\n      \"description\": \"总中文字符数1388，未达到最低1500字要求，部分情节展开不足。\",\n      \"suggestion\": \"扩充场景细节、人物心理和对话，使总字符数增至1500以上。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第5-7集陈默转变\",\n      \"description\": \"陈默从隐瞒到公开扛责的转变略显突兀，内心挣扎铺垫较少。\",\n      \"suggestion\": \"增加其回忆、他人影响或自我对话，强化转变合理性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第3集技术排查\",\n      \"description\": \"依赖Git日志、IP等技术细节推动关键转折，可能降低普通观众理解度。\",\n      \"suggestion\": \"通过角色对话简化技术解释，增强情感冲击代替纯技术推理。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加环境描写、动作细节和心理独白，丰富分集内容，补足字数缺口。\",\n    \"在陈默隐瞒阶段加入团队信任危机或她补救的徒劳行动，铺垫最终公开。\",\n    \"平衡技术推动与人际冲突，用更直观的场面展现责任推诿和证据链。\"\n  ],\n  \"scoring_rationale\": \"核心元素齐全，结构完整，逻辑通顺，人物有一定深度，但总字数不足影响任务遵循，部分转折依赖技术细节，原创性一般。\"\n}"
+  },
+  {
+    "case_id": "script_047_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v4",
+    "script_path": "runs/long10_v4_real_panel10_relaxed/scripts/script_047_10ep_beta_0p5_sample_01.md",
+    "overall_score": 79.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2778,
+      "completion_tokens": 1862,
+      "total_tokens": 4640
+    },
+    "judge": {
+      "overall_score": 79.0,
+      "dimension_scores": {
+        "task_following": 75.0,
+        "logic_causality": 82.0,
+        "theme_depth": 80.0,
+        "character_depth": 78.0,
+        "twist_suspense": 83.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": false,
+        "notes": "表面未检测到'集训压力'等关键词，但剧本内容隐含相应情节。"
+      },
+      "strengths": [
+        "新旧教练博弈设计巧妙，冲突层层递进，悬念维持到位。",
+        "人物关系复杂且有发展，林小满的成长弧线完整可信。",
+        "结尾处理含蓄有力，队旗与撕毁方案的动作留有余味。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "整体",
+          "description": "必备元素表面未命中，虽实际包含但未用明显关键词。",
+          "suggestion": "在分集标题或描述中明确嵌入'集训压力'等词。"
+        },
+        {
+          "severity": "minor",
+          "location": "第8-9集",
+          "description": "姚劲身份揭露略突兀，与前面铺垫衔接稍弱。",
+          "suggestion": "增加前几集对姚劲背景的伏笔。"
+        },
+        {
+          "severity": "minor",
+          "location": "徐晓蓉线",
+          "description": "伤病选择展现不足，多为他人决定。",
+          "suggestion": "让徐晓蓉自己做带伤上阵的决定，增强人物主动性。"
+        }
+      ],
+      "revision_advice": [
+        "强化必备元素的关键词呈现，提高任务遵循度。",
+        "增加姚劲身份铺垫，使转折更自然。",
+        "深化伤病选择的内心冲突，让角色更具主动性。"
+      ],
+      "scoring_rationale": "任务遵循因必备元素表面未命中扣分，但剧本整体结构完整，逻辑通顺，人物较生动，转折合理。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 79,\n  \"dimension_scores\": {\n    \"task_following\": 75,\n    \"logic_causality\": 82,\n    \"theme_depth\": 80,\n    \"character_depth\": 78,\n    \"twist_suspense\": 83,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": false,\n    \"notes\": \"表面未检测到'集训压力'等关键词，但剧本内容隐含相应情节。\"\n  },\n  \"strengths\": [\n    \"新旧教练博弈设计巧妙，冲突层层递进，悬念维持到位。\",\n    \"人物关系复杂且有发展，林小满的成长弧线完整可信。\",\n    \"结尾处理含蓄有力，队旗与撕毁方案的动作留有余味。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体\",\n      \"description\": \"必备元素表面未命中，虽实际包含但未用明显关键词。\",\n      \"suggestion\": \"在分集标题或描述中明确嵌入'集训压力'等词。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第8-9集\",\n      \"description\": \"姚劲身份揭露略突兀，与前面铺垫衔接稍弱。\",\n      \"suggestion\": \"增加前几集对姚劲背景的伏笔。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"徐晓蓉线\",\n      \"description\": \"伤病选择展现不足，多为他人决定。\",\n      \"suggestion\": \"让徐晓蓉自己做带伤上阵的决定，增强人物主动性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化必备元素的关键词呈现，提高任务遵循度。\",\n    \"增加姚劲身份铺垫，使转折更自然。\",\n    \"深化伤病选择的内心冲突，让角色更具主动性。\"\n  ],\n  \"scoring_rationale\": \"任务遵循因必备元素表面未命中扣分，但剧本整体结构完整，逻辑通顺，人物较生动，转折合理。\"\n}"
+  }
+]

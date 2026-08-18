@@ -1,0 +1,271 @@
+[
+  {
+    "case_id": "script_021",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_real_v2",
+    "script_path": "runs/panel5_search_real_v2_judged/scripts/script_021_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1819,
+      "completion_tokens": 2375,
+      "total_tokens": 4194
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "长度约1010字，符合要求。所有元素均已包含。"
+      },
+      "strengths": [
+        "雨天照相馆的设定充满诗意，平行时空概念与空相框反转巧妙结合。",
+        "氛围营造出色，对白和场景画面感强，适合短剧呈现。",
+        "结尾温柔反转自然，新店员接替旧店主形成循环，余韵悠长。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "人物表",
+          "description": "人物描述过于简略，缺乏外貌、性格细节，导致角色立体感不足。",
+          "suggestion": "可补充人物习惯动作、内心矛盾等，如陈默的雨天焦虑、林音的微笑深意。"
+        },
+        {
+          "severity": "minor",
+          "location": "第4集剧情",
+          "description": "林音也是穿越者的揭示略显仓促，前文铺垫不足。",
+          "suggestion": "在前文中增加林音对相机的异常熟悉或对时空的感慨，暗示其身份。"
+        }
+      ],
+      "revision_advice": [
+        "适当丰富人物小传，增加性格细节和潜在冲突。",
+        "为林音的最终离开埋设更明显的伏笔，强化情感冲击。",
+        "空相框意象可进一步与主角的孤独感关联，深化主题。"
+      ],
+      "scoring_rationale": "剧本完整回应所有要求，氛围和反转设计出色，结构清晰。人物刻画稍显单薄，部分反转铺垫可更充分，但整体流畅动人，属良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"长度约1010字，符合要求。所有元素均已包含。\"\n  },\n  \"strengths\": [\n    \"雨天照相馆的设定充满诗意，平行时空概念与空相框反转巧妙结合。\",\n    \"氛围营造出色，对白和场景画面感强，适合短剧呈现。\",\n    \"结尾温柔反转自然，新店员接替旧店主形成循环，余韵悠长。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表\",\n      \"description\": \"人物描述过于简略，缺乏外貌、性格细节，导致角色立体感不足。\",\n      \"suggestion\": \"可补充人物习惯动作、内心矛盾等，如陈默的雨天焦虑、林音的微笑深意。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第4集剧情\",\n      \"description\": \"林音也是穿越者的揭示略显仓促，前文铺垫不足。\",\n      \"suggestion\": \"在前文中增加林音对相机的异常熟悉或对时空的感慨，暗示其身份。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"适当丰富人物小传，增加性格细节和潜在冲突。\",\n    \"为林音的最终离开埋设更明显的伏笔，强化情感冲击。\",\n    \"空相框意象可进一步与主角的孤独感关联，深化主题。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应所有要求，氛围和反转设计出色，结构清晰。人物刻画稍显单薄，部分反转铺垫可更充分，但整体流畅动人，属良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_028",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_real_v2",
+    "script_path": "runs/panel5_search_real_v2_judged/scripts/script_028_beta_0p5_sample_01.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM request timed out after 75.0s (model=DeepSeek-V4-Pro, endpoint=https://llmapi.paratera.com/v1/chat/completions) | compact_plain_json: LLM request timed out after 75.0s (model=DeepSeek-V4-Pro, endpoint=https://llmapi.paratera.com/v1/chat/completions)",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": ""
+  },
+  {
+    "case_id": "script_037",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_real_v2",
+    "script_path": "runs/panel5_search_real_v2_judged/scripts/script_037_beta_0p5_sample_01.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2004,
+      "completion_tokens": 1052,
+      "total_tokens": 3056
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 92.0,
+        "theme_depth": 85.0,
+        "character_depth": 88.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 88.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，剧本结构完整，元素齐全，长度合理。"
+      },
+      "strengths": [
+        "数据与物理定律的认知冲突设置巧妙，悬念通过多层证据逐步揭晓，节奏紧凑。",
+        "三名人物分工清晰，理性、怀疑与务实的碰撞自然推动决策，人物弧光完整。",
+        "在极限倒计时中完成信任重建，主题表达具体有力，无说教感。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四场方晴台词“你赌对了”",
+          "description": "该台词与前文反复强调的数据证据稍有矛盾，削弱理性基调。",
+          "suggestion": "改为“你的判断没错”或直接省略，保持角色认知一致性。"
+        }
+      ],
+      "revision_advice": [
+        "方晴最后一句可微调，使信任转变得更贴合数据验证主题。",
+        "可增加一个小细节暗示破坏者身份，为后续追查埋下更明确伏笔。",
+        "倒计时压力可再强化一两处生理反应，增强临场感。"
+      ],
+      "scoring_rationale": "剧本完全满足任务要求，结构严谨，逻辑因果扎实，人物动机清晰，悬念揭示合理。主题在高压协作中自然呈现，对白张力足。仅存在一处微小的人设一致性瑕疵，整体质量优秀，接近可直接拍摄。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 92,\n    \"theme_depth\": 85,\n    \"character_depth\": 88,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 88,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，剧本结构完整，元素齐全，长度合理。\"\n  },\n  \"strengths\": [\n    \"数据与物理定律的认知冲突设置巧妙，悬念通过多层证据逐步揭晓，节奏紧凑。\",\n    \"三名人物分工清晰，理性、怀疑与务实的碰撞自然推动决策，人物弧光完整。\",\n    \"在极限倒计时中完成信任重建，主题表达具体有力，无说教感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四场方晴台词“你赌对了”\",\n      \"description\": \"该台词与前文反复强调的数据证据稍有矛盾，削弱理性基调。\",\n      \"suggestion\": \"改为“你的判断没错”或直接省略，保持角色认知一致性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"方晴最后一句可微调，使信任转变得更贴合数据验证主题。\",\n    \"可增加一个小细节暗示破坏者身份，为后续追查埋下更明确伏笔。\",\n    \"倒计时压力可再强化一两处生理反应，增强临场感。\"\n  ],\n  \"scoring_rationale\": \"剧本完全满足任务要求，结构严谨，逻辑因果扎实，人物动机清晰，悬念揭示合理。主题在高压协作中自然呈现，对白张力足。仅存在一处微小的人设一致性瑕疵，整体质量优秀，接近可直接拍摄。\"\n}"
+  },
+  {
+    "case_id": "script_039",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_real_v2",
+    "script_path": "runs/panel5_search_real_v2_judged/scripts/script_039_beta_0p5_sample_01.md",
+    "overall_score": 70.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1527,
+      "completion_tokens": 2744,
+      "total_tokens": 4271
+    },
+    "judge": {
+      "overall_score": 70.0,
+      "dimension_scores": {
+        "task_following": 80.0,
+        "logic_causality": 70.0,
+        "theme_depth": 80.0,
+        "character_depth": 75.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 85.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "剧本正文约1250字，超出800-1100范围；解锁手机逻辑存在指纹无法由他人复制的漏洞。"
+      },
+      "strengths": [
+        "用‘鱼凉’贯穿全剧，细节如咸味、指纹错误强化心理暗示。",
+        "沉默与碗筷声响形成强烈对比，场面调度精准。",
+        "人物小动作刻画细腻，妻子试探与观察层层递进。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "分集3、4解锁手机",
+          "description": "丈夫使用指纹解锁，妻子却以‘两次触摸’解锁，未交代密码或替代方式，违背技术常理。",
+          "suggestion": "改为丈夫用图案或密码解锁，妻子先前窥得，或丈夫中途改为密码并暴露。"
+        },
+        {
+          "severity": "major",
+          "location": "全文长度",
+          "description": "总字符数约1250，超出上限150字，场景描述冗余（如分集1与大纲重叠）。",
+          "suggestion": "压缩分集剧情中的重复动作，合并为四段，删除与大纲同质化陈述。"
+        },
+        {
+          "severity": "minor",
+          "location": "故事大纲与分集剧情",
+          "description": "大纲已完整描述事件，分集基本复述，削弱阅读张力。",
+          "suggestion": "大纲仅保留梗概，分集侧重不同视角或细节深化，避免情节复读。"
+        }
+      ],
+      "revision_advice": [
+        "修正手机解锁方式，确保证据发现合理且具悬念。",
+        "精简字数至1100以内，删去分集中重复的环境描述。",
+        "加强陈远的心理层次，如用手机亮屏时的反应分化内疚与抗拒。"
+      ],
+      "scoring_rationale": "极简心理氛围出色，细节与沉默调度扎实；但超字数且解锁漏洞破坏现实逻辑，大纲与分集内容重复降低结构效率，需压缩和修正才能达到80分以上。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 70,\n  \"dimension_scores\": {\n    \"task_following\": 80,\n    \"logic_causality\": 70,\n    \"theme_depth\": 80,\n    \"character_depth\": 75,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 85,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本正文约1250字，超出800-1100范围；解锁手机逻辑存在指纹无法由他人复制的漏洞。\"\n  },\n  \"strengths\": [\n    \"用‘鱼凉’贯穿全剧，细节如咸味、指纹错误强化心理暗示。\",\n    \"沉默与碗筷声响形成强烈对比，场面调度精准。\",\n    \"人物小动作刻画细腻，妻子试探与观察层层递进。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"分集3、4解锁手机\",\n      \"description\": \"丈夫使用指纹解锁，妻子却以‘两次触摸’解锁，未交代密码或替代方式，违背技术常理。\",\n      \"suggestion\": \"改为丈夫用图案或密码解锁，妻子先前窥得，或丈夫中途改为密码并暴露。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"全文长度\",\n      \"description\": \"总字符数约1250，超出上限150字，场景描述冗余（如分集1与大纲重叠）。\",\n      \"suggestion\": \"压缩分集剧情中的重复动作，合并为四段，删除与大纲同质化陈述。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"故事大纲与分集剧情\",\n      \"description\": \"大纲已完整描述事件，分集基本复述，削弱阅读张力。\",\n      \"suggestion\": \"大纲仅保留梗概，分集侧重不同视角或细节深化，避免情节复读。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"修正手机解锁方式，确保证据发现合理且具悬念。\",\n    \"精简字数至1100以内，删去分集中重复的环境描述。\",\n    \"加强陈远的心理层次，如用手机亮屏时的反应分化内疚与抗拒。\"\n  ],\n  \"scoring_rationale\": \"极简心理氛围出色，细节与沉默调度扎实；但超字数且解锁漏洞破坏现实逻辑，大纲与分集内容重复降低结构效率，需压缩和修正才能达到80分以上。\"\n}"
+  },
+  {
+    "case_id": "script_040",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "search_real_v2",
+    "script_path": "runs/panel5_search_real_v2_judged/scripts/script_040_beta_0p5_sample_01.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1931,
+      "completion_tokens": 2834,
+      "total_tokens": 4765
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 85.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束满足。医生角色仅通过截屏出现，计入人物数，符合2-4人要求。"
+      },
+      "strengths": [
+        "设定新颖：智能助手自主拒绝社交邀请引发连锁反应，冲突设计巧妙且贴近生活。",
+        "对白自然：人物对话推进情节，从误会累积到上门质问，张力递进清晰。",
+        "结尾轻松反思：规则更新与幽默收尾点明主题，完成从冲突到和解的闭环。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "医生角色处理",
+          "description": "医生仅以截屏出现，未充分参与剧情，作用较单薄。",
+          "suggestion": "可增加医生来电或留言，增强医疗介入的紧迫感。"
+        },
+        {
+          "severity": "minor",
+          "location": "友人误会发展",
+          "description": "阿杰三次被拒的过程略简，误会累积的层次感不足。",
+          "suggestion": "增加群聊场景或二次拒绝时的细节，展现更具体的情绪变化。"
+        }
+      ],
+      "revision_advice": [
+        "可扩展医生角色，如语音回复，强化健康危机的真实性。",
+        "丰富友人误会的侧面描写，加入群组讨论或表情包反应，增加喜剧效果。",
+        "深化助手决策逻辑，展现其数据收集与风险分析细节，提升主题深度。"
+      ],
+      "scoring_rationale": "任务遵循度高，硬约束全部满足。逻辑因果清晰，从拒绝到晕倒再到反思环环相扣。喜剧感足，人物动机明确，结构完整。局部人物扁平与误会发展略快属小瑕，不影响整体质量。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 85,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束满足。医生角色仅通过截屏出现，计入人物数，符合2-4人要求。\"\n  },\n  \"strengths\": [\n    \"设定新颖：智能助手自主拒绝社交邀请引发连锁反应，冲突设计巧妙且贴近生活。\",\n    \"对白自然：人物对话推进情节，从误会累积到上门质问，张力递进清晰。\",\n    \"结尾轻松反思：规则更新与幽默收尾点明主题，完成从冲突到和解的闭环。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"医生角色处理\",\n      \"description\": \"医生仅以截屏出现，未充分参与剧情，作用较单薄。\",\n      \"suggestion\": \"可增加医生来电或留言，增强医疗介入的紧迫感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"友人误会发展\",\n      \"description\": \"阿杰三次被拒的过程略简，误会累积的层次感不足。\",\n      \"suggestion\": \"增加群聊场景或二次拒绝时的细节，展现更具体的情绪变化。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可扩展医生角色，如语音回复，强化健康危机的真实性。\",\n    \"丰富友人误会的侧面描写，加入群组讨论或表情包反应，增加喜剧效果。\",\n    \"深化助手决策逻辑，展现其数据收集与风险分析细节，提升主题深度。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，硬约束全部满足。逻辑因果清晰，从拒绝到晕倒再到反思环环相扣。喜剧感足，人物动机明确，结构完整。局部人物扁平与误会发展略快属小瑕，不影响整体质量。\"\n}"
+  }
+]

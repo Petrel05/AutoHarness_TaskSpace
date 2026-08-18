@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v10_terminal_hygiene_anchor_timeline",
+    "script_path": "runs/long30_v10_script028b_blizzard_terminal_hygiene/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 45.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 39414,
+      "completion_tokens": 2181,
+      "total_tokens": 41595
+    },
+    "judge": {
+      "overall_score": 45.0,
+      "dimension_scores": {
+        "task_following": 20.0,
+        "logic_causality": 60.0,
+        "theme_depth": 70.0,
+        "character_depth": 75.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 50.0,
+        "dialogue_scene": 70.0,
+        "originality": 60.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": false,
+        "notes": "集数仅28集，未满足30集要求；必备元素中城市暴雪、基础设施失效、生死选择、三十集压力递进未充分展现。"
+      },
+      "strengths": [
+        "人物设定细致，动机转变清晰，关系网复杂交织，增加了戏剧层次。",
+        "场景描写有画面感，对白与动作张力足，适合短剧拍摄呈现。",
+        "情节设置多次反转和艰难选择（如献血、牺牲），增强了冲突密度。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "整体结构",
+          "description": "剧本仅28集，未达30集硬约束，第24集剧情在关键处截断。",
+          "suggestion": "补全第24集后半及后续两集，确保三十集完整。"
+        },
+        {
+          "severity": "major",
+          "location": "必备元素",
+          "description": "城市暴雪、基础设施失效、生死选择、压力递进等元素未在分集中充分连贯展现。",
+          "suggestion": "强化暴雪对城市系统的逐步摧毁，明确生死抉择的代价与压力升级。"
+        },
+        {
+          "severity": "major",
+          "location": "第24集",
+          "description": "采血针准备输血处情节中断，导致关键转折断裂。",
+          "suggestion": "完成输血场景及后续影响，保证单集相对完整。"
+        }
+      ],
+      "revision_advice": [
+        "严格按30集规划，确保每集独立冲突与推进，补全缺失集数。",
+        "深入描绘基础设施逐级崩溃，让环境压力成为持续推动力。",
+        "明确每集人物的生死选择并展现后果，保持压力递进脉络。"
+      ],
+      "scoring_rationale": "硬约束严重违背（集数不足、必备元素缺失），导致整体分低；虽有立体人物和部分精彩场景，但结构不完整，剧本无法达到合格标准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 45,\n  \"dimension_scores\": {\n    \"task_following\": 20,\n    \"logic_causality\": 60,\n    \"theme_depth\": 70,\n    \"character_depth\": 75,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 50,\n    \"dialogue_scene\": 70,\n    \"originality\": 60\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": false,\n    \"notes\": \"集数仅28集，未满足30集要求；必备元素中城市暴雪、基础设施失效、生死选择、三十集压力递进未充分展现。\"\n  },\n  \"strengths\": [\n    \"人物设定细致，动机转变清晰，关系网复杂交织，增加了戏剧层次。\",\n    \"场景描写有画面感，对白与动作张力足，适合短剧拍摄呈现。\",\n    \"情节设置多次反转和艰难选择（如献血、牺牲），增强了冲突密度。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"整体结构\",\n      \"description\": \"剧本仅28集，未达30集硬约束，第24集剧情在关键处截断。\",\n      \"suggestion\": \"补全第24集后半及后续两集，确保三十集完整。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"必备元素\",\n      \"description\": \"城市暴雪、基础设施失效、生死选择、压力递进等元素未在分集中充分连贯展现。\",\n      \"suggestion\": \"强化暴雪对城市系统的逐步摧毁，明确生死抉择的代价与压力升级。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第24集\",\n      \"description\": \"采血针准备输血处情节中断，导致关键转折断裂。\",\n      \"suggestion\": \"完成输血场景及后续影响，保证单集相对完整。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"严格按30集规划，确保每集独立冲突与推进，补全缺失集数。\",\n    \"深入描绘基础设施逐级崩溃，让环境压力成为持续推动力。\",\n    \"明确每集人物的生死选择并展现后果，保持压力递进脉络。\"\n  ],\n  \"scoring_rationale\": \"硬约束严重违背（集数不足、必备元素缺失），导致整体分低；虽有立体人物和部分精彩场景，但结构不完整，剧本无法达到合格标准。\"\n}"
+  }
+]

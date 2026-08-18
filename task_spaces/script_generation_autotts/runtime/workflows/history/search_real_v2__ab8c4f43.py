@@ -1,0 +1,482 @@
+from __future__ import annotations
+
+import re
+
+from autotts_script.workflow import WorkflowResult
+
+
+NAME = "search_real_v2"
+
+
+SYSTEM = (
+    "你是中文短剧编剧。这个workflow来自真实judge反馈："
+    "常见扣分点是铺垫不足、人物转变过快、技术/道具可信度弱、"
+    "单场景时序矛盾、AI/社交误会升级缺少累积。"
+    "你必须先做可剪枝的故事程序，再写最终稿。输出中文。"
+)
+
+
+REAL_V1_FAILURES = [
+    "late_reveal_without_foreshadowing",
+    "character_turn_without_visible_trigger",
+    "technical_solution_without_plausible_material_or_evidence",
+    "single_scene_timeline_contradiction",
+    "social_misunderstanding_extreme_without_accumulation",
+    "dialogue_only_transmits_information_without_character_voice",
+]
+
+
+def run(case, llm, beta, ctx):
+    schedule = _schedule(case, beta)
+    ctx.record(
+        "search_start",
+        schedule=schedule,
+        learning_source="panel5_search_v1_judged",
+        real_v1_failures=REAL_V1_FAILURES,
+    )
+
+    raw_programs = llm.complete(
+        system=SYSTEM,
+        user=_program_prompt(case, schedule),
+        temperature=schedule["program_temperature"],
+        max_tokens=None,
+        purpose="search_real_v2_program_candidates",
+    )
+    programs = _parse_programs(raw_programs)
+    if not programs:
+        programs = [{"mode": "fallback", "text": raw_programs.strip()}]
+
+    scored = []
+    for item in programs[: schedule["max_programs"]]:
+        score, reasons = _score_program(item["text"], case, schedule)
+        scored.append({"mode": item["mode"], "text": item["text"], "score": score, "reasons": reasons})
+        ctx.record(
+            "search_candidate",
+            stage="story_program",
+            mode=item["mode"],
+            score=round(score, 3),
+            reasons=reasons,
+            chars=len(item["text"]),
+        )
+
+    selected = max(scored, key=lambda item: item["score"])
+    ctx.record(
+        "search_select",
+        stage="story_program",
+        selected_mode=selected["mode"],
+        selected_score=round(selected["score"], 3),
+        candidates=[
+            {"mode": item["mode"], "score": round(item["score"], 3), "reasons": item["reasons"]}
+            for item in scored
+        ],
+    )
+
+    draft = llm.complete(
+        system=SYSTEM,
+        user=_draft_prompt(case, selected["text"], schedule),
+        temperature=schedule["draft_temperature"],
+        max_tokens=None,
+        purpose="search_real_v2_expand_program",
+    ).strip()
+    draft = _strip_meta_tail(draft)
+    ctx.record("draft_done", chars=len(draft), zh_chars=_zh_char_count(draft))
+
+    script = draft
+    needs_repair, repair_reasons = _needs_repair(script, case, schedule)
+    if needs_repair:
+        ctx.record("repair_needed", reasons=repair_reasons)
+        script = llm.complete(
+            system=SYSTEM,
+            user=_repair_prompt(case, selected["text"], script, repair_reasons, schedule),
+            temperature=0.28,
+            max_tokens=None,
+            purpose="search_real_v2_targeted_repair",
+        ).strip()
+        script = _strip_meta_tail(script)
+        ctx.record("repair_done", chars=len(script), zh_chars=_zh_char_count(script))
+
+    surface_score, surface_reasons = _score_script_surface(script, case, schedule)
+    ctx.record(
+        "search_final_verifier",
+        score=round(surface_score, 3),
+        reasons=surface_reasons,
+        zh_chars=_zh_char_count(script),
+    )
+
+    return WorkflowResult(
+        script=script,
+        metadata={
+            "strategy": "real_panel_failure_driven_story_program_search",
+            "schedule": schedule,
+            "selected_program": {
+                "mode": selected["mode"],
+                "score": selected["score"],
+                "reasons": selected["reasons"],
+            },
+            "program_candidates": [
+                {"mode": item["mode"], "score": item["score"], "reasons": item["reasons"]}
+                for item in scored
+            ],
+            "final_surface_score": surface_score,
+            "final_surface_reasons": surface_reasons,
+        },
+    )
+
+
+def diagnose(case, llm, beta, ctx, stage="blueprint"):
+    if stage != "blueprint":
+        return run(case, llm, beta, ctx)
+    schedule = _schedule(case, beta)
+    raw = llm.complete(
+        system=SYSTEM,
+        user=_program_prompt(case, schedule),
+        temperature=schedule["program_temperature"],
+        max_tokens=None,
+        purpose="search_real_v2_diagnose_programs",
+    )
+    programs = _parse_programs(raw)
+    text = programs[0]["text"] if programs else raw.strip()
+    mode = programs[0]["mode"] if programs else "fallback"
+    score, reasons = _score_program(text, case, schedule)
+    ctx.record("diagnose_program", mode=mode, score=round(score, 3), reasons=reasons)
+    return WorkflowResult(
+        script=text,
+        metadata={"stage": "blueprint", "mode": mode, "surface_score": score, "reasons": reasons},
+    )
+
+
+def _schedule(case, beta):
+    beta = max(0.25, min(2.0, float(beta)))
+    risks = _risk_profile(case)
+    modes = ["causal", "character"]
+    if any(risk in risks for risk in ["tech_evidence", "survival_safety", "space_pressure"]):
+        modes.append("evidence")
+    elif "single_scene_subtext" in risks:
+        modes.append("subtext")
+    elif "social_misunderstanding" in risks:
+        modes.append("misunderstanding")
+    else:
+        modes.append("twist")
+    if beta >= 1.2 and "genre" not in modes:
+        modes.append("genre")
+    return {
+        "beta": beta,
+        "risks": risks,
+        "program_modes": modes,
+        "max_programs": min(len(modes), 3 if beta < 1.2 else 4),
+        "program_temperature": max(0.45, 0.76 - 0.07 * beta),
+        "draft_temperature": max(0.45, 0.70 - 0.06 * beta),
+        "repair_policy": "only_hard_constraints_or_clear_length_failure",
+    }
+
+
+def _program_prompt(case, schedule):
+    lower, upper = _length_bounds(case)
+    length_line = (
+        f"最终稿中文字符范围：{lower}-{upper}。"
+        if lower and upper
+        else "最终稿篇幅按用户要求。"
+    )
+    return (
+        "请输出多个候选故事程序，用于剪枝选择；不要写最终剧本。\n"
+        "这些程序必须针对真实v1 judge失败：铺垫不足、转变太快、技术证据弱、"
+        "单场景时序矛盾、误会升级无累积、对白缺少个性。\n"
+        "每个候选最多8行，每行不超过45个中文字符；不要扩写场面。\n"
+        f"候选模式：{schedule['program_modes']}\n"
+        f"题型风险：{schedule['risks']}\n"
+        f"体裁：{case.genre}\n"
+        f"主题线索：{case.theme}\n"
+        f"用户要求：{case.user_prompt}\n"
+        f"硬约束：{case.constraints}\n"
+        f"{length_line}\n"
+        "每个候选格式：\n"
+        "[PROGRAM:模式名]\n"
+        "命题：主题落点与情绪走向\n"
+        "人物转变：初始防御->触发物->身体反应->新选择\n"
+        "伏笔回收：前置线索1->回收1；线索2->回收2\n"
+        "证据道具：来源->限制->安全/可信使用->代价\n"
+        "场次链：4-5节点，每节点=行动/冲突/信息/后果\n"
+        "对白声纹：每个主要人物一句有性格的短句\n"
+        "风险闸门：本题最可能被扣分处与预防\n"
+        "[/PROGRAM]\n"
+        "<PROGRAMS>\n"
+    )
+
+
+def _draft_prompt(case, program, schedule):
+    lower, upper = _length_bounds(case)
+    target = (lower + upper) // 2 if lower and upper else None
+    length_line = (
+        f"最终稿中文字符必须在{lower}-{upper}之间，目标约{target}，不要低于下限。"
+        if target
+        else "最终稿篇幅适中，避免过短。"
+    )
+    required = "、".join(case.required_elements) or "无额外必备元素"
+    return (
+        "请根据已选故事程序写最终中文短剧，只输出最终稿。\n"
+        f"用户任务：{case.to_prompt_block()}\n"
+        f"题型风险：{schedule['risks']}\n"
+        f"{length_line}\n"
+        "必须按顺序包含：标题、具体主题、人物表、故事大纲、分集剧情。\n"
+        f"必备元素要自然进入剧情因果：{required}。\n"
+        "严格避免真实v1扣分点：\n"
+        "1. 所有后段揭示、道具、企划、锁死、自动回复、救援信号都必须在前文有可见伏笔。\n"
+        "2. 人物从攻击/拒绝/误解转向合作/理解，必须有触发物、身体反应和具体补救行动。\n"
+        "3. 技术或求生动作必须来自可见工具、日志、传感器、专业知识或安全材料；不要用高风险替代品硬解释。\n"
+        "4. 单一场景题保持动作时序：饭已上桌后不要再切配菜；同一落座动作不要重复。\n"
+        "5. AI/社交误会要有累积阶梯：至少两次误读或冷落后才升级，和解要有具体道歉/规则更新。\n"
+        "6. 对白要体现人物声纹，不只是传递信息。\n"
+        "分集剧情是主体，每段用自然叙事，不要写“行动->冲突”等分析标签。"
+        "不要写字数统计、原词清单、任务完成说明。\n"
+        "已选故事程序：\n"
+        f"{program}\n"
+    )
+
+
+def _repair_prompt(case, program, draft, reasons, schedule):
+    lower, upper = _length_bounds(case)
+    length_line = (
+        f"修复后中文字符保持在{lower}-{upper}之间，目标约{(lower + upper) // 2}。"
+        if lower and upper
+        else "修复后篇幅适中。"
+    )
+    return (
+        "请保守修复下面剧本，只输出修复后的最终稿。\n"
+        f"用户任务：{case.to_prompt_block()}\n"
+        f"题型风险：{schedule['risks']}\n"
+        f"修复原因：{reasons}\n"
+        f"{length_line}\n"
+        "只修硬约束、长度、缺失必备元素、明显格式问题。"
+        "保留核心人物、真相、事件和情感走向。"
+        "如果补写转变，使用触发物、身体反应、具体行动三步。"
+        "如果补技术动作，补来源、限制和安全材料，不新增神奇能力。"
+        "不要添加元说明。\n"
+        "已选故事程序：\n"
+        f"{program}\n\n"
+        "待修复稿：\n"
+        f"{draft}\n"
+    )
+
+
+def _parse_programs(text):
+    programs = []
+    pattern = re.compile(r"\[PROGRAM:([^\]]+)\]\s*(.*?)\s*\[/PROGRAM\]", flags=re.S)
+    for match in pattern.finditer(text):
+        mode = match.group(1).strip()
+        body = match.group(2).strip()
+        if body:
+            programs.append({"mode": mode, "text": body})
+    if programs:
+        return programs
+    inner = _extract_tag(text, "PROGRAMS") or text
+    chunks = re.split(r"\n\s*(?=命题[:：])", inner)
+    for idx, chunk in enumerate(chunks, start=1):
+        chunk = chunk.strip()
+        if "命题" in chunk:
+            programs.append({"mode": f"chunk_{idx}", "text": chunk})
+    return programs
+
+
+def _score_program(text, case, schedule):
+    score = 0.0
+    reasons = []
+    sections = ["命题", "人物转变", "伏笔回收", "证据道具", "场次链", "对白声纹", "风险闸门"]
+    for section in sections:
+        if section in text:
+            score += 3.0
+            reasons.append(f"has:{section}")
+        else:
+            score -= 2.5
+            reasons.append(f"missing:{section}")
+    for item in case.required_elements:
+        if _required_satisfied(text, item):
+            score += 1.5
+            reasons.append(f"required:{item}")
+        else:
+            score -= 2.0
+            reasons.append(f"missing_required:{item}")
+    real_markers = ["伏笔", "回收", "触发", "身体反应", "安全", "可信", "时序", "累积", "声纹", "代价"]
+    marker_hits = sum(1 for marker in real_markers if marker in text)
+    score += min(10.0, marker_hits * 1.2)
+    if len(text) > 1000:
+        score -= 4.0
+        reasons.append("too_long_program")
+    if len(text) < 220:
+        score -= 4.0
+        reasons.append("too_short_program")
+    if "single_scene_subtext" in schedule["risks"] and any(word in text for word in ["时序", "物件", "微动作"]):
+        score += 3.0
+        reasons.append("single_scene_guard")
+    if "social_misunderstanding" in schedule["risks"] and any(word in text for word in ["累积", "误读", "道歉", "规则"]):
+        score += 3.0
+        reasons.append("social_ladder_guard")
+    if any(risk in schedule["risks"] for risk in ["tech_evidence", "survival_safety", "space_pressure"]) and any(
+        word in text for word in ["日志", "传感器", "安全", "限制", "专业"]
+    ):
+        score += 3.0
+        reasons.append("evidence_safety_guard")
+    return score, reasons[:16]
+
+
+def _score_script_surface(script, case, schedule):
+    score = 0.0
+    reasons = []
+    for heading in ["标题", "具体主题", "人物表", "故事大纲", "分集剧情"]:
+        if heading in script:
+            score += 4.0
+            reasons.append(f"has:{heading}")
+        else:
+            score -= 8.0
+            reasons.append(f"missing:{heading}")
+    for item in case.required_elements:
+        if _required_satisfied(script, item):
+            score += 2.0
+            reasons.append(f"required:{item}")
+        else:
+            score -= 5.0
+            reasons.append(f"missing_required:{item}")
+    zh_chars = _zh_char_count(script)
+    lower, upper = _length_bounds(case)
+    if lower and upper and lower <= zh_chars <= upper:
+        score += 8.0
+        reasons.append("length_ok")
+    elif lower and zh_chars < lower:
+        score -= 8.0
+        reasons.append(f"too_short:{zh_chars}")
+    elif upper and zh_chars > int(upper * 1.25):
+        score -= 4.0
+        reasons.append(f"too_long:{zh_chars}")
+    if _has_meta_tail(script):
+        score -= 5.0
+        reasons.append("has_meta_tail")
+    return score, reasons
+
+
+def _needs_repair(script, case, schedule):
+    reasons = []
+    for heading in ["标题", "具体主题", "人物表", "故事大纲", "分集剧情"]:
+        if heading not in script:
+            reasons.append(f"missing_heading:{heading}")
+    for item in case.required_elements:
+        if not _required_satisfied(script, item):
+            reasons.append(f"missing_required:{item}")
+    zh_chars = _zh_char_count(script)
+    lower, upper = _length_bounds(case)
+    if lower and zh_chars < lower:
+        reasons.append(f"too_short:{zh_chars}")
+    if upper and zh_chars > int(upper * 1.30):
+        reasons.append(f"too_long:{zh_chars}")
+    if _has_meta_tail(script):
+        reasons.append("meta_tail")
+    return bool(reasons), reasons
+
+
+def _risk_profile(case):
+    text = " ".join([case.genre, case.theme, case.user_prompt, " ".join(case.required_elements)])
+    risks = []
+    if any(word in text for word in ["单一场景", "极简", "餐桌", "沉默"]):
+        risks.append("single_scene_subtext")
+    if any(word in text for word in ["求生", "电梯", "灾难", "孕", "老人", "哮喘"]):
+        risks.append("survival_safety")
+    if any(word in text for word in ["太空", "氧气", "报警", "高压"]):
+        risks.append("space_pressure")
+    if any(word in text for word in ["AI", "智能", "算法", "科技", "文件", "监控", "氧气", "电梯"]):
+        risks.append("tech_evidence")
+    if any(word in text for word in ["喜剧", "助手", "误会", "社交", "公关"]):
+        risks.append("social_misunderstanding")
+    if any(word in text for word in ["奇幻", "平行时空", "照相馆", "温柔反转"]):
+        risks.append("fantasy_rule_payoff")
+    return risks or ["general_character_causality"]
+
+
+def _required_satisfied(text, item):
+    if not item:
+        return True
+    if item in text:
+        return True
+    chunks = _semantic_chunks(item)
+    if not chunks:
+        return False
+    hits = sum(1 for chunk in chunks if _token_hit(text, chunk))
+    return hits >= max(1, len(chunks) - 1)
+
+
+def _token_hit(text, chunk):
+    if chunk in text:
+        return True
+    aliases = {
+        "合作": ["协作", "配合", "共同", "一起", "接力", "分工", "互相帮"],
+        "脱险": ["逃生", "逃出", "脱困", "获救", "离开", "爬出", "救援"],
+        "被困": ["困在", "困住", "卡在", "困于", "困入"],
+        "人物": ["角色", "众人", "两人", "三人", "四人", "五人"],
+        "冲突": ["争执", "争吵", "对立", "矛盾", "误会", "质问"],
+        "智能": ["AI", "算法"],
+        "助手": ["助理", "音箱", "Agent", "代理", "小智", "小清"],
+        "自主": ["自动", "自行", "擅自", "主动"],
+        "决策": ["决定", "处理", "判断", "选择"],
+        "轻松": ["幽默", "好笑", "无奈", "喜剧"],
+        "反思": ["醒悟", "意识到", "重新约定", "规则", "学会"],
+        "细节": ["动作", "物件", "停顿", "眼神", "声音"],
+        "暗示": ["透露", "指向", "埋下", "线索", "伏笔"],
+        "转折": ["变化", "反转", "转变"],
+        "温柔": ["暖", "柔和", "珍惜", "陪伴"],
+    }
+    return any(alias in text for alias in aliases.get(chunk, []))
+
+
+def _semantic_chunks(item):
+    item = re.sub(r"[^\u4e00-\u9fffA-Za-z0-9]", "", str(item))
+    if len(item) <= 2:
+        return [item] if item else []
+    known = [
+        "电梯", "被困", "人物", "冲突", "合作", "脱险", "智能", "助手", "自主", "决策",
+        "连锁", "误会", "轻松", "反思", "单一", "场景", "餐桌", "沉默", "细节", "暗示",
+        "关系", "转折", "氧气", "报警", "信任", "危机", "高压", "雨天", "照相馆", "平行", "时空",
+        "温柔", "反转", "太空", "站",
+    ]
+    chunks = [word for word in known if word in item]
+    if chunks:
+        return chunks
+    return [item[idx : idx + 2] for idx in range(0, len(item), 2)]
+
+
+def _extract_tag(text, tag):
+    match = re.search(rf"<{tag}>\s*(.*?)\s*</{tag}>", text, flags=re.S)
+    if match:
+        return match.group(1).strip()
+    return ""
+
+
+def _length_bounds(case):
+    raw = str(case.constraints.get("length_zh_chars", ""))
+    if "-" not in raw:
+        return None, None
+    left, right = raw.split("-", 1)
+    try:
+        return int(left), int(right)
+    except ValueError:
+        return None, None
+
+
+def _zh_char_count(text):
+    return sum(1 for char in text if "\u4e00" <= char <= "\u9fff")
+
+
+def _has_meta_tail(text):
+    markers = ["全文共", "控制在目标区间", "自然包含", "任务要求", "原词", "以上剧本"]
+    tail = text[-220:]
+    return any(marker in tail for marker in markers)
+
+
+def _strip_meta_tail(text):
+    lines = text.strip().splitlines()
+    while lines:
+        tail = lines[-1].strip()
+        if not tail:
+            lines.pop()
+            continue
+        if _has_meta_tail(tail) or re.fullmatch(r"[（(].*(全文|字|原词|要求|控制在).*[）)]", tail):
+            lines.pop()
+            continue
+        break
+    return "\n".join(lines).strip()

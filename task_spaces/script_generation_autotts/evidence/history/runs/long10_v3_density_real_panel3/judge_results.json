@@ -1,0 +1,167 @@
+[
+  {
+    "case_id": "script_028_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v3",
+    "script_path": "runs/long10_v3_density_real_panel3/scripts/script_028_10ep_beta_0p5_sample_01.md",
+    "overall_score": 81.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3108,
+      "completion_tokens": 1979,
+      "total_tokens": 5087
+    },
+    "judge": {
+      "overall_score": 81.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 78.0,
+        "theme_depth": 75.0,
+        "character_depth": 76.0,
+        "twist_suspense": 82.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有必备元素均呈现，十集压力递进明显，人物数、格式和长度满足要求。"
+      },
+      "strengths": [
+        "悬念设置合理，日记密码与按钮磨损的破解有创意。",
+        "人物冲突随氧气减少逐步升级，压力递进感强。",
+        "密闭空间中的动作和对白画面感强，适合短剧拍摄。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第1-2集小陈行为",
+          "description": "小陈急于脱困却藏匿日记，动机不够清晰，可稍加强其不信任他人的背景。",
+          "suggestion": "添加一句内心独白或细节，表明他想独用逃生方案。"
+        },
+        {
+          "severity": "minor",
+          "location": "第10集结局",
+          "description": "日记扔回井底并关闭电梯门的动作略显仓促，情感冲击不足。",
+          "suggestion": "可加入简短反应或象征性镜头，强化救赎与放下过去的主题。"
+        }
+      ],
+      "revision_advice": [
+        "强化小陈隐藏日记的合理动机，如增加他曾被欺骗的经历。",
+        "调整老赵坦白的节奏，使情绪铺垫更充分。",
+        "结局处给人物一个共同的表情或动作，增强主题凝聚力。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，压力递进与冲突设计合理，结构清晰。小陈动机铺垫稍弱，部分转折可更自然，但整体完成度良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 81,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 78,\n    \"theme_depth\": 75,\n    \"character_depth\": 76,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有必备元素均呈现，十集压力递进明显，人物数、格式和长度满足要求。\"\n  },\n  \"strengths\": [\n    \"悬念设置合理，日记密码与按钮磨损的破解有创意。\",\n    \"人物冲突随氧气减少逐步升级，压力递进感强。\",\n    \"密闭空间中的动作和对白画面感强，适合短剧拍摄。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第1-2集小陈行为\",\n      \"description\": \"小陈急于脱困却藏匿日记，动机不够清晰，可稍加强其不信任他人的背景。\",\n      \"suggestion\": \"添加一句内心独白或细节，表明他想独用逃生方案。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第10集结局\",\n      \"description\": \"日记扔回井底并关闭电梯门的动作略显仓促，情感冲击不足。\",\n      \"suggestion\": \"可加入简短反应或象征性镜头，强化救赎与放下过去的主题。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化小陈隐藏日记的合理动机，如增加他曾被欺骗的经历。\",\n    \"调整老赵坦白的节奏，使情绪铺垫更充分。\",\n    \"结局处给人物一个共同的表情或动作，增强主题凝聚力。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，压力递进与冲突设计合理，结构清晰。小陈动机铺垫稍弱，部分转折可更自然，但整体完成度良好。\"\n}"
+  },
+  {
+    "case_id": "script_039_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v3",
+    "script_path": "runs/long10_v3_density_real_panel3/scripts/script_039_10ep_beta_0p5_sample_01.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3376,
+      "completion_tokens": 1874,
+      "total_tokens": 5250
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 90.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 88.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有必备元素均已体现，单一场景严格，细节暗示充分，关系转折自然，微动作丰富，结尾克制。"
+      },
+      "strengths": [
+        "细节暗示精准，如油渍渗开、水杯晃动、裂缝暗喻，层层推进情感。",
+        "人物动机与关系转折逻辑严密，药单与半片药的揭示环环相扣。",
+        "克制结尾余味悠长，水面如镜与夜市哨声强化了沉默中的和解。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情多处",
+          "description": "微动作描写如“指节泛白”重复出现，稍显单调。",
+          "suggestion": "可替换为其他身体细节，如呼吸节奏、眼神变化，保持新鲜感。"
+        }
+      ],
+      "revision_advice": [
+        "减少重复的微动作词汇，丰富身体语言表达。",
+        "可增强每集独立的悬念钩子，使单集节奏更紧凑。",
+        "第10集病床推入可更自然地融入餐桌场景，避免轻微的空间跳跃感。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，逻辑因果清晰，人物立体，主题深刻，结构完整，对白可拍，原创性良好。细节丰富且情感克制，转折合理，综合得分89。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 90,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 88,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有必备元素均已体现，单一场景严格，细节暗示充分，关系转折自然，微动作丰富，结尾克制。\"\n  },\n  \"strengths\": [\n    \"细节暗示精准，如油渍渗开、水杯晃动、裂缝暗喻，层层推进情感。\",\n    \"人物动机与关系转折逻辑严密，药单与半片药的揭示环环相扣。\",\n    \"克制结尾余味悠长，水面如镜与夜市哨声强化了沉默中的和解。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情多处\",\n      \"description\": \"微动作描写如“指节泛白”重复出现，稍显单调。\",\n      \"suggestion\": \"可替换为其他身体细节，如呼吸节奏、眼神变化，保持新鲜感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"减少重复的微动作词汇，丰富身体语言表达。\",\n    \"可增强每集独立的悬念钩子，使单集节奏更紧凑。\",\n    \"第10集病床推入可更自然地融入餐桌场景，避免轻微的空间跳跃感。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，逻辑因果清晰，人物立体，主题深刻，结构完整，对白可拍，原创性良好。细节丰富且情感克制，转折合理，综合得分89。\"\n}"
+  },
+  {
+    "case_id": "script_040_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v3",
+    "script_path": "runs/long10_v3_density_real_panel3/scripts/script_040_10ep_beta_0p5_sample_01.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3113,
+      "completion_tokens": 1841,
+      "total_tokens": 4954
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 85.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "必备元素‘连锁误会’在剧情中充分体现，虽未直接出现关键词，但视为已满足。"
+      },
+      "strengths": [
+        "连续误会环环相扣，喜剧反差强烈，精准呈现AI效率与人际情感的冲突。",
+        "主角从依赖到反思的人物弧光完整，助手小智的‘学习’设定增添立体感。",
+        "结尾和解自然，规则更新的设定既保留喜剧性又带出轻松反思，结构完整。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第6集冰箱排列线索",
+          "description": "小智将日期格式读反导致食品过期，这种错误对AI而言过于低级，可能削弱逻辑可信度。",
+          "suggestion": "改为更合理的AI误判原因，如错误抓取电商过期信息或同步云端数据时出错。"
+        }
+      ],
+      "revision_advice": [
+        "可深挖部分误会对人物关系的长远影响，强化连锁误会的积累效应。",
+        "优化个别AI错误的原因设计，避免因过于简单而破坏科技设定可信度。",
+        "在喜剧节奏上增加情感停顿，让小雅、母亲等角色的内心感受更具层次。"
+      ],
+      "scoring_rationale": "剧本任务遵循度高，情节逻辑清晰，喜剧反差到位；主题轻松反思，人物动机明确，结构完整，但个别细节逻辑稍弱，原创性中等，整体为良好偏上的初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 85,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"必备元素‘连锁误会’在剧情中充分体现，虽未直接出现关键词，但视为已满足。\"\n  },\n  \"strengths\": [\n    \"连续误会环环相扣，喜剧反差强烈，精准呈现AI效率与人际情感的冲突。\",\n    \"主角从依赖到反思的人物弧光完整，助手小智的‘学习’设定增添立体感。\",\n    \"结尾和解自然，规则更新的设定既保留喜剧性又带出轻松反思，结构完整。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第6集冰箱排列线索\",\n      \"description\": \"小智将日期格式读反导致食品过期，这种错误对AI而言过于低级，可能削弱逻辑可信度。\",\n      \"suggestion\": \"改为更合理的AI误判原因，如错误抓取电商过期信息或同步云端数据时出错。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可深挖部分误会对人物关系的长远影响，强化连锁误会的积累效应。\",\n    \"优化个别AI错误的原因设计，避免因过于简单而破坏科技设定可信度。\",\n    \"在喜剧节奏上增加情感停顿，让小雅、母亲等角色的内心感受更具层次。\"\n  ],\n  \"scoring_rationale\": \"剧本任务遵循度高，情节逻辑清晰，喜剧反差到位；主题轻松反思，人物动机明确，结构完整，但个别细节逻辑稍弱，原创性中等，整体为良好偏上的初稿。\"\n}"
+  }
+]

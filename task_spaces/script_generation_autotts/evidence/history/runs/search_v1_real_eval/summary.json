@@ -1,0 +1,45 @@
+{
+  "workflow_name": "search_workflow_v1",
+  "workflow_path": "workflows/search_workflow.py",
+  "workflow_snapshot": "runs/search_v1_real_eval/search_workflow_v1_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 2,
+  "mean_quality": 68.5,
+  "mean_quality_valid_judges": 68.5,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 31847,
+  "judge_tokens": 7232,
+  "direct_baseline_tokens": 31847,
+  "penalty_weight": 2.0,
+  "utility": 68.5,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 68.5,
+      "mean_quality_valid_judges": 68.5,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 31847,
+      "judge_tokens": 7232,
+      "utility": 68.5
+    }
+  },
+  "best_record": {
+    "case_id": "script_028",
+    "beta": 0.5,
+    "overall_score": 82.0,
+    "production_tokens": 15025,
+    "script_preview": "标题：电梯·共生\n\n具体主题：一次小区停电将四个陌生人困在黑暗的电梯里，从自私、争吵到被迫正视彼此的脆弱，最终用各自仅有的技能与残破的物品撬开生路。灾难的唯一出口，是信任与合作。\n\n人物表：\n- 林珊（28岁，金融公司HR，穿职业裙、金属细跟高跟鞋，急于9点前面试客户总监）\n- 老赵（58岁，退休电梯维修工，膝盖有旧伤，随身带指甲刀）\n- 王姐（35岁，孕七月，超市理货员，拎一袋打折鸡蛋，准备去产检）\n- 阿坤（22岁，外卖员，穿工服、戴蓝牙耳机、背保温箱，怕超时罚款）\n\n故事大纲：停电导致电梯卡在13-14层之间。四人从相互责怪到尝试暴力撬门，导致电梯二次坠落半层，王姐腹痛加剧。危机中，林珊交出高跟鞋作工具，阿坤拆下保温箱金属条，老赵利用地脚螺栓作支点制作杠杆，最终撬开内门，四人接力爬出井道。王姐的鸡蛋仅剩一个完整，成为希望的象征。\n\n分集剧情：\n\n第一场：黑暗中的人质\n电梯骤停，应急灯亮。阿坤猛按急停按钮无反应；林珊拍门喊叫，高跟鞋跟在地面发出刺耳声响。老赵示意大家安静，趴下听井道——无人回应。王姐护住腹部，塑料袋里的鸡蛋因碰撞晃动。林珊质问阿坤“是不是你最后一个进来按了不该按的”"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 2,
+    "critical": 1
+  }
+}

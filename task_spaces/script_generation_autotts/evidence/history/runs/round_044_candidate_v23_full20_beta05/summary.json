@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v23",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_044_candidate_v23_full20_beta05/candidate_reflective_blueprint_v23_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 20,
+  "record_count": 20,
+  "mean_quality": 84.0,
+  "mean_quality_valid_judges": 84.0,
+  "valid_judge_count": 20,
+  "invalid_judge_count": 0,
+  "production_tokens": 88430,
+  "judge_tokens": 96860,
+  "direct_baseline_tokens": 88430,
+  "penalty_weight": 2.0,
+  "utility": 84.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 20,
+      "mean_quality": 84.0,
+      "mean_quality_valid_judges": 84.0,
+      "valid_judge_count": 20,
+      "invalid_judge_count": 0,
+      "production_tokens": 88430,
+      "judge_tokens": 96860,
+      "utility": 84.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_012",
+    "beta": 0.5,
+    "overall_score": 89.0,
+    "production_tokens": 4223,
+    "script_preview": "标题：最后一圈\n\n具体主题：中长跑运动员依赖智能配速器训练，在决赛最后一圈设备失灵后，必须靠自身判断完成比赛，从而领悟真正的配速来自内心。\n\n人物表：\n- 林风：中长跑运动员，忠实于配速器的数据，但成绩陷入瓶颈，内心对自我判断力缺乏信心。\n- 老张：教练，主张传统训练，认为配速器会削弱运动员的直觉和节奏感。\n- 小刘：队友兼对手，从不使用配速器，凭借身体记忆训练，成绩稳定且常胜林风。\n\n故事大纲：林风在训练场上依赖配速器获取精确配速，却始终输给不用设备的小刘。老张多次劝他卸载软件，林风拒绝，认为数据最可靠。决赛中，配速器在最后一圈前电量告急并黑屏，林风陷入自我怀疑，步频混乱反超。最终他抛开数据，凭身体记忆和教练的教导冲刺，以微弱优势夺冠，领悟配速来自内心。\n\n分集剧情：\n1. 训练场清晨，林风戴着配速器跑间歇，屏幕显示每圈配速稳定在2分50秒，他满意地点头。老张皱眉说：“你听不到自己的呼吸吗？节奏不在数据里。”林风表示数据最可靠，坚持低头看表。小刘在一旁不用设备轻松跑完，成绩比林风快2秒。林风盯着配速器，第一次产生动摇——数据真的精准吗？当小刘轻松拍他肩膀说“跟着身体跑”，林风攥紧配速"
+  },
+  "issue_histogram": {
+    "minor": 33,
+    "major": 7
+  }
+}

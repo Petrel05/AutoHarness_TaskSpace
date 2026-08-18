@@ -1,0 +1,49 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v14_terminal_progression",
+    "script_path": "runs/long30_v14_script028b_blizzard_terminal_progression/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 0.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1335,
+      "completion_tokens": 348,
+      "total_tokens": 1683
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {
+        "task_following": 0.0,
+        "logic_causality": 0.0,
+        "theme_depth": 0.0,
+        "character_depth": 0.0,
+        "twist_suspense": 0.0,
+        "structure_completeness": 0.0,
+        "dialogue_scene": 0.0,
+        "originality": 0.0
+      },
+      "constraint_check": {
+        "format_complete": false,
+        "length_ok": false,
+        "required_elements_ok": false,
+        "notes": "未输出任何内容，所有必备元素和格式均缺失"
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "全文",
+          "description": "收到的剧本内容为空，没有任何文字，完全未满足任务要求。",
+          "suggestion": "提供完整的30集剧本，包含标题、主题、人物表、大纲和分集剧情。"
+        }
+      ],
+      "revision_advice": [
+        "请提供完整的剧本内容，确保包含所有硬约束元素和30集分集剧情。"
+      ],
+      "scoring_rationale": "剧本为空，所有维度无法评估，严重违背任务，整体评分为0。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 0,\n  \"dimension_scores\": {\"task_following\":0,\"logic_causality\":0,\"theme_depth\":0,\"character_depth\":0,\"twist_suspense\":0,\"structure_completeness\":0,\"dialogue_scene\":0,\"originality\":0},\n  \"constraint_check\": {\"format_complete\": false, \"length_ok\": false, \"required_elements_ok\": false, \"notes\": \"未输出任何内容，所有必备元素和格式均缺失\"},\n  \"strengths\": [],\n  \"issues\": [{\"severity\":\"critical\",\"location\":\"全文\",\"description\":\"收到的剧本内容为空，没有任何文字，完全未满足任务要求。\",\"suggestion\":\"提供完整的30集剧本，包含标题、主题、人物表、大纲和分集剧情。\"}],\n  \"revision_advice\": [\"请提供完整的剧本内容，确保包含所有硬约束元素和30集分集剧情。\"],\n  \"scoring_rationale\": \"剧本为空，所有维度无法评估，严重违背任务，整体评分为0。\"\n}"
+  }
+]

@@ -1,0 +1,124 @@
+[
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v30",
+    "script_path": "runs/round_050_candidate_v30_rejudge_009_017/scripts/script_009_beta_0p5.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1833,
+      "completion_tokens": 1720,
+      "total_tokens": 3553
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 82.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 88.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1000字，人物4个，要素齐全，格式完整。"
+      },
+      "strengths": [
+        "喜剧感强，反转设计意外又在情理之中，管理员征用座位的解决方式既幽默又点题。",
+        "对白生动自然，如“冷能治困，年轻人怕什么？”兼具功能性与趣味性。",
+        "结构完整，从引子到合作收尾，起承转合清晰，符合短剧节奏。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集2中伪造预约骗局",
+          "description": "陈璇用已淘汰小程序伪造预约，林小凡误操作被识破，但淘汰程序为何还能使用缺乏合理解释。",
+          "suggestion": "可改为陈璇利用系统漏洞或PS截图，增加细节使骗局更可信。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集3张一鸣拍桌冲突",
+          "description": "张一鸣突然拍桌后无后续反应，人物行动略显工具化。",
+          "suggestion": "可让张一鸣事后主导制定轮流规则，发挥其学霸的理性特点。"
+        },
+        {
+          "severity": "minor",
+          "location": "管理员反转铺垫",
+          "description": "王阿姨征用座位放绿植的反转较突然，前期仅有“爱养多肉”的简单伏笔。",
+          "suggestion": "在故事大纲或引子中暗示该座位光照特殊，或通过公告栏提前提及。"
+        }
+      ],
+      "revision_advice": [
+        "细化伪造预约的漏洞，使骗局更合理，可从技术细节或社交工程角度入手。",
+        "强化张一鸣的角色弧线，让他在后期推动合作中发挥关键作用，增加立体感。",
+        "为管理员反转增设铺垫，如通过镜头表现其反复观察光照，或提前张贴调整通知。"
+      ],
+      "scoring_rationale": "完全遵循任务，结构完整，反转幽默，对白生动。存在少量逻辑小瑕疵和人物深度不足，但整体完成度高，符合良好初稿标准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 82,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 88,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1000字，人物4个，要素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"喜剧感强，反转设计意外又在情理之中，管理员征用座位的解决方式既幽默又点题。\",\n    \"对白生动自然，如“冷能治困，年轻人怕什么？”兼具功能性与趣味性。\",\n    \"结构完整，从引子到合作收尾，起承转合清晰，符合短剧节奏。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集2中伪造预约骗局\",\n      \"description\": \"陈璇用已淘汰小程序伪造预约，林小凡误操作被识破，但淘汰程序为何还能使用缺乏合理解释。\",\n      \"suggestion\": \"可改为陈璇利用系统漏洞或PS截图，增加细节使骗局更可信。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集3张一鸣拍桌冲突\",\n      \"description\": \"张一鸣突然拍桌后无后续反应，人物行动略显工具化。\",\n      \"suggestion\": \"可让张一鸣事后主导制定轮流规则，发挥其学霸的理性特点。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"管理员反转铺垫\",\n      \"description\": \"王阿姨征用座位放绿植的反转较突然，前期仅有“爱养多肉”的简单伏笔。\",\n      \"suggestion\": \"在故事大纲或引子中暗示该座位光照特殊，或通过公告栏提前提及。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"细化伪造预约的漏洞，使骗局更合理，可从技术细节或社交工程角度入手。\",\n    \"强化张一鸣的角色弧线，让他在后期推动合作中发挥关键作用，增加立体感。\",\n    \"为管理员反转增设铺垫，如通过镜头表现其反复观察光照，或提前张贴调整通知。\"\n  ],\n  \"scoring_rationale\": \"完全遵循任务，结构完整，反转幽默，对白生动。存在少量逻辑小瑕疵和人物深度不足，但整体完成度高，符合良好初稿标准。\"\n}"
+  },
+  {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v30",
+    "script_path": "runs/round_050_candidate_v30_rejudge_009_017/scripts/script_017_beta_0p5.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1829,
+      "completion_tokens": 2666,
+      "total_tokens": 4495
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "剧本字数约1090字，符合900-1300要求。"
+      },
+      "strengths": [
+        "五轮循环结构清晰，层层递进展现主角成长，节奏紧凑。",
+        "喜剧元素自然融入生活场景（水洒键盘、美化乱码），真实可信。",
+        "主题由逃避转为接纳不完美，落地具体，避免空泛说教。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四轮：崩溃后的对话",
+          "description": "李明从崩溃到顿悟的转变过快，缺少内心挣扎细节，转折稍显生硬。",
+          "suggestion": "补充李明回忆过往完美主义导致的失败，或让张伟分享自身挫折，使转变更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "第二轮：导师的新要求",
+          "description": "张伟踢电源线导致电脑关机，未交代保存状态；若刚保存则损失有限，逻辑有漏洞。",
+          "suggestion": "可改为张伟误拔U盘或误删云备份，使重做更合理。"
+        }
+      ],
+      "revision_advice": [
+        "强化第四轮李明内心矛盾的描写，使成长更有说服力。",
+        "调整第二轮意外细节，确保损失与重做的因果关系更严密。",
+        "第三轮美化恶作剧可稍降低夸张度，保持喜剧感同时不失真实。"
+      ],
+      "scoring_rationale": "短剧结构完整，喜剧与主题结合紧密，但人物成长转折稍急，部分巧合设计可优化逻辑。整体达良好水平。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"剧本字数约1090字，符合900-1300要求。\"\n  },\n  \"strengths\": [\n    \"五轮循环结构清晰，层层递进展现主角成长，节奏紧凑。\",\n    \"喜剧元素自然融入生活场景（水洒键盘、美化乱码），真实可信。\",\n    \"主题由逃避转为接纳不完美，落地具体，避免空泛说教。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四轮：崩溃后的对话\",\n      \"description\": \"李明从崩溃到顿悟的转变过快，缺少内心挣扎细节，转折稍显生硬。\",\n      \"suggestion\": \"补充李明回忆过往完美主义导致的失败，或让张伟分享自身挫折，使转变更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二轮：导师的新要求\",\n      \"description\": \"张伟踢电源线导致电脑关机，未交代保存状态；若刚保存则损失有限，逻辑有漏洞。\",\n      \"suggestion\": \"可改为张伟误拔U盘或误删云备份，使重做更合理。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化第四轮李明内心矛盾的描写，使成长更有说服力。\",\n    \"调整第二轮意外细节，确保损失与重做的因果关系更严密。\",\n    \"第三轮美化恶作剧可稍降低夸张度，保持喜剧感同时不失真实。\"\n  ],\n  \"scoring_rationale\": \"短剧结构完整，喜剧与主题结合紧密，但人物成长转折稍急，部分巧合设计可优化逻辑。整体达良好水平。\"\n}"
+  }
+]

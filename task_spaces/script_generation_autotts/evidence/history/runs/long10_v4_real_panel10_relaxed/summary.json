@@ -1,0 +1,45 @@
+{
+  "workflow_name": "long10_v4",
+  "workflow_path": "workflows/long10_workflow.py",
+  "workflow_snapshot": "runs/long10_v4_real_panel10_relaxed/long10_v4_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 10,
+  "repeats": 1,
+  "record_count": 10,
+  "mean_quality": 81.5,
+  "mean_quality_valid_judges": 81.5,
+  "valid_judge_count": 10,
+  "invalid_judge_count": 0,
+  "production_tokens": 114922,
+  "judge_tokens": 45915,
+  "direct_baseline_tokens": 114922,
+  "penalty_weight": 2.0,
+  "utility": 81.5,
+  "by_beta": {
+    "0.5": {
+      "case_count": 10,
+      "mean_quality": 81.5,
+      "mean_quality_valid_judges": 81.5,
+      "valid_judge_count": 10,
+      "invalid_judge_count": 0,
+      "production_tokens": 114922,
+      "judge_tokens": 45915,
+      "utility": 81.5
+    }
+  },
+  "best_record": {
+    "case_id": "script_039_10ep",
+    "beta": 0.5,
+    "overall_score": 92.0,
+    "production_tokens": 11324,
+    "script_preview": "# 标题：《花椒》\n\n## 具体主题\n权力转移：当一个家庭中最微小的规矩被打破，沉默的权力结构随之瓦解。\n\n## 人物表\n- **周远**（40岁，工程师）：家中长子，性格温和内敛，追求平静生活，妻子的长期漠视让他开始质疑自己的地位。\n- **林秀**（38岁，会计）：周远妻子，掌控家庭经济，习惯用沉默和细节控制一切，对丈夫的无力感到权威。\n- **周程**（28岁，自由职业者）：周远的弟弟，长期依赖母亲，渴望从家庭束缚中独立，但缺乏勇气。\n- **赵阿姨**（65岁，退休教师）：周远和周程的母亲，一生通过做饭维持家庭核心地位，花椒是她权力的象征。\n\n## 故事大纲\n赵阿姨通过每晚的晚餐花椒数量掌控家庭权威，周远在林秀的漠视下开始暗中减少花椒以示反抗。林秀察觉后与周远对峙，周程的观察揭示了母亲的控制本质。最终林秀主动收走花椒罐，权力从母亲转向妻子，餐桌陷入更深的沉默。\n\n## 分集剧情\n\n### 第1集\n晚上七点，餐桌上四菜一汤。赵阿姨端来最后一盘，桌上的人都不说话。林秀先动筷，夹了一块鱼肉，嚼了两下，轻轻皱眉。周远跟着夹菜，筷子在汤里轻轻拨了拨。赵阿姨坐下后，周程才拿起筷子，第一口没"
+  },
+  "issue_histogram": {
+    "critical": 1,
+    "minor": 18,
+    "major": 3
+  }
+}

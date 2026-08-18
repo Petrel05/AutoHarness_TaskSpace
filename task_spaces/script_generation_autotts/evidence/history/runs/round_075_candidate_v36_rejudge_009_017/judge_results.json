@@ -1,0 +1,117 @@
+[
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v36",
+    "script_path": "runs/round_075_candidate_v36_rejudge_009_017/scripts/script_009_beta_0p5.md",
+    "overall_score": 91.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1881,
+      "completion_tokens": 3225,
+      "total_tokens": 5106
+    },
+    "judge": {
+      "overall_score": 91.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 90.0,
+        "character_depth": 90.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "无"
+      },
+      "strengths": [
+        "任务遵循度高，体裁、字数、人物数、必备元素和格式完全符合要求。",
+        "通过监控录像揭示的反转铺垫扎实，意外又合理，强化了喜剧效果。",
+        "人物动机清晰，李想助人、王可报恩的设定使角色立体，冲突有笑点也有温度。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集5余韵收束",
+          "description": "结尾对白“原来最好的座位是有人愿意和你一起坐”主题表达稍显直白，削弱了幽默留白。",
+          "suggestion": "改用更含蓄的动作或简短对白，如三人相视一笑，保持喜剧基调。"
+        }
+      ],
+      "revision_advice": [
+        "优化结尾台词，用情境幽默替代直接点题，增强余味。",
+        "可增强争夺阶段的喜剧动作描写，如更夸张的占座道具，提升可拍性。"
+      ],
+      "scoring_rationale": "剧本完整呈现校园喜剧争座主题，反转设计巧妙，人物立体，对白生动，结构清晰，情绪从冲突到分享自然，整体优秀；微瑕在结局主题点明稍显直白。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 91,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 90,\n    \"character_depth\": 90,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"无\"\n  },\n  \"strengths\": [\n    \"任务遵循度高，体裁、字数、人物数、必备元素和格式完全符合要求。\",\n    \"通过监控录像揭示的反转铺垫扎实，意外又合理，强化了喜剧效果。\",\n    \"人物动机清晰，李想助人、王可报恩的设定使角色立体，冲突有笑点也有温度。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集5余韵收束\",\n      \"description\": \"结尾对白“原来最好的座位是有人愿意和你一起坐”主题表达稍显直白，削弱了幽默留白。\",\n      \"suggestion\": \"改用更含蓄的动作或简短对白，如三人相视一笑，保持喜剧基调。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"优化结尾台词，用情境幽默替代直接点题，增强余味。\",\n    \"可增强争夺阶段的喜剧动作描写，如更夸张的占座道具，提升可拍性。\"\n  ],\n  \"scoring_rationale\": \"剧本完整呈现校园喜剧争座主题，反转设计巧妙，人物立体，对白生动，结构清晰，情绪从冲突到分享自然，整体优秀；微瑕在结局主题点明稍显直白。\"\n}"
+  },
+  {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v36",
+    "script_path": "runs/round_075_candidate_v36_rejudge_009_017/scripts/script_017_beta_0p5.md",
+    "overall_score": 72.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2014,
+      "completion_tokens": 4916,
+      "total_tokens": 6930
+    },
+    "judge": {
+      "overall_score": 72.0,
+      "dimension_scores": {
+        "task_following": 60.0,
+        "logic_causality": 70.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 72.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "全文字数约800汉字，未达900下限，需补充内容。"
+      },
+      "strengths": [
+        "主题鲜明，“完成比完美更重要”贯穿始终，结尾呼应自然。",
+        "对白生动有喜感，如“谢邀，我改到吐血了”，适合场景呈现。",
+        "结构完整，五段体从崩溃到成长，起承转合清晰。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "整体长度",
+          "description": "全文字数约800汉字，低于硬约束900-1300，影响任务遵循度。",
+          "suggestion": "扩展细节描写、增加循环中的内心戏或意外事件，使字数达标。"
+        },
+        {
+          "severity": "major",
+          "location": "第三段王大力坦白动机",
+          "description": "高考改志愿的愧疚突然揭示，前文无铺垫，人物心理转弯生硬。",
+          "suggestion": "在前段循环中埋下王大力的异常举动或欲言又止，让转折更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "第二段自动加载建议版",
+          "description": "PPT自动加载王大力建议的倒叙版，属于偶合事件，因果牵强。",
+          "suggestion": "可改为林逸误操作采纳建议，或软件自动同步历史版本，增强合理性。"
+        }
+      ],
+      "revision_advice": [
+        "扩写循环中的环境细节、人物微表情，将字数提升至900以上。",
+        "为王大力的动机增加伏笔，例如前段循环中出现他悄悄看老照片或欲言又止。",
+        "调整技术故障的触发逻辑，避免重复使用蓝屏，提高因果可信度。"
+      ],
+      "scoring_rationale": "任务遵循因长度不达标扣分；逻辑薄弱处影响连贯性；主题和人设有亮点，但人物动机突兀；结构完整，对白有画面感。整体合格，需修补提升。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 72,\n  \"dimension_scores\": {\n    \"task_following\": 60,\n    \"logic_causality\": 70,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 72,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"全文字数约800汉字，未达900下限，需补充内容。\"\n  },\n  \"strengths\": [\n    \"主题鲜明，“完成比完美更重要”贯穿始终，结尾呼应自然。\",\n    \"对白生动有喜感，如“谢邀，我改到吐血了”，适合场景呈现。\",\n    \"结构完整，五段体从崩溃到成长，起承转合清晰。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"整体长度\",\n      \"description\": \"全文字数约800汉字，低于硬约束900-1300，影响任务遵循度。\",\n      \"suggestion\": \"扩展细节描写、增加循环中的内心戏或意外事件，使字数达标。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第三段王大力坦白动机\",\n      \"description\": \"高考改志愿的愧疚突然揭示，前文无铺垫，人物心理转弯生硬。\",\n      \"suggestion\": \"在前段循环中埋下王大力的异常举动或欲言又止，让转折更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段自动加载建议版\",\n      \"description\": \"PPT自动加载王大力建议的倒叙版，属于偶合事件，因果牵强。\",\n      \"suggestion\": \"可改为林逸误操作采纳建议，或软件自动同步历史版本，增强合理性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"扩写循环中的环境细节、人物微表情，将字数提升至900以上。\",\n    \"为王大力的动机增加伏笔，例如前段循环中出现他悄悄看老照片或欲言又止。\",\n    \"调整技术故障的触发逻辑，避免重复使用蓝屏，提高因果可信度。\"\n  ],\n  \"scoring_rationale\": \"任务遵循因长度不达标扣分；逻辑薄弱处影响连贯性；主题和人设有亮点，但人物动机突兀；结构完整，对白有画面感。整体合格，需修补提升。\"\n}"
+  }
+]

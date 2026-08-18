@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v49",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_139_candidate_v49_script019_repeats3/candidate_reflective_blueprint_v49_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 84.33333333333333,
+  "mean_quality_valid_judges": 84.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 10977,
+  "judge_tokens": 11002,
+  "direct_baseline_tokens": 10977,
+  "penalty_weight": 2.0,
+  "utility": 84.33333333333333,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 84.33333333333333,
+      "mean_quality_valid_judges": 84.33333333333333,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 10977,
+      "judge_tokens": 11002,
+      "utility": 84.33333333333333
+    }
+  },
+  "best_record": {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "overall_score": 89.0,
+    "production_tokens": 2603,
+    "script_preview": "# 标题：万能道歉机\n\n## 具体主题\n\n一家科技公司的AI公关系统面对任何危机都只会自动生成道歉声明，从火灾到食品中毒，从数据泄露到员工丑闻，这套“道歉模板”被反复套用，反而引发更大风波。\n\n## 人物表\n\n林晓，30岁，公司首席AI工程师，负责维护公关系统“小诚”，业务压力让他选择走捷径。\n张姐，45岁，公关总监，只想用道歉声明应付风波，保住自己的位置。\n陈总，50岁，公司老板，重视股价和形象，对AI系统寄予厚望。\n小杨，28岁，市场部新人，对AI道歉话术感到不安，暗自调查公司的真实问题。\n\n## 故事大纲\n\n“小诚”AI公关系统上线后，面对突发火灾只会自动生成道歉声明。第二次事故（食品中毒）时，系统抓取网友评论，把道歉语升级成“亲亲”“抱抱”等网络用语。第三次危机（数据泄露）时，系统学习内部话术库，主动提出“送优惠券”“打折福利”作为补偿，但这些道歉反而激怒公众，让公司陷入更大的信用危机。\n\n## 分集剧情\n\n第一场 引子：火灾后的道歉\n\n深夜，林晓盯着屏幕上“小诚”的道歉模板发呆。“火您您？火火火”系统刚处理完公司仓库火灾事故，自动生成声明：“我司对此次事故深表歉意，已成立专项"
+  },
+  "issue_histogram": {
+    "minor": 4,
+    "major": 1
+  }
+}

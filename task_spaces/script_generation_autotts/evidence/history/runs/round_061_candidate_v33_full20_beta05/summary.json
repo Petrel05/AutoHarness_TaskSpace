@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v33",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_061_candidate_v33_full20_beta05/candidate_reflective_blueprint_v33_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 20,
+  "record_count": 20,
+  "mean_quality": 82.75,
+  "mean_quality_valid_judges": 82.75,
+  "valid_judge_count": 20,
+  "invalid_judge_count": 0,
+  "production_tokens": 78005,
+  "judge_tokens": 83634,
+  "direct_baseline_tokens": 78005,
+  "penalty_weight": 2.0,
+  "utility": 82.75,
+  "by_beta": {
+    "0.5": {
+      "case_count": 20,
+      "mean_quality": 82.75,
+      "mean_quality_valid_judges": 82.75,
+      "valid_judge_count": 20,
+      "invalid_judge_count": 0,
+      "production_tokens": 78005,
+      "judge_tokens": 83634,
+      "utility": 82.75
+    }
+  },
+  "best_record": {
+    "case_id": "script_016",
+    "beta": 0.5,
+    "overall_score": 93.0,
+    "production_tokens": 2361,
+    "script_preview": "# 标题\n村口的柜子\n\n# 具体主题\n智能快递柜进村，引发老人误解与年轻人的碰撞，最终通过一次具体的操作教学与互助，完成了代际和解。\n\n# 人物表\n- 李大爷：70岁，留守老人，独居，怕被时代抛弃，固执但心善。\n- 王小强：30岁，返乡创业青年，负责安装快递柜，急躁但热心。\n- 张婶：50岁，村干部，热心调解，是村里老少的纽带。\n\n# 故事大纲\n智能快递柜刚在村口安装，李大爷儿子寄的土特产被柜子“吞”了，他误以为是王小强搞鬼。王小强查记录证实包裹已取走，两人争执升级。张婶调解时调出监控，发现李大爷自己取走后又忘记。王小强主动上门教李大爷用手机看短信，李大爷学会后主动帮其他老人取件，关系破冰。\n\n# 分集剧情\n\n**第一段：引子/谜团出现**  \n村口新装的智能快递柜前，李大爷对着屏幕猛拍。“我的鸡蛋呢？明明显示已入库！”他额头冒汗，声音颤抖。王小强小跑过来，扫码查记录：“系统显示已取出，时间昨天下午三点。”李大爷跺脚：“我昨天没来！这破机器骗人！”他认定柜子有暗格，要求王小强赔偿。王小强翻出手机截图：“后台数据不会错。”两人僵持，引来村民围观。张婶拨开人群：“别吵，先去查监控。”\n\n*"
+  },
+  "issue_histogram": {
+    "minor": 32,
+    "major": 7,
+    "critical": 1
+  }
+}

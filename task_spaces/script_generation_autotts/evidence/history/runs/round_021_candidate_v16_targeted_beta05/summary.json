@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v16",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_021_candidate_v16_targeted_beta05/candidate_reflective_blueprint_v16_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 5,
+  "record_count": 5,
+  "mean_quality": 81.4,
+  "mean_quality_valid_judges": 81.4,
+  "valid_judge_count": 5,
+  "invalid_judge_count": 0,
+  "production_tokens": 19938,
+  "judge_tokens": 20232,
+  "direct_baseline_tokens": 19938,
+  "penalty_weight": 2.0,
+  "utility": 81.4,
+  "by_beta": {
+    "0.5": {
+      "case_count": 5,
+      "mean_quality": 81.4,
+      "mean_quality_valid_judges": 81.4,
+      "valid_judge_count": 5,
+      "invalid_judge_count": 0,
+      "production_tokens": 19938,
+      "judge_tokens": 20232,
+      "utility": 81.4
+    }
+  },
+  "best_record": {
+    "case_id": "script_006",
+    "beta": 0.5,
+    "overall_score": 88.0,
+    "production_tokens": 5318,
+    "script_preview": "标题：十年一驿\n\n具体主题：一封因战乱与误会滞留驿站十年的家信，让守驿人与寻信人在重逢中直面过往的选择与救赎，在原谅与告别中重拾对爱的信念。\n\n人物表：\n- 沈远：四十岁，驿站老驿卒，当年因孙少爷以家人性命相挟而扣下边关家信，十年间深陷愧疚却不敢面对。\n- 赵娘子：三十岁，十年寻夫的遗孀，沉默隐忍，坚信丈夫不会失约，却因孙少爷的谎言陷入绝望。\n- 老周：三十八岁，新来驿卒，生性正直好奇，发现那封陈年家信后，成为推动真相的关键。\n- 孙少爷：四十岁，已故知县之子，当年借父权逼迫沈远拦截书信，如今仍欲掩盖旧事，制造误会。\n\n故事大纲：十年前边关之战，赵娘子的丈夫在战死前托驿站寄出最后一封家信。沈远受孙少爷胁迫，以家人性命要挟扣下信件。近十年后，老周整理旧驿簿时重新发现这封泛黄的信。赵娘子登门寻信，沈远在隐瞒与坦白间挣扎。孙少爷故意放出谣言，让赵娘子误以为丈夫负心另娶。最终沈远公开说出真相，交出信与五枚铜钱，赵娘子含泪原谅，选择放下执念离开。\n\n分集剧情：\n场景一：午后驿站，老周搬开积灰的木箱，在最底层摸到油纸包裹的信封，上书“赵氏亲启”。他拆开，里面是家信和五枚边关铜钱，墨迹已淡。沈远推门"
+  },
+  "issue_histogram": {
+    "minor": 9,
+    "critical": 1
+  }
+}

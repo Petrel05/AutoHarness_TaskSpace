@@ -1,0 +1,44 @@
+{
+  "workflow_name": "search_review_v10",
+  "workflow_path": "workflows/history/search_review_v10__17e85036.py",
+  "workflow_snapshot": "runs/search_review_v10_real_panel5/search_review_v10_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 5,
+  "repeats": 1,
+  "record_count": 5,
+  "mean_quality": 83.2,
+  "mean_quality_valid_judges": 83.2,
+  "valid_judge_count": 5,
+  "invalid_judge_count": 0,
+  "production_tokens": 33851,
+  "judge_tokens": 19504,
+  "direct_baseline_tokens": 33851,
+  "penalty_weight": 2.0,
+  "utility": 83.2,
+  "by_beta": {
+    "0.5": {
+      "case_count": 5,
+      "mean_quality": 83.2,
+      "mean_quality_valid_judges": 83.2,
+      "valid_judge_count": 5,
+      "invalid_judge_count": 0,
+      "production_tokens": 33851,
+      "judge_tokens": 19504,
+      "utility": 83.2
+    }
+  },
+  "best_record": {
+    "case_id": "script_021",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 5514,
+    "script_preview": "## 标题\n《雨天照相馆》\n\n## 具体主题\n一个失业中年男子在雨天的神秘照相馆，看见平行时空成功的自己，试图复制对方人生却失败，最终发现那个自己羡慕的，正是他拥有的平凡幸福。\n\n## 人物表\n- 林辰：35岁，刚失业，自怨自艾\n- 苏晚：林辰妻子，疲惫却操心\n- 照相馆老板：约60岁，通透淡然\n\n## 故事大纲\n林辰在雨天偶然走进一家只雨天营业的照相馆，拍出的照片显示平行时空事业有成的自己。他沉迷模仿那个成功者，却忽略了身边妻子苏晚的关心，导致家庭矛盾激化。再次雨天进入照相馆，发现照片中那个成功男人，正羡慕地看着远方——那是林辰回家的路。\n\n## 分集剧情\n\n### 第一集：避雨奇遇\n\n林辰抱着纸箱站在街边屋檐下，雨越下越大。\n\n“又要换工作，你什么时候能定下来？”苏晚的电话挂断了。\n\n他抬头，看见一家老旧的照相馆亮着昏黄的灯。门上的木牌：“雨日营业”。\n\n推门进去，一个穿着旧衬衫的老头正擦拭相机：“第一位客人，今天第三场雨。”\n\n林辰被安排坐在蓝色幕布前。闪光灯亮起，他的手突然刺痛，照片从机箱滑出——照片里的自己穿着高级西装，坐在办公桌前，意气风发。\n\n“这是？”林辰声音发抖。\n\n"
+  },
+  "issue_histogram": {
+    "minor": 7,
+    "major": 1
+  }
+}

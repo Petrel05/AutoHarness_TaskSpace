@@ -1,0 +1,72 @@
+{
+  "workflow_name": "long30_v16_role_sections_final_reconcile",
+  "workflow_path": "workflows/long30_v16_role_sections_final_reconcile_workflow.py",
+  "workflow_snapshot": "runs/long30_v16_planning_reconcile_blizzard/workflow_snapshot.py",
+  "workflow_dependencies": [
+    {
+      "attribute": "_contract_engine",
+      "workflow_name": "long30_v17_planning_contract",
+      "source_path": "/Users/apple/Desktop/code/summer2026/ScripTTS_auto/workflows/long30_v17_contract_workflow.py",
+      "snapshot_path": "runs/long30_v16_planning_reconcile_blizzard/workflow_dependencies/contract_engine__long30_v17_contract_workflow.py"
+    }
+  ],
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v16_planning_reconcile_blizzard/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 80.0,
+  "mean_quality_valid_judges": 80.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 245345,
+  "judge_tokens": 17651,
+  "records_path": "runs/long30_v16_planning_reconcile_blizzard/records.jsonl",
+  "judge_results_path": "runs/long30_v16_planning_reconcile_blizzard/judge_results.json",
+  "scripts_path": "runs/long30_v16_planning_reconcile_blizzard/scripts",
+  "llm_checkpoint_path": "runs/long30_v16_planning_reconcile_blizzard/llm_checkpoint.jsonl",
+  "stage_events_path": "runs/long30_v16_planning_reconcile_blizzard/stage_events.jsonl",
+  "stage_outputs_path": "runs/long30_v16_planning_reconcile_blizzard/stage_outputs",
+  "live_monitor_path": "runs/long30_v16_planning_reconcile_blizzard/live.html",
+  "review_index_path": "runs/long30_v16_planning_reconcile_blizzard/review_index.html",
+  "review_index_markdown_path": "runs/long30_v16_planning_reconcile_blizzard/review_index.md",
+  "diagnostics_path": "runs/long30_v16_planning_reconcile_blizzard/diagnostics.html",
+  "diagnostics_markdown_path": "runs/long30_v16_planning_reconcile_blizzard/diagnostics.md",
+  "diagnostics_json_path": "runs/long30_v16_planning_reconcile_blizzard/diagnostics.json",
+  "batch_reviews_path": "runs/long30_v16_planning_reconcile_blizzard/batch_reviews",
+  "reflection_path": "runs/long30_v16_planning_reconcile_blizzard/reflection.md",
+  "reflection_template_path": "runs/long30_v16_planning_reconcile_blizzard/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 80.0,
+      "mean_quality_valid_judges": 80.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 245345,
+      "judge_tokens": 17651,
+      "utility": 80.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 80.0,
+    "production_tokens": 245345,
+    "script_preview": "标题：冰封三十日\n\n具体主题：城市暴雪末日下，陌生人在信任崩溃与资源枯竭中重建秩序与人性边界\n\n人物表：\n- 林远：前退伍军人，公寓楼自发组织的安全员；32岁，冷静果断，有野外生存技能但缺乏社群信任经验；关系/轨迹：从独善其身到被迫承担领导责任，最终理解秩序需要牺牲 与苏晚有理念冲突；与赵大爷结成忘年交；对陈曦有保护欲\n- 苏晚：社区诊所护士，临时医疗站负责人；28岁，理性温和，坚持医疗伦理与公平分配；关系/轨迹：从理想主义分配者到被迫做出取舍，在资源短缺中保持人性底线 与林远在权力分配上多次冲突；照顾赵大爷的慢性病；与外卖员周磊有信息交换\n- 赵德厚：退休老工程师，精通社区管网和旧设备；65岁，固执但经验丰富，掌握供暖系统知识；关系/轨迹：从被忽视的老人变成技术核心，为重启应急发电牺牲自己 与林远形成师徒情谊；儿子赵鹏在background_anchors；指导过物业小张\n- 周磊：外卖员，熟悉城市街巷与黑市信息；24岁，机灵圆滑，初期靠信息差获利；关系/轨迹：从投机者转变为运送关键物资的冒险者，最后为救孩子牺牲 多次为苏晚带回药品；与陈曦有姐弟般的互动；与小区保安李强有交易网\n- "
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 2
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

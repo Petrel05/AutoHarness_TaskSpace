@@ -1,0 +1,228 @@
+[
+  {
+    "case_id": "script_002",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v21",
+    "script_path": "runs/round_032_candidate_v21_targeted_lowcases_beta05/scripts/script_002_beta_0p5.md",
+    "overall_score": 83.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1703,
+      "completion_tokens": 2591,
+      "total_tokens": 4294
+    },
+    "judge": {
+      "overall_score": 83.0,
+      "dimension_scores": {
+        "task_following": 70.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": false,
+        "required_elements_ok": true,
+        "notes": "汉字约726字，未达到800-1200字要求，需扩展。"
+      },
+      "strengths": [
+        "反转铺垫充分，李老师按遥控器细节提前暗示，意外且合理。",
+        "结构完整，分集剧情脉络清晰，起承转合紧凑。",
+        "对白有张力，如张明崩溃自白，画面感强适合拍摄。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "整体长度",
+          "description": "全文字数约726汉字，未达到800-1200硬约束，影响任务遵循。",
+          "suggestion": "扩展分集剧情细节，如增加环境描写或心理活动，补足100字以上。"
+        }
+      ],
+      "revision_advice": [
+        "在第3集冲突中增加学生们的反应细节，丰富场面层次。",
+        "适当补充张明作弊前的内心挣扎，强化人物转变弧线。",
+        "结尾可稍作延伸，如李老师与张明的简短对话，深化主题。"
+      ],
+      "scoring_rationale": "任务遵循较好但字数不足，核心情节逻辑通顺，反转有铺垫，人物转变清晰，结构完整。主要扣分在长度硬约束未满足，建议补充细节后可达优秀初稿标准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 83,\n  \"dimension_scores\": {\n    \"task_following\": 70,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"汉字约726字，未达到800-1200字要求，需扩展。\"\n  },\n  \"strengths\": [\n    \"反转铺垫充分，李老师按遥控器细节提前暗示，意外且合理。\",\n    \"结构完整，分集剧情脉络清晰，起承转合紧凑。\",\n    \"对白有张力，如张明崩溃自白，画面感强适合拍摄。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"整体长度\",\n      \"description\": \"全文字数约726汉字，未达到800-1200硬约束，影响任务遵循。\",\n      \"suggestion\": \"扩展分集剧情细节，如增加环境描写或心理活动，补足100字以上。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在第3集冲突中增加学生们的反应细节，丰富场面层次。\",\n    \"适当补充张明作弊前的内心挣扎，强化人物转变弧线。\",\n    \"结尾可稍作延伸，如李老师与张明的简短对话，深化主题。\"\n  ],\n  \"scoring_rationale\": \"任务遵循较好但字数不足，核心情节逻辑通顺，反转有铺垫，人物转变清晰，结构完整。主要扣分在长度硬约束未满足，建议补充细节后可达优秀初稿标准。\"\n}"
+  },
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v21",
+    "script_path": "runs/round_032_candidate_v21_targeted_lowcases_beta05/scripts/script_009_beta_0p5.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1724,
+      "completion_tokens": 2100,
+      "total_tokens": 3824
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约800，接近下限但满足；人物、元素、结构均完整。"
+      },
+      "strengths": [
+        "对白幽默生动，冲突层层递进，节奏紧凑。",
+        "反转前有死机和管理员介入的铺垫，逻辑合理。",
+        "三人性格鲜明，技术、道德、学术标签化但有辨识度。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "人物背景",
+          "description": "动机明确但背景单薄，缺乏深层情感驱动。",
+          "suggestion": "可简提林宇的学业压力或周明的过往经历，增加共鸣。"
+        },
+        {
+          "severity": "minor",
+          "location": "反转高潮",
+          "description": "故障取消的转折略显平直，惊喜感不足。",
+          "suggestion": "提前在对话中暗示系统测试，或让管理员态度变化更微妙。"
+        }
+      ],
+      "revision_advice": [
+        "在人物介绍中补充一句背景设定，强化行为动机。",
+        "于第二或第三集埋伏笔暗示系统不稳，深化反转铺垫。",
+        "增加一处夸张的肢体喜剧，提升画面可拍性。"
+      ],
+      "scoring_rationale": "任务硬约束完全满足，因果链清晰，主题现实且积极。对白幽默，节奏紧凑，反转有基础铺垫。人物和转折深度稍欠，但整体是合格的校园喜剧初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约800，接近下限但满足；人物、元素、结构均完整。\"\n  },\n  \"strengths\": [\n    \"对白幽默生动，冲突层层递进，节奏紧凑。\",\n    \"反转前有死机和管理员介入的铺垫，逻辑合理。\",\n    \"三人性格鲜明，技术、道德、学术标签化但有辨识度。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物背景\",\n      \"description\": \"动机明确但背景单薄，缺乏深层情感驱动。\",\n      \"suggestion\": \"可简提林宇的学业压力或周明的过往经历，增加共鸣。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"反转高潮\",\n      \"description\": \"故障取消的转折略显平直，惊喜感不足。\",\n      \"suggestion\": \"提前在对话中暗示系统测试，或让管理员态度变化更微妙。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在人物介绍中补充一句背景设定，强化行为动机。\",\n    \"于第二或第三集埋伏笔暗示系统不稳，深化反转铺垫。\",\n    \"增加一处夸张的肢体喜剧，提升画面可拍性。\"\n  ],\n  \"scoring_rationale\": \"任务硬约束完全满足，因果链清晰，主题现实且积极。对白幽默，节奏紧凑，反转有基础铺垫。人物和转折深度稍欠，但整体是合格的校园喜剧初稿。\"\n}"
+  },
+  {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v21",
+    "script_path": "runs/round_032_candidate_v21_targeted_lowcases_beta05/scripts/script_017_beta_0p5.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1940,
+      "completion_tokens": 3582,
+      "total_tokens": 5522
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 72.0,
+        "theme_depth": 85.0,
+        "character_depth": 83.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束满足，但循环触发原因（管理员删除与小林碰线）前后不一致。"
+      },
+      "strengths": [
+        "主题明确，通过时间循环喜剧探讨拖延与完美主义，成长线自然。",
+        "分集结构清晰，循环失败设计多样，喜剧冲突逐步升级，转折合理。",
+        "对话生动接地气，场景细节具体，“手卡”道具贯穿，可拍性强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第一集与第四集/第六集",
+          "description": "第一集循环触发因“管理员删除”文件，第六集解释是小林碰线导致，但管理员提示未说明，逻辑前后不一致。",
+          "suggestion": "可补充管理员删除为误报，或统一为文件损坏触发循环，避免矛盾。"
+        },
+        {
+          "severity": "minor",
+          "location": "第二、三集",
+          "description": "部分循环失败原因较随意（如模板库清空、投影仪要求），铺垫不足，削弱真实感。",
+          "suggestion": "可增加细节让技术问题更合理，如预装系统自动还原模板路径等。"
+        }
+      ],
+      "revision_advice": [
+        "明确时间循环触发机制，统一“管理员删除”与“小林碰线”的解释，增强逻辑连贯。",
+        "丰富循环失败的细节，增加铺垫和合理性，减少随机感，使喜剧源于性格而非巧合。",
+        "可在早期循环暗示手卡的存在，使最终的成长转变更具铺垫。"
+      ],
+      "scoring_rationale": "剧本结构完整，主题鲜明，人物成长清晰，喜剧节奏良好；但循环起因逻辑矛盾，部分失败设定随意，影响因果合理性。总体质量良好，达84分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 72,\n    \"theme_depth\": 85,\n    \"character_depth\": 83,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束满足，但循环触发原因（管理员删除与小林碰线）前后不一致。\"\n  },\n  \"strengths\": [\n    \"主题明确，通过时间循环喜剧探讨拖延与完美主义，成长线自然。\",\n    \"分集结构清晰，循环失败设计多样，喜剧冲突逐步升级，转折合理。\",\n    \"对话生动接地气，场景细节具体，“手卡”道具贯穿，可拍性强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第一集与第四集/第六集\",\n      \"description\": \"第一集循环触发因“管理员删除”文件，第六集解释是小林碰线导致，但管理员提示未说明，逻辑前后不一致。\",\n      \"suggestion\": \"可补充管理员删除为误报，或统一为文件损坏触发循环，避免矛盾。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二、三集\",\n      \"description\": \"部分循环失败原因较随意（如模板库清空、投影仪要求），铺垫不足，削弱真实感。\",\n      \"suggestion\": \"可增加细节让技术问题更合理，如预装系统自动还原模板路径等。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"明确时间循环触发机制，统一“管理员删除”与“小林碰线”的解释，增强逻辑连贯。\",\n    \"丰富循环失败的细节，增加铺垫和合理性，减少随机感，使喜剧源于性格而非巧合。\",\n    \"可在早期循环暗示手卡的存在，使最终的成长转变更具铺垫。\"\n  ],\n  \"scoring_rationale\": \"剧本结构完整，主题鲜明，人物成长清晰，喜剧节奏良好；但循环起因逻辑矛盾，部分失败设定随意，影响因果合理性。总体质量良好，达84分。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v21",
+    "script_path": "runs/round_032_candidate_v21_targeted_lowcases_beta05/scripts/script_020_beta_0p5.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1891,
+      "completion_tokens": 7667,
+      "total_tokens": 9558
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 100.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 82.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束完全满足，人物数1-3，元素齐全，开放式结局。"
+      },
+      "strengths": [
+        "主题聚焦记忆与幸福的代价，哲思层次清晰，通过药物交易隐喻现实困境。",
+        "人物动机和冲突层层递进，从依赖到挣扎，陈博士的自我牺牲强化代价警示。",
+        "开放式结局处理巧妙，用镜头而非台词留白，悬念合理且余味悠长。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "整体设定",
+          "description": "用记忆交换美梦的创意较常见，原创性略显不足，有《盗梦空间》等作品的影子。",
+          "suggestion": "可增加药物来源或机制的反转，例如记忆并非消失而是转移，增强新鲜感。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表与分集剧情",
+          "description": "女友小敏和递药朋友作为配角过于工具化，缺乏独立动机，削弱情感张力。",
+          "suggestion": "为小敏增加一两个细节或对白，体现她对林远变化的观察与痛苦，使分手更有力。"
+        }
+      ],
+      "revision_advice": [
+        "强化记忆偷窃机制的独特性，避免与经典记忆题材作品雷同。",
+        "深化配角刻画，让女友或朋友的行动推动主线，而非仅仅反映主角处境。",
+        "部分对白稍显直白，可增加潜台词，例如陈博士的微笑可更具悲凉感。"
+      ],
+      "scoring_rationale": "完全遵循任务要求，硬约束全部满足。情节因果流畅，哲理主题贯穿始终，人物变化真实可信，转折铺垫充足，结构工整。开放式结局恰当。主要弱点在于设定新颖度一般，配角稍显单薄，对白偶有直白。整体为良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 100,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 82,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束完全满足，人物数1-3，元素齐全，开放式结局。\"\n  },\n  \"strengths\": [\n    \"主题聚焦记忆与幸福的代价，哲思层次清晰，通过药物交易隐喻现实困境。\",\n    \"人物动机和冲突层层递进，从依赖到挣扎，陈博士的自我牺牲强化代价警示。\",\n    \"开放式结局处理巧妙，用镜头而非台词留白，悬念合理且余味悠长。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体设定\",\n      \"description\": \"用记忆交换美梦的创意较常见，原创性略显不足，有《盗梦空间》等作品的影子。\",\n      \"suggestion\": \"可增加药物来源或机制的反转，例如记忆并非消失而是转移，增强新鲜感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表与分集剧情\",\n      \"description\": \"女友小敏和递药朋友作为配角过于工具化，缺乏独立动机，削弱情感张力。\",\n      \"suggestion\": \"为小敏增加一两个细节或对白，体现她对林远变化的观察与痛苦，使分手更有力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化记忆偷窃机制的独特性，避免与经典记忆题材作品雷同。\",\n    \"深化配角刻画，让女友或朋友的行动推动主线，而非仅仅反映主角处境。\",\n    \"部分对白稍显直白，可增加潜台词，例如陈博士的微笑可更具悲凉感。\"\n  ],\n  \"scoring_rationale\": \"完全遵循任务要求，硬约束全部满足。情节因果流畅，哲理主题贯穿始终，人物变化真实可信，转折铺垫充足，结构工整。开放式结局恰当。主要弱点在于设定新颖度一般，配角稍显单薄，对白偶有直白。整体为良好初稿。\"\n}"
+  }
+]

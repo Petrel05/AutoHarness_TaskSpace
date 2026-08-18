@@ -1,0 +1,45 @@
+{
+  "workflow_name": "search_real_v9",
+  "workflow_path": "workflows/search_workflow.py",
+  "workflow_snapshot": "runs/search_real_v9_real_panel5/search_real_v9_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 5,
+  "repeats": 1,
+  "record_count": 5,
+  "mean_quality": 47.6,
+  "mean_quality_valid_judges": 79.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 2,
+  "production_tokens": 46361,
+  "judge_tokens": 18003,
+  "direct_baseline_tokens": 46361,
+  "penalty_weight": 2.0,
+  "utility": 47.6,
+  "by_beta": {
+    "0.5": {
+      "case_count": 5,
+      "mean_quality": 47.6,
+      "mean_quality_valid_judges": 79.33333333333333,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 2,
+      "production_tokens": 46361,
+      "judge_tokens": 18003,
+      "utility": 47.6
+    }
+  },
+  "best_record": {
+    "case_id": "script_021",
+    "beta": 0.5,
+    "overall_score": 84.0,
+    "production_tokens": 11684,
+    "script_preview": "标题：《雨天的平行世界》\n\n具体主题：一个失意的年轻人，在雨天的神秘照相馆里，看见了平行时空里成功的自己，最终学会接受现实的不完美。\n\n人物表：\n林越——26岁，连续三次求职失败，躲在旧书房的小职员，穿着妈妈手缝的衬衫，袖口有朵蓝绣花\n老陈——照相馆老板，四十岁，眼神空洞，妻女离开三年，独自守护“时光缝隙”规则\n\n故事大纲：\n雨天，求职失败的林越躲进一家神秘的照相馆。老板老陈告诉他，这里能拍出平行时空的自己——一个人一生只能用一次，照片一天后消失。林越拍下后，看到照片里西装革履、意气风发的自己，激动得想用照片去换工作。老陈却劝他别沉迷，讲起自己曾用照片去找妻女，发现她们在另一个时空依然幸福，他选择放手。林越最终被触动，收起照片离开，平静面对当下的平凡。\n\n分集剧情：\n【第一场】\n大雨滂沱的傍晚，林越抱着文件袋冲进老城区的窄巷。他第三次面试失败，简历被面试官当场退回，妈妈发来消息问“平安到家没”，他不敢回——怕说“没有”让她担心，更怕说“有多好”会露馅。巷子尽头有家照相馆，门口木牌写着“雨天营业”。门里光线昏黄，穿旧衬衫的老陈靠在柜台上，盯着墙上挂满的老照片——其中一张，是裙角飘扬的女人"
+  },
+  "issue_histogram": {
+    "minor": 4,
+    "critical": 2,
+    "major": 1
+  }
+}

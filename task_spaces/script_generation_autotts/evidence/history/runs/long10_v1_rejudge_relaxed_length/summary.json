@@ -1,0 +1,15 @@
+{
+  "source_records": "runs/long10_v1_real_panel3/records.jsonl",
+  "record_count": 3,
+  "judged_record_count": 3,
+  "new_judge_count": 3,
+  "resumed_judge_count": 0,
+  "mean_quality": 85.66666666666667,
+  "mean_quality_valid_judges": 85.66666666666667,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 36717,
+  "judge_tokens": 13660,
+  "records_path": "runs/long10_v1_rejudge_relaxed_length/records.jsonl",
+  "judge_results_path": "runs/long10_v1_rejudge_relaxed_length/judge_results.json"
+}

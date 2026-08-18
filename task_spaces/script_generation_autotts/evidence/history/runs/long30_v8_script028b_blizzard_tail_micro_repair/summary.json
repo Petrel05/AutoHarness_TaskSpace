@@ -1,0 +1,55 @@
+{
+  "workflow_name": "long30_v8_tail_micro_repair_anchor_timeline",
+  "workflow_path": "workflows/long30_v8_tail_micro_repair_workflow.py",
+  "workflow_snapshot": "runs/long30_v8_script028b_blizzard_tail_micro_repair/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v8_script028b_blizzard_tail_micro_repair/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028b_30ep_blizzard_city"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 82.0,
+  "mean_quality_valid_judges": 82.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 318148,
+  "judge_tokens": 44644,
+  "records_path": "runs/long30_v8_script028b_blizzard_tail_micro_repair/records.jsonl",
+  "judge_results_path": "runs/long30_v8_script028b_blizzard_tail_micro_repair/judge_results.json",
+  "scripts_path": "runs/long30_v8_script028b_blizzard_tail_micro_repair/scripts",
+  "llm_checkpoint_path": "runs/long30_v8_script028b_blizzard_tail_micro_repair/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v8_script028b_blizzard_tail_micro_repair/reflection.md",
+  "reflection_template_path": "runs/long30_v8_script028b_blizzard_tail_micro_repair/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 82.0,
+      "mean_quality_valid_judges": 82.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 318148,
+      "judge_tokens": 44644,
+      "utility": 82.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "overall_score": 82.0,
+    "production_tokens": 318148,
+    "script_preview": "# 标题\n\n《冰封三十日》\n\n# 具体主题\n\n一场持续五周的超级暴雪让北方某城市陷入全面瘫痪——电力中断、水管冻结、供暖失效、通信断绝、道路封锁，城市基础设施在暴雪侵袭下逐层崩溃。物资从紧缺到耗尽的速度超出所有人预期，被困在老旧小区内的七名幸存者不仅要对抗零下三十度的极寒和不断加深的积雪，还要在资源枯竭的逼迫下重建社区秩序。当城市外壳层层剥落，人与人之间被日常生活掩盖的裂痕全部暴露：是按劳分配还是按需救助？是最大效率保全多数还是守护每一人的生命尊严？是等待政府救援还是主动冒险转移？本剧追踪这座普通居民楼从暴雪降临到最终获救的四十天历程，每一集都有明确的环境压力变化——温度骤降、积雪加厚、楼体裂缝扩大、燃料耗尽——资源或规则冲突迫使人物做出生死选择，而每一选择都带来不可逆的信息增量与后果。三十集压力层层递进，从个体求生到群体协作，从猜疑对立到信任重建，从被动等待到主动寻找出路，最终在冰封城市中完成一场关于责任、牺牲与救赎的考验。\n\n# 人物表\n\n## 实际出场人物\n\n**陈默，48岁，组织者，前物业经理**\n\n- 身份关系：与方磊曾是同事，与王建国是老相识，领导临时自治委员会\n- 外在目"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 2
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

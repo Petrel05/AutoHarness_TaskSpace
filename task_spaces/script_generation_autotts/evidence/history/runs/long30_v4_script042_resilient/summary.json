@@ -1,0 +1,54 @@
+{
+  "workflow_name": "long30_v4_resilient_obligation_ledger",
+  "workflow_path": "workflows/long30_v4_resilient_workflow.py",
+  "workflow_snapshot": "runs/long30_v4_script042_resilient/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_fengxuekezhan.jsonl",
+  "prompt_snapshot": "runs/long30_v4_script042_resilient/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_042_30ep"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 91.0,
+  "mean_quality_valid_judges": 91.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 238336,
+  "judge_tokens": 39318,
+  "records_path": "runs/long30_v4_script042_resilient/records.jsonl",
+  "judge_results_path": "runs/long30_v4_script042_resilient/judge_results.json",
+  "scripts_path": "runs/long30_v4_script042_resilient/scripts",
+  "llm_checkpoint_path": "runs/long30_v4_script042_resilient/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v4_script042_resilient/reflection.md",
+  "reflection_template_path": "runs/long30_v4_script042_resilient/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 91.0,
+      "mean_quality_valid_judges": 91.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 238336,
+      "judge_tokens": 39318,
+      "utility": 91.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_042_30ep",
+    "beta": 0.5,
+    "overall_score": 91.0,
+    "production_tokens": 238336,
+    "script_preview": "# 标题\n\n风雪驿路·信藏因果\n\n# 具体主题\n\n风雪封路，六人困守一座古代客栈。一封压在桌脚的信，笔迹直指沈默是失踪信使的加害者。赵寒舟奉命追查，却发现笔迹背后藏着三重模仿、一段旧案、一个被遗忘的身份。风雪阻断的不只是路，还有当年军饷流向、兄弟背叛、遗孤身世。当账本、药方、字帖、结案陈词逐一拼合，压在桌脚的不再是一封家书，而是“职责与私情”的拷问——有人选择私情，有人选择职责，有人选择背负旧债，有人选择不遗忘。\n\n# 人物表\n\n**赵寒舟**，男，30岁，寻踪司密使。外在任务是带回失踪信使傅云骢，不论生死；内在驱动力是愧对八年前与自己并肩却失联的兄弟，恐惧组织内另有黑手操控当年劫案。表面冷硬规矩，实则对真相与友情有执拗信任。初入客栈仅凭笔迹和信物就认定沈默是叛徒替身——他太需要找到一个答案，哪怕答案是错的人。转折起点在第11-12集采药途中，他目睹沈默对毒蛇咬伤野生药草的辨认本能，那不该是代笔者该懂的东西。第16集他选择不押送沈默，留在客栈彻查；第22集以性命担保陈词不被销毁；第30集拒绝押送，主动请缨追查齐方成余党。转变轨迹：从追捕者到证人，从服从命令到追问公道。\n\n**沈默**，"
+  },
+  "issue_histogram": {
+    "minor": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

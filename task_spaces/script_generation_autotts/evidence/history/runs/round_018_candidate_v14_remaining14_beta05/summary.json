@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v14",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_018_candidate_v14_remaining14_beta05/candidate_reflective_blueprint_v14_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 14,
+  "record_count": 14,
+  "mean_quality": 81.85714285714286,
+  "mean_quality_valid_judges": 81.85714285714286,
+  "valid_judge_count": 14,
+  "invalid_judge_count": 0,
+  "production_tokens": 54725,
+  "judge_tokens": 65620,
+  "direct_baseline_tokens": 54725,
+  "penalty_weight": 2.0,
+  "utility": 81.85714285714286,
+  "by_beta": {
+    "0.5": {
+      "case_count": 14,
+      "mean_quality": 81.85714285714286,
+      "mean_quality_valid_judges": 81.85714285714286,
+      "valid_judge_count": 14,
+      "invalid_judge_count": 0,
+      "production_tokens": 54725,
+      "judge_tokens": 65620,
+      "utility": 81.85714285714286
+    }
+  },
+  "best_record": {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "overall_score": 90.0,
+    "production_tokens": 4512,
+    "script_preview": "标题：旧手机里的时光\n\n具体主题：一部被尘封的旧手机，藏着母亲留给女儿的遗言，却因父亲的恐惧而成了父女争吵的导火索。揭开隐藏记忆的过程，让代际误解在温暖拥抱中消融。\n\n人物表：\n\n1. 林悦（16岁，女儿）：性格倔强，思念母亲，渴望父亲直面过去。动机：想要了解母亲最后的话。\n2. 林建国（45岁，父亲）：沉默寡言，因丧妻之痛不敢触碰回忆，认为关闭过去才是保护女儿。动机：逃避悲伤，维持现状。\n3. 王秀兰（70岁，外婆）：知晓内情，温和睿智，希望父女和解。动机：帮孩子走出阴霾。\n\n故事大纲：林悦无意发现父亲锁在抽屉里的旧手机，要求查看被拒，两人爆发争执。外婆告知林悦，母亲临终前曾给女儿录了18岁生日祝福，但父亲三年未敢听。林悦偷出手机想自己打开，因不知密码失败，父亲发现后崩溃坦白自己的恐惧。最终女儿用自己的生日试出密码，两人共同聆听母亲的语音，父女相拥和解。\n\n分集剧情：\n\n1. 引子：争吵\n   （林家客厅，傍晚。林悦翻找抽屉找充电器，发现一个上锁的抽屉，用发卡撬开，里面躺着一部旧手机。她认出是母亲生前用的那个。）\n   林悦（激动地举起手机）：“爸！这是妈妈的手机吧？里面一定有她的照"
+  },
+  "issue_histogram": {
+    "minor": 25,
+    "major": 5
+  }
+}

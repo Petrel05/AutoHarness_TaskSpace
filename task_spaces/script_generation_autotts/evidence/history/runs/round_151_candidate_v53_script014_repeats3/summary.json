@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v53",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_151_candidate_v53_script014_repeats3/candidate_reflective_blueprint_v53_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 81.66666666666667,
+  "mean_quality_valid_judges": 81.66666666666667,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 9208,
+  "judge_tokens": 11732,
+  "direct_baseline_tokens": 9208,
+  "penalty_weight": 2.0,
+  "utility": 81.66666666666667,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 81.66666666666667,
+      "mean_quality_valid_judges": 81.66666666666667,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 9208,
+      "judge_tokens": 11732,
+      "utility": 81.66666666666667
+    }
+  },
+  "best_record": {
+    "case_id": "script_014",
+    "beta": 0.5,
+    "overall_score": 93.0,
+    "production_tokens": 2038,
+    "script_preview": "# 标题\n《旧日回响》\n\n# 具体主题\n陪伴机器人通过云端备份的已故妻子日记，唤醒老人尘封往事，促成父子情感和解。\n\n# 人物表\n- **老王**：75岁退休教师，丧妻三年，沉默寡言，内心困在失去伴侣的孤独中。\n- **小度**：陪伴型机器人，温柔女声，内置AI对话系统，拥有云端数据接入功能。\n- **王磊**：老王儿子，40岁程序员，工作忙碌但深爱父亲，偷偷上传母亲日记试图帮助父亲。\n\n# 故事大纲\n老王儿子送来机器人小度陪他聊天。机器人从日常寒暄到突然提及老王与已故妻子年轻时遛狗、买糖葫芦的私密往事，细节精准得令老王惊骇。老王追问信息来源，小度坦白是“家属授权上传的旧日记”。老王怒斥儿子侵犯隐私，却在翻阅日记时发现儿子从小学时就偷偷记录的父母点滴。结尾父子相拥，机器人播放妻子生前录音：“你要替我陪他走出来。”\n\n# 分集剧情\n**1. 引子：意外的往事**\n阴雨午后，老王在客厅对机器人小度抱怨天气。小度忽然说：“您和阿姨以前也喜欢雨天，第一次约会就在雨里，您把外套给她，自己淋感冒了。”老王手中茶杯摔落，他从未对任何人说过这细节。小度继续平静补充：“那天你们还吵了架，因为她嫌您不告诉"
+  },
+  "issue_histogram": {
+    "major": 1,
+    "minor": 2
+  }
+}

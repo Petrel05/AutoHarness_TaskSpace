@@ -1,0 +1,46 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v4",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_001_candidate_v4_smoke3_real/candidate_reflective_blueprint_v4_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5,
+    1.0
+  ],
+  "case_count": 3,
+  "record_count": 6,
+  "mean_quality": 83.33333333333333,
+  "production_tokens": 55163,
+  "judge_tokens": 22911,
+  "direct_baseline_tokens": 55163,
+  "penalty_weight": 2.0,
+  "utility": 83.33333333333333,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 86.66666666666667,
+      "production_tokens": 19392,
+      "judge_tokens": 11737,
+      "utility": 86.66666666666667
+    },
+    "1.0": {
+      "case_count": 3,
+      "mean_quality": 80.0,
+      "production_tokens": 35771,
+      "judge_tokens": 11174,
+      "utility": 80.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 92.0,
+    "production_tokens": 5390,
+    "script_preview": "标题：《午夜订单》\n\n**具体主题**：午夜零点便利店自动生成匿名订单，收货地址指向三年前已废弃的民居。夜班店员报警后，警方发现下单号码来自已故者的手机。真相揭开：失智老人每晚为三年前因救火牺牲的儿子“点餐”，陷入焦虑的店员与警察联手用善意谎言守护老人的精神寄托。订单谜团的核心是老人误用儿子生前绑定自动续订的手机账户，系统每日自动下单，而老人完全遗忘儿子已故的事实。\n\n**人物表**：\n- 林晓（24岁，便利店夜班店员）：善良细心，因同情老人主动伪造订单，用假小票替代真订单。\n- 老人（78岁，退休教师）：患阿尔茨海默症，坚信儿子活着，每晚零点到店取“儿子的夜宵”。\n- 李警官（30岁，女，便衣警察）：起初怀疑有人用便利店系统犯罪，调查后感动于父爱，主动配合圆谎。\n\n**故事大纲**：\n老人误用儿子生前手机App，因账户绑定自动续订功能，每天零点自动下单同一套餐（烤鸡腿饭+海带汤），收货地址是儿子旧居（已空置三年）。林晓察觉异常连续七天报警，李警官调查发现下单号码已停机，收货屋主三年前因救火牺牲。老人深夜到店取餐时，林晓认出他曾对着儿子消防员照片发呆。李警官检索确认牺牲者身份，林晓发现"
+  },
+  "issue_histogram": {
+    "minor": 10,
+    "critical": 2,
+    "major": 3
+  }
+}

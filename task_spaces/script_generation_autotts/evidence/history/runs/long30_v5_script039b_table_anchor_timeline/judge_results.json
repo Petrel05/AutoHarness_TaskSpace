@@ -1,0 +1,61 @@
+[
+  {
+    "case_id": "script_039b_30ep_table_30years",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v5_offstage_anchor_timeline",
+    "script_path": "runs/long30_v5_script039b_table_anchor_timeline/scripts/script_039b_30ep_table_30years_beta_0p5_sample_01.md",
+    "overall_score": 92.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 43396,
+      "completion_tokens": 1487,
+      "total_tokens": 44883
+    },
+    "judge": {
+      "overall_score": 92.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 88.0,
+        "theme_depth": 94.0,
+        "character_depth": 92.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 92.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "检测集数32为统计波动，实际30集完整闭合，核心元素全部呈现。"
+      },
+      "strengths": [
+        "以餐桌上的蜡痕、菜刀、录音带等细小物件串联三十年家庭秘密，隐喻精准且充满画面感。",
+        "人物转变弧线扎实，父亲从独裁到锯桌腿、母亲从隐忍到录音自白，层次丰富可信。",
+        "通过三代人不同视角逼近真相，代际误解与和解的自然推进避免了说教，情感冲击力强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第22集户口本真相反转",
+          "description": "陈明慧自揭办理低保的动机，虽巧妙但前文铺垫略少，易让观众感觉过于巧合。",
+          "suggestion": "可在前几集陈明慧回忆中增加她对‘低保证明’的零星焦虑，使反转更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "第15集赵晓雯调查餐桌来源",
+          "description": "赵晓雯偶然发现家具厂历史并直连家族债务，逻辑稍显跳脱，巧合感明显。",
+          "suggestion": "可提前暗示赵晓雯的职业敏感或对旧家具的兴趣，增强发现过程的合理性。"
+        }
+      ],
+      "revision_advice": [
+        "强化关键反转（如户口本真相）的前期预埋，可增加人物对‘低保’话题的闪避或暗示。",
+        "第15集赵晓雯的发现线可更早铺垫，比如通过她设计工作中的复古元素引出好奇心。",
+        "部分集数（如第3、6集）情感浓度高但时间跳跃大，可微调过渡以保持情感连续性。"
+      ],
+      "scoring_rationale": "剧本以餐桌承载三十年家族秘密，细节丰沛，人物立体，主题深刻。任务遵循良好，因果逻辑严密。少数转折的铺垫可强化，但整体完成度极高，属优秀初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 92,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 88,\n    \"theme_depth\": 94,\n    \"character_depth\": 92,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 92,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"检测集数32为统计波动，实际30集完整闭合，核心元素全部呈现。\"\n  },\n  \"strengths\": [\n    \"以餐桌上的蜡痕、菜刀、录音带等细小物件串联三十年家庭秘密，隐喻精准且充满画面感。\",\n    \"人物转变弧线扎实，父亲从独裁到锯桌腿、母亲从隐忍到录音自白，层次丰富可信。\",\n    \"通过三代人不同视角逼近真相，代际误解与和解的自然推进避免了说教，情感冲击力强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第22集户口本真相反转\",\n      \"description\": \"陈明慧自揭办理低保的动机，虽巧妙但前文铺垫略少，易让观众感觉过于巧合。\",\n      \"suggestion\": \"可在前几集陈明慧回忆中增加她对‘低保证明’的零星焦虑，使反转更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第15集赵晓雯调查餐桌来源\",\n      \"description\": \"赵晓雯偶然发现家具厂历史并直连家族债务，逻辑稍显跳脱，巧合感明显。\",\n      \"suggestion\": \"可提前暗示赵晓雯的职业敏感或对旧家具的兴趣，增强发现过程的合理性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化关键反转（如户口本真相）的前期预埋，可增加人物对‘低保’话题的闪避或暗示。\",\n    \"第15集赵晓雯的发现线可更早铺垫，比如通过她设计工作中的复古元素引出好奇心。\",\n    \"部分集数（如第3、6集）情感浓度高但时间跳跃大，可微调过渡以保持情感连续性。\"\n  ],\n  \"scoring_rationale\": \"剧本以餐桌承载三十年家族秘密，细节丰沛，人物立体，主题深刻。任务遵循良好，因果逻辑严密。少数转折的铺垫可强化，但整体完成度极高，属优秀初稿。\"\n}"
+  }
+]

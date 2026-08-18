@@ -1,0 +1,57 @@
+{
+  "workflow_name": "long30_v4_resilient_obligation_ledger",
+  "workflow_path": "workflows/long30_v4_resilient_workflow.py",
+  "workflow_snapshot": "runs/long30_v4_panel_cross_type/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_cross_type_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v4_panel_cross_type/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_028_30ep",
+    "script_039_30ep",
+    "script_040_30ep"
+  ],
+  "case_count": 3,
+  "repeats": 1,
+  "record_count": 2,
+  "mean_quality": 71.5,
+  "mean_quality_valid_judges": 71.5,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 461337,
+  "judge_tokens": 74603,
+  "records_path": "runs/long30_v4_panel_cross_type/records.jsonl",
+  "judge_results_path": "runs/long30_v4_panel_cross_type/judge_results.json",
+  "scripts_path": "runs/long30_v4_panel_cross_type/scripts",
+  "llm_checkpoint_path": "runs/long30_v4_panel_cross_type/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v4_panel_cross_type/reflection.md",
+  "reflection_template_path": "runs/long30_v4_panel_cross_type/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 71.5,
+      "mean_quality_valid_judges": 71.5,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 461337,
+      "judge_tokens": 74603,
+      "utility": 71.5
+    }
+  },
+  "best_record": {
+    "case_id": "script_028_30ep",
+    "beta": 0.5,
+    "overall_score": 88.0,
+    "production_tokens": 251565,
+    "script_preview": "# 头部信息\n\n## 标题\n《电梯·终点站：29小时》\n\n## 具体主题\n大厦突发停电后，六名互不相识的人经历**电梯被困**29小时。有限氧气、封闭空间、未知外部信息、逐渐暴露的人性底色共同构成“加速度死亡日历”。这不是一场灾难对抗，而是高密度信任博弈：每个人都带着秘密进入黑暗，每个秘密的揭开都可能让团队存活率上升或归零。从第1分钟的恐慌到第29小时的决死——**人物冲突**不仅是资源争夺，更是记忆、愧疚与求生本能的战争。**合作脱险**的唯一路径，是六个人先后击碎自己的防御性伪装，接受“安全不意味着全活”。**三十集压力递进**，沿着：氧气耗尽倒计时、囤积品暴露、外部预警崩塌、电梯结构偏移、积水倒灌——五大阶梯推进。\n\n## 人物表\n\n### 1. 章远（男，38岁，机械工程师）—权威质疑者\n**外貌/出场状态：** 深蓝色工装外套，口袋插一支旧钢笔（维修记录习惯）；陷入电梯后第一个靠墙壁坐下，闭眼五秒，开始听呼吸——他在默算氧气。\n**关系：** 与其他五人无前史；事后被团队寄予“方案制定者”期待，但他本人极度犹豫是否接受。\n**外在目标：** 制定能让全员安全脱险的电梯破拆方案"
+  },
+  "issue_histogram": {
+    "minor": 3,
+    "critical": 1
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

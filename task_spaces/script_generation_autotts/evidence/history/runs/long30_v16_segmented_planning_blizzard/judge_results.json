@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v16_role_sections_final_reconcile",
+    "script_path": "runs/long30_v16_segmented_planning_blizzard/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 72.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 15949,
+      "completion_tokens": 2427,
+      "total_tokens": 18376
+    },
+    "judge": {
+      "overall_score": 72.0,
+      "dimension_scores": {
+        "task_following": 75.0,
+        "logic_causality": 70.0,
+        "theme_depth": 68.0,
+        "character_depth": 72.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 78.0,
+        "dialogue_scene": 70.0,
+        "originality": 66.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": false,
+        "notes": "人物表标注背景轴心后主要人物6位符合5-8；输出格式完整；必备元素基础设施失效、物资短缺、社区秩序、生死选择有体现，但三十集压力递进在分集后半段力度减弱。"
+      },
+      "strengths": [
+        "结构完整，从标题到分集剧情层次清晰，时间线与世界观设定详尽。",
+        "人物关系网与背景轴心设计细致，为剧情提供了扎实的推动力。",
+        "环境压力与社区冲突逐步升级，前半段节奏与细节充实。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第11-30集",
+          "description": "30集压力递进在后半段乏力，部分集数冲突相似，环境变化重复。",
+          "suggestion": "为每集设置更独特的资源危机或道德困境，确保压力曲线持续爬升。"
+        },
+        {
+          "severity": "major",
+          "location": "第30集",
+          "description": "结局仅以临时前哨和信号堆收尾，生死代价与长期生存选择未充分兑现。",
+          "suggestion": "增加一次核心人物的牺牲或重大抉择，强化终局的情感与主题冲击。"
+        },
+        {
+          "severity": "minor",
+          "location": "第5-9集",
+          "description": "部分场景过渡略跳跃，如避难所信息传递和人物心理转变缺乏铺垫。",
+          "suggestion": "通过日常细节或内心独白补足转折动机，使人物变化更自然。"
+        }
+      ],
+      "revision_advice": [
+        "加强后半段每集的独特压力，避免重复资源争夺和探索模式。",
+        "为结局增加不可逆的牺牲或抉择，提升主题深度和情感冲击。",
+        "优化中段过渡，通过细节铺垫使人物关系转折更平滑。"
+      ],
+      "scoring_rationale": "剧本在结构、人物设定和前半段剧情上表现良好，但后半段压力递进不足、结局收束较弱，且部分必备元素如生死代价未充分贯彻，整体完成度较高但存在明显可改进处。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 72,\n  \"dimension_scores\": {\n    \"task_following\": 75,\n    \"logic_causality\": 70,\n    \"theme_depth\": 68,\n    \"character_depth\": 72,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 78,\n    \"dialogue_scene\": 70,\n    \"originality\": 66\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": false,\n    \"notes\": \"人物表标注背景轴心后主要人物6位符合5-8；输出格式完整；必备元素基础设施失效、物资短缺、社区秩序、生死选择有体现，但三十集压力递进在分集后半段力度减弱。\"\n  },\n  \"strengths\": [\n    \"结构完整，从标题到分集剧情层次清晰，时间线与世界观设定详尽。\",\n    \"人物关系网与背景轴心设计细致，为剧情提供了扎实的推动力。\",\n    \"环境压力与社区冲突逐步升级，前半段节奏与细节充实。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第11-30集\",\n      \"description\": \"30集压力递进在后半段乏力，部分集数冲突相似，环境变化重复。\",\n      \"suggestion\": \"为每集设置更独特的资源危机或道德困境，确保压力曲线持续爬升。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第30集\",\n      \"description\": \"结局仅以临时前哨和信号堆收尾，生死代价与长期生存选择未充分兑现。\",\n      \"suggestion\": \"增加一次核心人物的牺牲或重大抉择，强化终局的情感与主题冲击。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第5-9集\",\n      \"description\": \"部分场景过渡略跳跃，如避难所信息传递和人物心理转变缺乏铺垫。\",\n      \"suggestion\": \"通过日常细节或内心独白补足转折动机，使人物变化更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"加强后半段每集的独特压力，避免重复资源争夺和探索模式。\",\n    \"为结局增加不可逆的牺牲或抉择，提升主题深度和情感冲击。\",\n    \"优化中段过渡，通过细节铺垫使人物关系转折更平滑。\"\n  ],\n  \"scoring_rationale\": \"剧本在结构、人物设定和前半段剧情上表现良好，但后半段压力递进不足、结局收束较弱，且部分必备元素如生死代价未充分贯彻，整体完成度较高但存在明显可改进处。\"\n}"
+  }
+]

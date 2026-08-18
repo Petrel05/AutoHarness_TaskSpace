@@ -1,0 +1,64 @@
+[
+  {
+    "case_id": "script_042_30ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v18_30_trial",
+    "script_path": "runs/long10_v18_30ep_fengxuekezhan_checkpoint_clean_judged/scripts/script_042_30ep_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 41518,
+      "completion_tokens": 1656,
+      "total_tokens": 43174
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 92.0,
+        "logic_causality": 78.0,
+        "theme_depth": 80.0,
+        "character_depth": 85.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 88.0,
+        "dialogue_scene": 82.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "本地统计显示“古代客栈”和“身份误会”表面未命中，但剧本核心场景即三岔口客栈处风雪中，顾子衿伪装书生身份构成身份误会，实质满足要求。"
+      },
+      "strengths": [
+        "六个人物动机清晰、转变轨迹细致，彼此关系交织推动剧情，情感代价具体可感。",
+        "风雪封路的封闭空间与桌脚信件构成强烈的悬念引擎，每集信息变化节奏稳定。",
+        "赵元明从“规则执行者”到“规则重写者”的弧光完整，将职责、情义与承担统一于行动。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "全剧后期线索回收",
+          "description": "第18-24集多重反转密集，部分关键信息（如陈绍仪引入）前铺不足，导致转折略显仓促。"
+        },
+        {
+          "severity": "minor",
+          "location": "第20集证物亮相",
+          "description": "常玉春突然完整呈现所有证物并交代背景，节奏过快，削弱了证据逐步揭晓的冲击力。"
+        },
+        {
+          "severity": "major",
+          "location": "韩七父亲线索",
+          "description": "韩七父亲作为主审官的线索出现较晚，与前半部分韩七的独立行动联接不够，影响情感重量。"
+        }
+      ],
+      "revision_advice": [
+        "在第10‑15集间增加陈绍仪与驿传系统修改的间接暗示，让高层黑手的浮现更有铺垫。",
+        "分散常玉春的证物展示节奏，可先展示官银标记，账本与口供结合后续对话逐步完整。",
+        "在韩七前期的言行中埋下对父亲审案结果的隐性愧疚，使第22‑24集的父亲线索更有机。"
+      ],
+      "scoring_rationale": "30集结构完整，人物立体，核心悬念推动力强，任务约束全部实质满足；但后期反转稍显拥挤，部分关键信息前铺不足，整体属良好初稿，有少量明确改进空间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 92,\n    \"logic_causality\": 78,\n    \"theme_depth\": 80,\n    \"character_depth\": 85,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 88,\n    \"dialogue_scene\": 82,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"本地统计显示“古代客栈”和“身份误会”表面未命中，但剧本核心场景即三岔口客栈处风雪中，顾子衿伪装书生身份构成身份误会，实质满足要求。\"\n  },\n  \"strengths\": [\n    \"六个人物动机清晰、转变轨迹细致，彼此关系交织推动剧情，情感代价具体可感。\",\n    \"风雪封路的封闭空间与桌脚信件构成强烈的悬念引擎，每集信息变化节奏稳定。\",\n    \"赵元明从“规则执行者”到“规则重写者”的弧光完整，将职责、情义与承担统一于行动。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"全剧后期线索回收\",\n      \"description\": \"第18-24集多重反转密集，部分关键信息（如陈绍仪引入）前铺不足，导致转折略显仓促。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第20集证物亮相\",\n      \"description\": \"常玉春突然完整呈现所有证物并交代背景，节奏过快，削弱了证据逐步揭晓的冲击力。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"韩七父亲线索\",\n      \"description\": \"韩七父亲作为主审官的线索出现较晚，与前半部分韩七的独立行动联接不够，影响情感重量。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在第10‑15集间增加陈绍仪与驿传系统修改的间接暗示，让高层黑手的浮现更有铺垫。\",\n    \"分散常玉春的证物展示节奏，可先展示官银标记，账本与口供结合后续对话逐步完整。\",\n    \"在韩七前期的言行中埋下对父亲审案结果的隐性愧疚，使第22‑24集的父亲线索更有机。\"\n  ],\n  \"scoring_rationale\": \"30集结构完整，人物立体，核心悬念推动力强，任务约束全部实质满足；但后期反转稍显拥挤，部分关键信息前铺不足，整体属良好初稿，有少量明确改进空间。\"\n}"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v51",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_144_candidate_v51_script007_repeats3/candidate_reflective_blueprint_v51_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 81.66666666666667,
+  "mean_quality_valid_judges": 81.66666666666667,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 8205,
+  "judge_tokens": 11235,
+  "direct_baseline_tokens": 8205,
+  "penalty_weight": 2.0,
+  "utility": 81.66666666666667,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 81.66666666666667,
+      "mean_quality_valid_judges": 81.66666666666667,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 8205,
+      "judge_tokens": 11235,
+      "utility": 81.66666666666667
+    }
+  },
+  "best_record": {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "overall_score": 83.0,
+    "production_tokens": 2080,
+    "script_preview": "# 标题\n时光图书馆的秘密\n\n# 具体主题\n一个害羞的小男孩在神奇图书馆里遇见来自不同时空的读者，通过帮助朋友回家的冒险，学会了勇敢与分享，最终找到自己的成长力量。\n\n# 人物表\n- **小明**：8岁，胆小内向，总躲在图书馆角落看书，渴望朋友。\n- **林老师**：图书馆管理员，温暖神秘，守护着时空书架的钥匙。\n- **小云**：9岁，来自唐朝的小女孩，迷路到现代，活泼好奇。\n- **阿星**：10岁，来自2200年的男孩，聪明急躁，想用技术修复时空门。\n\n# 故事大纲\n害羞的小明在图书馆发现一本会发光的旧书，意外结识了从唐朝穿越而来的小云和来自未来的阿星。三人发现图书馆是时空交汇点，必须找到各自回家的方法。在寻找“时间宝石”的过程中，小明从害怕到主动，最终用自己最珍贵的回忆点亮宝石，送朋友安全离开。事后，小明不再躲藏，还带着新朋友来图书馆探险，真正成长起来。\n\n# 分集剧情\n**第一段：会发光的书**\n傍晚，图书馆即将关门。小明躲在角落翻一本灰尘扑扑的旧书，纸页突然亮起蓝光。他惊讶地抬头，一个穿古代衣裙的小女孩从书架后探出头，小声问：“这是哪里？”小明吓得摔坐在地，书页翻动，又一道"
+  },
+  "issue_histogram": {
+    "minor": 6,
+    "major": 2
+  }
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v15_final_state_schedule",
+    "script_path": "runs/long30_v15_script028b_blizzard_budget_semantic_rerun/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 78.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 41237,
+      "completion_tokens": 2530,
+      "total_tokens": 43767
+    },
+    "judge": {
+      "overall_score": 78.0,
+      "dimension_scores": {
+        "task_following": 82.0,
+        "logic_causality": 75.0,
+        "theme_depth": 80.0,
+        "character_depth": 75.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 70.0,
+        "dialogue_scene": 85.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "第26集结尾截断，人物结局与承诺矛盾，人物数略超上限。"
+      },
+      "strengths": [
+        "暴雪末日氛围与生存压力描写细致，环境变迁连续可感。",
+        "人物设定多元，动机与关系交织，形成复杂的权力与道德网络。",
+        "分集剧情按压力递进展开，多数集数内部冲突与后果清晰。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第26集结尾",
+          "description": "剧情在句中断裂，未完成该集内容，严重影响结构完整性。",
+          "suggestion": "补全第26集剩余情节，确保30集各自完整闭合。"
+        },
+        {
+          "severity": "major",
+          "location": "人物表林越",
+          "description": "承诺第30集自锁牺牲，但实际结局未兑现，转变轨迹自相矛盾。",
+          "suggestion": "调整人物结局或前期铺垫，使行动符合设定轨迹。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表",
+          "description": "列出9个人物（含无实体人群），略超5-8人硬约束。",
+          "suggestion": "精简至8人内或将无实体角色排除出人物表。"
+        }
+      ],
+      "revision_advice": [
+        "补全第26集并检查所有分集结尾，保证叙事的闭合性。",
+        "修正主要人物结局与前期设定的冲突，确保逻辑一致性。",
+        "严格控制主要人物数量，避免超出用户指定范围。"
+      ],
+      "scoring_rationale": "格式完整，硬约束基本满足，但第26集截断和人物结局矛盾严重拉低结构与逻辑分，整体合格但需修正。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 78,\n  \"dimension_scores\": {\n    \"task_following\": 82,\n    \"logic_causality\": 75,\n    \"theme_depth\": 80,\n    \"character_depth\": 75,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 70,\n    \"dialogue_scene\": 85,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"第26集结尾截断，人物结局与承诺矛盾，人物数略超上限。\"\n  },\n  \"strengths\": [\n    \"暴雪末日氛围与生存压力描写细致，环境变迁连续可感。\",\n    \"人物设定多元，动机与关系交织，形成复杂的权力与道德网络。\",\n    \"分集剧情按压力递进展开，多数集数内部冲突与后果清晰。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第26集结尾\",\n      \"description\": \"剧情在句中断裂，未完成该集内容，严重影响结构完整性。\",\n      \"suggestion\": \"补全第26集剩余情节，确保30集各自完整闭合。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"人物表林越\",\n      \"description\": \"承诺第30集自锁牺牲，但实际结局未兑现，转变轨迹自相矛盾。\",\n      \"suggestion\": \"调整人物结局或前期铺垫，使行动符合设定轨迹。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表\",\n      \"description\": \"列出9个人物（含无实体人群），略超5-8人硬约束。\",\n      \"suggestion\": \"精简至8人内或将无实体角色排除出人物表。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补全第26集并检查所有分集结尾，保证叙事的闭合性。\",\n    \"修正主要人物结局与前期设定的冲突，确保逻辑一致性。\",\n    \"严格控制主要人物数量，避免超出用户指定范围。\"\n  ],\n  \"scoring_rationale\": \"格式完整，硬约束基本满足，但第26集截断和人物结局矛盾严重拉低结构与逻辑分，整体合格但需修正。\"\n}"
+  }
+]

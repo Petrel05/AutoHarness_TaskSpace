@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v19",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_029_candidate_v19_newapi_remaining19_beta05/candidate_reflective_blueprint_v19_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 19,
+  "record_count": 19,
+  "mean_quality": 86.42105263157895,
+  "mean_quality_valid_judges": 86.42105263157895,
+  "valid_judge_count": 19,
+  "invalid_judge_count": 0,
+  "production_tokens": 71453,
+  "judge_tokens": 86971,
+  "direct_baseline_tokens": 71453,
+  "penalty_weight": 2.0,
+  "utility": 86.42105263157895,
+  "by_beta": {
+    "0.5": {
+      "case_count": 19,
+      "mean_quality": 86.42105263157895,
+      "mean_quality_valid_judges": 86.42105263157895,
+      "valid_judge_count": 19,
+      "invalid_judge_count": 0,
+      "production_tokens": 71453,
+      "judge_tokens": 86971,
+      "utility": 86.42105263157895
+    }
+  },
+  "best_record": {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "overall_score": 92.0,
+    "production_tokens": 1937,
+    "script_preview": "# 标题：旧手机里的月光\n\n## 具体主题\n一部被误读的旧手机，揭开代际误解的伤疤，也照亮深藏多年的真情——爱从未缺席，只是沉默太久。\n\n## 人物表\n- **李建国**（60岁，退休工人）：沉默寡言的父亲，珍藏着一部老式翻盖手机，里面有他青春时代最隐秘的记忆。\n- **刘芳**（58岁，家庭主妇）：温和坚韧的母亲，深知丈夫的往事，却选择守护秘密。\n- **李悦**（30岁，公司白领）：急躁孝顺的女儿，因一部旧手机怀疑父亲背叛，陷入愤怒与困惑。\n\n## 故事大纲\n李悦在清理父亲杂物时发现一部旧手机，里面存有陌生女人的照片和肉麻短信，怀疑父亲出轨多年。她当众质问，父亲支吾不答，家庭爆发激烈争执。母亲刘芳终于说出真相：那些短信是父亲年轻时写给她的情书——她当年因家庭反对拒绝了他，父亲却将每封未能寄出的信保存在手机里，保留至今。李悦愧疚，帮父母将记忆制成相册，一家人在月光下和解。\n\n## 分集剧情\n\n**第一段：谜团浮现**\n李悦帮父亲收拾旧书柜时，从铁盒里掉出一部老式翻盖手机。她好奇充电开机，看到相册里有个年轻女人频繁出现。短信草稿箱里，存着几十条“我想你”“等我”之类的情话，收件人标注“"
+  },
+  "issue_histogram": {
+    "major": 4,
+    "minor": 36
+  }
+}

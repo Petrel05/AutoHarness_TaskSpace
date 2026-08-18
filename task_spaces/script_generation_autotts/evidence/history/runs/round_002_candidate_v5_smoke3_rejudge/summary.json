@@ -1,0 +1,12 @@
+{
+  "source_records": "runs/round_002_candidate_v5_smoke3_real/records.jsonl",
+  "record_count": 6,
+  "mean_quality": 85.33333333333333,
+  "mean_quality_valid_judges": 85.33333333333333,
+  "valid_judge_count": 6,
+  "invalid_judge_count": 0,
+  "production_tokens": 32793,
+  "judge_tokens": 22002,
+  "records_path": "runs/round_002_candidate_v5_smoke3_rejudge/records.jsonl",
+  "judge_results_path": "runs/round_002_candidate_v5_smoke3_rejudge/judge_results.json"
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "case_id": "script_006",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v9",
+    "script_path": "runs/round_010_candidate_v9_script006_length_beta05/scripts/script_006_beta_0p5.md",
+    "overall_score": 81.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1971,
+      "completion_tokens": 2828,
+      "total_tokens": 4799
+    },
+    "judge": {
+      "overall_score": 81.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 80.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 70.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1000，接近下限；核心元素齐备，格式规范。"
+      },
+      "strengths": [
+        "主题鲜明，围绕误判与放下展开，情感有层次。",
+        "人物关系紧密，三人困境皆由信件串联，动机明确。",
+        "结构完整，五场戏节奏紧凑，结局留有余韵。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "沈驿丞藏信动机",
+          "description": "仅以躲避马贼为由藏信，理由牵强，削弱核心误会的可信度。",
+          "suggestion": "赋予信件特殊性质，如信中涉及机密地点，或藏信是为保护收信人。"
+        },
+        {
+          "severity": "minor",
+          "location": "柳娘子抉择场景",
+          "description": "柳娘子从怨愤到接受转变略快，情感铺垫不足。",
+          "suggestion": "增加一句内心独白或动作细节，强调她的矛盾。"
+        }
+      ],
+      "revision_advice": [
+        "强化沈驿丞藏信的合理性，可加入信被误认作军报的细节。",
+        "丰富驿站环境描写，用风沙、旧簿等意象烘托时间感。",
+        "在柳娘子决定前，添加一个犹豫时刻，提升情感冲击。"
+      ],
+      "scoring_rationale": "任务遵循度高，情感真挚，但核心误会成因稍弱，转折悬念不足，整体良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 81,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 80,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 70,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1000，接近下限；核心元素齐备，格式规范。\"\n  },\n  \"strengths\": [\n    \"主题鲜明，围绕误判与放下展开，情感有层次。\",\n    \"人物关系紧密，三人困境皆由信件串联，动机明确。\",\n    \"结构完整，五场戏节奏紧凑，结局留有余韵。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"沈驿丞藏信动机\",\n      \"description\": \"仅以躲避马贼为由藏信，理由牵强，削弱核心误会的可信度。\",\n      \"suggestion\": \"赋予信件特殊性质，如信中涉及机密地点，或藏信是为保护收信人。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"柳娘子抉择场景\",\n      \"description\": \"柳娘子从怨愤到接受转变略快，情感铺垫不足。\",\n      \"suggestion\": \"增加一句内心独白或动作细节，强调她的矛盾。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化沈驿丞藏信的合理性，可加入信被误认作军报的细节。\",\n    \"丰富驿站环境描写，用风沙、旧簿等意象烘托时间感。\",\n    \"在柳娘子决定前，添加一个犹豫时刻，提升情感冲击。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，情感真挚，但核心误会成因稍弱，转折悬念不足，整体良好。\"\n}"
+  }
+]

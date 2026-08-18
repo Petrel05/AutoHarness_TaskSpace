@@ -1,0 +1,3836 @@
+{
+  "schema_version": 1,
+  "scope": "complete workflow source history plus compact reasoning/evaluation evidence",
+  "workflow_file_count": 134,
+  "evidence_file_count": 616,
+  "evidence_run_directory_count": 290,
+  "evidence_kind_counts": {
+    "README.md": 1,
+    "diagnostics.md": 23,
+    "evidence_gate_v10_vs_v4.json": 1,
+    "evidence_gate_v9_vs_v4.json": 1,
+    "evidence_review_v10.json": 1,
+    "evidence_review_v4.json": 1,
+    "evidence_review_v9_include_invalid.json": 1,
+    "evidence_review_v9_valid_only.json": 1,
+    "judge_results.json": 198,
+    "long10_v1_evidence_review.json": 1,
+    "long10_v1_relaxed_evidence_review.json": 1,
+    "long10_v2_real_gate_039_040_evidence_review.json": 1,
+    "long10_v3_density_evidence_review.json": 1,
+    "long10_v3_density_gate_vs_v1.json": 1,
+    "long10_v3_real_gate_039_evidence_review.json": 1,
+    "long10_v3_real_gate_039_evidence_review_min2.json": 1,
+    "long10_v3_real_gate_040_evidence_review_min1.json": 1,
+    "long10_v4_evidence_review.json": 1,
+    "long10_v4_gate_vs_v1.json": 1,
+    "long10_v4_panel10_relaxed_evidence_review.json": 1,
+    "long10_v4_promotion.json": 1,
+    "long10_v4_promotion_gate_vs_v1.json": 1,
+    "long10_v5_evidence_review.json": 1,
+    "long10_v5_gate_vs_v4.json": 1,
+    "long10_v6_evidence_review.json": 1,
+    "long10_v6_gate_vs_v4.json": 1,
+    "promotion_attempt_v10_vs_v4.json": 1,
+    "promotion_attempt_v9_vs_v4.json": 1,
+    "reflection.md": 42,
+    "round_073_iteration_notes_v34_v35.md": 2,
+    "round_076_iteration_notes_v36.md": 2,
+    "round_079_iteration_notes_repeats.md": 2,
+    "round_082_iteration_notes_v37.md": 2,
+    "round_094_iteration_notes_v38_v39.md": 2,
+    "round_103_iteration_notes_v40_v41.md": 2,
+    "round_108_iteration_notes_v42.md": 2,
+    "round_111_iteration_notes_v43.md": 2,
+    "round_113_v42_full20_rejection_report.md": 2,
+    "round_115_eval_repeats_framework_note.md": 1,
+    "round_118_v44_rejection_report.md": 2,
+    "round_121_v45_acceptance_note.md": 1,
+    "round_124_v45_extended_validation_note.md": 1,
+    "round_127_v19_v45_script001_paired_report.md": 2,
+    "round_130_v46_validation_note.md": 1,
+    "round_132_v47_validation_note.md": 1,
+    "round_135_v48_validation_note.md": 1,
+    "round_142_v50_validation_note.md": 1,
+    "round_145_v51_validation_note.md": 1,
+    "round_147_v51_targeted_subset_note.md": 1,
+    "round_158_v51_v55_verification_report.md": 2,
+    "round_163_v56_v57_validation_note.md": 1,
+    "round_166_v58_validation_note.md": 1,
+    "round_167_current_leaderboard_note.md": 1,
+    "round_169_v38_fresh_acceptance_note.md": 1,
+    "round_170_v59_active_promotion_note.md": 1,
+    "round_175_v59_v61_validation_report.md": 2,
+    "round_176_v65_generic_reset_note.md": 1,
+    "round_183_v65_v70_generic_iteration_report.md": 2,
+    "round_185_v70_gate_rejection_v66_restore.md": 1,
+    "round_195_v66_v72_stratified_decision.md": 1,
+    "round_198_v66_beta_sweep_decision.md": 1,
+    "round_201_v73_rejection_v66_restore.md": 1,
+    "round_203_v74_rejection_v66_restore_and_final_sprint_budget.md": 1,
+    "round_204_v75_safe_acceptance_note.md": 1,
+    "round_205_final_workflow_report.md": 2,
+    "summary.json": 276
+  },
+  "excluded_large_artifacts": [
+    "scripts/ and artifacts/ generated screenplay exports",
+    "records.jsonl full generated texts and traces",
+    "llm_checkpoint.jsonl replay payloads outside the five selected raw archives",
+    "stage_outputs/ and stage_events.jsonl per-call payloads",
+    "live/review HTML and creator scratch state"
+  ],
+  "workflows": [
+    {
+      "path": "runtime/workflows/README.md",
+      "bytes": 1700,
+      "sha256": "a1ef0fb8bab9543e758076720bba35bd9bafbf97e525321ff3a6bc496e523629"
+    },
+    {
+      "path": "runtime/workflows/candidate_v58_memory_drug.py",
+      "bytes": 3679,
+      "sha256": "d835afaca5dadc7855631c6cf78b6c989f1b379df2c4e86836f195c92188f375"
+    },
+    {
+      "path": "runtime/workflows/candidate_workflow.py",
+      "bytes": 28376,
+      "sha256": "8d14ea67447b3d180ab214a377a5c40cb9eb62a7504ffb168d52fdd1154af045"
+    },
+    {
+      "path": "runtime/workflows/direct_baseline.py",
+      "bytes": 1175,
+      "sha256": "2195436ffeb9ec2f2878a2b7f0c0542886d1aa4619d8913ed44bcb979bc8b02c"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v10__882e02c1.py",
+      "bytes": 13810,
+      "sha256": "882e02c13f16a41b601ce4188a89f694b40b786bff02ccc0b3797a6adf63816b"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v11__0880a2ff.py",
+      "bytes": 14206,
+      "sha256": "0880a2ff1f0a20c4c1db8f07d67a9a2a7cb0953e8eaad025715bd313683975c5"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v12__4a816191.py",
+      "bytes": 14316,
+      "sha256": "4a816191cdf991cea307111da210ee11a014ae5f1dda1a2e889f40bf328db905"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v13__236c646b.py",
+      "bytes": 18614,
+      "sha256": "236c646bbcb7b3caa43212831753d529faa4440345b09caa9c96bb8fb481c8c4"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v14__07359394.py",
+      "bytes": 19167,
+      "sha256": "07359394280c075ea06488782d6e720e91bce54a6b0bb38f8fa7f7afe18470c9"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v15__f609ef00.py",
+      "bytes": 21388,
+      "sha256": "f609ef0053155661e870c8b525a4e9fe8daf19328db596c285a3df3fb6cc06a6"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v16__c569eafc.py",
+      "bytes": 22066,
+      "sha256": "c569eafc3334289c50dc058db8824c3ca35c5bb6ef4a065ae5a334257e2e04e7"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v17__c077465b.py",
+      "bytes": 24073,
+      "sha256": "c077465b4ee37efe1b025db9abb37d9f4b6b9d2b11eb4d41d89b19c2a3880946"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v18__7936265b.py",
+      "bytes": 26259,
+      "sha256": "7936265b9c468c8c14164d3d61428e1333b786800a97392a03e123c2c4dfbc31"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v19__35061f77.py",
+      "bytes": 26097,
+      "sha256": "35061f774027fb97e9f269228bfd003758ffe519a8c575c351968a9d47649192"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v20__6ce19177.py",
+      "bytes": 27037,
+      "sha256": "6ce19177a795645a340b543270f59688acdd233b8b14cb4a4fd65e7662ab7f8a"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v21__1b335384.py",
+      "bytes": 26986,
+      "sha256": "1b335384b3a007e51af1d5114e69f05814b3ce2a6e36d7b63ce3737d6ce16ef8"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v22__378e70ce.py",
+      "bytes": 27814,
+      "sha256": "378e70cebfb13939ba224a1eb9c8f1630f01489348edfcdbbae8a1d9b6aa5e5b"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v23__51f0be46.py",
+      "bytes": 26549,
+      "sha256": "51f0be4634b3a8c1597af1fdcc49fadcf9397f4fdd26ef103b37d28863b22479"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v24__f208d4ba.py",
+      "bytes": 27422,
+      "sha256": "f208d4ba6cdea4d70bfc51d5a2e4f135bde200e0848c4cd91164142cee074a3e"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v25__1c43dc13.py",
+      "bytes": 28068,
+      "sha256": "1c43dc1352680c4904b9967028c216bfb358b0a7171fb74b51354d4e0d8abe10"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v26__5ee513a7.py",
+      "bytes": 28143,
+      "sha256": "5ee513a7013b57c4779f8a8c82f69da859521d57cf9077a8e51de1a198ba24ca"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v27__c36e6f21.py",
+      "bytes": 28152,
+      "sha256": "c36e6f2129378ff0911111c578408db883eca723c6b0e39935d856f2140f6a34"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v28__832e8835.py",
+      "bytes": 27062,
+      "sha256": "832e883567739f31043140943f27cae4b310f43b9bbb223a0bf587a37c447bdc"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v29__bedbcc25.py",
+      "bytes": 27305,
+      "sha256": "bedbcc25fd034ac52f39a2a9ec85999681ed72a1f81aed78821aa5d8b562714b"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v30__4476e24a.py",
+      "bytes": 26884,
+      "sha256": "4476e24adacc9692d48ec3e76f6593d78b4f255232466855df4f99269d9e40df"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v31__265d14b7.py",
+      "bytes": 26097,
+      "sha256": "265d14b7eb098a793bbfb7e26fff87a79f57b9f9d00e2f26593eb2b2b0c66dec"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v32__550603f7.py",
+      "bytes": 26172,
+      "sha256": "550603f76c7c80b04840e0e7eb78bb4927b76b3bc71b4ca35ac8be29a322368c"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v33__69018a18.py",
+      "bytes": 26031,
+      "sha256": "69018a18937e18d353c576c8a146e9cd13105dda8a3294fb307d6e804b3b7c52"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v34__28996d64.py",
+      "bytes": 27436,
+      "sha256": "28996d645be427adc8fa957bc4d377792238e5ee7714fb4be6e9b0a19e06a668"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v35__5c49b531.py",
+      "bytes": 27165,
+      "sha256": "5c49b531e9fd67f199ce857c10eccc18baf63fa61db8fdd6fe8fe2f1ed22a1c5"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v36__fd2ed174.py",
+      "bytes": 28897,
+      "sha256": "fd2ed174431123f0e4de5e941b83320efdde1862495e80d12a9a4595c8839129"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v37__f81c1e0b.py",
+      "bytes": 30889,
+      "sha256": "f81c1e0b9bf875c1902c5394c41a9a4138fc9c687f6e8618e3e47c15b145071e"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v38__4e7848d2.py",
+      "bytes": 26602,
+      "sha256": "4e7848d2f55694a2f97f19f9b31d4e5485851871be3cacaa7d3e6ce89815f40a"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v39__a92395e5.py",
+      "bytes": 26852,
+      "sha256": "a92395e5ef361f96e63b84a9f41c110b4524fe8fe30df0551fe135364b5caa26"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v40__dd553ebf.py",
+      "bytes": 27065,
+      "sha256": "dd553ebf6149520bb67369fddbb111bc8fed78ef1fbf6a54f251508410f7fdf1"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v41__996bb5a0.py",
+      "bytes": 27192,
+      "sha256": "996bb5a09d4a70d85da3d1bd3e0b60850fea33aa3213912cbe787218d835c72d"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v42__972c015d.py",
+      "bytes": 27509,
+      "sha256": "972c015d4f149b0bdedc58e4043e51e72e538b91a3ab7d816e4cdf0b7c732c61"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v43__4778ef53.py",
+      "bytes": 27713,
+      "sha256": "4778ef53d0ff35cfd5d05202c37f6537874f70115ec20ebbbb4db66a572b507c"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v44__9f2e1c4d.py",
+      "bytes": 29528,
+      "sha256": "9f2e1c4d634d422d9c1b3a247778638395f1d425d8e08c3f18cd8d13654adf25"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v45__55cd62f6.py",
+      "bytes": 27014,
+      "sha256": "55cd62f6dbc3b071d57990aebd2302a3148e941d382de9d1f9ba8527de1ac2df"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v46__1ff1e7ff.py",
+      "bytes": 27939,
+      "sha256": "1ff1e7ff97c2e7c1e2d05815f1617f41317cd81dd96465ffedf1e16b0e6b4ccc"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v47__335b7e9b.py",
+      "bytes": 28248,
+      "sha256": "335b7e9be1303f61d47377dbda6530ced099f7a3f92c2c875a5eeef907e31fd9"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v48__98aa4c94.py",
+      "bytes": 29805,
+      "sha256": "98aa4c94a0c2953b547ef9d694b863d9a140a90786391d00e44c3a8c65153679"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v49__370757ad.py",
+      "bytes": 30674,
+      "sha256": "370757ad513fb6e3a5068f4fb0a6158a48ccbcd9836d81c08ddf0a6051abe0fe"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v50__4e423dbd.py",
+      "bytes": 30841,
+      "sha256": "4e423dbdc0f57ee3c491ce40b7ebbc2f6a31e3d59ab944338fef0ae7c34413ae"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v51__4cbdcc10.py",
+      "bytes": 30790,
+      "sha256": "4cbdcc10673366a17700ba721f0357398ac20819ed9062cbcee61ae19c1f3b1d"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v52__b93cb442.py",
+      "bytes": 31708,
+      "sha256": "b93cb4427785b3f19968ee7a34dff9c7f6c058f98f14cd5d438fe6e758c6c7f3"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v53__ba08fd3d.py",
+      "bytes": 32645,
+      "sha256": "ba08fd3de5643780c62156c5f1780b4f2d234cede43bbb6a2c6fb2c6436836a7"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v54__d0939c98.py",
+      "bytes": 33472,
+      "sha256": "d0939c98a4ec2f5edd2d675f545ac50ea466505adbf34c5263b953857f662932"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v55__21865752.py",
+      "bytes": 33061,
+      "sha256": "2186575283b12933dfe25dc5c642c582e1e30719b5aa494d0c561bea50349660"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v56__d7513436.py",
+      "bytes": 33735,
+      "sha256": "d75134368e32faa5f9ab7af1a9495b1e0b014d1163eef035544b8dd8d9713c8f"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v57__acf3a6bb.py",
+      "bytes": 34765,
+      "sha256": "acf3a6bbdc6f5b5b98a0ba8a5303a7873d327240f3e35b76e91dbafb9b59c477"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v58__d835afac.py",
+      "bytes": 3679,
+      "sha256": "d835afaca5dadc7855631c6cf78b6c989f1b379df2c4e86836f195c92188f375"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v59__8aeec1f7.py",
+      "bytes": 28159,
+      "sha256": "8aeec1f70c095dd779d4f967b0a3e433ec9b713601b24e3c8423fe15edbca51c"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v5__7c5abbf6.py",
+      "bytes": 9635,
+      "sha256": "7c5abbf62799676b45dc577b21dcff4e9f6bc3ccb79d2b7c78799000268ee496"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v60__c9a30d7a.py",
+      "bytes": 31258,
+      "sha256": "c9a30d7afa9c4bbfd8468da2a60b3425e3a3e746690789cb97c8f9e8dc803dba"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v61__a621030e.py",
+      "bytes": 30653,
+      "sha256": "a621030e49081bc206bdfe913661adf0fceffb965d4344d77dc72994d5481b9a"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v62__23f78b08.py",
+      "bytes": 34275,
+      "sha256": "23f78b0856de95f402ca6c7db3e38a18c028a4321c8046faca4f9f6995ac1333"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v63__bf50202b.py",
+      "bytes": 34661,
+      "sha256": "bf50202b2852e41320c08d4de0b29be2b35b84092c7109efd786b81e64665e30"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v64__a94e8254.py",
+      "bytes": 34373,
+      "sha256": "a94e82547439e46e03ee467b3415f58bb2a7c5513eb6fd94ae02e5d4c6bf8fa4"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v65__9418c6d0.py",
+      "bytes": 22744,
+      "sha256": "9418c6d0b647f0a419de319ce2dac2092c8936c0d3c4c5fd4f69415fc2571bc5"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v66__3c271266.py",
+      "bytes": 25840,
+      "sha256": "3c2712668e8f356e0dbb2b723a4dcb2d67f6257d9e2e413c5bd32e54ee09101e"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v67__ec505dc1.py",
+      "bytes": 28993,
+      "sha256": "ec505dc1442a7a59185f5a0336c4f91c9e5574749f1cd817fcfb1d1a1d2a160f"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v68__33206b79.py",
+      "bytes": 31399,
+      "sha256": "33206b79d523298beba281dcd3b0faf8edaa770b0740d0a78ed416d35825bd02"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v69__a24c85ac.py",
+      "bytes": 32740,
+      "sha256": "a24c85ac1de03ccd5e1946dd31fe3268e231a740925b46952ba2aea50fdf6119"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v70__05b537f4.py",
+      "bytes": 32737,
+      "sha256": "05b537f49238d080235f91c5fa9e277a734e42a04dae82a85e055f173a0d8d9a"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v72__6ed9a828.py",
+      "bytes": 26629,
+      "sha256": "6ed9a828805fc23342159aef2aef43ad255ec98d90104d5111a353e02360c8f8"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v73__5e21955b.py",
+      "bytes": 26777,
+      "sha256": "5e21955b49581ddadb5d98d35eb873cedd52f2662fefb05c79ac7721f51c0cfc"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v74__63c6cdc0.py",
+      "bytes": 29323,
+      "sha256": "63c6cdc042339054ecc8bf2b556fa72ae3643c19a85655d812e1a284d784bc84"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v75__8d14ea67.py",
+      "bytes": 28376,
+      "sha256": "8d14ea67447b3d180ab214a377a5c40cb9eb62a7504ffb168d52fdd1154af045"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v8__6bd7f41d.py",
+      "bytes": 13412,
+      "sha256": "6bd7f41d7c39ff86afe410ec8eb5fd5a2757e3582b2e6400a80df9a923b7eb8e"
+    },
+    {
+      "path": "runtime/workflows/history/candidate_reflective_blueprint_v9__124b7b56.py",
+      "bytes": 12380,
+      "sha256": "124b7b5696fd1c9911e14908e43972ed8c2a8219b8d8046d4fffe1eb13a2a5e8"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v10_candidate__23bc6d46.py",
+      "bytes": 47839,
+      "sha256": "23bc6d46bc103afa786c6419e6ed7cb6357a28e107101604309c7ff9cacde000"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v11_candidate__3ed1a4a7.py",
+      "bytes": 48562,
+      "sha256": "3ed1a4a7cc767794f52e24a8bd81f675f719e4dedccd94af3127dfe0202dc69c"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v12_candidate__224548dc.py",
+      "bytes": 50904,
+      "sha256": "224548dc2a55bea82622c8d4b79b62110c1b7c17aaac78bfa07dcda9dd3762b5"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v13_candidate__7f294627.py",
+      "bytes": 53794,
+      "sha256": "7f294627ab18a7b8dc7f7fb202c0b0a761a54540946a2b0beaa2d1eb98ac7244"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v14_candidate__772f6c4a.py",
+      "bytes": 59596,
+      "sha256": "772f6c4ab209defdca663d4709dff5ff9e9c4efb42c61bc0b05cc7b9bb7ca43a"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v15_candidate__e461e2b7.py",
+      "bytes": 62091,
+      "sha256": "e461e2b7ff2537b15a3904250bffcd271af234cfd92c9b8541ce3acbe410e7f8"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v16_candidate__04a102fc.py",
+      "bytes": 63901,
+      "sha256": "04a102fcd4e716e72ca6f3377b2a3350d62741fe6815414f5ece5218e7332bd3"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v17_candidate__04ef0236.py",
+      "bytes": 68179,
+      "sha256": "04ef02368513edfcc4599ed88aa4cdf786e37cf8fc4b44742c47c00c28dc0c7e"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v18_candidate__264bcfce.py",
+      "bytes": 68496,
+      "sha256": "264bcfcea66ad9e7b3165c38706ba0cc17533da76ae48c9f2d2da3e9b255f369"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v1__efe07a2b.py",
+      "bytes": 29419,
+      "sha256": "efe07a2bec57068e87532cd979bed4c9e2210092afd919c7179dea3686554ea0"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v2__f6e0b808.py",
+      "bytes": 33100,
+      "sha256": "f6e0b808cdc4d2ea8791d6559e291bd9fba20ec1298fe6500b099ada3fae6482"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v3__678552bc.py",
+      "bytes": 37182,
+      "sha256": "678552bc462b236ad884d205ad621fdb231f2721d5eb87e1760801c8b8fb59c3"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v3__beccf1fc.py",
+      "bytes": 27746,
+      "sha256": "beccf1fc41375f46e5e5a61cc754b8c2764cda93a0b53dacc36b2536ebc477bd"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v4__1ad4e0d7.py",
+      "bytes": 30677,
+      "sha256": "1ad4e0d79dbdad451ad1126409a8ec817d6f53d096cf776d7d33d38d4defc410"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v5__7f3c38fc.py",
+      "bytes": 32393,
+      "sha256": "7f3c38fcde6bdc1eccb1146ba93e4289934c8ca800dcd634d1994bcac8f029c4"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v6__1453a66c.py",
+      "bytes": 34498,
+      "sha256": "1453a66cc48fdc975ccde6aaa68e5839ec7e488cf5b6bdfb6fed12e1c13b41d3"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v7__c9a34b48.py",
+      "bytes": 35737,
+      "sha256": "c9a34b48579ed05aaa90814d0456e44343f87a74a9afa14f7d2024eec3e66d4d"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v8_candidate__18135371.py",
+      "bytes": 32753,
+      "sha256": "181353718cd6ab8436ff7deb0af39f02db36cfe3414411db3cd148ef7fbe6161"
+    },
+    {
+      "path": "runtime/workflows/history/long10_v9_candidate__de7bcf56.py",
+      "bytes": 44547,
+      "sha256": "de7bcf56b0f64c2aa7d6983077a48a1c6266f6fe045a8ff607f62449be16dfef"
+    },
+    {
+      "path": "runtime/workflows/history/long30_v18_workspace_pre_release_snapshot.py",
+      "bytes": 137685,
+      "sha256": "46fc012dc302190b73be1490f552e9bb94103323d312b899a77183634e34fe6f"
+    },
+    {
+      "path": "runtime/workflows/history/manifest.jsonl",
+      "bytes": 63105,
+      "sha256": "e73ab26840a165a052216abcdc9485bc258816ac3f4896552e6cfcf6203c3e4f"
+    },
+    {
+      "path": "runtime/workflows/history/search_real_v2__ab8c4f43.py",
+      "bytes": 18960,
+      "sha256": "ab8c4f4389c581a174a959a4c9423f3c7f09fd698385ec9848272d7e58aec655"
+    },
+    {
+      "path": "runtime/workflows/history/search_real_v3__f5ed6d4c.py",
+      "bytes": 22117,
+      "sha256": "f5ed6d4cc49137bcb29e4c8319526ba5d34e206a565dcb8815ba32ea89ff5f17"
+    },
+    {
+      "path": "runtime/workflows/history/search_real_v4__8ef08754.py",
+      "bytes": 24775,
+      "sha256": "8ef087545d7b86e0f4e5a87195f458a60d18ab033acb83461051caba562282ec"
+    },
+    {
+      "path": "runtime/workflows/history/search_real_v5__57c4083a.py",
+      "bytes": 27596,
+      "sha256": "57c4083a6af8289f28a2be32e517082b378a935bc62f48c6692dd742dab09bd6"
+    },
+    {
+      "path": "runtime/workflows/history/search_real_v6__efb6c6ed.py",
+      "bytes": 27024,
+      "sha256": "efb6c6edad40d5d4a0e10b5495eba6895329b5c477c55292564fc4e955c928e6"
+    },
+    {
+      "path": "runtime/workflows/history/search_real_v7__464d89c6.py",
+      "bytes": 29564,
+      "sha256": "464d89c6e7217508531222afffb8d462a69a4f29d59050eb69227922cfc1c951"
+    },
+    {
+      "path": "runtime/workflows/history/search_real_v8__9f3b0d1b.py",
+      "bytes": 31460,
+      "sha256": "9f3b0d1bc382df12f83ec521ad10f0b483166db37bca812e69337de02f060445"
+    },
+    {
+      "path": "runtime/workflows/history/search_real_v9__7df48715.py",
+      "bytes": 32892,
+      "sha256": "7df48715bb3f9779f0ef9b925a057da04214d96af6736aa1bdf419294c5d6e82"
+    },
+    {
+      "path": "runtime/workflows/history/search_review_v10__17e85036.py",
+      "bytes": 26112,
+      "sha256": "17e85036a13fc6ece185c7d925627ca5799ff481acb76fada8b33c7a1acdf2b1"
+    },
+    {
+      "path": "runtime/workflows/history/search_review_v11__b602e1c0.py",
+      "bytes": 27897,
+      "sha256": "b602e1c08e1e253b4b48d3c55d0d9a783b7b2ad7d3860d4c703ac570aeb0e5be"
+    },
+    {
+      "path": "runtime/workflows/history/search_workflow_v1__cc4e7dda.py",
+      "bytes": 13271,
+      "sha256": "cc4e7ddadcef5220bceff920a08027a34c95fb8aee374d6a4d9131fed3811ed5"
+    },
+    {
+      "path": "runtime/workflows/history/search_workflow_v2__7ff49b19.py",
+      "bytes": 15981,
+      "sha256": "7ff49b192bda1fc8afcbf65d69fa352806b79c002704f95677f69fe2b9b473ae"
+    },
+    {
+      "path": "runtime/workflows/history/search_workflow_v3__569738ae.py",
+      "bytes": 17727,
+      "sha256": "569738ae350899a0dc233be78908b0edad34bec7ed38f2a27d7fae743b5a11be"
+    },
+    {
+      "path": "runtime/workflows/history/search_workflow_v4__c5c30905.py",
+      "bytes": 20066,
+      "sha256": "c5c30905f08b7cce78a605ee0012f6c18e9b983676d2ebb464c84887c91380b7"
+    },
+    {
+      "path": "runtime/workflows/history/search_workflow_v5__748725bd.py",
+      "bytes": 20862,
+      "sha256": "748725bdf1e6656dde9ca7b73824ae1e46b59fb5ccc31704a37b1391aa678265"
+    },
+    {
+      "path": "runtime/workflows/long10_candidate_workflow.py",
+      "bytes": 68496,
+      "sha256": "264bcfcea66ad9e7b3165c38706ba0cc17533da76ae48c9f2d2da3e9b255f369"
+    },
+    {
+      "path": "runtime/workflows/long10_v18_30_trial_workflow.py",
+      "bytes": 77581,
+      "sha256": "24abfbe779791a11291801c698f5c4a8fab38aab9295dac5bbf68c20b85705d5"
+    },
+    {
+      "path": "runtime/workflows/long10_workflow.py",
+      "bytes": 30677,
+      "sha256": "1ad4e0d79dbdad451ad1126409a8ec817d6f53d096cf776d7d33d38d4defc410"
+    },
+    {
+      "path": "runtime/workflows/long30_candidate_workflow.py",
+      "bytes": 82043,
+      "sha256": "dc89ea740ead8c6457da8aafeae8a79bf7768d0dd2f05c5370fca0f894cee434"
+    },
+    {
+      "path": "runtime/workflows/long30_v10_terminal_hygiene_workflow.py",
+      "bytes": 150758,
+      "sha256": "f908fd1eec3ec3e00740626873fe386ed59999b3961d75f7d94c0c921d5cb714"
+    },
+    {
+      "path": "runtime/workflows/long30_v11_canon_ledger_workflow.py",
+      "bytes": 156357,
+      "sha256": "907286d5c86f1649dfd74d62c9e7effa5532aa41d997ee87612cb5e12798a8a7"
+    },
+    {
+      "path": "runtime/workflows/long30_v12_operational_canon_workflow.py",
+      "bytes": 163043,
+      "sha256": "2875dd5a56767c248b30998a398345e6f6569f6997f747c3c40987b2cdc7fed9"
+    },
+    {
+      "path": "runtime/workflows/long30_v13_final_state_workflow.py",
+      "bytes": 178816,
+      "sha256": "9a5f562ffa56b190b5b450891796b8f6af0e342ee9cfb9d8368b3a094fa262ba"
+    },
+    {
+      "path": "runtime/workflows/long30_v14_terminal_progression_workflow.py",
+      "bytes": 190087,
+      "sha256": "e06718376b94744cdcb0855bc837324734617d2fde40ceaed22c7b72915ec1c5"
+    },
+    {
+      "path": "runtime/workflows/long30_v15_final_state_schedule_workflow.py",
+      "bytes": 194675,
+      "sha256": "aa46208bb2f6393665eb72d1a525958b19341349a889964976709a9794e0628b"
+    },
+    {
+      "path": "runtime/workflows/long30_v16_role_sections_final_reconcile_workflow.py",
+      "bytes": 212145,
+      "sha256": "41c0b60fbe2fa61c3bd96d1f5b8a5a0bcb3cc82227ba2e8945ed9046cfb84bb6"
+    },
+    {
+      "path": "runtime/workflows/long30_v17_contract_workflow.py",
+      "bytes": 73529,
+      "sha256": "51d45dbdba24f81e3f21866624dd211b8cfeabf1924f51e177f767f541e607b1"
+    },
+    {
+      "path": "runtime/workflows/long30_v18_invariant_workflow.py",
+      "bytes": 161575,
+      "sha256": "6785b7fccb26530077a1a763b2e1638860c2416431994c98188fb02dbdc92aff"
+    },
+    {
+      "path": "runtime/workflows/long30_v19_adaptive_verifier_workflow.py",
+      "bytes": 11727,
+      "sha256": "5abeed7bc3a63ffaedba1292f9f1979b423c4cbd0052fe328201742f39856599"
+    },
+    {
+      "path": "runtime/workflows/long30_v20_contract_complete_workflow.py",
+      "bytes": 13749,
+      "sha256": "0f07ce4bd8ea3fab92cf3b7709e36f9811eed0b12c1a22aff526dd1317f64c7a"
+    },
+    {
+      "path": "runtime/workflows/long30_v2_obligation_workflow.py",
+      "bytes": 95301,
+      "sha256": "367bdf3e5ba4425205a7f414f3ed350fc4ea11ef9b14abb216e3c19e9ec45d83"
+    },
+    {
+      "path": "runtime/workflows/long30_v3_control_workflow.py",
+      "bytes": 98135,
+      "sha256": "1763a130d62dee5e8a3d196de764753981a87e6128325979e64e2b65993f9749"
+    },
+    {
+      "path": "runtime/workflows/long30_v4_resilient_workflow.py",
+      "bytes": 101295,
+      "sha256": "6f7152d9fb945e58c0d20e90cf6256efd1a15091795e9657ca94d029ce6c46d6"
+    },
+    {
+      "path": "runtime/workflows/long30_v5_anchor_workflow.py",
+      "bytes": 114047,
+      "sha256": "11a926a9c6ff08fa3b57cb0e1d9fc4ccedcf7d2e0c4a50f9129760a1eb6bfa23"
+    },
+    {
+      "path": "runtime/workflows/long30_v6_repair_safe_workflow.py",
+      "bytes": 127309,
+      "sha256": "69e157ea96be466e1de6b67425fc1f6ddd2a555fb95049ddfa09256407d337c1"
+    },
+    {
+      "path": "runtime/workflows/long30_v7_semantic_closure_workflow.py",
+      "bytes": 130136,
+      "sha256": "3c66c40e78feceaf86d36777e9f1a9b2907abb5b90a473343291515e02015f59"
+    },
+    {
+      "path": "runtime/workflows/long30_v8_tail_micro_repair_workflow.py",
+      "bytes": 140616,
+      "sha256": "2f973986608947b0e25591f1837753b1b969dd06656f188b8b265763ecfec133"
+    },
+    {
+      "path": "runtime/workflows/long30_v9_final_clause_workflow.py",
+      "bytes": 144218,
+      "sha256": "bf269715876b916f555e9f75f4094b4c13a0c93aa5658f1e2673fa66c44cb7b1"
+    },
+    {
+      "path": "runtime/workflows/search_review_candidate.py",
+      "bytes": 27897,
+      "sha256": "b602e1c08e1e253b4b48d3c55d0d9a783b7b2ad7d3860d4c703ac570aeb0e5be"
+    },
+    {
+      "path": "runtime/workflows/search_workflow.py",
+      "bytes": 24775,
+      "sha256": "8ef087545d7b86e0f4e5a87195f458a60d18ab033acb83461051caba562282ec"
+    },
+    {
+      "path": "runtime/workflows/staged_baseline.py",
+      "bytes": 2443,
+      "sha256": "1ff0689206788dc7de2ac5658930ba894f792026336e3278681000dcc5efe550"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "evidence/history/README.md",
+      "bytes": 1913,
+      "sha256": "074c08ee409f9f5b73cf519379988b978e28eeaed485d0d48ab45a20a2df42b9"
+    },
+    {
+      "path": "evidence/history/root_decisions/evidence_gate_v10_vs_v4.json",
+      "bytes": 775,
+      "sha256": "ecc80b0c576f5e2ef52643efda12825fb8fd8d40277803fe852a84c670395238"
+    },
+    {
+      "path": "evidence/history/root_decisions/evidence_gate_v9_vs_v4.json",
+      "bytes": 880,
+      "sha256": "6013cdb99456f3ba3a29dae5db83af7920a3f37483cb5b4defed714a9c696150"
+    },
+    {
+      "path": "evidence/history/root_decisions/evidence_review_v10.json",
+      "bytes": 14670,
+      "sha256": "22f84a5c2370a661fbc3a4eb2b8c2b10e81be34bb4794026fc360c14846ccfac"
+    },
+    {
+      "path": "evidence/history/root_decisions/evidence_review_v4.json",
+      "bytes": 15508,
+      "sha256": "05241534ff795261b6caeb64ac5c10eeb8d7af784a2aa098de51dd27b4fc347a"
+    },
+    {
+      "path": "evidence/history/root_decisions/evidence_review_v9_include_invalid.json",
+      "bytes": 14245,
+      "sha256": "b6ebb0dc39b545bf464ce1808cae2ad15a2553e878913baf996088367c77421f"
+    },
+    {
+      "path": "evidence/history/root_decisions/evidence_review_v9_valid_only.json",
+      "bytes": 11920,
+      "sha256": "6db1644ce1eeb0e1d3e2c792b79935cb5f9f5c131335e04ff7cb4c3db1b14340"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v1_evidence_review.json",
+      "bytes": 12778,
+      "sha256": "2338285d473b93e5a62e821240d01c483e5018682e69e68f64b2dea120bd25ab"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v1_relaxed_evidence_review.json",
+      "bytes": 12037,
+      "sha256": "7dc5a21f6d4f3b6261a29ebf808d797d81176624218164bc95635ded605df4b0"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v2_real_gate_039_040_evidence_review.json",
+      "bytes": 1858,
+      "sha256": "2ea46d3bc210ebbc4e0ee148e0efe9d85fd7a29b53c32bb42ec1da0a48c1f2bc"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v3_density_evidence_review.json",
+      "bytes": 7058,
+      "sha256": "34cc4830b20703b0ed2f0c40e48fe148237a775cb2791ba23ec59800280f125d"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v3_density_gate_vs_v1.json",
+      "bytes": 812,
+      "sha256": "b817e210edddfd9cda486414b3dc9faeb492d9d456e9437d1aac3234ba6404e2"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v3_real_gate_039_evidence_review.json",
+      "bytes": 4730,
+      "sha256": "3e43d908f0e94c5b61648f9c2707e8db604782c0e0aa23ed6503d1d943c82062"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v3_real_gate_039_evidence_review_min2.json",
+      "bytes": 4732,
+      "sha256": "90470167b1fcb2a10cee912e7ee69ed8aeb22c49ee2c6d1ef0174b2bc1e2e589"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v3_real_gate_040_evidence_review_min1.json",
+      "bytes": 4510,
+      "sha256": "e11983afe75527395eb0702465b764109d9fb3adef603746e8dd87cd516c0889"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v4_evidence_review.json",
+      "bytes": 10778,
+      "sha256": "0da6e6165a8de1c8f72282b4a61a1283b4113481bef7de1ebc141ad609df887b"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v4_gate_vs_v1.json",
+      "bytes": 754,
+      "sha256": "7abbf17460bced05e974f49f68067f2d043d9ee03097e182817aea54b8d78eaf"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v4_panel10_relaxed_evidence_review.json",
+      "bytes": 28633,
+      "sha256": "5e69d6fe510917b63b9f21ab1c1fd87957ef2937c7dc9e26e60927a150f50b66"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v4_promotion.json",
+      "bytes": 2007,
+      "sha256": "af70297a035d257d3d3d7a43e96c569b95953a76567da88c07c4130bd29897d5"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v4_promotion_gate_vs_v1.json",
+      "bytes": 754,
+      "sha256": "7abbf17460bced05e974f49f68067f2d043d9ee03097e182817aea54b8d78eaf"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v5_evidence_review.json",
+      "bytes": 12258,
+      "sha256": "e496e3619f345769b20a64bc0b1d25dbf67d7efd21ace0e5bfb40a17f0925394"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v5_gate_vs_v4.json",
+      "bytes": 743,
+      "sha256": "4b5a390fc434b9faf779c1431c7bc20a7073d164cc11bbac4d8db15074f1dc81"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v6_evidence_review.json",
+      "bytes": 7494,
+      "sha256": "0106b29675cd61f1326d5fb75b17b49f9a49fce3236cddb60750df0434aaf9db"
+    },
+    {
+      "path": "evidence/history/root_decisions/long10_v6_gate_vs_v4.json",
+      "bytes": 763,
+      "sha256": "8415e3fa6afc4828091375aec1e975749c8be680007aacb03004f0eb6b00d915"
+    },
+    {
+      "path": "evidence/history/root_decisions/promotion_attempt_v10_vs_v4.json",
+      "bytes": 1046,
+      "sha256": "6d7cb15fbb59651cf9d6b9bbeceb4a286f7a62c5c798ae59f80eb424c67a8464"
+    },
+    {
+      "path": "evidence/history/root_decisions/promotion_attempt_v9_vs_v4.json",
+      "bytes": 1154,
+      "sha256": "6ff9b3d17d980ffacbd20792ecea5e8d3d29b6b12c7abbbf10b690c36e78408e"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_073_iteration_notes_v34_v35.md",
+      "bytes": 2629,
+      "sha256": "8c685375aba42fe582e9688bad15ac59857cf51c12a4a74db4be3312e6a31098"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_076_iteration_notes_v36.md",
+      "bytes": 1696,
+      "sha256": "84c03cfbeb496093486311d1fc5f03435efc775217890fe82f9844a1e9f87f87"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_079_iteration_notes_repeats.md",
+      "bytes": 2245,
+      "sha256": "b5541851229b3040db620112e1d2d4bc36ebdaf60605d1a0e71b6a48ee62cef8"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_082_iteration_notes_v37.md",
+      "bytes": 1535,
+      "sha256": "3d26b00deea6c44634df2531d9675f3de884ede93dcd100ba2c45c8294dae71d"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_094_iteration_notes_v38_v39.md",
+      "bytes": 2867,
+      "sha256": "4a18f946b8440e94ba0f237210ee9a664d12ac5c3d0488503b76552896ad472d"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_103_iteration_notes_v40_v41.md",
+      "bytes": 2888,
+      "sha256": "f72a744ecc0f247eb976b54bf3bf731427b0ba5543c4f392ee4afa8e779147f5"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_108_iteration_notes_v42.md",
+      "bytes": 2606,
+      "sha256": "2cfa04e3cf81ff40a7c385d62e2a885040abd401b0d7dd1ac65ac0ffd6cb7451"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_111_iteration_notes_v43.md",
+      "bytes": 2126,
+      "sha256": "19333570ab0ee7d81f7312b6d0b35cd296eb4e2a96cd59f665492fdbdef919da"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_113_v42_full20_rejection_report.md",
+      "bytes": 2647,
+      "sha256": "0b265cb4fd573af5bd40186f5a9977f7f3521fad965110a067c4f152a0e9343b"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_115_eval_repeats_framework_note.md",
+      "bytes": 1660,
+      "sha256": "59be2c40382d555279aa9f985478cce3e3d3253e59169e451094284f33078fe4"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_118_v44_rejection_report.md",
+      "bytes": 2255,
+      "sha256": "9a0234b0c36ff87d2ef91b98daa6e6dfcce2fde7723be2cca6d0d37e03090bc0"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_121_v45_acceptance_note.md",
+      "bytes": 1976,
+      "sha256": "f2ef44f01e83aa86375969b6144d0bb7726d04cf4f201027a785b96c3aa54c46"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_124_v45_extended_validation_note.md",
+      "bytes": 1818,
+      "sha256": "40cd0e1574bfd7caf0cb040da5e994d916cc39ebe5aaa19e1917bea6723a9a9c"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_127_v19_v45_script001_paired_report.md",
+      "bytes": 1975,
+      "sha256": "65239cc41c713a75f2e244656d966dc0d5b8a1ca40b460757c0ffc92f257deae"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_130_v46_validation_note.md",
+      "bytes": 2075,
+      "sha256": "08bf9b7df4fccceef9cbfeafd9dc8fc488efbf08b1209243d4fa5dc452cfadcb"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_132_v47_validation_note.md",
+      "bytes": 2650,
+      "sha256": "88c8476f398f49e4db7a05a7b94449a9840f656a516c8a69aa09c6afaa161507"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_135_v48_validation_note.md",
+      "bytes": 3156,
+      "sha256": "2aa7139d55a99d7a59f2a06bd022edbe6aef77c51c1d225c4afcd8e022d52a76"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_142_v50_validation_note.md",
+      "bytes": 2985,
+      "sha256": "04f2abb03834dbce8865a2fbf13c489cf73469281f28a320a76918c8d33de422"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_145_v51_validation_note.md",
+      "bytes": 2886,
+      "sha256": "f70df057692d2e4530a96f8b0cd5c1c1828ba6db3e6fb323d1dcc6be7e0865e1"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_147_v51_targeted_subset_note.md",
+      "bytes": 1608,
+      "sha256": "5012f0b0fbbab02164b0d8163652e2afae0f462e3621cafa5dd5e41984993817"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_158_v51_v55_verification_report.md",
+      "bytes": 3632,
+      "sha256": "273b2745e100c134f4642614f6a4a1b32709a44fe556f93985fcd27c9a685a71"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_163_v56_v57_validation_note.md",
+      "bytes": 2513,
+      "sha256": "ef50b8b9865404c491dc66f12d9a62981728792bf5cd28453c5d1769746c3453"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_166_v58_validation_note.md",
+      "bytes": 1531,
+      "sha256": "796f816aac0da5e9fdef3ae13083a840bb1b989771aeed5ff15cbb508a43ada9"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_167_current_leaderboard_note.md",
+      "bytes": 2748,
+      "sha256": "b7116f96d0c50d757fdcc15199fe926bf54e2823491acbc6f1ae67a4ea7b1e1a"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_169_v38_fresh_acceptance_note.md",
+      "bytes": 2134,
+      "sha256": "39eb479cea25b251eddc1e918b24d0289998a63bcc0476dc4d9727ac272cffd9"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_170_v59_active_promotion_note.md",
+      "bytes": 1965,
+      "sha256": "1691f1c94384ea3e35b1a7673a5a32f6c082ed00e3e0ee90615acc8205db7ae9"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_175_v59_v61_validation_report.md",
+      "bytes": 2711,
+      "sha256": "4d8d0a3d0148cd859b2c9b8076cc35d3078df16ad81a98c0f57a8fb7c06985ee"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_176_v65_generic_reset_note.md",
+      "bytes": 1815,
+      "sha256": "0fe28e7a556e96452fded66ff6307b80f6a4cac64fac36b1d4b91976f60a4a69"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_183_v65_v70_generic_iteration_report.md",
+      "bytes": 3134,
+      "sha256": "4a07131b5b1c17419932aa9bc60c56a4f87d08b375dcd8395313a24f5e34309a"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_185_v70_gate_rejection_v66_restore.md",
+      "bytes": 1688,
+      "sha256": "534be57e10b619ae20f0c2c1a9715a9036f0af5352cbbe9a02edda15c2e1f7c9"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_195_v66_v72_stratified_decision.md",
+      "bytes": 3323,
+      "sha256": "d4ae616a395f03d18f148144303d836b56a887e953c971fdc3dcbca0529f9c92"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_198_v66_beta_sweep_decision.md",
+      "bytes": 2014,
+      "sha256": "dc7f599a02c5e176ab485d5aeb0b16917b639f1ec588d602777f311fb6e7a327"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_201_v73_rejection_v66_restore.md",
+      "bytes": 1395,
+      "sha256": "e4096b9138a34b1f73389a9b993a4ebc405e4b5de263cd80a22db25130d0b111"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_203_v74_rejection_v66_restore_and_final_sprint_budget.md",
+      "bytes": 1828,
+      "sha256": "b9b67f08fe7a0c64664b9e663f3a1480ec5833cb4ed4f12955f8cae16d2f41fe"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_204_v75_safe_acceptance_note.md",
+      "bytes": 1705,
+      "sha256": "2d91dc5834164551b2166e3428c93152448b10be37e190fa6eed3cf424841f77"
+    },
+    {
+      "path": "evidence/history/root_decisions/round_205_final_workflow_report.md",
+      "bytes": 4381,
+      "sha256": "7ce43e0735116e222bb98e1f98e15b107d32ec849fc67cccbdd376b7ff555056"
+    },
+    {
+      "path": "evidence/history/runs/candidate_real_smoke/judge_results.json",
+      "bytes": 5154,
+      "sha256": "7113628d305372f45f3d97b3755a8772ee62cda77ccd196f76aed1fb010e322e"
+    },
+    {
+      "path": "evidence/history/runs/candidate_real_smoke/summary.json",
+      "bytes": 2272,
+      "sha256": "47594be918329df5c86e50ca90967d0bbe45a87d7fea404f6c4dc0d188273383"
+    },
+    {
+      "path": "evidence/history/runs/candidate_v3_smoke/judge_results.json",
+      "bytes": 5560,
+      "sha256": "4183124171f705cac16fc07cad84cfb4efeba6b307da506720d0e4643a4e55c1"
+    },
+    {
+      "path": "evidence/history/runs/candidate_v3_smoke/summary.json",
+      "bytes": 2217,
+      "sha256": "356ab1a39901f5d89deb51707ba370a9f8e7de60e8ee21e26c93bf569572a36e"
+    },
+    {
+      "path": "evidence/history/runs/candidate_v4_smoke/judge_results.json",
+      "bytes": 3840,
+      "sha256": "33c1d69e7f3b6ce3fcbaeaecafcb6f85ef0d0f2cad69e05b53c3da528b9785d9"
+    },
+    {
+      "path": "evidence/history/runs/candidate_v4_smoke/summary.json",
+      "bytes": 2254,
+      "sha256": "6494aff6ccb812f5e1c2182272a52fbadb6f2403a96255d129e59f7764bfae31"
+    },
+    {
+      "path": "evidence/history/runs/long10_v15_real_judged_028/judge_results.json",
+      "bytes": 4103,
+      "sha256": "a88fab0deafe4514962375d1c515baf369c12eb006fa15645ea0e8bcc3164ab7"
+    },
+    {
+      "path": "evidence/history/runs/long10_v15_real_judged_028/summary.json",
+      "bytes": 488,
+      "sha256": "e2565fae9eb5aa8a49fc3e1951158ada2ac6cba77f5888dd94afcadf6f5a149c"
+    },
+    {
+      "path": "evidence/history/runs/long10_v15_real_sample_028/summary.json",
+      "bytes": 791,
+      "sha256": "8c870b3b21a6e7125cf1dc0fc66e058d9ae7bd96689fd447fe5525723a244dad"
+    },
+    {
+      "path": "evidence/history/runs/long10_v16_real_samples_5scripts/summary.json",
+      "bytes": 1782,
+      "sha256": "d494342cc9ea2133a408f77bbbef650e3006ae7308497ffd0805a8c38058a319"
+    },
+    {
+      "path": "evidence/history/runs/long10_v17_real_samples_rerun_028_042/summary.json",
+      "bytes": 1067,
+      "sha256": "1aed5f3fed753a7b6cf808de864cefa17e345ac19fa3debebae1bdcc10741299"
+    },
+    {
+      "path": "evidence/history/runs/long10_v18_30ep_fengxuekezhan_checkpoint/summary.json",
+      "bytes": 196,
+      "sha256": "b8e0a68a039cdd571ba6382ce4c90042a7517903b64573216a01de1ed7e69691"
+    },
+    {
+      "path": "evidence/history/runs/long10_v18_30ep_fengxuekezhan_checkpoint_clean/summary.json",
+      "bytes": 202,
+      "sha256": "49c5138ce93f28ab195889cf5dd2690dafd8c0aca15e3e99d7658a3c48f513cb"
+    },
+    {
+      "path": "evidence/history/runs/long10_v18_30ep_fengxuekezhan_checkpoint_clean_judged/judge_results.json",
+      "bytes": 5399,
+      "sha256": "19dd140e9d36b57c6f7e4edead0f4f23cb9b67b70855c416c7585464a955b228"
+    },
+    {
+      "path": "evidence/history/runs/long10_v18_30ep_fengxuekezhan_checkpoint_clean_judged/summary.json",
+      "bytes": 563,
+      "sha256": "bd9dadae85634d6a8d56497eb759dc3a7af533c32eab494bfea6f20521cdb374"
+    },
+    {
+      "path": "evidence/history/runs/long10_v18_real_sample_rerun_040/summary.json",
+      "bytes": 809,
+      "sha256": "275f07bd1dc2cc0e40855195fcfa0dc2950236a7fbd0fab92a2819d5a3e7903c"
+    },
+    {
+      "path": "evidence/history/runs/long10_v1_rejudge_relaxed_length/judge_results.json",
+      "bytes": 14862,
+      "sha256": "6551761820d60da5c02ba125d3a5e8f26d85c8f0b408ecae28a214a468ff29f1"
+    },
+    {
+      "path": "evidence/history/runs/long10_v1_rejudge_relaxed_length/summary.json",
+      "bytes": 521,
+      "sha256": "fd5b119b4684b5f9d82bda4c6ccfd68402f0dff46388c7d7d213a79d1babbbec"
+    },
+    {
+      "path": "evidence/history/runs/long10_v3_density_mock_shape/summary.json",
+      "bytes": 1237,
+      "sha256": "d036a070036e5e9bb27caae4a511eb7d9667077a44a17e9f31e8576635f8ec12"
+    },
+    {
+      "path": "evidence/history/runs/long10_v3_density_real_panel3/judge_results.json",
+      "bytes": 12512,
+      "sha256": "da3cb40446c42b2315ea3b478706af7d49478344698689df36e6f68af27b84c3"
+    },
+    {
+      "path": "evidence/history/runs/long10_v3_density_real_panel3/summary.json",
+      "bytes": 2500,
+      "sha256": "c93107b56bcb3757636973d4cffe752675678ae09afc3473a33ccdf6f597e961"
+    },
+    {
+      "path": "evidence/history/runs/long10_v4_mock_shape/summary.json",
+      "bytes": 1213,
+      "sha256": "0520644e739cad0df378b9431617d116c03107709b998b8f5d61567ad7060ecd"
+    },
+    {
+      "path": "evidence/history/runs/long10_v4_real_panel10_relaxed/judge_results.json",
+      "bytes": 46956,
+      "sha256": "767cf31d380f341be5bf5315c361117d7f00312bc83b3ab1e6e6e00d696da8f1"
+    },
+    {
+      "path": "evidence/history/runs/long10_v4_real_panel10_relaxed/summary.json",
+      "bytes": 2443,
+      "sha256": "007e6dce2b4b6aa9a0dd2971fc77d27fbb6d739048efbebb6f73d2a81e6011ae"
+    },
+    {
+      "path": "evidence/history/runs/long10_v4_real_panel3/judge_results.json",
+      "bytes": 12888,
+      "sha256": "11b1dec8281429f934486716193fabec92a8fbcdee62cf6f946024ec8f546885"
+    },
+    {
+      "path": "evidence/history/runs/long10_v4_real_panel3/summary.json",
+      "bytes": 2519,
+      "sha256": "7862c479b819e634affa5e6a4f3ab6c299b3de8f7d61f87a3a2af55e9ce2875b"
+    },
+    {
+      "path": "evidence/history/runs/long10_v5_mock_shape/summary.json",
+      "bytes": 1213,
+      "sha256": "992e0c799ecc35217fb502787d5307ba7b851d3298cd8f0701016d823c06200a"
+    },
+    {
+      "path": "evidence/history/runs/long10_v5_real_panel3/judge_results.json",
+      "bytes": 14206,
+      "sha256": "488bd39053f2cfeceebc1b0dc3c6d62230ed30ca2e36af619ab6a66ead9aefa6"
+    },
+    {
+      "path": "evidence/history/runs/long10_v5_real_panel3/summary.json",
+      "bytes": 2501,
+      "sha256": "0d0f3025726c9d9b16801b5defa6f2e9fa895e45cf0e5ce0188232445cd19630"
+    },
+    {
+      "path": "evidence/history/runs/long10_v6_mock_shape/summary.json",
+      "bytes": 1213,
+      "sha256": "15e2968da68bd4e93c599bd32c8c945fffe8eb18ff881846984af85602ebc9d0"
+    },
+    {
+      "path": "evidence/history/runs/long10_v6_real_panel3_retry/judge_results.json",
+      "bytes": 12471,
+      "sha256": "514215bc2391262a63f30b9230b233095e86410978fc2151fe30dc561a77dad5"
+    },
+    {
+      "path": "evidence/history/runs/long10_v6_real_panel3_retry/summary.json",
+      "bytes": 2549,
+      "sha256": "e2868cf5aa84f648b6702db70ebea390bb3fd1ec2cd6899c4e5aa10d155b59bc"
+    },
+    {
+      "path": "evidence/history/runs/long10_v7_mock_shape/summary.json",
+      "bytes": 1213,
+      "sha256": "dea56934e11c8272aab356ae9147e1da1cf08454c42bdc97530b31c4889bd3bc"
+    },
+    {
+      "path": "evidence/history/runs/long30_v10_script028b_blizzard_terminal_hygiene/judge_results.json",
+      "bytes": 5266,
+      "sha256": "9857782b7e589796c0036959cd0dbe687686a8f1e5bd0fadfd452e1d3a6ae224"
+    },
+    {
+      "path": "evidence/history/runs/long30_v10_script028b_blizzard_terminal_hygiene/reflection.md",
+      "bytes": 7027,
+      "sha256": "43e15d8e492b226f514d451feb84f23ad4c3779705382185155aad4cb17bcd29"
+    },
+    {
+      "path": "evidence/history/runs/long30_v10_script028b_blizzard_terminal_hygiene/summary.json",
+      "bytes": 3538,
+      "sha256": "07666279642ab5e3e73dd3e9ee0004c8feabe0be1addf056e06acd4e40fc5ae6"
+    },
+    {
+      "path": "evidence/history/runs/long30_v11_script028b_blizzard_canon_ledger/judge_results.json",
+      "bytes": 5082,
+      "sha256": "674a57d08f8159bbe3f39e7d45459c02aebd34f0eca9f899c012a22b6941cb35"
+    },
+    {
+      "path": "evidence/history/runs/long30_v11_script028b_blizzard_canon_ledger/reflection.md",
+      "bytes": 7070,
+      "sha256": "d26e549f5d25527e90fb4d882cec0c26eebd63eb5b800fcfff83ab0236c793c6"
+    },
+    {
+      "path": "evidence/history/runs/long30_v11_script028b_blizzard_canon_ledger/summary.json",
+      "bytes": 3423,
+      "sha256": "410bf1c9b7c47e5abb8083d3da8b54b99c139e974a096aa2ba630b7713fc03b0"
+    },
+    {
+      "path": "evidence/history/runs/long30_v12_script028b_blizzard_operational_canon/judge_results.json",
+      "bytes": 12951,
+      "sha256": "5e27d361af622a77dff66a1aa9c9d5508f70f7eb96067f9f2c2ac3db62b00620"
+    },
+    {
+      "path": "evidence/history/runs/long30_v12_script028b_blizzard_operational_canon/reflection.md",
+      "bytes": 7085,
+      "sha256": "982b4338f7f6951899f1cabdfaf91f961f83dae638a18b7dc354c448291b37e4"
+    },
+    {
+      "path": "evidence/history/runs/long30_v12_script028b_blizzard_operational_canon/summary.json",
+      "bytes": 3692,
+      "sha256": "e4d43d12bc1c6ff36c1f9b727fc0d62770ea45333984e5da84e095a05c75ab99"
+    },
+    {
+      "path": "evidence/history/runs/long30_v13_script028b_blizzard_final_state/judge_results.json",
+      "bytes": 6222,
+      "sha256": "0c4b5fcc013dd9eb5589b4bd09e0a329117cb7da2b2eee6b2e6c4aea11bec463"
+    },
+    {
+      "path": "evidence/history/runs/long30_v13_script028b_blizzard_final_state/reflection.md",
+      "bytes": 7559,
+      "sha256": "a06b333ab783517b2ee9a0bb4f690b145f6fa0769ef5dcd63753919e05027343"
+    },
+    {
+      "path": "evidence/history/runs/long30_v13_script028b_blizzard_final_state/summary.json",
+      "bytes": 3477,
+      "sha256": "a459d901d0085bc8c003286d668c0d58a5f68edebac459eafcebbc66a894f13b"
+    },
+    {
+      "path": "evidence/history/runs/long30_v14_script028b_blizzard_terminal_progression/judge_results.json",
+      "bytes": 2613,
+      "sha256": "91946262d9b09b9a04bcfc2a6f8bc04b17a9e829da09cf92a42cdbfebbbc9774"
+    },
+    {
+      "path": "evidence/history/runs/long30_v14_script028b_blizzard_terminal_progression/reflection.md",
+      "bytes": 1858,
+      "sha256": "89d17a8578bf8c7bc1b2bf6c3b2b4d7238c4d74df1b0e52fee2f671abced255d"
+    },
+    {
+      "path": "evidence/history/runs/long30_v14_script028b_blizzard_terminal_progression/summary.json",
+      "bytes": 2137,
+      "sha256": "6318b51431272e08d67962e36970b3987f7c90c2bc549c86473a0101d6246b35"
+    },
+    {
+      "path": "evidence/history/runs/long30_v14_script028b_blizzard_terminal_progression_retry1/judge_results.json",
+      "bytes": 4675,
+      "sha256": "a95a4c19eb0679f47ab4d09a2771c878cc43a39845b1d34a8736d1f9dbd9274c"
+    },
+    {
+      "path": "evidence/history/runs/long30_v14_script028b_blizzard_terminal_progression_retry1/reflection.md",
+      "bytes": 7318,
+      "sha256": "ee1af8c56c8ae6c9d3958229b19354afa639c5c77a684fc670a3d5567b3e27c7"
+    },
+    {
+      "path": "evidence/history/runs/long30_v14_script028b_blizzard_terminal_progression_retry1/summary.json",
+      "bytes": 3601,
+      "sha256": "9b30f30b44ed154957fa3fbddddd56d541cf1c0d0ffd99cf9a1855421bb5dab1"
+    },
+    {
+      "path": "evidence/history/runs/long30_v15_script028b_blizzard_budget_semantic_rerun/judge_results.json",
+      "bytes": 4841,
+      "sha256": "712f12ca0310ee4fee26966c9e5fdbd26ba6dbb1713089fd575e0b57c39f7728"
+    },
+    {
+      "path": "evidence/history/runs/long30_v15_script028b_blizzard_budget_semantic_rerun/reflection.md",
+      "bytes": 8821,
+      "sha256": "fd3c6bf93cbf1c47fbe1b8de9740ab8be875e103fb1c18b19ddd475a5ec26aac"
+    },
+    {
+      "path": "evidence/history/runs/long30_v15_script028b_blizzard_budget_semantic_rerun/summary.json",
+      "bytes": 3569,
+      "sha256": "1d6b0026ae1035a73956e3d0dc2d93ebd729f586414dfda75eeb660faf49dc51"
+    },
+    {
+      "path": "evidence/history/runs/long30_v15_script028b_blizzard_llm_semantic_ledger/judge_results.json",
+      "bytes": 3262,
+      "sha256": "efc3706da23fda9ba6bd7aed98536e75eff6de567248a90e6604b7f543045ae5"
+    },
+    {
+      "path": "evidence/history/runs/long30_v15_script028b_blizzard_llm_semantic_ledger/reflection.md",
+      "bytes": 9361,
+      "sha256": "22c18bb5f49dfc7c501d8dc8d433c9c161db6500ebe6fce71f8401efed3135bf"
+    },
+    {
+      "path": "evidence/history/runs/long30_v15_script028b_blizzard_llm_semantic_ledger/summary.json",
+      "bytes": 2144,
+      "sha256": "1ec86d3615a48ec057c7ae66d057e5b484186db1a2e67a6a46113d6fc0cf3386"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_contract_integrity_fix2_blizzard/diagnostics.md",
+      "bytes": 13892,
+      "sha256": "cfb4f14b7d0234f740f43e53897d21087726ae81dc1cad0b02989df90fc50ae4"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_contract_integrity_fix2_blizzard/judge_results.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_contract_integrity_fix2_blizzard/reflection.md",
+      "bytes": 1958,
+      "sha256": "9b9fe630dfbd17d95efe926cd092be790236eef4a8423f43883859ce1f421a9e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_contract_integrity_fix2_blizzard/summary.json",
+      "bytes": 2911,
+      "sha256": "562fba46aa0c03725d4a130731faf1f903f96685ffd2aa90206fda59d3e6de9c"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_contract_integrity_fix_blizzard/diagnostics.md",
+      "bytes": 3451,
+      "sha256": "8751f981202c2f8576f561f1c7cffea2636ead04364966e53e7301283793d51c"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_contract_integrity_fix_blizzard/judge_results.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_contract_integrity_fix_blizzard/reflection.md",
+      "bytes": 1958,
+      "sha256": "9b9fe630dfbd17d95efe926cd092be790236eef4a8423f43883859ce1f421a9e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_contract_integrity_fix_blizzard/summary.json",
+      "bytes": 2889,
+      "sha256": "6c2d6e6bfb201ff049a79bf0f5f8194530eac7f5606a20969cbc616ee69861c0"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_contract_reset_capacity_panel/diagnostics.md",
+      "bytes": 213865,
+      "sha256": "bd440e5111d4c653dbc7a3dd911ba2c970e87f3fee12762a208320c739d6bf17"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_contract_reset_capacity_panel/judge_results.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_contract_reset_capacity_panel/reflection.md",
+      "bytes": 8322,
+      "sha256": "4d3bb2e2b826a35f543e071b924a9941aaae190774c722f12737dc14f54f033b"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_contract_reset_capacity_panel/summary.json",
+      "bytes": 2933,
+      "sha256": "8c028ea1d7f4eb03012e32d8fc4e723a00807f497d1392add75e28bb709bc060"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_planning_reconcile_blizzard/diagnostics.md",
+      "bytes": 100778,
+      "sha256": "fe5eb3a841edf70e900568d1ff998ddba09e2b7a093b25a98ffa6b7c829cd222"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_planning_reconcile_blizzard/judge_results.json",
+      "bytes": 5360,
+      "sha256": "238893c8ff3fbfcf2d2fab7df9a9e871080e396e1de5d5c5aad2db0970781f3e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_planning_reconcile_blizzard/reflection.md",
+      "bytes": 7880,
+      "sha256": "db6ce505dcffded5bc12752a7c313b0dfaf7f8089855dde1f59f9b8a11209723"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_planning_reconcile_blizzard/summary.json",
+      "bytes": 4679,
+      "sha256": "b42e9a04693b7d296e772a05e58957fad9a9905fe4bf7ee22f8ca6a20c66cd35"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_planning_reconcile_two_types/diagnostics.md",
+      "bytes": 3448,
+      "sha256": "d54e9092d47e6421d5a53fa327c35740cc3a08d78f06db145fb78b799de2859a"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_planning_reconcile_two_types/judge_results.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_planning_reconcile_two_types/reflection.md",
+      "bytes": 1958,
+      "sha256": "9b9fe630dfbd17d95efe926cd092be790236eef4a8423f43883859ce1f421a9e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_planning_reconcile_two_types/summary.json",
+      "bytes": 2872,
+      "sha256": "ecc9638c5d9fc6b7b2af85246f2f947c9967548948ac811e8981f4ec4b621000"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/diagnostics.md",
+      "bytes": 239556,
+      "sha256": "5a9712cf643e6a17bb8700cdfc4c645af81d81981fbe99f4922ad1199123be1f"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/judge_results.json",
+      "bytes": 4682,
+      "sha256": "a0d287788819ef02a63fbaf07a06676016946a4e23005aac2adc69f6e14b1939"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/reflection.md",
+      "bytes": 9173,
+      "sha256": "5ef5e34a9da4efd6fef31697e449212377af7641e9d9004449acb5098b6a03c8"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_script028b_blizzard_role_sections_final_reconcile/summary.json",
+      "bytes": 3656,
+      "sha256": "8ca85b23c21c22df16eba3b2689a037544e5e13e7458baba4dbc40272da11569"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_segmented_planning_blizzard/diagnostics.md",
+      "bytes": 108444,
+      "sha256": "93cb512be8e7e77b80e428e7190f0308d4f302dcc3099300db0d94b20a327602"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_segmented_planning_blizzard/judge_results.json",
+      "bytes": 5594,
+      "sha256": "c5d569992e425be7decf4b7d95215533aefefcaec0690be54438545ee102d095"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_segmented_planning_blizzard/reflection.md",
+      "bytes": 12410,
+      "sha256": "facaf8c92682b2f36f1cdf7db7429197b1f0964214af8843fe2d671857800956"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_segmented_planning_blizzard/summary.json",
+      "bytes": 4495,
+      "sha256": "2564fdb2ba861cc79b94e14bc5bcdbb1e6e8fa411c4806bc89c25357238279c1"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_verifier_pressure_retry_blizzard/diagnostics.md",
+      "bytes": 36244,
+      "sha256": "04ac131f61142ed3fa664f97ee4d7de1ce581d35c09ed3a3e643801bdc34e6d6"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_verifier_pressure_retry_blizzard/judge_results.json",
+      "bytes": 4303,
+      "sha256": "5d652b03e41469bb2eb0313f8fdb775e972fda00fa101c795c11f36b8d41359c"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_verifier_pressure_retry_blizzard/reflection.md",
+      "bytes": 3125,
+      "sha256": "d7555882648a51163388dbb70b6ad22b0a107c6d17fba6ea40e57429776bd099"
+    },
+    {
+      "path": "evidence/history/runs/long30_v16_verifier_pressure_retry_blizzard/summary.json",
+      "bytes": 4808,
+      "sha256": "07f2293d159285fec04a8efe5a7eeef0e9e0a5fa9a83ab50c23beb5ce86c2968"
+    },
+    {
+      "path": "evidence/history/runs/long30_v17_planning_gate_two_types/diagnostics.md",
+      "bytes": 89882,
+      "sha256": "a15d697da885e99b72a2a06340892c57fdffcb647ead60570ad067cac542ba3d"
+    },
+    {
+      "path": "evidence/history/runs/long30_v17_planning_gate_two_types/judge_results.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "evidence/history/runs/long30_v17_planning_gate_two_types/reflection.md",
+      "bytes": 1958,
+      "sha256": "9b9fe630dfbd17d95efe926cd092be790236eef4a8423f43883859ce1f421a9e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v17_planning_gate_two_types/summary.json",
+      "bytes": 2787,
+      "sha256": "8ee1b40a0535196d16e44cc3095ddca0b72d6927ff300038fd60c4e65afa77be"
+    },
+    {
+      "path": "evidence/history/runs/long30_v17b_unverified_continue_two_types/diagnostics.md",
+      "bytes": 105371,
+      "sha256": "76340a43e69d5c389976d766ef233d3fbda5456a60427539d563a2b4673f309a"
+    },
+    {
+      "path": "evidence/history/runs/long30_v17b_unverified_continue_two_types/judge_results.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "evidence/history/runs/long30_v17b_unverified_continue_two_types/reflection.md",
+      "bytes": 1958,
+      "sha256": "9b9fe630dfbd17d95efe926cd092be790236eef4a8423f43883859ce1f421a9e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v17b_unverified_continue_two_types/summary.json",
+      "bytes": 2913,
+      "sha256": "6f158645c6e8a714c1effd2df05b50c9182a98d74c9b3339221c9474a00f276b"
+    },
+    {
+      "path": "evidence/history/runs/long30_v17c_repair_loop_two_types/diagnostics.md",
+      "bytes": 110377,
+      "sha256": "23be29d6ebeae387e7d0d8339b7d12fe939ad65ba84f2e4aac61d3b44040190c"
+    },
+    {
+      "path": "evidence/history/runs/long30_v17c_repair_loop_two_types/judge_results.json",
+      "bytes": 10967,
+      "sha256": "7d788b35901affd6098b92b4e3510735aedffb0300c0384197c4198871eaab3d"
+    },
+    {
+      "path": "evidence/history/runs/long30_v17c_repair_loop_two_types/reflection.md",
+      "bytes": 11341,
+      "sha256": "8e26cf27684b7c055930441ee727153819c8800d67d4eaa2c36b196d5308a79f"
+    },
+    {
+      "path": "evidence/history/runs/long30_v17c_repair_loop_two_types/summary.json",
+      "bytes": 4419,
+      "sha256": "11383ad77735074a5fe9a785d66b920fa72a8d78fa05a09cbd74a7ac11d9f833"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_android_scene_format/diagnostics.md",
+      "bytes": 152866,
+      "sha256": "fc13e9cd30fd34bb21bb3f686dd1ce4908e2000e53d2bea870eb8539fe5f717b"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_android_scene_format/judge_results.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_android_scene_format/reflection.md",
+      "bytes": 1958,
+      "sha256": "9b9fe630dfbd17d95efe926cd092be790236eef4a8423f43883859ce1f421a9e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_android_scene_format/summary.json",
+      "bytes": 2320,
+      "sha256": "4a90af1f21ea86d8d9a02bbc8810a41ab02e537363e274e9a6d7c638965e0bc9"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_blizzard_retry5/diagnostics.md",
+      "bytes": 149741,
+      "sha256": "39887d0b9b151e5408ce5e40109c0e655e31ab0844e01848d4d121de622567cd"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_blizzard_retry5/judge_results.json",
+      "bytes": 6805,
+      "sha256": "4cc9e1eff8e0aefaa3c2f85e2a10bf73227ae02525cdcef05039e11e370a1d58"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_blizzard_retry5/reflection.md",
+      "bytes": 10635,
+      "sha256": "4cbf83442bd475297ebe6a1803191f42e9aeac016085d6cb8fbff1ffd617ef3f"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_blizzard_retry5/summary.json",
+      "bytes": 3979,
+      "sha256": "65c0de8629c28059ce7f4cd989182391b0a314b6bfaae720d0776d2f207d3a71"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_failed2_plan_boundary_retry2/diagnostics.md",
+      "bytes": 169286,
+      "sha256": "375b0a083c3c06f945ac9571df7ce756f14ea579aa32cfeb5d4803fdb1eafaee"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_failed2_plan_boundary_retry2/judge_results.json",
+      "bytes": 16485,
+      "sha256": "421ed0057dfc8a543051cd418561c693419455bece7811cb7d8b50e83ce7baf0"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_failed2_plan_boundary_retry2/reflection.md",
+      "bytes": 8759,
+      "sha256": "1dd90d99e53a474ed807bffd064f89f174f427ed40b94788d7dddd31f108adc8"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_failed2_plan_boundary_retry2/summary.json",
+      "bytes": 4540,
+      "sha256": "5ec6e2c1e6e272383b4d3c158c52ad8af3af3259d4d99876d08bbc84d51ee597"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_newtypes_retry1/diagnostics.md",
+      "bytes": 141042,
+      "sha256": "b7125d2bfdfdb5377828301260fd5c478db7c8aab7b1dad575f652a2174f39c4"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_newtypes_retry1/judge_results.json",
+      "bytes": 6761,
+      "sha256": "dc4def04b7a68a8fd78aff9e47ff945eb79dff0b95fea685aefff2ebea7afa9e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_newtypes_retry1/reflection.md",
+      "bytes": 8294,
+      "sha256": "5a0d60faf9534ef5378f3c5418ae9016396a2022755d0ace33bdecec69eac2a7"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_newtypes_retry1/summary.json",
+      "bytes": 4293,
+      "sha256": "8fcf318e3c6661c509795b59204e85024c993050f5308f4633f36169ba50d3fd"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_remaining3_retry1/diagnostics.md",
+      "bytes": 153747,
+      "sha256": "5283a88e53688cb27ccb10f63623b172720cadcfebb26881c8300c375527004b"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_remaining3_retry1/judge_results.json",
+      "bytes": 9697,
+      "sha256": "099d4a5387bc76d570500fba82c02ab5495453c747ed3b29ae33edf58388af93"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_remaining3_retry1/reflection.md",
+      "bytes": 5837,
+      "sha256": "014e4b237d353ba2950b1575ef9b782cc6a561966650b4398ea9f663d6044981"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_density_remaining3_retry1/summary.json",
+      "bytes": 4166,
+      "sha256": "f25b1bcd559bee8c4175e5d3dda4b98589e9e87f770e7bfa2d681f0159a80287"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_blizzard_retry1/diagnostics.md",
+      "bytes": 17197,
+      "sha256": "86a7e2ed306d170f4922dee6b2a912e41eafd44de56847ccea9e6bcf4d377771"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_blizzard_retry1/judge_results.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_blizzard_retry1/reflection.md",
+      "bytes": 1958,
+      "sha256": "9b9fe630dfbd17d95efe926cd092be790236eef4a8423f43883859ce1f421a9e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_blizzard_retry1/summary.json",
+      "bytes": 2490,
+      "sha256": "05f96bf1d9f5904973684b25f6e914b1c60b151ac8ee2fda091112dbcfd21f3f"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_blizzard_retry2/diagnostics.md",
+      "bytes": 3445,
+      "sha256": "8850d91eab5a62563e138b91cbe692f759b5f94daccf47fb957c17b118e5f288"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_blizzard_retry2/judge_results.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_blizzard_retry2/reflection.md",
+      "bytes": 1958,
+      "sha256": "9b9fe630dfbd17d95efe926cd092be790236eef4a8423f43883859ce1f421a9e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_blizzard_retry2/summary.json",
+      "bytes": 2486,
+      "sha256": "3d0e269ce627e297f88a4a05ad6f96bba7c569ebc3c30d0ff3d946b9529b9dc5"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_blizzard_retry3/diagnostics.md",
+      "bytes": 158384,
+      "sha256": "815c97836c2e119f639a91a693004705393deabe01d58f92cb35fffd6205b4b3"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_blizzard_retry3/judge_results.json",
+      "bytes": 7028,
+      "sha256": "eb4d7b0dd26b35b1c51162c1b66eb8527488ef00b80e0cddb23ce9f1692d7f20"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_blizzard_retry3/reflection.md",
+      "bytes": 6921,
+      "sha256": "b69f140bb623bdf534065125439c7506faf7a49e30d19b394ab8cce4ad3d7a22"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_blizzard_retry3/summary.json",
+      "bytes": 4390,
+      "sha256": "770adb1f64156067a1111c8081bc8cb983894bae016e640b258311b19d437a0b"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_panel5/diagnostics.md",
+      "bytes": 146012,
+      "sha256": "dbd70d92663093265f601fc0355e3d0392c76c30c7f56bc719cef5fb6de957de"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_panel5/judge_results.json",
+      "bytes": 7322,
+      "sha256": "de94dcaa128d4a023f8a3f752241c0945ee467fe389137e42140810f65f4ba93"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_panel5/reflection.md",
+      "bytes": 1958,
+      "sha256": "9b9fe630dfbd17d95efe926cd092be790236eef4a8423f43883859ce1f421a9e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_fact_assertion_panel5/summary.json",
+      "bytes": 4405,
+      "sha256": "0da317dc3aabe1a79df318284a447a32adeb0bd8b547573a19bf7a7838c2605c"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_immutable_blizzard_retry4/diagnostics.md",
+      "bytes": 143738,
+      "sha256": "904beafc0eed73fc6f56f9bf9dc827c53c06448991b2a4aeab0111a64ba98858"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_immutable_blizzard_retry4/judge_results.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_immutable_blizzard_retry4/reflection.md",
+      "bytes": 3877,
+      "sha256": "43c572e6550affe5e754066401a8156e130c52458b35d44b12c94433052fda12"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_immutable_blizzard_retry4/summary.json",
+      "bytes": 2406,
+      "sha256": "340024acb9df9df9a2cd1a7f5f35525c6d1e8ccd0e47f7f61aaf39027790bc15"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_invariant_panel3/diagnostics.md",
+      "bytes": 147000,
+      "sha256": "9a58d13f451411f3dd6b99065f7e6b4101ddbd3422324ca6beec6dda06d28a60"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_invariant_panel3/judge_results.json",
+      "bytes": 21185,
+      "sha256": "afeb491ca3f64604a2599d7695e61f60cd8466ac16d32e7378058cb95b06d93b"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_invariant_panel3/reflection.md",
+      "bytes": 8722,
+      "sha256": "efcf8b4b09889c57912c1e59a9858d65be328c930494de0b07cd2950a944e409"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_invariant_panel3/summary.json",
+      "bytes": 4240,
+      "sha256": "48bf107f9e2c868b76408b7559db6006e198588b330e48f1aa416af429c57f24"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_invariant_panel3_rejudge_v2/judge_results.json",
+      "bytes": 17335,
+      "sha256": "2756bc898c09c4fdbdb8e6a33206d2f29ae7416f821791f4f313f9715dfe5505"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_invariant_panel3_rejudge_v2/summary.json",
+      "bytes": 624,
+      "sha256": "436ea9ee35e98accb44a58f3359cd98602d376491f8617125c32232284b0e88a"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_repair_contract_failed2_retry1/diagnostics.md",
+      "bytes": 154007,
+      "sha256": "f45365b4188857e3764ea0b5bd110fbd4b4598aef946677af6e185dcdcb2aba4"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_repair_contract_failed2_retry1/judge_results.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_repair_contract_failed2_retry1/reflection.md",
+      "bytes": 1958,
+      "sha256": "9b9fe630dfbd17d95efe926cd092be790236eef4a8423f43883859ce1f421a9e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v18_repair_contract_failed2_retry1/summary.json",
+      "bytes": 2534,
+      "sha256": "35096876d9f1ebb52289cb60212657b5ba48344b3eb3d73d9bfb5605cc018fbf"
+    },
+    {
+      "path": "evidence/history/runs/long30_v1_script042_ledger_checkpoint/judge_results.json",
+      "bytes": 5659,
+      "sha256": "9eb699ca1f82ada7c3b99aa584e24e3d085dce15a94f7e16b9885ddcdbdbeddf"
+    },
+    {
+      "path": "evidence/history/runs/long30_v1_script042_ledger_checkpoint/reflection.md",
+      "bytes": 6534,
+      "sha256": "080a7f2adb5a112574f1f73ad718ca867e00245617d886977c9eb5ac3c989319"
+    },
+    {
+      "path": "evidence/history/runs/long30_v1_script042_ledger_checkpoint/summary.json",
+      "bytes": 3393,
+      "sha256": "2f3aacf1903ddf0088a8385ca248066c77f081640bcc956c8e42c44f7f5cf1c2"
+    },
+    {
+      "path": "evidence/history/runs/long30_v2_script042_obligation_ledger/judge_results.json",
+      "bytes": 2994,
+      "sha256": "031c217b9f2d14f008b2ed1ce08ae526aee4135b79f0d828323fa0c6999b86b5"
+    },
+    {
+      "path": "evidence/history/runs/long30_v2_script042_obligation_ledger/reflection.md",
+      "bytes": 6774,
+      "sha256": "d4ab435acd9e356ae03d8c262e598331b11925a049ffe98d90276180db161a1d"
+    },
+    {
+      "path": "evidence/history/runs/long30_v2_script042_obligation_ledger/summary.json",
+      "bytes": 1994,
+      "sha256": "f2132d194b53f727a84003834b67e7ddf1f4b95c31674880c52bfff28be97ce6"
+    },
+    {
+      "path": "evidence/history/runs/long30_v3_script042_controlled_verifier/judge_results.json",
+      "bytes": 3287,
+      "sha256": "9c45962cae761762f81de1135eb4ed836775054b7475c47a396daf86f92a5282"
+    },
+    {
+      "path": "evidence/history/runs/long30_v3_script042_controlled_verifier/reflection.md",
+      "bytes": 5741,
+      "sha256": "4d308864513627fb8d767a3f972e7e198b5a27a1c1076e453faea966de526540"
+    },
+    {
+      "path": "evidence/history/runs/long30_v3_script042_controlled_verifier/summary.json",
+      "bytes": 2018,
+      "sha256": "f8f4901dc07c2e02a9114da4e5a15aa4d16013fe6ac989eca95bec1f3a03d276"
+    },
+    {
+      "path": "evidence/history/runs/long30_v4_panel_cross_type/judge_results.json",
+      "bytes": 8814,
+      "sha256": "aabccde570d0849ec598b9dc10849e29c14949fa062cc81c1df3e59032dd7bcc"
+    },
+    {
+      "path": "evidence/history/runs/long30_v4_panel_cross_type/reflection.md",
+      "bytes": 6785,
+      "sha256": "942dca456e35b4b30b1c5bfbaa0bb062ccd68167e6eaf8f523e7d4bb9a21ef28"
+    },
+    {
+      "path": "evidence/history/runs/long30_v4_panel_cross_type/summary.json",
+      "bytes": 3356,
+      "sha256": "db799c340dabd2aa8e86ee063925fa8c7ce2df001b1d2f4539d5edc09a221d48"
+    },
+    {
+      "path": "evidence/history/runs/long30_v4_script042_resilient/judge_results.json",
+      "bytes": 3958,
+      "sha256": "2e25ab26ba7b9e6dac4f630770b19bc06cc5e902bbad8af6e4d3d3c366a494d5"
+    },
+    {
+      "path": "evidence/history/runs/long30_v4_script042_resilient/reflection.md",
+      "bytes": 5828,
+      "sha256": "290339061d997970a6cac79067a47b7f0a61011b042c3307e0dd08fd989b0c23"
+    },
+    {
+      "path": "evidence/history/runs/long30_v4_script042_resilient/summary.json",
+      "bytes": 3377,
+      "sha256": "b844677b3f79c84693e36571d9b991bfad77d4ba3585854613cf0e7692dfd457"
+    },
+    {
+      "path": "evidence/history/runs/long30_v5_script028b_blizzard_anchor_timeline/judge_results.json",
+      "bytes": 5215,
+      "sha256": "7f29ae5b8b2ec17e79e4534e6d31155e1c2a41c163ba4161dc02342648034384"
+    },
+    {
+      "path": "evidence/history/runs/long30_v5_script028b_blizzard_anchor_timeline/reflection.md",
+      "bytes": 8594,
+      "sha256": "a81846fca7c75faa9b8c4801c4d94f34718193294cb3757d8daa677064a75454"
+    },
+    {
+      "path": "evidence/history/runs/long30_v5_script028b_blizzard_anchor_timeline/summary.json",
+      "bytes": 3467,
+      "sha256": "c1f1b97d9a1803a6cd5572d74f9187bfe87eee34d9c1cd4c5b85c9a2a01aec53"
+    },
+    {
+      "path": "evidence/history/runs/long30_v5_script039b_table_anchor_timeline/judge_results.json",
+      "bytes": 5238,
+      "sha256": "0c7545c4ef8f9cbd03d226e62101e04a3e5571aeaabf768a6dc20cd8476f6bd2"
+    },
+    {
+      "path": "evidence/history/runs/long30_v5_script039b_table_anchor_timeline/reflection.md",
+      "bytes": 6858,
+      "sha256": "9f88072605fceec9a106bbe177e48f43206055de5691bcdfbd47000d4249ca7d"
+    },
+    {
+      "path": "evidence/history/runs/long30_v5_script039b_table_anchor_timeline/summary.json",
+      "bytes": 3493,
+      "sha256": "87af75769bac0a2be5946215c4338fd2a57790b3f01383e7c2036912fabc40db"
+    },
+    {
+      "path": "evidence/history/runs/long30_v6_script028b_blizzard_batch_gate/judge_results.json",
+      "bytes": 4305,
+      "sha256": "78fd1145991f058919b6b5c3c2e873a2e71c1f11b37de7ed3f700c814fed0480"
+    },
+    {
+      "path": "evidence/history/runs/long30_v6_script028b_blizzard_batch_gate/reflection.md",
+      "bytes": 7193,
+      "sha256": "57b84ed228842588ce487a8844464aa88b76a698ff06af6a0497825e6f5a82ad"
+    },
+    {
+      "path": "evidence/history/runs/long30_v6_script028b_blizzard_batch_gate/summary.json",
+      "bytes": 3510,
+      "sha256": "9d5847bf27ad3522c397bdf2da9184ab7bbae0d4456a4270a6737c6e57f4490f"
+    },
+    {
+      "path": "evidence/history/runs/long30_v7_script028b_blizzard_semantic_closure/judge_results.json",
+      "bytes": 4382,
+      "sha256": "65315fcf8946ffaa056c8b866f4642c3562d4495b3f4f163f4541c8b2a9d99e0"
+    },
+    {
+      "path": "evidence/history/runs/long30_v7_script028b_blizzard_semantic_closure/reflection.md",
+      "bytes": 6988,
+      "sha256": "55b6d33b62bfee5baf56c0a86e9f6724d6a2f85a707f0243c4a2e9ed3f767390"
+    },
+    {
+      "path": "evidence/history/runs/long30_v7_script028b_blizzard_semantic_closure/summary.json",
+      "bytes": 3564,
+      "sha256": "f02fc79bc57b410b2bb52b02fc98b6b8e8fd142910df40568618a62340f987be"
+    },
+    {
+      "path": "evidence/history/runs/long30_v8_script028b_blizzard_tail_micro_repair/judge_results.json",
+      "bytes": 6149,
+      "sha256": "4ddd7555ebdd346864a73c8e827558140dcdbe110f6ffb84d25df01e6c70bc90"
+    },
+    {
+      "path": "evidence/history/runs/long30_v8_script028b_blizzard_tail_micro_repair/reflection.md",
+      "bytes": 7266,
+      "sha256": "996fe0486f929ad98f4fdd0b932eeab9fd2e55a0edae1028b5a1ae1b4b13b5d8"
+    },
+    {
+      "path": "evidence/history/runs/long30_v8_script028b_blizzard_tail_micro_repair/summary.json",
+      "bytes": 3596,
+      "sha256": "25ad7f5a87571e00f3076c9d97f868d1584ef2f485ab172d44f1d2c2212d277e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v9_script028b_blizzard_final_clause_gate/judge_results.json",
+      "bytes": 6837,
+      "sha256": "c87639b0f8e627a23525b09ce2f110af7a7408368f3792c425a203df32dfb4a2"
+    },
+    {
+      "path": "evidence/history/runs/long30_v9_script028b_blizzard_final_clause_gate/reflection.md",
+      "bytes": 8930,
+      "sha256": "47423bb3dd3299f2d1d9c7f96c1954ee851d2f52a80d554bffb9c93708db954e"
+    },
+    {
+      "path": "evidence/history/runs/long30_v9_script028b_blizzard_final_clause_gate/summary.json",
+      "bytes": 3540,
+      "sha256": "f2a61b51c8eed54a66ba5582294932268ba4e4a292d056bc2731f7c07700f10f"
+    },
+    {
+      "path": "evidence/history/runs/manual_sanri_logic_eval/summary.json",
+      "bytes": 2806,
+      "sha256": "9cd069346607fa252b01042c8aa67506d53b0f930a86677c682b96017f091ce9"
+    },
+    {
+      "path": "evidence/history/runs/panel2_search_real_v3_judged_039_040/judge_results.json",
+      "bytes": 8491,
+      "sha256": "2d392d50bc99d902959c79d63f7cca0cafba03c0c4c7dde0a8dcc25c0e7c29df"
+    },
+    {
+      "path": "evidence/history/runs/panel2_search_real_v3_judged_039_040/summary.json",
+      "bytes": 438,
+      "sha256": "753fe3132e28b533b7a33d1c3f81ec6cca13e6c05b38196a6dbc70a94a1434c4"
+    },
+    {
+      "path": "evidence/history/runs/panel2_search_real_v3_samples_039_040/summary.json",
+      "bytes": 1026,
+      "sha256": "c0beedf4acffc9b398bb789866e7f14c135bf39a53fdfbff804624e872f42cb0"
+    },
+    {
+      "path": "evidence/history/runs/panel5_search_real_v2_judged/judge_results.json",
+      "bytes": 19689,
+      "sha256": "f94d7aafb37d91be087bab337dc551ad4720f0b165edbe1911fd7e94f89bbb32"
+    },
+    {
+      "path": "evidence/history/runs/panel5_search_real_v2_judged/summary.json",
+      "bytes": 415,
+      "sha256": "f874c1498699db1d97b3f716aa02f3b951b1b094c4561ca30115576db40dd73b"
+    },
+    {
+      "path": "evidence/history/runs/panel5_search_real_v2_samples/summary.json",
+      "bytes": 1701,
+      "sha256": "6711f8527417745541125f3580449e0c7e2c0daffab4e303bb05accb6e5285a3"
+    },
+    {
+      "path": "evidence/history/runs/panel5_search_real_v4_judged/judge_results.json",
+      "bytes": 23243,
+      "sha256": "07118923bf197722002902b4e8df696a1a114af0951ea6ee4b1a354203c96f35"
+    },
+    {
+      "path": "evidence/history/runs/panel5_search_real_v4_judged/summary.json",
+      "bytes": 415,
+      "sha256": "e0f15f062b9bf88b158c025745fe165c34694cad259dc13548dcab8373acf87f"
+    },
+    {
+      "path": "evidence/history/runs/panel5_search_real_v4_samples/summary.json",
+      "bytes": 1705,
+      "sha256": "cd7b541afefc8b029236484cac479cea1c6506764bb363145b65189ae34fe5c4"
+    },
+    {
+      "path": "evidence/history/runs/panel5_search_real_v5_samples/summary.json",
+      "bytes": 1701,
+      "sha256": "1e4ba7e01d19be747341b60f32ca6e683f04c121fb3677a6e56d0012bdae1d6e"
+    },
+    {
+      "path": "evidence/history/runs/panel5_search_v1_039_retry/summary.json",
+      "bytes": 793,
+      "sha256": "a63da2fae219db62b51f20bd6aa4178a860799514f43659f595b9b2a58661a1e"
+    },
+    {
+      "path": "evidence/history/runs/panel5_search_v1_judged/judge_results.json",
+      "bytes": 23179,
+      "sha256": "67a15a99a93953e1a01db15393f2472912133b667a9a4099b1ae300d0457466c"
+    },
+    {
+      "path": "evidence/history/runs/panel5_search_v1_judged/summary.json",
+      "bytes": 409,
+      "sha256": "0211c0056c472f7ee4fbc21f990816664109e8a7cb615961c3e62f11687cde74"
+    },
+    {
+      "path": "evidence/history/runs/panel5_search_v1_samples/summary.json",
+      "bytes": 1719,
+      "sha256": "effe997c596fe4da75d4c89c259a0a5caabc7c612f2127873c6a6ec4f51b4fac"
+    },
+    {
+      "path": "evidence/history/runs/round_001_baselines_real/direct_baseline/judge_results.json",
+      "bytes": 14690,
+      "sha256": "8bb38d08e215a7a82b96d6a009f93e5a0abb02e5a51b11d36e621dcf1e32159a"
+    },
+    {
+      "path": "evidence/history/runs/round_001_baselines_real/direct_baseline/summary.json",
+      "bytes": 2345,
+      "sha256": "46b3b3f555b453c5b7c058fd4d474cf2e1246432a876fad5b0d60ae2881325b9"
+    },
+    {
+      "path": "evidence/history/runs/round_001_baselines_real/staged_baseline/judge_results.json",
+      "bytes": 14098,
+      "sha256": "af6fddc6014c5c86e656adb5f7cfb94da5c604c0b4f8785a5ab68c613638307d"
+    },
+    {
+      "path": "evidence/history/runs/round_001_baselines_real/staged_baseline/summary.json",
+      "bytes": 2244,
+      "sha256": "5d2c0e5e4795ec986a76b4833b2d38cefa251df61afc982953d13e4a000849a6"
+    },
+    {
+      "path": "evidence/history/runs/round_001_candidate_v4_smoke3_real/judge_results.json",
+      "bytes": 32001,
+      "sha256": "e948bcacdb89e0f39d400d30c0c22d029b12ac3cf6114f52ddac191b972f9dc5"
+    },
+    {
+      "path": "evidence/history/runs/round_001_candidate_v4_smoke3_real/summary.json",
+      "bytes": 2544,
+      "sha256": "f4952eca41381da617b0efa7c3aea2036c237932d697fe947ebe0ae794519f7e"
+    },
+    {
+      "path": "evidence/history/runs/round_002_candidate_v5_smoke3_real/judge_results.json",
+      "bytes": 35859,
+      "sha256": "54c90a8ea17d676487d2bceb877552969c7fab5ce99611e8ebb16e75b7118fd7"
+    },
+    {
+      "path": "evidence/history/runs/round_002_candidate_v5_smoke3_real/summary.json",
+      "bytes": 2549,
+      "sha256": "36ed3fd4e0bea8aac33ab4b9fd4732d1883c985e52f6a9a5295d14329dc46d03"
+    },
+    {
+      "path": "evidence/history/runs/round_002_candidate_v5_smoke3_rejudge/judge_results.json",
+      "bytes": 27517,
+      "sha256": "ca5a67a26dbd9cc6942fc7a7f04cc6fd2eb2be10cb2196e86ca7ce9b7fe8f58f"
+    },
+    {
+      "path": "evidence/history/runs/round_002_candidate_v5_smoke3_rejudge/summary.json",
+      "bytes": 464,
+      "sha256": "641e5347b6e71d3a393972aaeffe385c04971215060cc1fd1fa9bd518fda707a"
+    },
+    {
+      "path": "evidence/history/runs/round_003_candidate_v5_full_beta05/judge_results.json",
+      "bytes": 97697,
+      "sha256": "6caccc33e543a9213ba520071de16473509ea602bf0b0f4efec4f88491bde1ef"
+    },
+    {
+      "path": "evidence/history/runs/round_003_candidate_v5_full_beta05/summary.json",
+      "bytes": 2505,
+      "sha256": "bb4769898d31791423f94dde16cf95d184bc66bc4694b1450048a09391010954"
+    },
+    {
+      "path": "evidence/history/runs/round_003_candidate_v5_full_beta05_rejudge_invalid/judge_results.json",
+      "bytes": 97901,
+      "sha256": "8a1d36443bbb5cfc6f9ffa3a45df4a88fb9ede24b899be9480c8906ce89e66f2"
+    },
+    {
+      "path": "evidence/history/runs/round_003_candidate_v5_full_beta05_rejudge_invalid/summary.json",
+      "bytes": 469,
+      "sha256": "84c8f2170831659c7e590b525bd11e0e3f7cb47fdcece0dc7ccbce72e95149f8"
+    },
+    {
+      "path": "evidence/history/runs/round_004_candidate_v6_lowcases_beta05/judge_results.json",
+      "bytes": 27376,
+      "sha256": "a5c3600ca4fb16fd23895b66e56d8cb9e62c9f5d3c98616385c3b7ed3a3c759b"
+    },
+    {
+      "path": "evidence/history/runs/round_004_candidate_v6_lowcases_beta05/summary.json",
+      "bytes": 2412,
+      "sha256": "bc7272596d8ef17e0401847cbd0b3b9165b93329b021db8967bc6fcb16295f83"
+    },
+    {
+      "path": "evidence/history/runs/round_005_candidate_v8_lowcases_beta05/judge_results.json",
+      "bytes": 14712,
+      "sha256": "6d948900b2f98913a0cdbbd6d22289f8994ab653f7d7160b391c175ba0ef23b9"
+    },
+    {
+      "path": "evidence/history/runs/round_005_candidate_v8_lowcases_beta05/summary.json",
+      "bytes": 2456,
+      "sha256": "7831d7d1e5f7db5889815393a625ebd6dbb30b1acd32635ae7f1a0fa5b431780"
+    },
+    {
+      "path": "evidence/history/runs/round_005_candidate_v8_lowcases_beta05_rejudge_invalid/judge_results.json",
+      "bytes": 18055,
+      "sha256": "c7627b9596d8f64ebe70aa544e33b1ac687c721ed1a95eacd620d6a02d4cb31d"
+    },
+    {
+      "path": "evidence/history/runs/round_005_candidate_v8_lowcases_beta05_rejudge_invalid/summary.json",
+      "bytes": 478,
+      "sha256": "20baa6708bdf67ebadce3cb0bf0921d3b242dc37e9cc759998636d5d6ae99dec"
+    },
+    {
+      "path": "evidence/history/runs/round_006_candidate_v8_full_beta05/judge_results.json",
+      "bytes": 106205,
+      "sha256": "018d2f7e2a23af4ffde11d96c403d467667b7dc2cf00b41be8b0d6442c01c592"
+    },
+    {
+      "path": "evidence/history/runs/round_006_candidate_v8_full_beta05/summary.json",
+      "bytes": 2521,
+      "sha256": "e35f5888c14f77ea6102effa5f589fa98e6497d2d6c022d0f6296e16050f5239"
+    },
+    {
+      "path": "evidence/history/runs/round_006_candidate_v8_full_beta05_rejudge_invalid/judge_results.json",
+      "bytes": 106788,
+      "sha256": "1d3eb05727f64f886c4c9ea35b775a1c2670210611e3bbb47092f0e8d810ba6b"
+    },
+    {
+      "path": "evidence/history/runs/round_006_candidate_v8_full_beta05_rejudge_invalid/summary.json",
+      "bytes": 467,
+      "sha256": "6473dcc1abd058cd9c01681a235521baac9228d2dac69f5fa703788af20b2593"
+    },
+    {
+      "path": "evidence/history/runs/round_006_candidate_v8_full_beta05_rejudge_script007/judge_results.json",
+      "bytes": 97782,
+      "sha256": "05ced494c031a31bdcce4f812d2c94d4646333e0ec6b597d6a372d1836641679"
+    },
+    {
+      "path": "evidence/history/runs/round_006_candidate_v8_full_beta05_rejudge_script007/summary.json",
+      "bytes": 487,
+      "sha256": "a9d63146fe1882d1079b5de1c37c0f1c4f6c5964fea1d9ea31ec3645a8df5ed3"
+    },
+    {
+      "path": "evidence/history/runs/round_007_candidate_v9_mixed_beta05/judge_results.json",
+      "bytes": 56432,
+      "sha256": "a4e4ebedaca3f40e815576cbea3b2a73b546fceb568caa74e6da15598332ff5b"
+    },
+    {
+      "path": "evidence/history/runs/round_007_candidate_v9_mixed_beta05/summary.json",
+      "bytes": 2484,
+      "sha256": "c8c77110f9941a35b4d455ba1e3af3f152f429323f5bc24eb5ac66e40401ac8e"
+    },
+    {
+      "path": "evidence/history/runs/round_007_candidate_v9_mixed_beta05_rejudge_invalid/judge_results.json",
+      "bytes": 46622,
+      "sha256": "fa4a417bfefe9a4262b9e2d5170d8914b83471166567a4ddb01a7e79360ddf28"
+    },
+    {
+      "path": "evidence/history/runs/round_007_candidate_v9_mixed_beta05_rejudge_invalid/summary.json",
+      "bytes": 481,
+      "sha256": "fd65b5afeaa35f91d157d3db7813dfa9d6bb9066a1982389eedcca7da5b6ad17"
+    },
+    {
+      "path": "evidence/history/runs/round_008_candidate_v9_fix_007_018_beta05/judge_results.json",
+      "bytes": 9711,
+      "sha256": "f5bc745e8ef373ed722754dac815780ef6fd1bdf9c323cf3e33c2ea7a4f41814"
+    },
+    {
+      "path": "evidence/history/runs/round_008_candidate_v9_fix_007_018_beta05/summary.json",
+      "bytes": 2485,
+      "sha256": "347de6523cf5dea20ef3d423e1dd78eae17e65eea002ba414e086871585706ad"
+    },
+    {
+      "path": "evidence/history/runs/round_009_candidate_v9_script018_length_beta05/judge_results.json",
+      "bytes": 4808,
+      "sha256": "b3f96c751c56b5bac8f88a252079a97252b9919e52709fe4dfffd2ecc5ff1d8f"
+    },
+    {
+      "path": "evidence/history/runs/round_009_candidate_v9_script018_length_beta05/summary.json",
+      "bytes": 2443,
+      "sha256": "62cfdf948642f2b9e912ef61543929cf1b4a3bd478c431a507353e7c572996ba"
+    },
+    {
+      "path": "evidence/history/runs/round_010_candidate_v9_script006_length_beta05/judge_results.json",
+      "bytes": 4112,
+      "sha256": "6c5371c8ff8c1d7c7db67dd2bc0c9d5644b96e8f0e6b0c4f351ce791f2e04697"
+    },
+    {
+      "path": "evidence/history/runs/round_010_candidate_v9_script006_length_beta05/summary.json",
+      "bytes": 2493,
+      "sha256": "23c1549fd7b6711ced5776895d27b9640d21de16d42b2ed580babb23bb9c0eed"
+    },
+    {
+      "path": "evidence/history/runs/round_011_candidate_v9_full_beta05/judge_results.json",
+      "bytes": 112548,
+      "sha256": "66aa1a920a63bafd5a4fdc120a0510263b63d3e1090cf46fdc2883104589ea9e"
+    },
+    {
+      "path": "evidence/history/runs/round_011_candidate_v9_full_beta05/summary.json",
+      "bytes": 2471,
+      "sha256": "f5cc3f31ba0bde89b2d370f1c67bd02172ce4ea2217757bd41091791a917859b"
+    },
+    {
+      "path": "evidence/history/runs/round_011_candidate_v9_full_beta05_rejudge_invalid/judge_results.json",
+      "bytes": 106450,
+      "sha256": "f8d187c334923fcfee7ec4f127474be0b52e4f9c85f389fb24a48da36ed10e96"
+    },
+    {
+      "path": "evidence/history/runs/round_011_candidate_v9_full_beta05_rejudge_invalid/summary.json",
+      "bytes": 480,
+      "sha256": "910edec80afd1a362d5bf3f19f6e2001e4d0956a65477298f8eb364b0fc4f9ec"
+    },
+    {
+      "path": "evidence/history/runs/round_011_candidate_v9_full_beta05_rejudge_script017/judge_results.json",
+      "bytes": 97161,
+      "sha256": "8ef27a1a1506dc9f036e28b75451bd1b0c6ff8905fe4289b6f3437c647a1c11b"
+    },
+    {
+      "path": "evidence/history/runs/round_011_candidate_v9_full_beta05_rejudge_script017/summary.json",
+      "bytes": 489,
+      "sha256": "812d41ebe7f92ddeb13a34ddc7a5eeef6ccf1fb6855cddfbe9769f0f31f26db5"
+    },
+    {
+      "path": "evidence/history/runs/round_012_candidate_v10_targeted_beta05/judge_results.json",
+      "bytes": 58101,
+      "sha256": "f3d745543aaedb92921ced2dc201c4fdeed58d7f061febfdf45a24b9677d9d04"
+    },
+    {
+      "path": "evidence/history/runs/round_012_candidate_v10_targeted_beta05/summary.json",
+      "bytes": 2539,
+      "sha256": "9bae222cd8de5857813423ca5783cb87f7d8e017872d46b20c8407ad12b97aba"
+    },
+    {
+      "path": "evidence/history/runs/round_013_candidate_v11_blueprint_sample/summary.json",
+      "bytes": 579,
+      "sha256": "04b8470d0e878c6d8603c3b057776b89b61fbe22ef32bbc43800d1d5b8bd1aeb"
+    },
+    {
+      "path": "evidence/history/runs/round_014_candidate_v12_blueprint_sample/summary.json",
+      "bytes": 579,
+      "sha256": "c4c8dcb640ef4a8016363c3c7bf03807afbf9556e898e30777719792eb844116"
+    },
+    {
+      "path": "evidence/history/runs/round_015_candidate_v13_blueprint_sample/summary.json",
+      "bytes": 579,
+      "sha256": "e3d67da28c9f49d361aa1005749ba827f9e0aeeb377b777fe149d4d93cdfca56"
+    },
+    {
+      "path": "evidence/history/runs/round_016_candidate_v14_deterministic_blueprint_sample/summary.json",
+      "bytes": 617,
+      "sha256": "fc040cf723283406d7be0095a88cfe77bf899269eec73e6ba9e92e765b95c0b5"
+    },
+    {
+      "path": "evidence/history/runs/round_017_candidate_v14_targeted_beta05/judge_results.json",
+      "bytes": 25267,
+      "sha256": "d31771e81cb16a402bca02f4c056bfd34efd0ae0ef8f3f811a730c076bfc3dc7"
+    },
+    {
+      "path": "evidence/history/runs/round_017_candidate_v14_targeted_beta05/summary.json",
+      "bytes": 2567,
+      "sha256": "2bbfed4e6bf9900c0ac3894487009573971604c34dbf0ad1da8808e300cb5afa"
+    },
+    {
+      "path": "evidence/history/runs/round_018_candidate_v14_remaining14_beta05/judge_results.json",
+      "bytes": 63588,
+      "sha256": "106b2f8668771151ce920c56806c934a39b1c1f8d0454a0d05b7543df6c2358b"
+    },
+    {
+      "path": "evidence/history/runs/round_018_candidate_v14_remaining14_beta05/summary.json",
+      "bytes": 2593,
+      "sha256": "65e9a2252385ef972d40c37a2956e4c7ee7c4ab64e2fb5d5ec759650b08250c8"
+    },
+    {
+      "path": "evidence/history/runs/round_019_candidate_v15_full_sample/summary.json",
+      "bytes": 557,
+      "sha256": "6dadec14c835e6b1525cd4db57ac0c8275712017041bb3f57fb8780c8c9ae09d"
+    },
+    {
+      "path": "evidence/history/runs/round_020_candidate_v16_full_sample/summary.json",
+      "bytes": 556,
+      "sha256": "239a8cc4b967df09fb474a6ba3749a13df04d3e023e63f4d1f01447b0a1e51f5"
+    },
+    {
+      "path": "evidence/history/runs/round_021_candidate_v16_targeted_beta05/judge_results.json",
+      "bytes": 22386,
+      "sha256": "ee914a8b60529527f6bea05c6e90fcaf67cfdca4726aa61068abf3e98087ecdf"
+    },
+    {
+      "path": "evidence/history/runs/round_021_candidate_v16_targeted_beta05/summary.json",
+      "bytes": 2548,
+      "sha256": "62fccadd39cb0ee5178b7098202bb0775d596451b5dfde48f03ef691741f4c3c"
+    },
+    {
+      "path": "evidence/history/runs/round_022_candidate_v17_full_sample/summary.json",
+      "bytes": 557,
+      "sha256": "73865d17516a59b48318e100c98d028d875c00b79e054f0f449a9757e9a5cf95"
+    },
+    {
+      "path": "evidence/history/runs/round_023_candidate_v18_full_sample/summary.json",
+      "bytes": 557,
+      "sha256": "16c3722f851ede0d5178117278a7dbc8021cd2af438c764e2cdd31eff5819c19"
+    },
+    {
+      "path": "evidence/history/runs/round_024_candidate_v19_full_sample/summary.json",
+      "bytes": 556,
+      "sha256": "ef538d43cf7a0fbff5546fa03266e063371fc9eacdfa251cba61df6883efd4a2"
+    },
+    {
+      "path": "evidence/history/runs/round_025_candidate_v19_targeted_beta05/judge_results.json",
+      "bytes": 8783,
+      "sha256": "4dbc0c21120ecbb25c4ecdbf5462b8b14023ade8e723d31734a0663d14cadc48"
+    },
+    {
+      "path": "evidence/history/runs/round_025_candidate_v19_targeted_beta05/summary.json",
+      "bytes": 2428,
+      "sha256": "73cd052abe29c3ba2dd75ac1de59f6a00755018c3c769b8a727a53cde224014c"
+    },
+    {
+      "path": "evidence/history/runs/round_027_candidate_v19_remaining18_newapi_beta05/judge_results.json",
+      "bytes": 25851,
+      "sha256": "a1625d4974c90a2103c25cf592b69607120b3d4578839dc91d5bffbca3139133"
+    },
+    {
+      "path": "evidence/history/runs/round_027_candidate_v19_remaining18_newapi_beta05/summary.json",
+      "bytes": 1047,
+      "sha256": "6f1819d4b35b8f267ef22db157ed7b3ad1abde833d818082289bd6f378ca2788"
+    },
+    {
+      "path": "evidence/history/runs/round_028_candidate_v19_newapi_smoke_script001/judge_results.json",
+      "bytes": 4677,
+      "sha256": "e703c0847fcf0b6ded3658996cdde26338060d714703049f043673da7e06a816"
+    },
+    {
+      "path": "evidence/history/runs/round_028_candidate_v19_newapi_smoke_script001/summary.json",
+      "bytes": 2502,
+      "sha256": "d24d0c7bc33d9cc6bd2f7a3c709b118b8bf061bac6d354c30cca8e70dbd4b104"
+    },
+    {
+      "path": "evidence/history/runs/round_029_candidate_v19_newapi_remaining19_beta05/judge_results.json",
+      "bytes": 88542,
+      "sha256": "1f60ecd6b314d502bc83d600387ccfc428fe0a88946976bbd207f5f5d5569ec5"
+    },
+    {
+      "path": "evidence/history/runs/round_029_candidate_v19_newapi_remaining19_beta05/summary.json",
+      "bytes": 2568,
+      "sha256": "aab7026f0376ce195ac203b3dc3bde064443c56614191846d2ca4d52428671b1"
+    },
+    {
+      "path": "evidence/history/runs/round_030_candidate_v20_full_sample_lowcases/summary.json",
+      "bytes": 584,
+      "sha256": "a29d0b16c72bc0605b924c468284bb3aa014a75ed5e75b97d4646c23db11fd56"
+    },
+    {
+      "path": "evidence/history/runs/round_031_candidate_v21_full_sample_002_017/summary.json",
+      "bytes": 580,
+      "sha256": "1fff6edcf0e49f16ea4682cc3a423163ea0b1158ea7e826bc6ff12fe97438d1d"
+    },
+    {
+      "path": "evidence/history/runs/round_032_candidate_v21_targeted_lowcases_beta05/judge_results.json",
+      "bytes": 17913,
+      "sha256": "bc889ef5dcaccbdd9fbf225aa1e0abe592e3056986dc2f5ac709fc1687a127e2"
+    },
+    {
+      "path": "evidence/history/runs/round_032_candidate_v21_targeted_lowcases_beta05/summary.json",
+      "bytes": 2550,
+      "sha256": "4039e6195eff893f36e561c7e1747592f46607f165a70b6c5dc5f366f13c88b8"
+    },
+    {
+      "path": "evidence/history/runs/round_035_candidate_v23_full_sample_002_013/summary.json",
+      "bytes": 580,
+      "sha256": "205343c22cf82987c5dbdd38cfdd236371aedfdd76d14826f0b79785e892510c"
+    },
+    {
+      "path": "evidence/history/runs/round_036_candidate_v23_rejudge_sample_002_013/judge_results.json",
+      "bytes": 10161,
+      "sha256": "518adf6491251d871287c31831750f0c6b0ba717859f6b04f260bfbbb71bb069"
+    },
+    {
+      "path": "evidence/history/runs/round_036_candidate_v23_rejudge_sample_002_013/summary.json",
+      "bytes": 463,
+      "sha256": "02a9021d417d80246a8b12e9caff88482cfb9acc2f3c6870b26a373a437024ab"
+    },
+    {
+      "path": "evidence/history/runs/round_037_candidate_v23_full_sample_lowcases_009_017_018_020/summary.json",
+      "bytes": 632,
+      "sha256": "ac4bacaf2c01482e1f64651914658305b06a4649c880b68b8d58453907669eb4"
+    },
+    {
+      "path": "evidence/history/runs/round_038_candidate_v23_rejudge_lowcases_009_017_018_020/judge_results.json",
+      "bytes": 19287,
+      "sha256": "e20330bca3228caadba3e4a8c1b5aae16cdbd26abe136bca957dcdeaad3d334a"
+    },
+    {
+      "path": "evidence/history/runs/round_038_candidate_v23_rejudge_lowcases_009_017_018_020/summary.json",
+      "bytes": 502,
+      "sha256": "5656e3d3babb27a672de05c0070b99fa84f5aac39eb5e49c55773bdc9331145d"
+    },
+    {
+      "path": "evidence/history/runs/round_039_candidate_v24_full_sample_002_013_017_020/summary.json",
+      "bytes": 605,
+      "sha256": "471636a8414c0daec23ec4a9e807c4cf48d77ca6a843359fe2814e907d1b1a4b"
+    },
+    {
+      "path": "evidence/history/runs/round_040_candidate_v25_full_sample_002_013_017_020/summary.json",
+      "bytes": 605,
+      "sha256": "0725dc6d09c178eec47e7a31552f277d9f8c69e48c5d58214f0569945d63a8ff"
+    },
+    {
+      "path": "evidence/history/runs/round_041_candidate_v26_full_sample_017/summary.json",
+      "bytes": 568,
+      "sha256": "ad54aeaca1f2e3f4169c422f411bc02d1027b32781c026e824a45e85682f04a8"
+    },
+    {
+      "path": "evidence/history/runs/round_042_candidate_v26_rejudge_017/judge_results.json",
+      "bytes": 5474,
+      "sha256": "1e04ee787adb8fbbfd8a2598841356f6b0660e399915df7c48e89fe6acb0e596"
+    },
+    {
+      "path": "evidence/history/runs/round_042_candidate_v26_rejudge_017/summary.json",
+      "bytes": 437,
+      "sha256": "79480eaa3c51d1b0c0e0d2b5ecc9c5e9f13459b0dcd17b46c52d4176487c247f"
+    },
+    {
+      "path": "evidence/history/runs/round_043_candidate_v27_full_sample_017/summary.json",
+      "bytes": 568,
+      "sha256": "453724d78188472d949615f78ed5a5c9183b4f968df4a0f5b460ad5cdadfca34"
+    },
+    {
+      "path": "evidence/history/runs/round_044_candidate_v23_full20_beta05/judge_results.json",
+      "bytes": 93531,
+      "sha256": "43559289fc0eb95c8db704759dc306e13e98789a2e88e806fdd9890124cdd143"
+    },
+    {
+      "path": "evidence/history/runs/round_044_candidate_v23_full20_beta05/summary.json",
+      "bytes": 2540,
+      "sha256": "ad008253331a3db9cc309e1f876a031487e638af28b83bda78b4ffa543f51aac"
+    },
+    {
+      "path": "evidence/history/runs/round_045_candidate_v28_full_sample_002_009_017_020/summary.json",
+      "bytes": 605,
+      "sha256": "1cf91744b34fa759750dcc3db25f573c2e50b3c8322d36b379800a5f5c42a89b"
+    },
+    {
+      "path": "evidence/history/runs/round_046_candidate_v28_rejudge_002_009_017_020/judge_results.json",
+      "bytes": 18589,
+      "sha256": "0e9e6a76dbc79b374678a7cd0ad6f0babd6ead9449d5b845503e7cf333ee898f"
+    },
+    {
+      "path": "evidence/history/runs/round_046_candidate_v28_rejudge_002_009_017_020/summary.json",
+      "bytes": 475,
+      "sha256": "3f7e9f490e66527610de3003b3b74972ef5873ae6e64366678a0c5abae3c89db"
+    },
+    {
+      "path": "evidence/history/runs/round_047_candidate_v29_full_sample_009_017/summary.json",
+      "bytes": 580,
+      "sha256": "57b7f8ff3c86ffbd25048b416f223e6deb968fe52834c24ee773a75dc655eefa"
+    },
+    {
+      "path": "evidence/history/runs/round_048_candidate_v29_rejudge_009_017/judge_results.json",
+      "bytes": 7680,
+      "sha256": "809f46abbdb31c6fbab250b1585bdec67796cd92e0aa1a274662365a3335a51e"
+    },
+    {
+      "path": "evidence/history/runs/round_048_candidate_v29_rejudge_009_017/summary.json",
+      "bytes": 449,
+      "sha256": "44449fac02fbbec28b47b7573f83544781983ad3d153bcc0dbe64404f534010f"
+    },
+    {
+      "path": "evidence/history/runs/round_049_candidate_v30_full_sample_009_017/summary.json",
+      "bytes": 580,
+      "sha256": "35a33f69355eead81b0073b8794744f3ba16652a9dfaa9efcc904d0a9276541b"
+    },
+    {
+      "path": "evidence/history/runs/round_050_candidate_v30_rejudge_009_017/judge_results.json",
+      "bytes": 9889,
+      "sha256": "3be24dfb1b717af1aa0fa23eb36ea2d38298b165e4bd427556ec7a2d65559f94"
+    },
+    {
+      "path": "evidence/history/runs/round_050_candidate_v30_rejudge_009_017/summary.json",
+      "bytes": 449,
+      "sha256": "39d99eae5ae252f51f27b0665eaf992199813021a30ab11f1a0e7b80ebcda26e"
+    },
+    {
+      "path": "evidence/history/runs/round_051_candidate_v30_full20_beta05/judge_results.json",
+      "bytes": 117041,
+      "sha256": "fdb8b0ad9922f0101d028d4a2d47035df965aff82bab2663d60d2a49e9ad08c3"
+    },
+    {
+      "path": "evidence/history/runs/round_051_candidate_v30_full20_beta05/summary.json",
+      "bytes": 2508,
+      "sha256": "d89d0b27af446a21137ed9f9de28412b4810a4e7a2da44d4f439c36fda61f1d0"
+    },
+    {
+      "path": "evidence/history/runs/round_052_candidate_v30_full20_rejudge_invalid/judge_results.json",
+      "bytes": 92513,
+      "sha256": "8adb5cba962a183edf98518c40940dede6ca4cd2f92a2100e7ff26c09e8be382"
+    },
+    {
+      "path": "evidence/history/runs/round_052_candidate_v30_full20_rejudge_invalid/summary.json",
+      "bytes": 461,
+      "sha256": "6eb0242e232d532f6487feab66402a5109022098b12253f05a4251d0aa6c3660"
+    },
+    {
+      "path": "evidence/history/runs/round_053_candidate_v31_lowtemp_sample_risk6/summary.json",
+      "bytes": 584,
+      "sha256": "33c45445f571267600dfefb2b3b67260c47320df1708fa93f673ae2ebf3215c7"
+    },
+    {
+      "path": "evidence/history/runs/round_054_candidate_v31_rejudge_risk6/judge_results.json",
+      "bytes": 25365,
+      "sha256": "db975a201e8613fd2cef38c86425f9c73bf762a9c432b017383f685a8e3782f6"
+    },
+    {
+      "path": "evidence/history/runs/round_054_candidate_v31_rejudge_risk6/summary.json",
+      "bytes": 474,
+      "sha256": "a74d1896d742558b091ee14c9e151d5eb7dfb759c67612bad2dea8f98adf3655"
+    },
+    {
+      "path": "evidence/history/runs/round_055_candidate_v31_lowtemp_sample_002/summary.json",
+      "bytes": 577,
+      "sha256": "351b304d0679218385d050f831cba54702bff977ad0f289703127d267c94ce42"
+    },
+    {
+      "path": "evidence/history/runs/round_056_candidate_v31_rejudge_002/judge_results.json",
+      "bytes": 5046,
+      "sha256": "9cdd11c72863323a80405d68995729f2abe763464d25c98159a27cbadd1ae03e"
+    },
+    {
+      "path": "evidence/history/runs/round_056_candidate_v31_rejudge_002/summary.json",
+      "bytes": 440,
+      "sha256": "9a684a9cb5aa6bef6a5ecbe1adbdeff388f404944406f0c1a9637142a80d6a14"
+    },
+    {
+      "path": "evidence/history/runs/round_057_candidate_v32_cond_lowtemp_sample_003_017_020/summary.json",
+      "bytes": 617,
+      "sha256": "cba26d73d0030bed927cd4b2cb5330c2245a1226a65a10fba667a27ba02ef02e"
+    },
+    {
+      "path": "evidence/history/runs/round_058_candidate_v32_rejudge_003_017_020/judge_results.json",
+      "bytes": 11742,
+      "sha256": "431965596d34cdb3478d855e6613c1eff74da04b1558d238932fcdb34a346d9f"
+    },
+    {
+      "path": "evidence/history/runs/round_058_candidate_v32_rejudge_003_017_020/summary.json",
+      "bytes": 497,
+      "sha256": "641d24a6e8ca526a09f9993fa6d31e235b08a2fc4897990bffd8f04e59b83c23"
+    },
+    {
+      "path": "evidence/history/runs/round_059_candidate_v33_sample_020_twice/summary.json",
+      "bytes": 580,
+      "sha256": "ebb7165cb4f22a7cbf1475bb16a2bc9d4b0529dfcc8b3d4f149596992a6f6f47"
+    },
+    {
+      "path": "evidence/history/runs/round_060_candidate_v33_rejudge_020_twice/judge_results.json",
+      "bytes": 8865,
+      "sha256": "e4522e7ca4d952b5053e251007619a7793f5619e01d3f85eb3043abe11476215"
+    },
+    {
+      "path": "evidence/history/runs/round_060_candidate_v33_rejudge_020_twice/summary.json",
+      "bytes": 450,
+      "sha256": "681a1dcd10f95a220f1ab03639c256739bb9bcdf94df4b835df50360edb51056"
+    },
+    {
+      "path": "evidence/history/runs/round_061_candidate_v33_full20_beta05/judge_results.json",
+      "bytes": 93637,
+      "sha256": "ed153ecc8957712d640346a7be67e3f78f796c38261def49a8f964f6b7fd2ac0"
+    },
+    {
+      "path": "evidence/history/runs/round_061_candidate_v33_full20_beta05/summary.json",
+      "bytes": 2524,
+      "sha256": "fe2c14926237eee55ed288ce680c6676ff4e61684a965ae01059cc16d6d872b1"
+    },
+    {
+      "path": "evidence/history/runs/round_062_candidate_v19_beta165_sample_017_020/summary.json",
+      "bytes": 591,
+      "sha256": "40ffe2f7153bb3f46d3cb8e40db4845d0731918d598b47cd232faa6798d98a14"
+    },
+    {
+      "path": "evidence/history/runs/round_063_candidate_v19_beta165_rejudge_017_020/judge_results.json",
+      "bytes": 10155,
+      "sha256": "6b9fded84db490a15afb9ebc0474bd60099afed929383c3e76192bb1769e0e8c"
+    },
+    {
+      "path": "evidence/history/runs/round_063_candidate_v19_beta165_rejudge_017_020/summary.json",
+      "bytes": 469,
+      "sha256": "29784108cfc982e9c0f0a4c40e93085ca35a90497de79d9397488d360f4efc4b"
+    },
+    {
+      "path": "evidence/history/runs/round_064_candidate_v19_beta10_sample_low4/summary.json",
+      "bytes": 578,
+      "sha256": "2d0c8a887ec01b4106d763081965b6ccd220d37de4a83aae62e4ddaea3c8ea1c"
+    },
+    {
+      "path": "evidence/history/runs/round_065_candidate_v19_beta10_rejudge_low4/judge_results.json",
+      "bytes": 16943,
+      "sha256": "54d505b0584699bbef00bc83481b0919656704e55cdad5b436057fa4cd1e62d9"
+    },
+    {
+      "path": "evidence/history/runs/round_065_candidate_v19_beta10_rejudge_low4/summary.json",
+      "bytes": 458,
+      "sha256": "9219697210d0643cd839cc5a5f74eaf1e9d92178bfbb336745581b1f1b08d97f"
+    },
+    {
+      "path": "evidence/history/runs/round_066_candidate_v34_sample_002_009/summary.json",
+      "bytes": 565,
+      "sha256": "e7700fac731ae2f6bedf9e6b895d569859db53c5569aef23e904ab61ccd7bada"
+    },
+    {
+      "path": "evidence/history/runs/round_067_candidate_v34_rejudge_002_009/judge_results.json",
+      "bytes": 7947,
+      "sha256": "ffd9fe6010bbf96838c54966e41f35836c395fcf1dd20fdc3600d4da9ddffaec"
+    },
+    {
+      "path": "evidence/history/runs/round_067_candidate_v34_rejudge_002_009/summary.json",
+      "bytes": 444,
+      "sha256": "be21fbc1bef91161842cc1951260ec5f7f2aa8d1e9cce6538b014c28a0e6809d"
+    },
+    {
+      "path": "evidence/history/runs/round_068_candidate_v34_composite_vs_v19/summary.json",
+      "bytes": 1060,
+      "sha256": "64cedcfae91b0341cdf96b97412e9b26ec5a8a7663f40c05766b6246c8653ffc"
+    },
+    {
+      "path": "evidence/history/runs/round_069_candidate_v34_full20_beta05/judge_results.json",
+      "bytes": 102562,
+      "sha256": "49714281d782bcf5f76af7a06c91c89cee6103f78bec72c4ca25b444c7e915e8"
+    },
+    {
+      "path": "evidence/history/runs/round_069_candidate_v34_full20_beta05/summary.json",
+      "bytes": 2597,
+      "sha256": "abd13ea4d6ac574aba89bdf0e83795ec9b7a0353ebe73756ca62c7124e6f6ad2"
+    },
+    {
+      "path": "evidence/history/runs/round_070_candidate_v34_full20_rejudge_invalid/judge_results.json",
+      "bytes": 97545,
+      "sha256": "f2075ae7d87a7f0cd45342c233205ba66fadfc6f4102b643dea707c55baec963"
+    },
+    {
+      "path": "evidence/history/runs/round_070_candidate_v34_full20_rejudge_invalid/summary.json",
+      "bytes": 461,
+      "sha256": "d047dca531d0aa514bb8e8447c86165b2cc1185d4810fe0e910832ecddb2f718"
+    },
+    {
+      "path": "evidence/history/runs/round_071_candidate_v35_sample_002/summary.json",
+      "bytes": 553,
+      "sha256": "e470e9c50d03a714a73550904d73b0f8ad593344df6e3278439f9377d2fd35ea"
+    },
+    {
+      "path": "evidence/history/runs/round_072_candidate_v35_rejudge_002/judge_results.json",
+      "bytes": 4798,
+      "sha256": "86b77aeefea7423ed4e66794908c6149e3a17bcd6be80dc74235ac265066c838"
+    },
+    {
+      "path": "evidence/history/runs/round_072_candidate_v35_rejudge_002/summary.json",
+      "bytes": 432,
+      "sha256": "f142ea4f8bf4183e09bfea1d5e100060ddc3c49c63b9197b87f5b30da022826c"
+    },
+    {
+      "path": "evidence/history/runs/round_073_iteration_notes_v34_v35.md",
+      "bytes": 2629,
+      "sha256": "8c685375aba42fe582e9688bad15ac59857cf51c12a4a74db4be3312e6a31098"
+    },
+    {
+      "path": "evidence/history/runs/round_074_candidate_v36_sample_009_017/summary.json",
+      "bytes": 565,
+      "sha256": "913432bfd20eb9de33bda85a1dc668aa20ac2f3dcc6fe78cd6cd8e01af5839b9"
+    },
+    {
+      "path": "evidence/history/runs/round_075_candidate_v36_rejudge_009_017/judge_results.json",
+      "bytes": 8934,
+      "sha256": "d170d05f57e34ce5728f0dc787f444e1484c0eeab1b8a6f25e3e6adf98bb0bf6"
+    },
+    {
+      "path": "evidence/history/runs/round_075_candidate_v36_rejudge_009_017/summary.json",
+      "bytes": 445,
+      "sha256": "a0bcf39d55740edaa68b27a8649b103fb63b3f1156a3c50a35f9aacb09fada0c"
+    },
+    {
+      "path": "evidence/history/runs/round_076_iteration_notes_v36.md",
+      "bytes": 1696,
+      "sha256": "84c03cfbeb496093486311d1fc5f03435efc775217890fe82f9844a1e9f87f87"
+    },
+    {
+      "path": "evidence/history/runs/round_077_v19_repeat_sample_017/summary.json",
+      "bytes": 817,
+      "sha256": "e72c3b91030de646fef3fe0127579732911653b85e9c7f032d1ffe176366a229"
+    },
+    {
+      "path": "evidence/history/runs/round_078_v19_repeat_rejudge_017/judge_results.json",
+      "bytes": 10009,
+      "sha256": "d3dbd4d515ab35f68de0317f87c4ca9fae81e3aebbd254b1a715b103935b4413"
+    },
+    {
+      "path": "evidence/history/runs/round_078_v19_repeat_rejudge_017/summary.json",
+      "bytes": 423,
+      "sha256": "56aedc280c4078e03946f60efc4298b0f387bb24ea46bb9de4d3aabcd6fb4f3e"
+    },
+    {
+      "path": "evidence/history/runs/round_079_iteration_notes_repeats.md",
+      "bytes": 2245,
+      "sha256": "b5541851229b3040db620112e1d2d4bc36ebdaf60605d1a0e71b6a48ee62cef8"
+    },
+    {
+      "path": "evidence/history/runs/round_080_candidate_v37_repeat_sample_017/summary.json",
+      "bytes": 849,
+      "sha256": "f4e2099a5abb81d73b4cbd78ff40ebe4a472c2c9553e45bfff175067393df0bb"
+    },
+    {
+      "path": "evidence/history/runs/round_081_candidate_v37_repeat_rejudge_017/judge_results.json",
+      "bytes": 10397,
+      "sha256": "d92358f50acb4e6e20c93c196d2ae8c6c51a5b94213c5ff466f95ded0aa08ec6"
+    },
+    {
+      "path": "evidence/history/runs/round_081_candidate_v37_repeat_rejudge_017/summary.json",
+      "bytes": 454,
+      "sha256": "83ddd198f0188a8239718616223dc899c51a05d64f340ed96c878868d46cb7b3"
+    },
+    {
+      "path": "evidence/history/runs/round_082_iteration_notes_v37.md",
+      "bytes": 1535,
+      "sha256": "3d26b00deea6c44634df2531d9675f3de884ede93dcd100ba2c45c8294dae71d"
+    },
+    {
+      "path": "evidence/history/runs/round_083_v19_repeat_sample_low4/summary.json",
+      "bytes": 1522,
+      "sha256": "f6703cbca71526d37022bd88bf1bfcc7183767670415ad9b81a60a30a370476e"
+    },
+    {
+      "path": "evidence/history/runs/round_084_v19_repeat_rejudge_low4/judge_results.json",
+      "bytes": 42268,
+      "sha256": "a2b8adf54c66eb5e4b42a0a403717735d05356c1021e5704e47ce497cebb3d45"
+    },
+    {
+      "path": "evidence/history/runs/round_084_v19_repeat_rejudge_low4/summary.json",
+      "bytes": 432,
+      "sha256": "c9e56cbbcfe84c47496b14e6377a61c9b3addf040a1fc19a2eb92c284aed20f8"
+    },
+    {
+      "path": "evidence/history/runs/round_085_candidate_v38_repeat_sample_020/summary.json",
+      "bytes": 844,
+      "sha256": "8147d78e410d42dc18487eac13a7cc9c91b90611a167c05a53a7ca8f6702a5c6"
+    },
+    {
+      "path": "evidence/history/runs/round_086_candidate_v38_sample_020_retry/summary.json",
+      "bytes": 844,
+      "sha256": "3e065314625e06b2403a8d8b6a3a562579318ee177bdd928e521bd8750c1b198"
+    },
+    {
+      "path": "evidence/history/runs/round_087_candidate_v38_valid_sample_020/summary.json",
+      "bytes": 295,
+      "sha256": "a5d8147dd690b1ea5b1cff22aa5fd9cc9d0c220d9cf7cd9dc969dd5f3a53f4f0"
+    },
+    {
+      "path": "evidence/history/runs/round_088_candidate_v38_repeat_rejudge_020/judge_results.json",
+      "bytes": 10820,
+      "sha256": "c467652cdbcb4d05c06e905d8b9984b966b7fe75bb25a9415162f2436416c318"
+    },
+    {
+      "path": "evidence/history/runs/round_088_candidate_v38_repeat_rejudge_020/summary.json",
+      "bytes": 452,
+      "sha256": "c5c8db906b36e080fd7bf2f2850ae4917f7ebe4499ae3c37658a50c92f3a3a6c"
+    },
+    {
+      "path": "evidence/history/runs/round_089_candidate_v38_sample_020_third/summary.json",
+      "bytes": 829,
+      "sha256": "22025a8f7d0656f47edfef4153e4377298af3d1b93e870fa02f0f423ee1e3b22"
+    },
+    {
+      "path": "evidence/history/runs/round_090_candidate_v38_sample_020_third_retry_after_client_retry/summary.json",
+      "bytes": 919,
+      "sha256": "e39f07fe758aeb292be2504824aaddff0ba37c464c10b8f8b677de374abc193a"
+    },
+    {
+      "path": "evidence/history/runs/round_091_candidate_v38_rejudge_020_third/judge_results.json",
+      "bytes": 4177,
+      "sha256": "f2ce98ce998dd4e77b44cf85460cffeec3b5a28774dd8880d748a8e14a57d4b1"
+    },
+    {
+      "path": "evidence/history/runs/round_091_candidate_v38_rejudge_020_third/summary.json",
+      "bytes": 475,
+      "sha256": "e18df1a8b82f7d6092fa4bbb0ece3c1a61e541bf6cecae7d0ce772df5d8236e3"
+    },
+    {
+      "path": "evidence/history/runs/round_092_candidate_v39_repeat_sample_001/summary.json",
+      "bytes": 847,
+      "sha256": "4a1409efc96079de0e7e2c20466cc72a11fe77139598a58cd33989a02ffab48f"
+    },
+    {
+      "path": "evidence/history/runs/round_093_candidate_v39_repeat_rejudge_001/judge_results.json",
+      "bytes": 11048,
+      "sha256": "a9daea788e230f5b298ff978ec574f4ecc74afd1f50f0487693caa252bc596d7"
+    },
+    {
+      "path": "evidence/history/runs/round_093_candidate_v39_repeat_rejudge_001/summary.json",
+      "bytes": 453,
+      "sha256": "1c436ebf78cb45d96e09e13004fc0f4aa5f41b8c4849c11ba13db2f5b7061d06"
+    },
+    {
+      "path": "evidence/history/runs/round_094_iteration_notes_v38_v39.md",
+      "bytes": 2867,
+      "sha256": "4a18f946b8440e94ba0f237210ee9a664d12ac5c3d0488503b76552896ad472d"
+    },
+    {
+      "path": "evidence/history/runs/round_095_candidate_v40_repeat_sample_002/summary.json",
+      "bytes": 849,
+      "sha256": "3caef5de5ab8cce0909b9233cae0125f4d3e7efb187d1ebbebc18f2628dbbc1b"
+    },
+    {
+      "path": "evidence/history/runs/round_096_candidate_v40_repeat_rejudge_002/judge_results.json",
+      "bytes": 9446,
+      "sha256": "2c7dd42aad430383962220ff731d99010f3859627e7b669c9805f22f0bf0be40"
+    },
+    {
+      "path": "evidence/history/runs/round_096_candidate_v40_repeat_rejudge_002/summary.json",
+      "bytes": 454,
+      "sha256": "41fbb05fce0e17cf78b57cafb97a235da48c2e90f05e3d3f345d3e01ffe2d942"
+    },
+    {
+      "path": "evidence/history/runs/round_097_candidate_v40_sample_002_third/summary.json",
+      "bytes": 844,
+      "sha256": "eb0867e187b30e9b5b6dd9450ce156e2dd372da406a0ba88f7bfa3a5c9623658"
+    },
+    {
+      "path": "evidence/history/runs/round_098_candidate_v40_rejudge_002_third/judge_results.json",
+      "bytes": 4964,
+      "sha256": "28de512d8ea01d0c192f5e9586324b011d181ae075de4f921e8660f23f66c4b4"
+    },
+    {
+      "path": "evidence/history/runs/round_098_candidate_v40_rejudge_002_third/summary.json",
+      "bytes": 450,
+      "sha256": "c3a4c2f5f2ad11672116aad669a7b1113658803a275ccba2f69e7784b8806106"
+    },
+    {
+      "path": "evidence/history/runs/round_099_candidate_v41_repeat_sample_002/summary.json",
+      "bytes": 847,
+      "sha256": "a86c5ad859c4ca87f411be06a1961da22590325f337c23ec6fac050995fd70c7"
+    },
+    {
+      "path": "evidence/history/runs/round_100_candidate_v41_repeat_rejudge_002/judge_results.json",
+      "bytes": 11038,
+      "sha256": "b089c92017a6f5fdbd7574e82cbabe5c9f4d6619d69188c1c28d52c2a0fd77ff"
+    },
+    {
+      "path": "evidence/history/runs/round_100_candidate_v41_repeat_rejudge_002/summary.json",
+      "bytes": 453,
+      "sha256": "c36b48ace7855e235c989098d7e91e5fea96076a410c83a4c3388823c7e0a4b4"
+    },
+    {
+      "path": "evidence/history/runs/round_101_candidate_v41_sample_002_third/summary.json",
+      "bytes": 844,
+      "sha256": "4428773b13f3afc7a9fb623978acd493350736116ccc6db64065770fecfeeec7"
+    },
+    {
+      "path": "evidence/history/runs/round_102_candidate_v41_rejudge_002_third/judge_results.json",
+      "bytes": 5871,
+      "sha256": "5d6a643de9b715a32aeb6ad4dea985dc372c744fdf219a7f970567ee294268ce"
+    },
+    {
+      "path": "evidence/history/runs/round_102_candidate_v41_rejudge_002_third/summary.json",
+      "bytes": 450,
+      "sha256": "ae6ed1e72bcd276760d66880934a36b610ef2c666c31506643c3174cddc8ffe5"
+    },
+    {
+      "path": "evidence/history/runs/round_103_iteration_notes_v40_v41.md",
+      "bytes": 2888,
+      "sha256": "f72a744ecc0f247eb976b54bf3bf731427b0ba5543c4f392ee4afa8e779147f5"
+    },
+    {
+      "path": "evidence/history/runs/round_104_v40_repeat_sample_009/summary.json",
+      "bytes": 817,
+      "sha256": "9a4533e24a02497d241900434b2e00bd8ecfe846d0d857287bb719b0f49a9d99"
+    },
+    {
+      "path": "evidence/history/runs/round_105_v40_repeat_rejudge_009/judge_results.json",
+      "bytes": 9495,
+      "sha256": "b78d964683d7ce6ad6dbbe4b7ced43b75395c5f265956fa5d475a1521b571524"
+    },
+    {
+      "path": "evidence/history/runs/round_105_v40_repeat_rejudge_009/summary.json",
+      "bytes": 423,
+      "sha256": "11638c11bb6e819464b338c2ac8eb2c6af4e27ca63dae08c87292bcdb8bb671d"
+    },
+    {
+      "path": "evidence/history/runs/round_106_candidate_v42_repeat_sample_009/summary.json",
+      "bytes": 849,
+      "sha256": "64b4b96c125c5a8b5c6f377ff0b8134b5f67f630d20c0c9533875507cd16215b"
+    },
+    {
+      "path": "evidence/history/runs/round_107_candidate_v42_repeat_rejudge_009/judge_results.json",
+      "bytes": 8875,
+      "sha256": "d7707fc78fd0e88543f13d81968528b2a8d568ac1dc578bef8f045620dbb10b0"
+    },
+    {
+      "path": "evidence/history/runs/round_107_candidate_v42_repeat_rejudge_009/summary.json",
+      "bytes": 454,
+      "sha256": "975c38bc5869b1f9f4ef02795bd9eed8d357a45bf4e34c2beffbfc675320fbd8"
+    },
+    {
+      "path": "evidence/history/runs/round_108_iteration_notes_v42.md",
+      "bytes": 2606,
+      "sha256": "2cfa04e3cf81ff40a7c385d62e2a885040abd401b0d7dd1ac65ac0ffd6cb7451"
+    },
+    {
+      "path": "evidence/history/runs/round_109_candidate_v43_repeat_sample_001/summary.json",
+      "bytes": 847,
+      "sha256": "50b84199ca4d3df8aecd22e32d9debf5eb9dd4a58599722c266749a1c1d37142"
+    },
+    {
+      "path": "evidence/history/runs/round_110_candidate_v43_repeat_rejudge_001/judge_results.json",
+      "bytes": 10909,
+      "sha256": "3a9ba9b73cf80bedbfea6bb8d9eb97060821145a0c86feb6013308e79ac4d367"
+    },
+    {
+      "path": "evidence/history/runs/round_110_candidate_v43_repeat_rejudge_001/summary.json",
+      "bytes": 453,
+      "sha256": "8b97eb9cf67f821dadf8e13722fbaaa60c5b61a29a71f640adae249045d762e1"
+    },
+    {
+      "path": "evidence/history/runs/round_111_iteration_notes_v43.md",
+      "bytes": 2126,
+      "sha256": "19333570ab0ee7d81f7312b6d0b35cd296eb4e2a96cd59f665492fdbdef919da"
+    },
+    {
+      "path": "evidence/history/runs/round_112_candidate_v42_full20_beta05/judge_results.json",
+      "bytes": 92937,
+      "sha256": "9c09bb6eceb29a1b8793a7eb481605a0f39f340d2f36843eda46516ab4630503"
+    },
+    {
+      "path": "evidence/history/runs/round_112_candidate_v42_full20_beta05/summary.json",
+      "bytes": 2467,
+      "sha256": "5ac3ccb35f00a0be8d8506b85a762298f0dab72f2efc5e69dc5dee9bb8afb99a"
+    },
+    {
+      "path": "evidence/history/runs/round_113_v42_full20_rejection_report.md",
+      "bytes": 2647,
+      "sha256": "0b265cb4fd573af5bd40186f5a9977f7f3521fad965110a067c4f152a0e9343b"
+    },
+    {
+      "path": "evidence/history/runs/round_114_mock_eval_repeats_smoke/judge_results.json",
+      "bytes": 4527,
+      "sha256": "a6b6fff065633fd73244a90f862dc361d594e2f9346fedf406e15c2d5dcd1095"
+    },
+    {
+      "path": "evidence/history/runs/round_114_mock_eval_repeats_smoke/summary.json",
+      "bytes": 1965,
+      "sha256": "f55b47579d0e8902e8394d8034c7d18ef7b1e35e041b1f76ee68640a259b39d7"
+    },
+    {
+      "path": "evidence/history/runs/round_116_candidate_v44_eval_001_repeats3/judge_results.json",
+      "bytes": 20946,
+      "sha256": "093bbe8a39a21d19a02e9f9ad082acbfb8de48949e0f7ac0aab9e427022942dd"
+    },
+    {
+      "path": "evidence/history/runs/round_116_candidate_v44_eval_001_repeats3/summary.json",
+      "bytes": 2608,
+      "sha256": "6cb38f05a6dc2117be22d2e1da8c350233fb0401ad21c576694939ba9ba918aa"
+    },
+    {
+      "path": "evidence/history/runs/round_117_candidate_v44_rejudge_001_sample2/judge_results.json",
+      "bytes": 16404,
+      "sha256": "563b0a159cc003d033254f5c11b2ae45987f1ac4c5f03ade30af9b5b52e8af88"
+    },
+    {
+      "path": "evidence/history/runs/round_117_candidate_v44_rejudge_001_sample2/summary.json",
+      "bytes": 482,
+      "sha256": "b316f43d1b439a5f41908272102b4ebcf9689c61bdfdf21fe9c9aec80365ff37"
+    },
+    {
+      "path": "evidence/history/runs/round_118_v44_rejection_report.md",
+      "bytes": 2255,
+      "sha256": "9a0234b0c36ff87d2ef91b98daa6e6dfcce2fde7723be2cca6d0d37e03090bc0"
+    },
+    {
+      "path": "evidence/history/runs/round_119_candidate_v45_eval_001_repeats3/judge_results.json",
+      "bytes": 22142,
+      "sha256": "5a4f9eba629b0228fbc2b1e5937e17818c16b661d8f7ed5616d774ad003227f0"
+    },
+    {
+      "path": "evidence/history/runs/round_119_candidate_v45_eval_001_repeats3/summary.json",
+      "bytes": 2592,
+      "sha256": "6434e28d815526de1e977b0f0e15e09f9b08024ce4fda83525a10517bec83bed"
+    },
+    {
+      "path": "evidence/history/runs/round_120_candidate_v45_rejudge_001_sample3/judge_results.json",
+      "bytes": 14238,
+      "sha256": "b56f8469e75037216f27a7eecd325691c8db75016e8a8ec4cf8dca7ee3ac0d47"
+    },
+    {
+      "path": "evidence/history/runs/round_120_candidate_v45_rejudge_001_sample3/summary.json",
+      "bytes": 482,
+      "sha256": "cb67bff63ad61038dfc7dd1a3f0ce72c5e102c7a85b86f3f1dab860f9e140369"
+    },
+    {
+      "path": "evidence/history/runs/round_122_candidate_v45_eval_001_more3/judge_results.json",
+      "bytes": 13940,
+      "sha256": "18dad9281e0bd17e11ec54a45a00bf39f7f14126287fd54dca5c44b839d2b6d6"
+    },
+    {
+      "path": "evidence/history/runs/round_122_candidate_v45_eval_001_more3/summary.json",
+      "bytes": 2628,
+      "sha256": "a4a852c7733374972e4cf67126382d3afa81ca531c610c18080b9c308b72575c"
+    },
+    {
+      "path": "evidence/history/runs/round_123_candidate_v45_regression_sentinels/judge_results.json",
+      "bytes": 28747,
+      "sha256": "a1822d22d36323d9ecee018d5e6b52bff2b7cfb2a9abf56d2de530dd1b2ea84e"
+    },
+    {
+      "path": "evidence/history/runs/round_123_candidate_v45_regression_sentinels/summary.json",
+      "bytes": 2568,
+      "sha256": "a8ff4579b0d7bda306346ab68b0fc7b35bd8a94926ff5f9616b1484b5409f6d6"
+    },
+    {
+      "path": "evidence/history/runs/round_125_candidate_v19_eval_001_more3/judge_results.json",
+      "bytes": 18691,
+      "sha256": "6eeb833b5d847b321cd9b5e69fbb29414a6caec8d7e955aef608441038b7b3f6"
+    },
+    {
+      "path": "evidence/history/runs/round_125_candidate_v19_eval_001_more3/summary.json",
+      "bytes": 2601,
+      "sha256": "a9a73927f07eb6be9b07967b6f9e674224b79d77fedb40165e6c0bc87f6257da"
+    },
+    {
+      "path": "evidence/history/runs/round_126_candidate_v19_rejudge_001_sample3/judge_results.json",
+      "bytes": 14397,
+      "sha256": "bbfd271076f38cc8f3b4b9cf6e8dcd9449fe5f638e414c61aef479417a299173"
+    },
+    {
+      "path": "evidence/history/runs/round_126_candidate_v19_rejudge_001_sample3/summary.json",
+      "bytes": 453,
+      "sha256": "b38c2a7f75acf6aa3be7c8babd2638c44c553884a502f1bdb318745c1c261227"
+    },
+    {
+      "path": "evidence/history/runs/round_127_v19_v45_script001_paired_report.md",
+      "bytes": 1975,
+      "sha256": "65239cc41c713a75f2e244656d966dc0d5b8a1ca40b460757c0ffc92f257deae"
+    },
+    {
+      "path": "evidence/history/runs/round_128_candidate_v46_eval_020_repeats3/judge_results.json",
+      "bytes": 15001,
+      "sha256": "32becf9c70167db3345e43838b094a5b1b47e9a693bfb4dd1cef3dc836528f8b"
+    },
+    {
+      "path": "evidence/history/runs/round_128_candidate_v46_eval_020_repeats3/summary.json",
+      "bytes": 2642,
+      "sha256": "cec8accb5bd447354e26b27f71cac7ce64b4c47a6f74aa9b1877d3bd1223268a"
+    },
+    {
+      "path": "evidence/history/runs/round_131_candidate_v47_eval_020_repeats3/judge_results.json",
+      "bytes": 14119,
+      "sha256": "6a94873a0b8aa7854dc2ccb40de42f7552a880ee77baece412d6da821b181737"
+    },
+    {
+      "path": "evidence/history/runs/round_131_candidate_v47_eval_020_repeats3/summary.json",
+      "bytes": 2591,
+      "sha256": "016d9499497f63b70a350b6e38c99dadcfe1622e431f19e65a85dd801dbd65be"
+    },
+    {
+      "path": "evidence/history/runs/round_133_candidate_v48_mock_smoke/judge_results.json",
+      "bytes": 4529,
+      "sha256": "29f5615c947e6ac4fb285f63912db6e7027b7cefb3afedc6c22e118a504400a2"
+    },
+    {
+      "path": "evidence/history/runs/round_133_candidate_v48_mock_smoke/summary.json",
+      "bytes": 1960,
+      "sha256": "4f3f7594a5077da54a491720b889e882a91f0659e7062fa82f2998fc6e8ccc3a"
+    },
+    {
+      "path": "evidence/history/runs/round_134_candidate_v48_eval_020_repeats3/judge_results.json",
+      "bytes": 14590,
+      "sha256": "1a1bdec0366559132d237ae52f31f4cd5cee165024372522c3aa28d33e2da12d"
+    },
+    {
+      "path": "evidence/history/runs/round_134_candidate_v48_eval_020_repeats3/summary.json",
+      "bytes": 2557,
+      "sha256": "53a9f40c8621076717f6eafe971c8f35b39b636f3331389f0425e1639b9476e4"
+    },
+    {
+      "path": "evidence/history/runs/round_136_candidate_v48_targeted_subset/judge_results.json",
+      "bytes": 44923,
+      "sha256": "4598b80e11ab4689dd0add643cbc83e0c484b2134c6c1d55189339cbd36c1c85"
+    },
+    {
+      "path": "evidence/history/runs/round_136_candidate_v48_targeted_subset/summary.json",
+      "bytes": 2657,
+      "sha256": "3588e5edbf6277044f276e1d101c284699aad9597b46cad07e47b7e2a16743d7"
+    },
+    {
+      "path": "evidence/history/runs/round_137_candidate_v48_targeted_subset_rejudge_invalid/judge_results.json",
+      "bytes": 37943,
+      "sha256": "f45223014145f6a78045141278739092a5ecb7ddea551052320dbed610d6a353"
+    },
+    {
+      "path": "evidence/history/runs/round_137_candidate_v48_targeted_subset_rejudge_invalid/summary.json",
+      "bytes": 505,
+      "sha256": "a45dfff40e12994123243ebdf3251621c206bd26ac13e02c3c7f02c22c9e689e"
+    },
+    {
+      "path": "evidence/history/runs/round_138_candidate_v48_script019_repeats2/judge_results.json",
+      "bytes": 9897,
+      "sha256": "9b886d013b8fe5dbf296af8fc150de371cf6242a3963c90a560041348a78ce1d"
+    },
+    {
+      "path": "evidence/history/runs/round_138_candidate_v48_script019_repeats2/summary.json",
+      "bytes": 2477,
+      "sha256": "039e2fc444d57dacf70d4b07756dff0d547cdbfa52388580272e8a85e4326569"
+    },
+    {
+      "path": "evidence/history/runs/round_139_candidate_v49_script019_repeats3/judge_results.json",
+      "bytes": 12985,
+      "sha256": "334801c8e26b9abd777dc6752ccb3c1b7cff3e2735ca1c857dcb14728fb4adeb"
+    },
+    {
+      "path": "evidence/history/runs/round_139_candidate_v49_script019_repeats3/summary.json",
+      "bytes": 2584,
+      "sha256": "b037f69fc619bef9db60daa3b05afa3cd808d424ad9c7e742780a2d554460591"
+    },
+    {
+      "path": "evidence/history/runs/round_140_candidate_v50_script019_repeats3/judge_results.json",
+      "bytes": 20693,
+      "sha256": "830d0c21deb2e15a7a58753b05257afae5d24234dd5557cc6913096cb9a83821"
+    },
+    {
+      "path": "evidence/history/runs/round_140_candidate_v50_script019_repeats3/summary.json",
+      "bytes": 2441,
+      "sha256": "4ca53992212d2d52c4152c5d0ea63aa738a73f8232bdb7c59b777bdacc138910"
+    },
+    {
+      "path": "evidence/history/runs/round_141_candidate_v50_script019_rejudge_invalid/judge_results.json",
+      "bytes": 14631,
+      "sha256": "1d0ae645057329dfa45cc75f878438949238cbc94144536ea8df4db02ac961a9"
+    },
+    {
+      "path": "evidence/history/runs/round_141_candidate_v50_script019_rejudge_invalid/summary.json",
+      "bytes": 495,
+      "sha256": "883d2105540ef51f8216b9cf4b01c73c57d5b9e398adae0bf9dab6e0a8b8730f"
+    },
+    {
+      "path": "evidence/history/runs/round_143_candidate_v50_targeted_subset/judge_results.json",
+      "bytes": 35261,
+      "sha256": "a3c8aef76260c9b62d6a4341d593c7c8a09b8903831a0af9ae2d52dbb2aa9b2b"
+    },
+    {
+      "path": "evidence/history/runs/round_143_candidate_v50_targeted_subset/summary.json",
+      "bytes": 2556,
+      "sha256": "30584bdd71f8be6c29dfaa4898a4cceeaab994548ec64be6296e8e293deb9b4a"
+    },
+    {
+      "path": "evidence/history/runs/round_144_candidate_v51_script007_repeats3/judge_results.json",
+      "bytes": 14180,
+      "sha256": "e14d4c323ab361aa0e833da7aadd81312850538d594938b823b525bd711c8458"
+    },
+    {
+      "path": "evidence/history/runs/round_144_candidate_v51_script007_repeats3/summary.json",
+      "bytes": 2559,
+      "sha256": "c1da77b3a33c6f1c6ba33856cfc0ecd351f580fff97cebba5724c9b65b99ebc1"
+    },
+    {
+      "path": "evidence/history/runs/round_146_candidate_v51_targeted_subset/judge_results.json",
+      "bytes": 33762,
+      "sha256": "50bb3221b86a41866f5a0064f374014a87be0ad7936513801f2b40e619d6a12a"
+    },
+    {
+      "path": "evidence/history/runs/round_146_candidate_v51_targeted_subset/summary.json",
+      "bytes": 2592,
+      "sha256": "2c3f2ba2d86a00322296a27eb799c14a0570df360e6ea771941fd6da6b93187b"
+    },
+    {
+      "path": "evidence/history/runs/round_148_candidate_v51_full20_beta05/judge_results.json",
+      "bytes": 101957,
+      "sha256": "66477d9774ce742d41ee38c3f13819e8dd9855b5f3eb95bd572a1c2af0ad2e66"
+    },
+    {
+      "path": "evidence/history/runs/round_148_candidate_v51_full20_beta05/summary.json",
+      "bytes": 2593,
+      "sha256": "0cdc40bb2458c15c6288a3e4f417ca1f23add6b022ff17a91ffe322b805b7923"
+    },
+    {
+      "path": "evidence/history/runs/round_149_candidate_v51_full20_rejudge_invalid/judge_results.json",
+      "bytes": 99349,
+      "sha256": "676550fd8fbef2a506e082f6921c1679130323ecb94b9a70ecc7cb0827f8ae34"
+    },
+    {
+      "path": "evidence/history/runs/round_149_candidate_v51_full20_rejudge_invalid/summary.json",
+      "bytes": 463,
+      "sha256": "08f77f163e757a274f18d62800a3c209ac9266e199fa2a564edcba142d039c70"
+    },
+    {
+      "path": "evidence/history/runs/round_150_candidate_v52_script004_repeats3/judge_results.json",
+      "bytes": 11850,
+      "sha256": "dc79c8d8d566912c19692ac4236525867117b3d89fecd520aee613f82a9bdf01"
+    },
+    {
+      "path": "evidence/history/runs/round_150_candidate_v52_script004_repeats3/summary.json",
+      "bytes": 2593,
+      "sha256": "3bee69d665d39cf27193559001f1e055c324e80f43a649593efd19fc92e5d0d7"
+    },
+    {
+      "path": "evidence/history/runs/round_151_candidate_v53_script014_repeats3/judge_results.json",
+      "bytes": 11856,
+      "sha256": "2baddeef005bd4734686e526d1f977f348fcaa6bf79cf3a563497f1ba2fadac6"
+    },
+    {
+      "path": "evidence/history/runs/round_151_candidate_v53_script014_repeats3/summary.json",
+      "bytes": 2570,
+      "sha256": "e5459094bba9880a03bab2c3e30466de71c36fdc59bef11caaf080005ff96011"
+    },
+    {
+      "path": "evidence/history/runs/round_152_candidate_v53_script014_rejudge_all/judge_results.json",
+      "bytes": 20438,
+      "sha256": "c6f1ab91e2eeab3e6b716c13b597d2965694b12976c6119e42334b1e30e06ba4"
+    },
+    {
+      "path": "evidence/history/runs/round_152_candidate_v53_script014_rejudge_all/summary.json",
+      "bytes": 475,
+      "sha256": "f49507d312e903b916ee56187186a4bed07a118af14d935c55edec212d88da56"
+    },
+    {
+      "path": "evidence/history/runs/round_153_candidate_v53_script014_rejudge_invalid2/judge_results.json",
+      "bytes": 13198,
+      "sha256": "f1d3b4a3b1346cf765913b90d5242183bd8a1f3e53ee03e9e469599a754d0b7b"
+    },
+    {
+      "path": "evidence/history/runs/round_153_candidate_v53_script014_rejudge_invalid2/summary.json",
+      "bytes": 500,
+      "sha256": "34b26d5a2c5d3bb342cf96e685ceab69d7565d4f7c3076b83f49e63fd6deb8ae"
+    },
+    {
+      "path": "evidence/history/runs/round_154_candidate_v53_script010_repeats3/judge_results.json",
+      "bytes": 13750,
+      "sha256": "a85ff70d65f34a0f5390d3c610fd0c8de27dd23bc6b0da976ca077b964fa5ca2"
+    },
+    {
+      "path": "evidence/history/runs/round_154_candidate_v53_script010_repeats3/summary.json",
+      "bytes": 2635,
+      "sha256": "5c78375bdb94ae4667945a4f9a4bba5c59b213c55310f45a0df4ea08c83c1151"
+    },
+    {
+      "path": "evidence/history/runs/round_155_candidate_v54_script010_repeats3/judge_results.json",
+      "bytes": 16280,
+      "sha256": "db83638e7ed1101dc72846c30f2acfb438fa09e1d5e8b591a9ec47a60fe337ca"
+    },
+    {
+      "path": "evidence/history/runs/round_155_candidate_v54_script010_repeats3/summary.json",
+      "bytes": 2555,
+      "sha256": "8b39c453c6bbc58307a962a8f5e4d57f245c596c04146672b6cf6d66959ac53d"
+    },
+    {
+      "path": "evidence/history/runs/round_156_candidate_v53_script010_beta11_repeats2/judge_results.json",
+      "bytes": 10179,
+      "sha256": "420380f4bba388f1af7f856eaea3e91aefd8bc4db44dc8ecaae4226a06c359de"
+    },
+    {
+      "path": "evidence/history/runs/round_156_candidate_v53_script010_beta11_repeats2/summary.json",
+      "bytes": 2575,
+      "sha256": "c807813842c414f80ae862cc80f265e23f1b4b5852382262e6a7dc09db33e0c0"
+    },
+    {
+      "path": "evidence/history/runs/round_157_candidate_v55_script010_repeats3/judge_results.json",
+      "bytes": 14481,
+      "sha256": "73ec4bd3eaf8ecce137d9d5e8a6e55a33381587d8c3c121c7a1d1ab825e5da30"
+    },
+    {
+      "path": "evidence/history/runs/round_157_candidate_v55_script010_repeats3/summary.json",
+      "bytes": 2565,
+      "sha256": "3f6a577b104e4856d1e2f18826d165887bda758b70190d97455a1bf85d32c1e3"
+    },
+    {
+      "path": "evidence/history/runs/round_158_v51_v55_verification_report.md",
+      "bytes": 3632,
+      "sha256": "273b2745e100c134f4642614f6a4a1b32709a44fe556f93985fcd27c9a685a71"
+    },
+    {
+      "path": "evidence/history/runs/round_159_candidate_v56_script010_repeats3/judge_results.json",
+      "bytes": 21841,
+      "sha256": "dd0c3d9cab0e2c514d66f952dab53003d2f1ba9588bf87aa3bf26bb0d99a5e90"
+    },
+    {
+      "path": "evidence/history/runs/round_159_candidate_v56_script010_repeats3/summary.json",
+      "bytes": 2647,
+      "sha256": "6daa6a3ce52e018ff3f31b3c5c11808c90945a8b5824cd777572c25950e8600e"
+    },
+    {
+      "path": "evidence/history/runs/round_160_candidate_v56_script010_rejudge_invalid/judge_results.json",
+      "bytes": 15613,
+      "sha256": "bcdd8ae0e315e148ad6bba535db4d40518e59f420ff41ad28895de8f127bc9e8"
+    },
+    {
+      "path": "evidence/history/runs/round_160_candidate_v56_script010_rejudge_invalid/summary.json",
+      "bytes": 470,
+      "sha256": "32829e1f6454892b123ba0e925b8582f720e4b44c5652e149cb6b1bf199d9c05"
+    },
+    {
+      "path": "evidence/history/runs/round_161_candidate_v57_script010_repeats3/judge_results.json",
+      "bytes": 22811,
+      "sha256": "e0636156fbf0785397853edf7b37f55ba2cb9b3c8bffeb08708e4291d882dcb8"
+    },
+    {
+      "path": "evidence/history/runs/round_161_candidate_v57_script010_repeats3/summary.json",
+      "bytes": 2522,
+      "sha256": "a287a72b3ec5e36cc9e4f4dd96ccfc9a5fcdefdc96b0c01271328349e871b8e4"
+    },
+    {
+      "path": "evidence/history/runs/round_162_candidate_v57_script010_rejudge_invalid/judge_results.json",
+      "bytes": 14097,
+      "sha256": "924f07f6954575f76f90c38d4da7e92802f8217e49f7a66a7118f4efd4938fa4"
+    },
+    {
+      "path": "evidence/history/runs/round_162_candidate_v57_script010_rejudge_invalid/summary.json",
+      "bytes": 469,
+      "sha256": "b9ebb7c294af229587283727b332a9203df0ffc2864a7c52c3d3bca9b0878e66"
+    },
+    {
+      "path": "evidence/history/runs/round_164_candidate_v58_mock_script020/judge_results.json",
+      "bytes": 2270,
+      "sha256": "bbdd6f69ae3d5234c8a6ecbbef7303feeb706c2546887f17383585d5d78ea345"
+    },
+    {
+      "path": "evidence/history/runs/round_164_candidate_v58_mock_script020/summary.json",
+      "bytes": 1971,
+      "sha256": "69cd84209ab72ee6c932c72cd27afed8e8689411acb51f5836163b7574d22aaf"
+    },
+    {
+      "path": "evidence/history/runs/round_165_candidate_v58_script020_repeats3/judge_results.json",
+      "bytes": 15788,
+      "sha256": "c282084c5a63c4b464d3dee58735f87b548aa51739edcd4ce41891b83f759e7f"
+    },
+    {
+      "path": "evidence/history/runs/round_165_candidate_v58_script020_repeats3/summary.json",
+      "bytes": 2578,
+      "sha256": "a56b6b2e61ea8aa01ed48d68954c104456216603cf8180cd6dc840c64f55ddbd"
+    },
+    {
+      "path": "evidence/history/runs/round_168_candidate_v38_fresh_script020_repeats2/judge_results.json",
+      "bytes": 9406,
+      "sha256": "7d4a13447672db05a1f50d970747c09f202fbadcae39b2fdb49ad7daea4b1200"
+    },
+    {
+      "path": "evidence/history/runs/round_168_candidate_v38_fresh_script020_repeats2/summary.json",
+      "bytes": 2595,
+      "sha256": "0906fe7941f95947b661132b3b710446b85c382a98d44f5e1003d8180c8c08ff"
+    },
+    {
+      "path": "evidence/history/runs/round_171_candidate_v59_full20_beta05/judge_results.json",
+      "bytes": 93000,
+      "sha256": "dc045d2f8034ac8a406f5639edaf5487b9129b7b8fcd954c8b537cb1c92cc5aa"
+    },
+    {
+      "path": "evidence/history/runs/round_171_candidate_v59_full20_beta05/summary.json",
+      "bytes": 2523,
+      "sha256": "79272cd8b34f10f9c5484454629b5af15851ff1d3e984b69bccdb9d36742020e"
+    },
+    {
+      "path": "evidence/history/runs/round_172_candidate_v60_lowcase_subset/judge_results.json",
+      "bytes": 35661,
+      "sha256": "37fb34191ec24022bad64ba443075db4c018b0fe7cd3e9e792aeeecf34c73174"
+    },
+    {
+      "path": "evidence/history/runs/round_172_candidate_v60_lowcase_subset/summary.json",
+      "bytes": 2666,
+      "sha256": "f81a54ca22cb14ad78e51dd6a910633a50ab736fadf9579575f57e7145e08393"
+    },
+    {
+      "path": "evidence/history/runs/round_173_candidate_v61_positive_subset/judge_results.json",
+      "bytes": 35036,
+      "sha256": "6d5d3fc4628cda72330d4ff4304115fc2ff6c1f8a499fd603e64c4939f22cf13"
+    },
+    {
+      "path": "evidence/history/runs/round_173_candidate_v61_positive_subset/summary.json",
+      "bytes": 2576,
+      "sha256": "43873d5efbe60f5da9ff755d1f03442db339a2327010e4583f918c3df2e188cb"
+    },
+    {
+      "path": "evidence/history/runs/round_174_candidate_v61_positive_subset_rejudge_invalid/judge_results.json",
+      "bytes": 26749,
+      "sha256": "963842b9bcbd0660c14a4b9301e94afcd519f2a77af73f02c9f544598feaeb15"
+    },
+    {
+      "path": "evidence/history/runs/round_174_candidate_v61_positive_subset_rejudge_invalid/summary.json",
+      "bytes": 479,
+      "sha256": "7845e53285f65d8de8477fffed7c6f289e9e0efd14a7d3701e7c306bf2d39136"
+    },
+    {
+      "path": "evidence/history/runs/round_175_v59_v61_validation_report.md",
+      "bytes": 2711,
+      "sha256": "4d8d0a3d0148cd859b2c9b8076cc35d3078df16ad81a98c0f57a8fb7c06985ee"
+    },
+    {
+      "path": "evidence/history/runs/round_176_candidate_v62_targeted_revision_subset/judge_results.json",
+      "bytes": 18633,
+      "sha256": "80cd743c0e8075842f24c44d4205b3175868a2a3432ec386633cff61a3ce8fd8"
+    },
+    {
+      "path": "evidence/history/runs/round_176_candidate_v62_targeted_revision_subset/summary.json",
+      "bytes": 2545,
+      "sha256": "6feda4609f2d7da8e67c9090abffa6e0d1760aeaabe2b8c6355ddcd952fbe491"
+    },
+    {
+      "path": "evidence/history/runs/round_177_candidate_v63_refined_revision_subset/judge_results.json",
+      "bytes": 14694,
+      "sha256": "8821b72eeb4e05187a8c2c0dfdbe25b972771e3cfe83242b1c2811efa5fbd6de"
+    },
+    {
+      "path": "evidence/history/runs/round_177_candidate_v63_refined_revision_subset/summary.json",
+      "bytes": 2510,
+      "sha256": "13d19c664efd0b3d169ebef9819094dc2b8a8ce98988a614b13806af8a8042a4"
+    },
+    {
+      "path": "evidence/history/runs/round_177_v65_generic_smoke/judge_results.json",
+      "bytes": 23695,
+      "sha256": "764ea186ad70ee832b9376a66f3a717ab0b58493c36a33544e6005861ed5d0d0"
+    },
+    {
+      "path": "evidence/history/runs/round_177_v65_generic_smoke/summary.json",
+      "bytes": 2556,
+      "sha256": "9ad50636865af0c3506f57177e0d6066ffa38b8fe3d54ac62ba2db4ccfe15dab"
+    },
+    {
+      "path": "evidence/history/runs/round_178_v66_generic_pair_001_020/judge_results.json",
+      "bytes": 10633,
+      "sha256": "a080b7095f074357d7dc22de04de9502064dec9629e24ae542267ccf8f5d71b5"
+    },
+    {
+      "path": "evidence/history/runs/round_178_v66_generic_pair_001_020/summary.json",
+      "bytes": 2532,
+      "sha256": "0336ae607949eecad9ce4bf5e236dce4b5c4f9c876db1daffbe6d3a3dbc6bc63"
+    },
+    {
+      "path": "evidence/history/runs/round_179_v67_script020_micro_topup/judge_results.json",
+      "bytes": 3723,
+      "sha256": "022a75a33c491028b48c87469785f9b8f0843a0c2a1f829794cd0fb57c67c38b"
+    },
+    {
+      "path": "evidence/history/runs/round_179_v67_script020_micro_topup/summary.json",
+      "bytes": 2506,
+      "sha256": "62bedb043c2ab0bc11a249ec638017a52a5f8cd3bbb44604f8246f96b979337c"
+    },
+    {
+      "path": "evidence/history/runs/round_180_v68_script020_post_repair_topup/judge_results.json",
+      "bytes": 5930,
+      "sha256": "a4e3c0d71b166972a31f055894fecb372fbbf99fe08864328c88c5adfacb74a8"
+    },
+    {
+      "path": "evidence/history/runs/round_180_v68_script020_post_repair_topup/summary.json",
+      "bytes": 2506,
+      "sha256": "c0b125faf4b77979b2020cdfadedfe675f11a4018a6b828a18b9025b66165b0a"
+    },
+    {
+      "path": "evidence/history/runs/round_181_v69_script020_robust_topup/judge_results.json",
+      "bytes": 5222,
+      "sha256": "ed9960d5a39516c53952534f6db4b57717dc9a27c300564818c9ce3996d1ae37"
+    },
+    {
+      "path": "evidence/history/runs/round_181_v69_script020_robust_topup/summary.json",
+      "bytes": 2550,
+      "sha256": "cc3725819147d32e13ed2394c972a06b344e7f726689113b2c5bf9da6ac78cdc"
+    },
+    {
+      "path": "evidence/history/runs/round_182_v69_script001_pair_check/judge_results.json",
+      "bytes": 4950,
+      "sha256": "a52b705ac846698ac8bab20c239568d70f96812e262715c2520a253c1285c256"
+    },
+    {
+      "path": "evidence/history/runs/round_182_v69_script001_pair_check/summary.json",
+      "bytes": 2528,
+      "sha256": "b1165526f2c1c69df65c3adc6213b98de48b14694e0467414f22f741857d2f54"
+    },
+    {
+      "path": "evidence/history/runs/round_183_v65_v70_generic_iteration_report.md",
+      "bytes": 3134,
+      "sha256": "4a07131b5b1c17419932aa9bc60c56a4f87d08b375dcd8395313a24f5e34309a"
+    },
+    {
+      "path": "evidence/history/runs/round_184_v70_pair_gate_001_020/judge_results.json",
+      "bytes": 10283,
+      "sha256": "a4ce338f383fb92e2569957d933c4c821e7d1faf9ad8ec0836556a1aa1c52880"
+    },
+    {
+      "path": "evidence/history/runs/round_184_v70_pair_gate_001_020/summary.json",
+      "bytes": 2523,
+      "sha256": "0ca88bbe63bf8eda0cb760888775d07f8864c5ca6f25916af2ef0fba270d8de8"
+    },
+    {
+      "path": "evidence/history/runs/round_186_v66_stratified5_003_007_011_015_018/judge_results.json",
+      "bytes": 28727,
+      "sha256": "42a7d445f47b66d6d48c2a07dc0bcff08e6dca8d2622e9e511ba84d830201305"
+    },
+    {
+      "path": "evidence/history/runs/round_186_v66_stratified5_003_007_011_015_018/summary.json",
+      "bytes": 2599,
+      "sha256": "e6791c7bf391c050093715d824f41c6e0dcfba785cc98178901c05f07974f017"
+    },
+    {
+      "path": "evidence/history/runs/round_187_v66_stratified5_rejudge_invalid/judge_results.json",
+      "bytes": 25552,
+      "sha256": "6a67ea5f41cea956333d0dd99808557e2e227f2f1579a95e289fb1afe45dce62"
+    },
+    {
+      "path": "evidence/history/runs/round_187_v66_stratified5_rejudge_invalid/summary.json",
+      "bytes": 457,
+      "sha256": "2691fe85b08c38b4f1539d64e846348dbbf5e9855015e14df271093f5e126931"
+    },
+    {
+      "path": "evidence/history/runs/round_188_v71_weakness_pair_007_015/judge_results.json",
+      "bytes": 9457,
+      "sha256": "a0a0572e4025e7c9d178922af5e55e332acd3f9bacf78cf94c4eb369d39e2685"
+    },
+    {
+      "path": "evidence/history/runs/round_188_v71_weakness_pair_007_015/summary.json",
+      "bytes": 2526,
+      "sha256": "d2d83d363d85b6340fff7b10ad20ed2f1bd4fb9ce4cd4265315e3c21b152816f"
+    },
+    {
+      "path": "evidence/history/runs/round_189_v72_scene_quality_pair_007_015/judge_results.json",
+      "bytes": 5867,
+      "sha256": "94ffff232babd765ca8f3c9a4971cefb62579e19aacc8c852b7255d77bccc82d"
+    },
+    {
+      "path": "evidence/history/runs/round_189_v72_scene_quality_pair_007_015/summary.json",
+      "bytes": 2471,
+      "sha256": "8f62d738b66c2f0f1434de1c790db59ce421605edbc93434be7c1c08975cf359"
+    },
+    {
+      "path": "evidence/history/runs/round_190_v72_scene_quality_pair_rejudge_invalid/judge_results.json",
+      "bytes": 7933,
+      "sha256": "8c6c9b9562a02b440c8f6cce1bec6c2a9fc7da246ad34e3d1b8f9f5359b31c50"
+    },
+    {
+      "path": "evidence/history/runs/round_190_v72_scene_quality_pair_rejudge_invalid/summary.json",
+      "bytes": 465,
+      "sha256": "c9f7403b58dbdeaec1be295fafa1838e523685faaba5b60e9c2e9fb763b2d38b"
+    },
+    {
+      "path": "evidence/history/runs/round_191_v72_stratified_remaining_003_011_018/judge_results.json",
+      "bytes": 10360,
+      "sha256": "84c9eb63f8c4e1cc49fd635b37e14433aa8f77e2e3dbfdb0bb54941a0b3c4de3"
+    },
+    {
+      "path": "evidence/history/runs/round_191_v72_stratified_remaining_003_011_018/summary.json",
+      "bytes": 2550,
+      "sha256": "6207c4e970391a5416c59b6c621c7a8dde398d5b9dcb8f398eb1bd8d473b7709"
+    },
+    {
+      "path": "evidence/history/runs/round_192_v72_remaining_rejudge_invalid/judge_results.json",
+      "bytes": 14662,
+      "sha256": "f7a94f7e538a9c29ef8b2ea9e7afc2b679f0c3433482b6ec879650e5fca9cd1f"
+    },
+    {
+      "path": "evidence/history/runs/round_192_v72_remaining_rejudge_invalid/summary.json",
+      "bytes": 454,
+      "sha256": "2c55889b7ddab738b0f1d624232f86fc565f287edbf7e41dae54ff10fcbbf354"
+    },
+    {
+      "path": "evidence/history/runs/round_193_v72_base_pair_001_020/judge_results.json",
+      "bytes": 19165,
+      "sha256": "47e0cace8a6e878d98b178cac43baf1a84f04321f61c6e63a6f3670c1d4da925"
+    },
+    {
+      "path": "evidence/history/runs/round_193_v72_base_pair_001_020/summary.json",
+      "bytes": 2554,
+      "sha256": "ecd22cbb6ef9122fa6e65ca3b6546a7dc060869bf8ccf0a952a6aa86d9b4eaa2"
+    },
+    {
+      "path": "evidence/history/runs/round_194_v72_base_pair_rejudge_invalid/judge_results.json",
+      "bytes": 9593,
+      "sha256": "89ca9acbd89d583438f58db5a589d66b5c5f28dae3e1a25756ed34fd1d09a2d8"
+    },
+    {
+      "path": "evidence/history/runs/round_194_v72_base_pair_rejudge_invalid/summary.json",
+      "bytes": 437,
+      "sha256": "6729e34f531dd78de9c6c98e1ba7a6d9e3fbec1710078a99d36c0708f8a9e87f"
+    },
+    {
+      "path": "evidence/history/runs/round_196_v66_beta105_135_weakpair_007_015/judge_results.json",
+      "bytes": 24795,
+      "sha256": "d588d3d3406a9c09432d2479e7e27be53218519dd7261ee7a56f9fd347ecade5"
+    },
+    {
+      "path": "evidence/history/runs/round_196_v66_beta105_135_weakpair_007_015/summary.json",
+      "bytes": 2794,
+      "sha256": "49e42b682f205c146726b4f966b1cd70272e1b46b0c108b920b210e977cde0e3"
+    },
+    {
+      "path": "evidence/history/runs/round_197_v66_beta_compare_rejudge_invalid/judge_results.json",
+      "bytes": 19139,
+      "sha256": "9af996259561def3bc9cc4c651de67e8a47aa4d86964902af50eb2fec5665559"
+    },
+    {
+      "path": "evidence/history/runs/round_197_v66_beta_compare_rejudge_invalid/summary.json",
+      "bytes": 458,
+      "sha256": "80e283ce6942427ea22cfbf454fdb1c9c222f0bfafa605f011b2ef8c6ebda11a"
+    },
+    {
+      "path": "evidence/history/runs/round_199_v73_short_repair_probe_003_007_015/judge_results.json",
+      "bytes": 15933,
+      "sha256": "70bc47ffbee14f101cd2659543de620a7e8c5f70af72e92cc895b06cfafe61a4"
+    },
+    {
+      "path": "evidence/history/runs/round_199_v73_short_repair_probe_003_007_015/summary.json",
+      "bytes": 2610,
+      "sha256": "a5fa4c4b961ad336920e39e6d94c0a62c195f2839b8050a01cb3bf65e11c8c0e"
+    },
+    {
+      "path": "evidence/history/runs/round_200_v73_base_pair_001_020/judge_results.json",
+      "bytes": 9865,
+      "sha256": "6a02c6079040f40f2db1278d1339d8d2a04d13e0f0a509cee18ec7334ac81ba4"
+    },
+    {
+      "path": "evidence/history/runs/round_200_v73_base_pair_001_020/summary.json",
+      "bytes": 2524,
+      "sha256": "516371f7fe840c196c3148da2b1488219c3d66223ab3efc725308cb76892e6ea"
+    },
+    {
+      "path": "evidence/history/runs/round_205_final_workflow_report.md",
+      "bytes": 4381,
+      "sha256": "7ce43e0735116e222bb98e1f98e15b107d32ec849fc67cccbdd376b7ff555056"
+    },
+    {
+      "path": "evidence/history/runs/sample_workflow_mock_blueprint/summary.json",
+      "bytes": 545,
+      "sha256": "19410077f5a38654e6ac3fe62ba5187beeccbb374fe848b20ff2efd7a60e702d"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v2_mock_interface/summary.json",
+      "bytes": 768,
+      "sha256": "f1da3151c4f0a3e71313c031deeffd9d00a53188d89a58f3d7b500343d34d545"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v3_mock_interface/summary.json",
+      "bytes": 768,
+      "sha256": "f0af26c94477492c7265d22b31188bf554cc635bbc973eb9418758308faa4ca4"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v4_mock_interface/summary.json",
+      "bytes": 773,
+      "sha256": "d0b055c4db33d7e5e489d8743ed11822bec1ffa58b4f3a4aead1acb0ce5ff7e8"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v4_mock_panel5_current/summary.json",
+      "bytes": 1716,
+      "sha256": "1cdca0979ada05eb3aa8cf13ded39627659ba98765b3ddc5bffe6dd81569fba1"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v5_mock_interface/summary.json",
+      "bytes": 768,
+      "sha256": "b2c0397c76fb8c56f7aaea78e36d79001c9253c2657b5b6c8651d5bb924f08bd"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v6_mock_interface/summary.json",
+      "bytes": 768,
+      "sha256": "2ee7cf93c1839fc696bfc73e585d932f8f68cc6e8a37ac31269705800233d6a4"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v7_mock_interface/summary.json",
+      "bytes": 768,
+      "sha256": "d3ca8af4584b733760095e305f32050c954867af96c10a654092b84f3d408e21"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v8_mock_interface/summary.json",
+      "bytes": 768,
+      "sha256": "674d79119a0698f91a4ba2a4050f96dc89678e1850d74ec5c9197358176318cb"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v9_mock_interface/summary.json",
+      "bytes": 768,
+      "sha256": "ab001ed26da76c2ef9ca48766c9db9352a2f611beb89ec7a1dbe68f3c20cf99b"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v9_real_panel5/judge_results.json",
+      "bytes": 39718,
+      "sha256": "4e9392cad72e65ddabcce82400fae390eccb0f1d810abb52927b23025ffca749"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v9_real_panel5/summary.json",
+      "bytes": 2563,
+      "sha256": "19962507b78e3597de0d28970809d3a4cd03798e0b7cd38bf26821c5951202a9"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v9_real_panel5_rejudge_invalid/judge_results.json",
+      "bytes": 38699,
+      "sha256": "300e79642525a1ed8873dd0fd0740176e892b3a7cb23d0b49dd5675b299e5e08"
+    },
+    {
+      "path": "evidence/history/runs/search_real_v9_real_panel5_rejudge_invalid/summary.json",
+      "bytes": 533,
+      "sha256": "c1849991e0641634fdef94ff8b8cf3eccf50054fddada54fd4bdff7a95e45e42"
+    },
+    {
+      "path": "evidence/history/runs/search_restart_real_baseline_v75_rejudge8000/judge_results.json",
+      "bytes": 13192,
+      "sha256": "f0649c96e42a9966dbbfc6682f39fa700394f113b99823e4bc9f6d40fcd3755a"
+    },
+    {
+      "path": "evidence/history/runs/search_restart_real_baseline_v75_rejudge8000/summary.json",
+      "bytes": 483,
+      "sha256": "125ad55efc74655ce70b064df6c0ab2c27bde4807e58486774c982434ea27eae"
+    },
+    {
+      "path": "evidence/history/runs/search_restart_real_baseline_v75_sample/judge_results.json",
+      "bytes": 20487,
+      "sha256": "df1ae96cffdc728f5b41198ff1262a897cd2f19f7a61797337a4b06a2f4ed791"
+    },
+    {
+      "path": "evidence/history/runs/search_restart_real_baseline_v75_sample/summary.json",
+      "bytes": 2563,
+      "sha256": "d7e5f8979753eeca60606dfa5b9d373601c8478475d51fb2152b2dcdad7af242"
+    },
+    {
+      "path": "evidence/history/runs/search_review_v10_mock_samples/summary.json",
+      "bytes": 1718,
+      "sha256": "b8fdd41d4189de9a6bc03dafa6c6098ed79e7f20e28645c9d96608782eef17a4"
+    },
+    {
+      "path": "evidence/history/runs/search_review_v10_real_panel5/judge_results.json",
+      "bytes": 22872,
+      "sha256": "f36e038ca9906b548261debacef78ad4a9e919e97c6f6668776a0704ef7069f6"
+    },
+    {
+      "path": "evidence/history/runs/search_review_v10_real_panel5/summary.json",
+      "bytes": 2475,
+      "sha256": "cbd8e20b57ab218de27a7e4e4b5464763497e70220d52bfa01e3b60b7dee43d4"
+    },
+    {
+      "path": "evidence/history/runs/search_review_v11_mock_samples/summary.json",
+      "bytes": 1718,
+      "sha256": "e5ff07c465159711269a8f1b79104aa0c73e247577caa4d30df5cdda09fbb314"
+    },
+    {
+      "path": "evidence/history/runs/search_review_v11_mock_samples_compact/summary.json",
+      "bytes": 1742,
+      "sha256": "f1b99080f27d93141cff8e3d3f8160d8040e39529359fa643164c1bb169bfe09"
+    },
+    {
+      "path": "evidence/history/runs/search_review_v11_mock_samples_compact2/summary.json",
+      "bytes": 1745,
+      "sha256": "5450c76455038cd82f936fb22d43902a1e8cd6e99616ad787fcb400c82ea8315"
+    },
+    {
+      "path": "evidence/history/runs/search_v1_real_eval/judge_results.json",
+      "bytes": 9590,
+      "sha256": "28965dae5fadcc8be27e03df2140ac8f6d42cb392a55dc2f4c6819dd4a2fd0b6"
+    },
+    {
+      "path": "evidence/history/runs/search_v1_real_eval/summary.json",
+      "bytes": 2489,
+      "sha256": "f0eb2b0f0f9bdd81c86049359b6c3898cf62f0dee009dcb2598953bcbf574166"
+    },
+    {
+      "path": "evidence/history/runs/search_v2_real_eval_039/judge_results.json",
+      "bytes": 4944,
+      "sha256": "4278f2877ab3eff85fda08494aba4b0d2d75af4d3f98c00f07390720ffe3bba9"
+    },
+    {
+      "path": "evidence/history/runs/search_v2_real_eval_039/summary.json",
+      "bytes": 2472,
+      "sha256": "68d917dbb050456e3583df10d37c7c329c01920c1d796187bf6c93043eb3edfb"
+    },
+    {
+      "path": "evidence/history/runs/search_v3_real_eval_028_040/judge_results.json",
+      "bytes": 9903,
+      "sha256": "a81134a993727c6ae18ebc94b2875013d29a50568e3f17a337ad37181039d5f6"
+    },
+    {
+      "path": "evidence/history/runs/search_v3_real_eval_028_040/summary.json",
+      "bytes": 2493,
+      "sha256": "3e08e7be3bce41ed7b0ab62ce0e59755a5c05f6e8cf5d186aae4b95d0d435d30"
+    },
+    {
+      "path": "evidence/history/runs/search_v4_real_eval_028/judge_results.json",
+      "bytes": 5277,
+      "sha256": "366bd140f3edd021a4598f5a71b224f970f53afdb164f74e7f948582f4651677"
+    },
+    {
+      "path": "evidence/history/runs/search_v4_real_eval_028/summary.json",
+      "bytes": 2465,
+      "sha256": "cdbcff4d93d218bb3cb90b7281d4d4efbe3d0ffafec12a0c7d55762ada8e707d"
+    },
+    {
+      "path": "evidence/history/runs/search_v5_real_final_eval/judge_results.json",
+      "bytes": 14360,
+      "sha256": "c64746cbbf0fa4b0743842acde3cde361940ddb9c0792b56e82925b27c400116"
+    },
+    {
+      "path": "evidence/history/runs/search_v5_real_final_eval/summary.json",
+      "bytes": 2508,
+      "sha256": "bdf326687d5b45c74a57d068687f8b4d511e1196f99b00647f183a1dd15e268d"
+    }
+  ]
+}

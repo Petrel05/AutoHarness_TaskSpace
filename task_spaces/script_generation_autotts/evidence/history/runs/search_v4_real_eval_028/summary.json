@@ -1,0 +1,43 @@
+{
+  "workflow_name": "search_workflow_v4",
+  "workflow_path": "workflows/search_workflow.py",
+  "workflow_snapshot": "runs/search_v4_real_eval_028/search_workflow_v4_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 86.0,
+  "mean_quality_valid_judges": 86.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 11882,
+  "judge_tokens": 4050,
+  "direct_baseline_tokens": 11882,
+  "penalty_weight": 2.0,
+  "utility": 86.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 86.0,
+      "mean_quality_valid_judges": 86.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 11882,
+      "judge_tokens": 4050,
+      "utility": 86.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_028",
+    "beta": 0.5,
+    "overall_score": 86.0,
+    "production_tokens": 11882,
+    "script_preview": "标题：电梯困局\n\n具体主题：小区停电导致电梯困人，五名陌生人从冲突对立到放下成见、合作脱险，展现危机中人性的弱点与闪光。\n\n人物表：\n- 露露（28岁，网红）：直播中断后焦虑失控，虚荣要面子\n- 王局（58岁，退休官员）：习惯性发号施令，被质疑后恼羞成怒\n- 阿强（32岁，农民工）：淳朴但自卑，带着扳手\n- 小文（19岁，学生）：电子工程专业，冷静理性，有充电宝\n- 晓梅（33岁，护士）：专业但身心疲惫，带急救包\n\n故事大纲：小区突遇停电，五人被困电梯。王局试图指挥遭露露嘲讽；露露因直播中断情绪失控，又因哮喘发作被晓梅所救。小文发现监控摄像头仍亮红灯，推断有备用电源。阿强用扳手拆面板，小文接线恢复照明。众人放下成见，协同等待救援，最终合作脱险。\n\n分集剧情：\n\n第一场：黑暗降临\n\n电梯猛然停住，灯光熄灭。露露的自拍杆摔在地上，她尖叫：“我的直播！几万人在线！”王局厉声道：“安静！挤在这里，谁再乱动会更危险。”露露反呛：“你谁啊？凭什么命令我们？”阿强缩在角落，摸着扳手不敢出声。小文举着充电宝手电，照亮电梯面板，低声说：“楼层按钮有一半还亮着微光。”晓梅站在门边，轻拍胸口，喘了口气。正当"
+  },
+  "issue_histogram": {
+    "minor": 3
+  }
+}

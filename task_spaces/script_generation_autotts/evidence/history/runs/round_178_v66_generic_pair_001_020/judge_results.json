@@ -1,0 +1,126 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_178_v66_generic_pair_001_020/scripts/script_001_beta_0p5_sample_01.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1799,
+      "completion_tokens": 2413,
+      "total_tokens": 4212
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 88.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "人物表未列出水果摊老板，但情节中短暂出现，仍在2-4人范围内；字数约1000字。"
+      },
+      "strengths": [
+        "悬念通过午夜订单和监控追查自然铺开，便利店场景日常感与诡异感融合恰当。",
+        "结尾反转以梦游解释，既出乎意料又有人物行为铺垫，情感温暖不突兀。",
+        "阿杰从怀疑、冲突到默默守护的转变，刻画了孤独个体间的善意与默契。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "人物表",
+          "description": "水果摊老板作为误导关键推动者，未列入人物表，阅读时稍显突然。",
+          "suggestion": "可在人物表中增加一句简介，或通过店员对话提前提及。"
+        },
+        {
+          "severity": "minor",
+          "location": "订单电话细节",
+          "description": "阿杰拨打订单电话提示关机，后文未解释，梦游下单时随意填号或旧号应稍作补充。",
+          "suggestion": "结尾揭示小雯用的是已停用的旧号码，增加合理性。"
+        }
+      ],
+      "revision_advice": [
+        "强化阿杰前六天未追查的原因，比如误以为系统故障，让第七天的行动更合理。",
+        "通过其他店员对话，提前铺垫小雯深夜的异常习惯，增加反转伏笔。",
+        "细化订单电话的合理解释，例如小雯梦游时自动填充了已注销的家庭号。"
+      ],
+      "scoring_rationale": "任务约束均满足，情节因果清晰，梦游解释合理且情感动人。人物动机有层次，悬念营造扎实，结构完整。局部细节如配角管理和电话线索可再打磨，整体属良好偏优秀。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 88,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"人物表未列出水果摊老板，但情节中短暂出现，仍在2-4人范围内；字数约1000字。\"\n  },\n  \"strengths\": [\n    \"悬念通过午夜订单和监控追查自然铺开，便利店场景日常感与诡异感融合恰当。\",\n    \"结尾反转以梦游解释，既出乎意料又有人物行为铺垫，情感温暖不突兀。\",\n    \"阿杰从怀疑、冲突到默默守护的转变，刻画了孤独个体间的善意与默契。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表\",\n      \"description\": \"水果摊老板作为误导关键推动者，未列入人物表，阅读时稍显突然。\",\n      \"suggestion\": \"可在人物表中增加一句简介，或通过店员对话提前提及。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"订单电话细节\",\n      \"description\": \"阿杰拨打订单电话提示关机，后文未解释，梦游下单时随意填号或旧号应稍作补充。\",\n      \"suggestion\": \"结尾揭示小雯用的是已停用的旧号码，增加合理性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化阿杰前六天未追查的原因，比如误以为系统故障，让第七天的行动更合理。\",\n    \"通过其他店员对话，提前铺垫小雯深夜的异常习惯，增加反转伏笔。\",\n    \"细化订单电话的合理解释，例如小雯梦游时自动填充了已注销的家庭号。\"\n  ],\n  \"scoring_rationale\": \"任务约束均满足，情节因果清晰，梦游解释合理且情感动人。人物动机有层次，悬念营造扎实，结构完整。局部细节如配角管理和电话线索可再打磨，整体属良好偏优秀。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v66",
+    "script_path": "runs/round_178_v66_generic_pair_001_020/scripts/script_020_beta_0p5_sample_01.md",
+    "overall_score": 83.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1393,
+      "completion_tokens": 1218,
+      "total_tokens": 2611
+    },
+    "judge": {
+      "overall_score": 83.0,
+      "dimension_scores": {
+        "task_following": 100.0,
+        "logic_causality": 88.0,
+        "theme_depth": 80.0,
+        "character_depth": 82.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 82.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1300，人物2个，要素完整，格式符合要求，开放式结局保留。"
+      },
+      "strengths": [
+        "情感张力饱满，失去至亲后的沉溺与自毁动机清晰，使人共情。",
+        "兄妹冲突设计真实，将亲情与虚幻慰藉对立，强化了内心挣扎。",
+        "开放式定格结局留白得当，引发对选择与代价的持续反思。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "主题深度-哲学性挖掘不足",
+          "description": "核心冲突停留在亲情拉锯，对记忆、自我同一性的形而上探讨较浅。",
+          "suggestion": "可插入梦境与记忆的模糊边界，如主角混淆妻子与妹妹的脸，增强存在主义困惑。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表-苏晚设定",
+          "description": "妹妹作为护士的专业身份未在情节中体现，仅充当情感阻碍者，略显工具化。",
+          "suggestion": "让苏晚用医学知识解释记忆损伤，或试图用临床手段干预，强化其职业特性。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段定格处理",
+          "description": "“是吃，是不吃，无人知晓”点破寓意，削弱了悬停状态的暧昧与余韵。",
+          "suggestion": "删除旁白式定论，纯以画面定格手部动作，让观众自行填充结局，更具冲击力。"
+        }
+      ],
+      "revision_advice": [
+        "深化哲学层次：可将丢失的记忆设计为正向价值，使“忘却痛苦”与“失去自我”悖论更尖锐。",
+        "丰富妹妹角色：增添她自身的记忆困扰或情感投射，使反对更无力，制造双重悲剧。",
+        "精炼结局呈现：用纯视觉符号（如药片折射的光斑渐隐）替代解说，避免直白抒情。"
+      ],
+      "scoring_rationale": "剧本完整达标，情感核心清晰，记忆换梦的设定有情感冲击。但哲学主题挖掘较浅，人物关系稍显单维，结局处理略显直白。整体完成度高，但在概念深度与原创性上仍有提升空间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 83,\n  \"dimension_scores\": {\n    \"task_following\": 100,\n    \"logic_causality\": 88,\n    \"theme_depth\": 80,\n    \"character_depth\": 82,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 82,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1300，人物2个，要素完整，格式符合要求，开放式结局保留。\"\n  },\n  \"strengths\": [\n    \"情感张力饱满，失去至亲后的沉溺与自毁动机清晰，使人共情。\",\n    \"兄妹冲突设计真实，将亲情与虚幻慰藉对立，强化了内心挣扎。\",\n    \"开放式定格结局留白得当，引发对选择与代价的持续反思。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"主题深度-哲学性挖掘不足\",\n      \"description\": \"核心冲突停留在亲情拉锯，对记忆、自我同一性的形而上探讨较浅。\",\n      \"suggestion\": \"可插入梦境与记忆的模糊边界，如主角混淆妻子与妹妹的脸，增强存在主义困惑。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表-苏晚设定\",\n      \"description\": \"妹妹作为护士的专业身份未在情节中体现，仅充当情感阻碍者，略显工具化。\",\n      \"suggestion\": \"让苏晚用医学知识解释记忆损伤，或试图用临床手段干预，强化其职业特性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段定格处理\",\n      \"description\": \"“是吃，是不吃，无人知晓”点破寓意，削弱了悬停状态的暧昧与余韵。\",\n      \"suggestion\": \"删除旁白式定论，纯以画面定格手部动作，让观众自行填充结局，更具冲击力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"深化哲学层次：可将丢失的记忆设计为正向价值，使“忘却痛苦”与“失去自我”悖论更尖锐。\",\n    \"丰富妹妹角色：增添她自身的记忆困扰或情感投射，使反对更无力，制造双重悲剧。\",\n    \"精炼结局呈现：用纯视觉符号（如药片折射的光斑渐隐）替代解说，避免直白抒情。\"\n  ],\n  \"scoring_rationale\": \"剧本完整达标，情感核心清晰，记忆换梦的设定有情感冲击。但哲学主题挖掘较浅，人物关系稍显单维，结局处理略显直白。整体完成度高，但在概念深度与原创性上仍有提升空间。\"\n}"
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v6",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_004_candidate_v6_lowcases_beta05/candidate_reflective_blueprint_v6_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 4,
+  "record_count": 4,
+  "mean_quality": 51.0,
+  "mean_quality_valid_judges": 68.0,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 1,
+  "production_tokens": 28690,
+  "judge_tokens": 14561,
+  "direct_baseline_tokens": 28690,
+  "penalty_weight": 2.0,
+  "utility": 51.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 4,
+      "mean_quality": 51.0,
+      "mean_quality_valid_judges": 68.0,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 1,
+      "production_tokens": 28690,
+      "judge_tokens": 14561,
+      "utility": 51.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_016",
+    "beta": 0.5,
+    "overall_score": 77.0,
+    "production_tokens": 5242,
+    "script_preview": "### 标题  \n《柜门内外》  \n\n### 具体主题  \n乡村智能快递柜引发老人与青年的信任危机，通过一次包裹丢失事件，双方在理解与互助中弥合代沟，展示技术背后的人情温度。  \n\n### 人物表  \n- **老李头（70岁）**：独居老人，儿子在外打工。固执、怕被时代抛弃，渴望证明自己还有用。  \n- **小明（25岁）**：返乡创业大学生，负责推广快递柜。急于求成，忽略老人需求，内心其实尊重长辈。  \n- **王婶（50岁）**：村妇女主任，善调解，会用手机但不熟。心系村子和谐。  \n\n### 故事大纲  \n儿子寄棉衣到村，老李头不会用柜子，误触导致取件失败，包裹被卡。小明查监控疑老人操作错误，当众解释激怒老李头。后小明发现柜子固件bug导致故障，主动道歉并教老人使用。老李头学会后帮邻居取件，小明增设老年辅导日，代际误解转为互助。  \n\n### 分集剧情  \n**1. 引子/柜子来了**  \n小明在村口柳树下安柜子，老李头背手围观。小明教他用，老李头摸柜门被静电弹开：“铁疙瘩不认人！”小明笑：“叔，认脸就行，刷一下。”老李头嘀咕：“还是邮递员送到手踏实。”他走时回头瞪柜子一眼。  "
+  },
+  "issue_histogram": {
+    "critical": 2,
+    "major": 4,
+    "minor": 2
+  }
+}

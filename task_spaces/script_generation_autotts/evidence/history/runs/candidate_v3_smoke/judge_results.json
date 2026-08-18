@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v3",
+    "script_path": "runs/candidate_v3_smoke/scripts/script_001_beta_0p5.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1954,
+      "completion_tokens": 2758,
+      "total_tokens": 4712
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 90.0,
+        "character_depth": 85.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 90.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，输出格式完整。"
+      },
+      "strengths": [
+        "订单谜团设计巧妙，将日常物品（牛奶、货架）与罪案现场结合，具象征意义且合理。",
+        "人物关系具有救赎深度，张警官的设局与林晓的仪式形成双重推动，摆脱简单复仇。",
+        "反转合理，误导线索（前员工）有效，最终解释自然，结尾收束干净有力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第一集伤疤发现",
+          "description": "陈志强从监控指甲疤立刻联想到十年前死者手疤，缺乏中间推理或记忆铺垫，略显跳跃。",
+          "suggestion": "可增加陈志强看到伤疤后，闪现车祸模糊记忆的细节，或先调查才确认关联。"
+        },
+        {
+          "severity": "minor",
+          "location": "第二集巷内对峙",
+          "description": "张警官直接告诉陈志强死者是林建国，但陈志强应不知死者姓名，信息揭露稍显仓促。",
+          "suggestion": "可让陈志强先质问林晓身份，再从张警官的反应中逐步推测出真相。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情部分对话",
+          "description": "部分对白如“账单，该结了”略显书面化，可能不适合人物日常口语。",
+          "suggestion": "调整为更自然的口语表达，如“该还的账，今天清了。”"
+        }
+      ],
+      "revision_advice": [
+        "强化伤疤线索的铺垫，例如加入陈志强对车祸记忆的闪回，使联想更自然。",
+        "在第二集增加陈志强对林晓身份的渐进发现过程，避免一次性信息倾倒。",
+        "优化对白，使人物语言更贴合口语习惯，增强场景真实感。"
+      ],
+      "scoring_rationale": "任务完全遵循，结构完整，订单谜团解释巧妙，人物动机层次丰富，转折有铺垫且意外。伤疤关联等细节稍显刻意，但不影响整体逻辑。整体质量优秀，可直接用作初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 90,\n    \"character_depth\": 85,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 90\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，输出格式完整。\"\n  },\n  \"strengths\": [\n    \"订单谜团设计巧妙，将日常物品（牛奶、货架）与罪案现场结合，具象征意义且合理。\",\n    \"人物关系具有救赎深度，张警官的设局与林晓的仪式形成双重推动，摆脱简单复仇。\",\n    \"反转合理，误导线索（前员工）有效，最终解释自然，结尾收束干净有力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第一集伤疤发现\",\n      \"description\": \"陈志强从监控指甲疤立刻联想到十年前死者手疤，缺乏中间推理或记忆铺垫，略显跳跃。\",\n      \"suggestion\": \"可增加陈志强看到伤疤后，闪现车祸模糊记忆的细节，或先调查才确认关联。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二集巷内对峙\",\n      \"description\": \"张警官直接告诉陈志强死者是林建国，但陈志强应不知死者姓名，信息揭露稍显仓促。\",\n      \"suggestion\": \"可让陈志强先质问林晓身份，再从张警官的反应中逐步推测出真相。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情部分对话\",\n      \"description\": \"部分对白如“账单，该结了”略显书面化，可能不适合人物日常口语。\",\n      \"suggestion\": \"调整为更自然的口语表达，如“该还的账，今天清了。”\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化伤疤线索的铺垫，例如加入陈志强对车祸记忆的闪回，使联想更自然。\",\n    \"在第二集增加陈志强对林晓身份的渐进发现过程，避免一次性信息倾倒。\",\n    \"优化对白，使人物语言更贴合口语习惯，增强场景真实感。\"\n  ],\n  \"scoring_rationale\": \"任务完全遵循，结构完整，订单谜团解释巧妙，人物动机层次丰富，转折有铺垫且意外。伤疤关联等细节稍显刻意，但不影响整体逻辑。整体质量优秀，可直接用作初稿。\"\n}"
+  }
+]

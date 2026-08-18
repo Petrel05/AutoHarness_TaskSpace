@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v54",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_155_candidate_v54_script010_repeats3/candidate_reflective_blueprint_v54_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 79.0,
+  "mean_quality_valid_judges": 79.0,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 7564,
+  "judge_tokens": 11578,
+  "direct_baseline_tokens": 7564,
+  "penalty_weight": 2.0,
+  "utility": 79.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 79.0,
+      "mean_quality_valid_judges": 79.0,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 7564,
+      "judge_tokens": 11578,
+      "utility": 79.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "overall_score": 82.0,
+    "production_tokens": 2716,
+    "script_preview": "标题：镜中人\n\n具体主题：一个心理医生每晚从镜中看到“明日自己”的警告，在追查妻子秘密的过程中，逐渐发现警告源于他对亡母创伤的投射——真相反转后，他选择直面过去而非逃避。\n\n人物表：\n- 陈默：30岁，心理医生，内向敏感。受亡母创伤困扰，对妻子隐有不安。动机是保护婚姻，却因幻觉加重偏执。\n- 林薇：28岁，陈默妻子，温柔体贴。隐瞒了丈夫母亲生前留下的遗物——一封警告信。动机是怕刺激丈夫，想等他状态好转再坦白。\n\n故事大纲：陈默连续三天在镜中看到“明天的自己”警告不要相信林薇。他第二天跟踪林薇，发现她在家里的地下室翻找，引发争吵。冲突升级中，陈默安装监控，林薇发现后爆发对峙。反转揭示：警告其实来自陈默潜意识——他母亲曾通过镜子留下遗言“防人”，他误读为妻子可疑。最终他拆毁镜像装置，直面母亲遗信，与林薇和解。\n\n分集剧情：\n1. 深夜，陈默站在浴室的镜子前洗完脸，抬头看见镜中自己的倒影嘴唇翕动，声音嘶哑：“明天的你，别信林薇。” 他惊恐后退，镜中人依然目光冰冷。第二天清晨，林薇轻声说要去地下室找旧物，陈默心中警铃大作。他借口有事留在家，躲在阁楼偷听，听到地下室传来翻箱倒柜的声音。林薇出来时"
+  },
+  "issue_histogram": {
+    "major": 3,
+    "minor": 6
+  }
+}

@@ -1,0 +1,124 @@
+[
+  {
+    "case_id": "script_002",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v23",
+    "script_path": "runs/round_036_candidate_v23_rejudge_sample_002_013/scripts/script_002_beta_0p5.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1776,
+      "completion_tokens": 2545,
+      "total_tokens": 4321
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 88.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬性要求均已满足，中文字数约950字。"
+      },
+      "strengths": [
+        "反转设计合理，从AI异常到真相揭示，因果线索清晰，符合逻辑。",
+        "人物动机明确，小明执着调查与李老师测试目的构成核心冲突，人物有成长。",
+        "主题有现实意义，强调独立思考而非盲从AI，引发观众反思。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四段真相反转",
+          "description": "李老师揭示测试目的时缺乏前期铺垫，反转稍显突然，削弱冲击力。",
+          "suggestion": "可在前文加入李老师观察学生反应的零星镜头，或小明发现可疑文件等伏笔。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段班会场景",
+          "description": "李老师总结‘真正的失控在人心’对白说教味重，略显直白。",
+          "suggestion": "改用小明内心独白或小智的恢复过程侧面烘托主题，保持含蓄。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段与第四段对峙",
+          "description": "小明闯入办公室与李老师冲突对白节奏稍快，缺乏心理层次转换。",
+          "suggestion": "增加小明迟疑或李老师复杂表情的细节，放大对峙时的情绪张力。"
+        }
+      ],
+      "revision_advice": [
+        "在前期调查中植入暗示：如李老师反常的平静，或系统日志的时间规律，为反转埋线。",
+        "减少直接说教，通过人物行动或象征（如小智恢复后的细微变化）委婉点题。",
+        "深化师生对峙戏份，用动作与微表情替代部分台词，强化短剧画面感。"
+      ],
+      "scoring_rationale": "剧本严格遵守用户任务，结构完整，反转合理且主题鲜明。但反转前暗示不足，部分对白直白，可在伏笔和细节上加深，制作潜力仍有提升空间。综合评定为良好。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 88,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬性要求均已满足，中文字数约950字。\"\n  },\n  \"strengths\": [\n    \"反转设计合理，从AI异常到真相揭示，因果线索清晰，符合逻辑。\",\n    \"人物动机明确，小明执着调查与李老师测试目的构成核心冲突，人物有成长。\",\n    \"主题有现实意义，强调独立思考而非盲从AI，引发观众反思。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段真相反转\",\n      \"description\": \"李老师揭示测试目的时缺乏前期铺垫，反转稍显突然，削弱冲击力。\",\n      \"suggestion\": \"可在前文加入李老师观察学生反应的零星镜头，或小明发现可疑文件等伏笔。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段班会场景\",\n      \"description\": \"李老师总结‘真正的失控在人心’对白说教味重，略显直白。\",\n      \"suggestion\": \"改用小明内心独白或小智的恢复过程侧面烘托主题，保持含蓄。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段与第四段对峙\",\n      \"description\": \"小明闯入办公室与李老师冲突对白节奏稍快，缺乏心理层次转换。\",\n      \"suggestion\": \"增加小明迟疑或李老师复杂表情的细节，放大对峙时的情绪张力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在前期调查中植入暗示：如李老师反常的平静，或系统日志的时间规律，为反转埋线。\",\n    \"减少直接说教，通过人物行动或象征（如小智恢复后的细微变化）委婉点题。\",\n    \"深化师生对峙戏份，用动作与微表情替代部分台词，强化短剧画面感。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵守用户任务，结构完整，反转合理且主题鲜明。但反转前暗示不足，部分对白直白，可在伏笔和细节上加深，制作潜力仍有提升空间。综合评定为良好。\"\n}"
+  },
+  {
+    "case_id": "script_013",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v23",
+    "script_path": "runs/round_036_candidate_v23_rejudge_sample_002_013/scripts/script_013_beta_0p5.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1877,
+      "completion_tokens": 2746,
+      "total_tokens": 4623
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 90.0,
+        "character_depth": 82.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "大纲提及电路起火，分集未呈现，略有出入；整体符合要求。"
+      },
+      "strengths": [
+        "主题象征精准，路灯与竹罩构成人与自然调和的寓言，含蓄有层次。",
+        "场景描写细腻，知了壳、萤火虫焦痕等细节强化光污染危害，画面感强。",
+        "人物转变清晰，林师傅从固执到觉醒的行动线合理，对白推动有力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "故事大纲与分集第三场",
+          "description": "大纲写李主任强行断电导致电路起火，但分集中未发生，仅用竹罩避免冲突，前后逻辑不一致。",
+          "suggestion": "删除大纲中起火表述，或让林师傅在回忆中提及风险，保持叙事闭合。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体情节",
+          "description": "路灯不灭的原因始终未解，转折不足，悬念设置偏弱，寓言结局略显直接。",
+          "suggestion": "可增加反转，如路灯实为生态监测装置的故障信号，强化象征与意外性。"
+        }
+      ],
+      "revision_advice": [
+        "统一大纲与分集，删除或修改未发生的起火情节，避免读者困惑。",
+        "加强李主任的动机层次，可添加其压力来源，使冲突更丰满。",
+        "在结尾前插入小转折，如路灯突然闪烁，暗示自然回应，提升悬念。"
+      ],
+      "scoring_rationale": "任务完成度高，主题与象征出色，结构完整；但大纲与分集存在矛盾，转折较弱，人物深度可再挖掘，整体为良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 90,\n    \"character_depth\": 82,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"大纲提及电路起火，分集未呈现，略有出入；整体符合要求。\"\n  },\n  \"strengths\": [\n    \"主题象征精准，路灯与竹罩构成人与自然调和的寓言，含蓄有层次。\",\n    \"场景描写细腻，知了壳、萤火虫焦痕等细节强化光污染危害，画面感强。\",\n    \"人物转变清晰，林师傅从固执到觉醒的行动线合理，对白推动有力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"故事大纲与分集第三场\",\n      \"description\": \"大纲写李主任强行断电导致电路起火，但分集中未发生，仅用竹罩避免冲突，前后逻辑不一致。\",\n      \"suggestion\": \"删除大纲中起火表述，或让林师傅在回忆中提及风险，保持叙事闭合。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体情节\",\n      \"description\": \"路灯不灭的原因始终未解，转折不足，悬念设置偏弱，寓言结局略显直接。\",\n      \"suggestion\": \"可增加反转，如路灯实为生态监测装置的故障信号，强化象征与意外性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"统一大纲与分集，删除或修改未发生的起火情节，避免读者困惑。\",\n    \"加强李主任的动机层次，可添加其压力来源，使冲突更丰满。\",\n    \"在结尾前插入小转折，如路灯突然闪烁，暗示自然回应，提升悬念。\"\n  ],\n  \"scoring_rationale\": \"任务完成度高，主题与象征出色，结构完整；但大纲与分集存在矛盾，转折较弱，人物深度可再挖掘，整体为良好初稿。\"\n}"
+  }
+]

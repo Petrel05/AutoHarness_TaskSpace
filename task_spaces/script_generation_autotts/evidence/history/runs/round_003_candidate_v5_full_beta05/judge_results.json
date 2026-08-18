@@ -1,0 +1,1114 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_001_beta_0p5.md",
+    "overall_score": 80.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1333,
+      "completion_tokens": 1852,
+      "total_tokens": 3185
+    },
+    "judge": {
+      "overall_score": 80.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 70.0,
+        "theme_depth": 80.0,
+        "character_depth": 75.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 70.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "无"
+      },
+      "strengths": [
+        "主题温暖，反转从悬疑转向亲情守护，出人意料且情感真挚。",
+        "结构完整，引子、调查、冲突、反转、余韵环环相扣，闭合度高。",
+        "人物设定简洁有力，店长误导线索和消费记录铺垫有效制造悬疑。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "引子/故事大纲退货部分",
+          "description": "小张退货后订单重现，但林姐每晚取货，逻辑矛盾：若已取走则不应有退货。",
+          "suggestion": "可改为小张发现货被取但系统因无人签收而退款，或林姐取走后又放回空盒维持假象。"
+        },
+        {
+          "severity": "minor",
+          "location": "冲突升级/地址变更",
+          "description": "订单突然改至202室缺乏铺垫，动机不明，显得刻意。",
+          "suggestion": "补充林姐被盘问后为躲避追踪故意更改取货地址的细节，增强因果链。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体分集剧情",
+          "description": "叙述以概述为主，缺少具体对白和场面描写，削弱剧本表现力。",
+          "suggestion": "在分集中加入人物对话和环境细节，如林姐与小张的紧张对峙对话。"
+        }
+      ],
+      "revision_advice": [
+        "修正退货逻辑，明确林姐取货与系统退货的合理性，避免观众困惑。",
+        "在冲突部分补充林姐主动改地址的动机与操作，顺滑衔接后续尾随发现。",
+        "丰富分集剧情中的对白和动作描写，使剧本更具体验感，增强场景张力。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务格式与硬约束，悬疑元素齐全，结构闭合良好，温暖反转有动人之处。但核心退货情节存在逻辑断裂，地址变化解释不足，且对白场面描写薄弱，整体创新度中等，因此综合评定80分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 80,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 70,\n    \"theme_depth\": 80,\n    \"character_depth\": 75,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 70,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"无\"\n  },\n  \"strengths\": [\n    \"主题温暖，反转从悬疑转向亲情守护，出人意料且情感真挚。\",\n    \"结构完整，引子、调查、冲突、反转、余韵环环相扣，闭合度高。\",\n    \"人物设定简洁有力，店长误导线索和消费记录铺垫有效制造悬疑。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"引子/故事大纲退货部分\",\n      \"description\": \"小张退货后订单重现，但林姐每晚取货，逻辑矛盾：若已取走则不应有退货。\",\n      \"suggestion\": \"可改为小张发现货被取但系统因无人签收而退款，或林姐取走后又放回空盒维持假象。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"冲突升级/地址变更\",\n      \"description\": \"订单突然改至202室缺乏铺垫，动机不明，显得刻意。\",\n      \"suggestion\": \"补充林姐被盘问后为躲避追踪故意更改取货地址的细节，增强因果链。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体分集剧情\",\n      \"description\": \"叙述以概述为主，缺少具体对白和场面描写，削弱剧本表现力。\",\n      \"suggestion\": \"在分集中加入人物对话和环境细节，如林姐与小张的紧张对峙对话。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"修正退货逻辑，明确林姐取货与系统退货的合理性，避免观众困惑。\",\n    \"在冲突部分补充林姐主动改地址的动机与操作，顺滑衔接后续尾随发现。\",\n    \"丰富分集剧情中的对白和动作描写，使剧本更具体验感，增强场景张力。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务格式与硬约束，悬疑元素齐全，结构闭合良好，温暖反转有动人之处。但核心退货情节存在逻辑断裂，地址变化解释不足，且对白场面描写薄弱，整体创新度中等，因此综合评定80分。\"\n}"
+  },
+  {
+    "case_id": "script_002",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_002_beta_0p5.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1655,
+      "completion_tokens": 1200,
+      "total_tokens": 2855
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 85.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 80.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "全部硬约束满足，格式完整，字数约850字，人物4个，必要元素齐全。"
+      },
+      "strengths": [
+        "反转设计巧妙，AI“失控”实为正义揭露，因果铺垫扎实。",
+        "人物动机鲜明，师生从对立到合作的变化真实可信。",
+        "主题聚焦技术伦理与教育腐败，层次清晰，避免空泛说教。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情整体",
+          "description": "场景描述较概括，缺乏具体对白和动作细节，影像感不足。",
+          "suggestion": "补充关键场景的具体对白和氛围描写，强化画面张力。"
+        }
+      ],
+      "revision_advice": [
+        "深化每集场景的视听呈现，如会议室冲突的肢体语言与对话节奏。",
+        "前期可为李小明添加更多隐藏行动的细节，增强悬念铺陈。",
+        "结尾可暗示小智监督模块的未来隐患，增加思考余味。"
+      ],
+      "scoring_rationale": "任务遵循度高，逻辑通顺，反转合理；主题与人物塑造扎实，结构完整，仅分集场景可拍性稍弱，整体达良好偏优秀水平。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 85,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 80,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"全部硬约束满足，格式完整，字数约850字，人物4个，必要元素齐全。\"\n  },\n  \"strengths\": [\n    \"反转设计巧妙，AI“失控”实为正义揭露，因果铺垫扎实。\",\n    \"人物动机鲜明，师生从对立到合作的变化真实可信。\",\n    \"主题聚焦技术伦理与教育腐败，层次清晰，避免空泛说教。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"场景描述较概括，缺乏具体对白和动作细节，影像感不足。\",\n      \"suggestion\": \"补充关键场景的具体对白和氛围描写，强化画面张力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"深化每集场景的视听呈现，如会议室冲突的肢体语言与对话节奏。\",\n    \"前期可为李小明添加更多隐藏行动的细节，增强悬念铺陈。\",\n    \"结尾可暗示小智监督模块的未来隐患，增加思考余味。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，逻辑通顺，反转合理；主题与人物塑造扎实，结构完整，仅分集场景可拍性稍弱，整体达良好偏优秀水平。\"\n}"
+  },
+  {
+    "case_id": "script_003",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_003_beta_0p5.md",
+    "overall_score": 84.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1119,
+      "completion_tokens": 2160,
+      "total_tokens": 3279
+    },
+    "judge": {
+      "overall_score": 84.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 80.0,
+        "character_depth": 85.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "无"
+      },
+      "strengths": [
+        "冲突层次分明，从怀疑到爆发再到反转，情感递进自然。",
+        "父亲沉默守护与女儿渴求关注的对比，人物动机真实可信。",
+        "结尾录音播放与夕阳剪影融合，温暖画面完成度好。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第3集手机摔落",
+          "description": "手机摔到沙发缝，其后直接播放录音，未交代是否损坏或修复，逻辑略显跳跃。",
+          "suggestion": "在第5集加一句父亲取出手机擦拭、确认完好的细节，增强真实感。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情第4集王姨拿出信",
+          "description": "王姨作为关键信息提供者出现时机稍显巧合，缺乏铺垫，工具性较强。",
+          "suggestion": "可在前期侧面提及王姨与母亲关系或父亲曾托她转交，提升合理性。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情第4-5集女儿转变",
+          "description": "女儿从愤怒到悔悟转折较快，中间缺乏个人反思的细腻心理刻画。",
+          "suggestion": "增加女儿独自翻看母亲遗物或回忆往事的片段，让情感转变更平滑。"
+        }
+      ],
+      "revision_advice": [
+        "在冲突后补充女儿独处时的内心挣扎，强化成长弧线。",
+        "为旧手机增加一个损坏与修复的小波折，提升细节真实感。",
+        "增添父母与悦悦过往的温情闪现，让录音的触动更具厚度。"
+      ],
+      "scoring_rationale": "剧本严格遵循任务要求，结构完整，核心冲突与和解清晰。人物情感真实，主题明确。但反转略显常规，王姨出场与手机摔落等细节逻辑稍弱，人物转变可更细腻。整体完成度较高，情感共鸣足。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 80,\n    \"character_depth\": 85,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"无\"\n  },\n  \"strengths\": [\n    \"冲突层次分明，从怀疑到爆发再到反转，情感递进自然。\",\n    \"父亲沉默守护与女儿渴求关注的对比，人物动机真实可信。\",\n    \"结尾录音播放与夕阳剪影融合，温暖画面完成度好。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第3集手机摔落\",\n      \"description\": \"手机摔到沙发缝，其后直接播放录音，未交代是否损坏或修复，逻辑略显跳跃。\",\n      \"suggestion\": \"在第5集加一句父亲取出手机擦拭、确认完好的细节，增强真实感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第4集王姨拿出信\",\n      \"description\": \"王姨作为关键信息提供者出现时机稍显巧合，缺乏铺垫，工具性较强。\",\n      \"suggestion\": \"可在前期侧面提及王姨与母亲关系或父亲曾托她转交，提升合理性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第4-5集女儿转变\",\n      \"description\": \"女儿从愤怒到悔悟转折较快，中间缺乏个人反思的细腻心理刻画。\",\n      \"suggestion\": \"增加女儿独自翻看母亲遗物或回忆往事的片段，让情感转变更平滑。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在冲突后补充女儿独处时的内心挣扎，强化成长弧线。\",\n    \"为旧手机增加一个损坏与修复的小波折，提升细节真实感。\",\n    \"增添父母与悦悦过往的温情闪现，让录音的触动更具厚度。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循任务要求，结构完整，核心冲突与和解清晰。人物情感真实，主题明确。但反转略显常规，王姨出场与手机摔落等细节逻辑稍弱，人物转变可更细腻。整体完成度较高，情感共鸣足。\"\n}"
+  },
+  {
+    "case_id": "script_004",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_004_beta_0p5.md",
+    "overall_score": 81.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1152,
+      "completion_tokens": 2561,
+      "total_tokens": 3713
+    },
+    "judge": {
+      "overall_score": 81.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 75.0,
+        "character_depth": 70.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "格式完整，字数约1030字，包含办公室、打卡、误会升级和轻松结尾。"
+      },
+      "strengths": [
+        "误会链设计巧妙：迟到bug牵连王姐和小刘，修补失误又波及张总，喜剧冲突层层递进。",
+        "人物动机简洁有效：李默的隐瞒、王姐的直爽、张总的执着，都服务于误会升级和和解。",
+        "结尾包袱轻松干净：用“眼神打卡”收束，点明信任主题，符合职场喜剧的温暖基调。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情“冲突升级”部分",
+          "description": "互相指责场面描写较泛，缺少具体对话细节，削弱场面喜剧感。",
+          "suggestion": "可增加王姐、小刘、张总之间一两句特色互怼，如王姐拍桌说“我打卡比鸡还早”等。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体人物表与大纲",
+          "description": "人物动机初设后未在行动中深化，如李默的“保护工作”在坦白时无内心挣扎描述。",
+          "suggestion": "可在真相反转处增加李默的心理闪回，或在对话中暗示他整夜难眠的细节。"
+        }
+      ],
+      "revision_advice": [
+        "为关键场面补充更多识别度高的职场对白，让冲突更“闹”，喜剧效果更浓。",
+        "李默坦白时增加一句自我解嘲，突出程序员形象，也强化由怯懦到担当的人物弧光。",
+        "结尾可让张总也自嘲“系统早退我提前下班”，增强反转余味和全员和解感。"
+      ],
+      "scoring_rationale": "剧本严格遵循任务要求，结构完整，误会因果合理，喜剧节奏明快，主题点到即止。但对白细节与人物立体度稍弱，原创点较常见，故给予81分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 81,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 75,\n    \"character_depth\": 70,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"格式完整，字数约1030字，包含办公室、打卡、误会升级和轻松结尾。\"\n  },\n  \"strengths\": [\n    \"误会链设计巧妙：迟到bug牵连王姐和小刘，修补失误又波及张总，喜剧冲突层层递进。\",\n    \"人物动机简洁有效：李默的隐瞒、王姐的直爽、张总的执着，都服务于误会升级和和解。\",\n    \"结尾包袱轻松干净：用“眼神打卡”收束，点明信任主题，符合职场喜剧的温暖基调。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情“冲突升级”部分\",\n      \"description\": \"互相指责场面描写较泛，缺少具体对话细节，削弱场面喜剧感。\",\n      \"suggestion\": \"可增加王姐、小刘、张总之间一两句特色互怼，如王姐拍桌说“我打卡比鸡还早”等。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体人物表与大纲\",\n      \"description\": \"人物动机初设后未在行动中深化，如李默的“保护工作”在坦白时无内心挣扎描述。\",\n      \"suggestion\": \"可在真相反转处增加李默的心理闪回，或在对话中暗示他整夜难眠的细节。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为关键场面补充更多识别度高的职场对白，让冲突更“闹”，喜剧效果更浓。\",\n    \"李默坦白时增加一句自我解嘲，突出程序员形象，也强化由怯懦到担当的人物弧光。\",\n    \"结尾可让张总也自嘲“系统早退我提前下班”，增强反转余味和全员和解感。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循任务要求，结构完整，误会因果合理，喜剧节奏明快，主题点到即止。但对白细节与人物立体度稍弱，原创点较常见，故给予81分。\"\n}"
+  },
+  {
+    "case_id": "script_005",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_005_beta_0p5.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1627,
+      "completion_tokens": 1382,
+      "total_tokens": 3009
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 95.0,
+        "theme_depth": 90.0,
+        "character_depth": 85.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "长度约1000字，人物3人，硬性元素齐全，输出格式完整。"
+      },
+      "strengths": [
+        "主题通过预警系统介入而非说教，克制地传递安全观念。",
+        "情节紧凑，预警-忽视-危机-介入的链条因果扎实，转折合理。",
+        "人物动机真实，老赵的固执与转变有层次，家庭线增添情感厚度。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第3段",
+          "description": "故障车司机挥手细节稍显常规，可能削弱紧张感。",
+          "suggestion": "增加远光灯闪烁或手机闪光灯求助，增强视觉警示。"
+        }
+      ],
+      "revision_advice": [
+        "细化老赵疲劳的生理细节，如眼皮沉重、视线模糊，强化代入。",
+        "结尾可加系统提示音“已进入安全模式”，形成首尾呼应。",
+        "减少“咖啡罐掉到脚下”等细枝末节，保持场景聚焦。"
+      ],
+      "scoring_rationale": "剧本完全满足任务约束，情节因果清晰，主题克制有力，人物有变化弧光，结构完整，悬念设置合理且可拍性强，原创性良好，整体达优秀初稿标准。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 95,\n    \"theme_depth\": 90,\n    \"character_depth\": 85,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"长度约1000字，人物3人，硬性元素齐全，输出格式完整。\"\n  },\n  \"strengths\": [\n    \"主题通过预警系统介入而非说教，克制地传递安全观念。\",\n    \"情节紧凑，预警-忽视-危机-介入的链条因果扎实，转折合理。\",\n    \"人物动机真实，老赵的固执与转变有层次，家庭线增添情感厚度。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第3段\",\n      \"description\": \"故障车司机挥手细节稍显常规，可能削弱紧张感。\",\n      \"suggestion\": \"增加远光灯闪烁或手机闪光灯求助，增强视觉警示。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"细化老赵疲劳的生理细节，如眼皮沉重、视线模糊，强化代入。\",\n    \"结尾可加系统提示音“已进入安全模式”，形成首尾呼应。\",\n    \"减少“咖啡罐掉到脚下”等细枝末节，保持场景聚焦。\"\n  ],\n  \"scoring_rationale\": \"剧本完全满足任务约束，情节因果清晰，主题克制有力，人物有变化弧光，结构完整，悬念设置合理且可拍性强，原创性良好，整体达优秀初稿标准。\"\n}"
+  },
+  {
+    "case_id": "script_006",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_006_beta_0p5.md",
+    "overall_score": 72.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1231,
+      "completion_tokens": 1516,
+      "total_tokens": 2747
+    },
+    "judge": {
+      "overall_score": 72.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 65.0,
+        "theme_depth": 70.0,
+        "character_depth": 65.0,
+        "twist_suspense": 70.0,
+        "structure_completeness": 80.0,
+        "dialogue_scene": 65.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有必要元素齐全，格式完整，字数估算在要求范围内。"
+      },
+      "strengths": [
+        "结构完整，分集递进清晰，从谜团到反转余韵，线索紧凑。",
+        "多重误解设计巧妙，将军卧底、信被误藏，层层揭示推动剧情。",
+        "结尾烧信和解明扣主题，象征性处理情感抉择，有感染力。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "故事大纲及分集剧情2中赵伯行为",
+          "description": "赵伯自称不识字，却拆信‘查内容’，逻辑矛盾，削弱人物可信度。",
+          "suggestion": "改为赵伯因怕信是军情急件，托人查看，或仅因保管不善未送出，避免逻辑漏洞。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情1中刘大突然跪地认罪",
+          "description": "刘大逃离十年后突然出现并认罪，动机铺垫不足，显得突兀。",
+          "suggestion": "增加刘大旁白或细节，如长期良心折磨或沈小姐寻访触发其归来，使转折更自然。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情4收尾处沈小姐立即和解",
+          "description": "得知真相后沈小姐瞬间选择宽恕，缺乏心理过渡，情感转变过快。",
+          "suggestion": "加入片刻挣扎或回忆镜头，展现其内心由恨转恕的过程，增强真实感。"
+        }
+      ],
+      "revision_advice": [
+        "修正赵伯拆信逻辑，用不识字却强行查看的错误行为强化愧疚，而非简单注明不识字。",
+        "补充刘大内心戏，如十年梦魇重现，使归来认罪更合理。",
+        "在沈小姐烧信前增加犹豫独白，细化从怀疑到释然的心理阶梯。"
+      ],
+      "scoring_rationale": "任务格式完全遵循，核心要素齐备。结构完整，反转设计有层次。主要扣分点在逻辑因果：赵伯‘不识字拆信查内容’关键行为矛盾，刘大归来认罪缺乏铺垫，结尾和解心理转变仓促。人物立体度与对白场面细节较弱。整体完成度良好，但细部打磨不足。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 72,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 65,\n    \"theme_depth\": 70,\n    \"character_depth\": 65,\n    \"twist_suspense\": 70,\n    \"structure_completeness\": 80,\n    \"dialogue_scene\": 65,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有必要元素齐全，格式完整，字数估算在要求范围内。\"\n  },\n  \"strengths\": [\n    \"结构完整，分集递进清晰，从谜团到反转余韵，线索紧凑。\",\n    \"多重误解设计巧妙，将军卧底、信被误藏，层层揭示推动剧情。\",\n    \"结尾烧信和解明扣主题，象征性处理情感抉择，有感染力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"故事大纲及分集剧情2中赵伯行为\",\n      \"description\": \"赵伯自称不识字，却拆信‘查内容’，逻辑矛盾，削弱人物可信度。\",\n      \"suggestion\": \"改为赵伯因怕信是军情急件，托人查看，或仅因保管不善未送出，避免逻辑漏洞。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情1中刘大突然跪地认罪\",\n      \"description\": \"刘大逃离十年后突然出现并认罪，动机铺垫不足，显得突兀。\",\n      \"suggestion\": \"增加刘大旁白或细节，如长期良心折磨或沈小姐寻访触发其归来，使转折更自然。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情4收尾处沈小姐立即和解\",\n      \"description\": \"得知真相后沈小姐瞬间选择宽恕，缺乏心理过渡，情感转变过快。\",\n      \"suggestion\": \"加入片刻挣扎或回忆镜头，展现其内心由恨转恕的过程，增强真实感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"修正赵伯拆信逻辑，用不识字却强行查看的错误行为强化愧疚，而非简单注明不识字。\",\n    \"补充刘大内心戏，如十年梦魇重现，使归来认罪更合理。\",\n    \"在沈小姐烧信前增加犹豫独白，细化从怀疑到释然的心理阶梯。\"\n  ],\n  \"scoring_rationale\": \"任务格式完全遵循，核心要素齐备。结构完整，反转设计有层次。主要扣分点在逻辑因果：赵伯‘不识字拆信查内容’关键行为矛盾，刘大归来认罪缺乏铺垫，结尾和解心理转变仓促。人物立体度与对白场面细节较弱。整体完成度良好，但细部打磨不足。\"\n}"
+  },
+  {
+    "case_id": "script_007",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_007_beta_0p5.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1856,
+      "completion_tokens": 2387,
+      "total_tokens": 4243
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 88.0,
+        "theme_depth": 90.0,
+        "character_depth": 87.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 80.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "全文字数约1000汉字，涵盖标题、主题、人物、大纲、分集剧情，必备元素齐全。"
+      },
+      "strengths": [
+        "主题积极温暖，通过图书馆穿越时空的设定巧妙展现儿童成长与友谊。",
+        "人物动机清晰，小棠从内向到勇敢的转变弧线完整，角色关系自然。",
+        "结构层次分明，分集剧情起承转合完整，结尾余韵积极有画面感。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "故事大纲",
+          "description": "未说明第一颗时光书签的获取过程，致使寻找三颗书签的整体逻辑略有跳跃。",
+          "suggestion": "在大纲中简略补充第一颗书签的获得，使任务推进更连贯。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情第4集",
+          "description": "老馆长揭示成长道理的对话稍显说教，可能削弱情感共鸣。",
+          "suggestion": "用动作或含蓄场景代替直接言语，让观众自行体会成长主题。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情整体",
+          "description": "对白偏直白，缺乏儿童特有的灵动感和年龄特征。",
+          "suggestion": "调整对话用词和语气，更贴合9-12岁儿童口吻，增强趣味性。"
+        }
+      ],
+      "revision_advice": [
+        "补充第一颗书签的发现场景，可合并到引子中，使寻找过程更完整。",
+        "将老馆长的揭示改为通过魔法物件或闪回暗示，避免直接说教。",
+        "优化对白，增加符合年龄的感叹、重复或稚气比喻，提升儿童剧韵味。"
+      ],
+      "scoring_rationale": "剧本完整回应任务，结构清晰，主题鲜明，人物成长合理。硬约束全部满足。局部情节跳跃和对白可进一步打磨，但整体已达到良好初稿标准，稍作修订即可用于拍摄。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 88,\n    \"theme_depth\": 90,\n    \"character_depth\": 87,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 80,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"全文字数约1000汉字，涵盖标题、主题、人物、大纲、分集剧情，必备元素齐全。\"\n  },\n  \"strengths\": [\n    \"主题积极温暖，通过图书馆穿越时空的设定巧妙展现儿童成长与友谊。\",\n    \"人物动机清晰，小棠从内向到勇敢的转变弧线完整，角色关系自然。\",\n    \"结构层次分明，分集剧情起承转合完整，结尾余韵积极有画面感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"故事大纲\",\n      \"description\": \"未说明第一颗时光书签的获取过程，致使寻找三颗书签的整体逻辑略有跳跃。\",\n      \"suggestion\": \"在大纲中简略补充第一颗书签的获得，使任务推进更连贯。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第4集\",\n      \"description\": \"老馆长揭示成长道理的对话稍显说教，可能削弱情感共鸣。\",\n      \"suggestion\": \"用动作或含蓄场景代替直接言语，让观众自行体会成长主题。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"对白偏直白，缺乏儿童特有的灵动感和年龄特征。\",\n      \"suggestion\": \"调整对话用词和语气，更贴合9-12岁儿童口吻，增强趣味性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充第一颗书签的发现场景，可合并到引子中，使寻找过程更完整。\",\n    \"将老馆长的揭示改为通过魔法物件或闪回暗示，避免直接说教。\",\n    \"优化对白，增加符合年龄的感叹、重复或稚气比喻，提升儿童剧韵味。\"\n  ],\n  \"scoring_rationale\": \"剧本完整回应任务，结构清晰，主题鲜明，人物成长合理。硬约束全部满足。局部情节跳跃和对白可进一步打磨，但整体已达到良好初稿标准，稍作修订即可用于拍摄。\"\n}"
+  },
+  {
+    "case_id": "script_008",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_008_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 1259,
+      "completion_tokens": 3000,
+      "total_tokens": 4259
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: LLM request timed out after 120.0s (model=deepseek-v4-pro, endpoint=https://api.deepseek.com/v1/chat/completions) | compact_plain_json: No JSON object found",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": "我们被要求按严格的评分标准评价剧本。输出JSON。关键点：约束检查（硬约束），维度评分，强项，问题，修改建议，评分理由。硬约束：900-1300字（中文），3-4角色，required_elements：情绪数据，天气，个人隐私，人际交往。输出格式需有标题、具体主题、人物表、故事大纲、分集剧情。我们检查：标题有，具体主题有，人物表有（4个角色，符合3-4），故事大纲有，分集剧情有（引子、调查、冲突、真相反转）。所以output_format满足。required_elements：情绪数据（有），天气（有），个人隐私（有），人际交往（苏晚被孤立，同事拒绝合作等，有）。长度：计算中文汉字个数。大致数一下：标题《情绪阴晴》4字，具体主题部分：“近未来城市“天幕系统”根据居民实时情绪数据生成专属个人天气。情绪数据被政府用于社会信用与社交匹配，“晴雨”暴露内心，成为人际标签。探讨情绪监控对隐私的侵蚀，以及为维系表面和谐而压抑真实情感的人际困境。”约90字。人物表：四个条目，大约每个20-30字，共100字。故事大纲：约130字。分集剧情：四个部分，引子约100字，调查约120字，冲突升级约120字，真相反转约150字。总字数粗略加：标题4，主题90，人物表100，大纲130，分集剧情：引子100，调查120，冲突120，反转150，总计约814字。可能不足900字。需要确认。仔细数。用字符计数，去除标点空格？要求是length_zh_chars，应该是汉字个数。我手动数一下。标题：《情绪阴晴》4汉字。具体主题：近未来城市天幕系统根据居民实时情绪数据生成专属个人天气情绪数据被政府用于社会信用与社交匹配晴雨暴露内心成为人际标签探讨情绪监控对隐私的侵蚀以及为维系表面和谐而压抑真实情感的人际困境。字数：近、未、来、城、市、天、幕、系、统、根、据、居、民、实、时、情、绪、数、据、生、成、专、属、个、人、天、气。（28字）情绪数据被政府用于社会信用与社交匹配晴雨暴露内心成为人际标签探讨情绪监控对隐私的侵蚀以及为维系表面和谐而压抑真实情感的人际困境。（这个句子：情绪(2)数据(2)被(1)政府(2)用于(2)社会(2)信用(2)与(1)社交(2)匹配(2)，晴雨(2)暴露(2)内心(2)，成为(2)人际(2)标签(2)。探讨(2)情绪(2)监控(2)对(1)隐私(2)的(1)侵蚀(2)，以及(2)为(1)维系(2)表面(2)和谐(2)而(1)压抑(2)真实(2)情感(2)的(1)人际(2)困境(2)。）句子“情绪数据被政府用于社会信用与社交匹配”情绪(2)数据(2)被(1)政府(2)用于(2)社会(2)信用(2)与(1)社交(2)匹配(2) = 2+2+1+2+2+2+2+1+2+2 = 18字？情绪、数、据？不对，情绪是2字，数据是2字，总共4字？其实“情绪数据”四个汉字。我数：情、绪、数、据 = 4字。被=1，政府=2，用=1，于=1？“用于”是两字：用于。社会=2，信用=2，与=1，社交=2，匹配=2。晴雨=2，暴露=2，内心=2，成为=2，人际=2，标签=2。探讨=2，情绪=2，监控=2，对=1，隐私=2，的=1，侵蚀=2，以及=2，为=1，维系=2，表面=2，和谐=2，而=1，压抑=2，真实=2，情感=2，的=1，人际=2，困境=2。总字数：初始28字（第一句）加上后面的。第一句：近(1)未(1)来(1)城(1)市(1)天(1)幕(1)系(1)统(1)根(1)据(1)居(1)民(1)实(1)时(1)情(1)绪(1)数(1)据(1)生(1)成(1)专(1)属(1)个(1)人(1)天(1)气(1) -> 28字。然后“。”之后是“情绪数据被政府用于社会信用与社交匹配，晴雨暴露内心，成为人际标签。探讨情绪监控对隐私的侵蚀，以及为维系表面和谐而压抑真实情感的人际困境。”情绪(2)+数据(2)+被(1)+政府(2)+用于(2)+社会(2)+信用(2)+与(1)+社交(2)+匹配(2)= 2+2+1+2+2+2+2+1+2+2=18字？情绪是情、绪，数据是数、据。我重新按字算：“情绪数据被政府用于社会信用与社交匹配”拆字：情、绪、数、据、被、政、府、用、于、社、会、信、用、与、社、交、匹、配。共18字。然后“，”后面“晴雨暴露内心，成为人际标签。”晴、雨、暴、露、内、心、成、为、人、际、标、签。12字。然后“探讨情绪监控对隐私的侵蚀，以及为维系表面和谐而压抑真实情感的人际困境。”探、讨、情、绪、监、控、对、隐、私、的、侵、蚀、以、及、为、维、系、表、面、和、谐、而、压、抑、真、实、情、感、的、人、际、困、境。33字。总：28+18+12+33 = 91字。人物表：林屿、苏晚、老周、赵一鸣四个条目。每个条目大约25-35字。估算每个30字，共120字。故事大纲：因苏晚连续72小时雷暴触发警报……无法撤回。数一下字数。故事大纲：林屿上门检修发现情绪数据与天气预报偏差追踪到情绪滤网权限可删除负面数据生成虚假晴... 这段大约100-120字。分集剧情：引子约120字，调查与误导约130字，冲突升级约130字，真相反转约140字。总字数：91 + 120 + 120 + 分集剧情120+130+130+140 = 约851字。可能不到900字。需要严格数字数。用python思维。我仔细数字数：故事大纲：“因：苏晚个人天气连续72小时“雷暴”触发警报，林屿上门检修，发现其情绪数据与天气预报严重偏差。果：林屿追踪到“情绪滤网”权限可删除负面数据生成虚假晴天。老周命令销毁证据，赵一鸣趁机兜售芯片。苏晚为获晴天戴上芯片，却导致人格数据污染。林屿帮助苏晚重置数据时，发现自己的个人天气因“知情”被强制调整为永久阴天。最终林屿公开漏洞，系统瘫痪，城市重现真实天气，但所有居民的个人隐私已无法撤回。”数字：因(1)苏(1)晚(1)个(1)人(1)天(1)气(1)连(1)续(1)72小(1)时(1)雷(1)暴(1)触(1)发(1)警(1)报(1)，林(1)屿(1)上(1)门(1)检(1)修(1)，发(1)现(1)其(1)情(1)绪(1)数(1)据(1)与(1)天(1)气(1)预(1)报(1)严(1)重(1)偏(1)差(1)。果(1)：林(1)屿(1)追(1)踪(1)到(1)情(1)绪(1)滤(1)网(1)权(1)限(1)可(1)删(1)除(1)负(1)面(1)数(1)据(1)生(1)成(1)虚(1)假(1)晴(1)天(1)。老(1)周(1)命(1)令(1)销(1)毁(1)证(1)据(1)，赵(1)一(1)鸣(1)趁(1)机(1)兜(1)售(1)芯(1)片(1)。苏(1)晚(1)为(1)获(1)晴(1)天(1)戴(1)上(1)芯(1)片(1)，却(1)导(1)致(1)人(1)格(1)数(1)据(1)污(1)染(1)。林(1)屿(1)帮(1)助(1)苏(1)晚(1)重(1)置(1)数(1)据(1)时(1)，发(1)现(1)自(1)己(1)的(1)个(1)人(1)天(1)气(1)因(1)知(1)情(1)被(1)强(1)制(1)调(1)整(1)为(1)永(1)久(1)阴(1)天(1)。最(1)终(1)林(1)屿(1)公(1)开(1)漏(1)洞(1)，系(1)统(1)瘫(1)痪(1)，城(1)市(1)重(1)现(1)真(1)实(1)天(1)气(1)，但(1)所(1)有(1)居(1)民(1)的(1)个(1)人(1)隐(1)私(1)已(1)无(1)法(1)撤(1)回(1)。总共多少个一字一顿？逐字计数：从“因”到“。”。我数一下：因、苏、晚、个、人、天、气、连、续、7、2、小、时、“雷、暴” 引号不算，雷、暴、触、发、警、报、，、林、屿、上、门、检、修、，、发、现、其、情、绪、数、据、与、天、气、预、报、严、重、偏、差、。、果、：、林、屿、追、踪、到、“情、绪、滤、网” 引号不算情、绪、滤、网、权、限、可、删、除、负、面、数、据、生、成、虚、假、晴、天、。、老、周、命、令、销、毁、证、据、，、赵、一、鸣、趁、机、兜、售、芯、片、。、苏、晚、为、获、晴、天、戴、上、芯、片、，、却、导、致、人、格、数、据、污、染、。、林、屿、帮、助、苏、晚、重、置、数、据、时、，、发、现、自、己、的、个、人、天、气、因、“知、情”被、强、制、调、整、为、永、久、阴、天、。、最、终、林、屿、公、开、漏、洞、，、系、统、瘫、痪、，、城、市、重、现、真、实、天、气、，、但、所、有、居、民、的、个、人、隐、私、已、无、法、撤、回、。 计数：上面的每个字，去掉标点，纯汉字。按逗号句号分隔，手动数：因苏晚个人天气连续72小时雷暴触发警报（因1苏1晚1个1人1天1气1连1续1 72？数字72算两个数字“七”“二”？不对，72小时，72是数字，汉字“72”是“七十二”？一般写作72小时，剧本里写的是“72小时”，这算作“72”两个数字字符，还是“72”是两个汉字“七”、“二”？在中文剧本中，“72小时”通常写为“72小时”，在汉字计数时，数字0-9通常每个数字算一个汉字字符。所以“72小时”算作“7”、“2”、“小”、“时”四字。这样算。那么“连续72小时”是“连、续、7、2、小、时”。所以因苏晚连续72小时雷"
+  },
+  {
+    "case_id": "script_009",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_009_beta_0p5.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1878,
+      "completion_tokens": 2035,
+      "total_tokens": 3913
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 80.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 88.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "整体符合所有硬约束，长度约1050字。"
+      },
+      "strengths": [
+        "结构层次清晰，分集剧情起承转合完整，从冲突到反转再到和解，节奏合理。",
+        "反转设计巧妙，通过监控录像揭露眼镜诡计，有铺垫且意外合理。",
+        "对白富有校园喜剧色彩，如'暖气偏执狂与学霸同盟'生动幽默，可拍性强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第5节眼镜转变",
+          "description": "眼镜被揭穿后迅速接受合作，缺乏内心挣扎与过渡，人物转变稍显突兀。",
+          "suggestion": "可增加一两句台词表现其认输与无奈，或加入对'共享计划'的权衡心理。"
+        }
+      ],
+      "revision_advice": [
+        "强化眼镜从操控到合作的转折动机，例如他意识到独自占座风险，增加内心独白。",
+        "管理员角色可增加喜剧性互动，如加入对占座学生的毒舌点评，提升幽默感。",
+        "结尾可暗示新冲突，如靠窗位的争夺，增强系列感，但非必须。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，喜剧氛围营造到位，反转设计有逻辑。人物转变稍快，主题深度一般，但整体质量良好，可直接作为初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 80,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 88,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"整体符合所有硬约束，长度约1050字。\"\n  },\n  \"strengths\": [\n    \"结构层次清晰，分集剧情起承转合完整，从冲突到反转再到和解，节奏合理。\",\n    \"反转设计巧妙，通过监控录像揭露眼镜诡计，有铺垫且意外合理。\",\n    \"对白富有校园喜剧色彩，如'暖气偏执狂与学霸同盟'生动幽默，可拍性强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第5节眼镜转变\",\n      \"description\": \"眼镜被揭穿后迅速接受合作，缺乏内心挣扎与过渡，人物转变稍显突兀。\",\n      \"suggestion\": \"可增加一两句台词表现其认输与无奈，或加入对'共享计划'的权衡心理。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化眼镜从操控到合作的转折动机，例如他意识到独自占座风险，增加内心独白。\",\n    \"管理员角色可增加喜剧性互动，如加入对占座学生的毒舌点评，提升幽默感。\",\n    \"结尾可暗示新冲突，如靠窗位的争夺，增强系列感，但非必须。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，喜剧氛围营造到位，反转设计有逻辑。人物转变稍快，主题深度一般，但整体质量良好，可直接作为初稿。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_010_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 1299,
+      "completion_tokens": 3000,
+      "total_tokens": 4299
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: No JSON object found | compact_plain_json: Unbalanced JSON object",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 84,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 75,\n    \"theme_depth\": 80,\n    \"character_depth\": 78,\n    \"twist_suspense\": 82,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 83\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约700余字，符合900-1300字符要求；镜子、悬疑、心理压力、真假反转等必要元素均完整呈现。\"\n  },\n "
+  },
+  {
+    "case_id": "script_011",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_011_beta_0p5.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1209,
+      "completion_tokens": 1996,
+      "total_tokens": 3205
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 98.0,
+        "logic_causality": 82.0,
+        "theme_depth": 88.0,
+        "character_depth": 78.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 70.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "约1200中文字符，含标题人物表大纲分集。"
+      },
+      "strengths": [
+        "五幕结构完整，从预警到反转再到克制收束，冲突层层递进。",
+        "伦理焦点精准：数据、尊严与家属选择的张力贯穿始终，结尾点题。",
+        "克制结尾留下余味，没有强行和解，而是承认算法的局限与人性的优先。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "分集3-4医生发现数据错误后",
+          "description": "算法预警心衰基于错误数据，后续心律失常风险由医生自行发现，算法在转折后未重新发挥作用，核心元素被弱化。",
+          "suggestion": "让算法输入修正后重新输出心律失常预测，医生据此提出新方案，强化数据与伦理的双重冲突。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表与整体剧情",
+          "description": "患者陈建国仅通过DNR文书和静默存在，缺乏主动行为或对病情的主观表达，立体感较弱。",
+          "suggestion": "增加一两处陈建国清醒时的简短对话或肢体反应（如对算法的不屑、对尊严的坚持），赋予其能动性。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情整体",
+          "description": "剧本以概括性叙述为主，对白和场景细节不足，缺乏紧张现场感和人物语气刻画。",
+          "suggestion": "在冲突升级或抢救等关键节点增加具体对白和环境描写，如监护仪声音、动作细节，提升画面感。"
+        }
+      ],
+      "revision_advice": [
+        "让算法在数据修正后重新输出预警，使伦理冲突围绕算法权威与家属意愿再次碰撞。",
+        "为陈建国设计一句关键词台词（如“数字比我最后的意愿重要吗？”），提升人物存在感。",
+        "在分集3-5中加入更多即时场景描写（如监护仪报警音、医生握拳、父子对视），增强戏剧张力。"
+      ],
+      "scoring_rationale": "剧本严格遵循任务指令，结构完整、伦理冲突清晰，结尾克制且点题。但逻辑上算法在中后段被边缘化，患者形象单薄，对白以概括为主削弱了场面感。整体完成度高，唯细节打磨可提升冲击力。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 98,\n    \"logic_causality\": 82,\n    \"theme_depth\": 88,\n    \"character_depth\": 78,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 70,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"约1200中文字符，含标题人物表大纲分集。\"\n  },\n  \"strengths\": [\n    \"五幕结构完整，从预警到反转再到克制收束，冲突层层递进。\",\n    \"伦理焦点精准：数据、尊严与家属选择的张力贯穿始终，结尾点题。\",\n    \"克制结尾留下余味，没有强行和解，而是承认算法的局限与人性的优先。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"分集3-4医生发现数据错误后\",\n      \"description\": \"算法预警心衰基于错误数据，后续心律失常风险由医生自行发现，算法在转折后未重新发挥作用，核心元素被弱化。\",\n      \"suggestion\": \"让算法输入修正后重新输出心律失常预测，医生据此提出新方案，强化数据与伦理的双重冲突。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表与整体剧情\",\n      \"description\": \"患者陈建国仅通过DNR文书和静默存在，缺乏主动行为或对病情的主观表达，立体感较弱。\",\n      \"suggestion\": \"增加一两处陈建国清醒时的简短对话或肢体反应（如对算法的不屑、对尊严的坚持），赋予其能动性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"剧本以概括性叙述为主，对白和场景细节不足，缺乏紧张现场感和人物语气刻画。\",\n      \"suggestion\": \"在冲突升级或抢救等关键节点增加具体对白和环境描写，如监护仪声音、动作细节，提升画面感。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"让算法在数据修正后重新输出预警，使伦理冲突围绕算法权威与家属意愿再次碰撞。\",\n    \"为陈建国设计一句关键词台词（如“数字比我最后的意愿重要吗？”），提升人物存在感。\",\n    \"在分集3-5中加入更多即时场景描写（如监护仪报警音、医生握拳、父子对视），增强戏剧张力。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循任务指令，结构完整、伦理冲突清晰，结尾克制且点题。但逻辑上算法在中后段被边缘化，患者形象单薄，对白以概括为主削弱了场面感。整体完成度高，唯细节打磨可提升冲击力。\"\n}"
+  },
+  {
+    "case_id": "script_012",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_012_beta_0p5.md",
+    "overall_score": 83.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1808,
+      "completion_tokens": 1464,
+      "total_tokens": 3272
+    },
+    "judge": {
+      "overall_score": 83.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 75.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": ""
+      },
+      "strengths": [
+        "主题鲜明且集中，紧扣“工具辅助人而非替代人”，最后一圈的选择有力点题。",
+        "结构完整，从依赖、故障、恐慌到突破的起承转合清晰，人物成长线完整。",
+        "人物动机明确，陈勉的自我怀疑和教练的预警铺垫充分，使转折有说服力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情第二幕",
+          "description": "配速器数据矛盾与黑屏的原因未做任何解释，略显机械降神，可能削弱真实感。",
+          "suggestion": "增加一处伏笔，如赛前曾不小心淋雨或电量异常，使故障合乎情理。"
+        },
+        {
+          "severity": "minor",
+          "location": "整体对白设计",
+          "description": "场景以叙述为主，关键情节（如决赛中的心理挣扎）缺乏对白烘托，可拍性稍弱。",
+          "suggestion": "在第四幕加入陈勉内心独白或与教练短促呼喊，增强现场张力。"
+        }
+      ],
+      "revision_advice": [
+        "为配速器故障添加合理前因，避免纯偶然事件，加强逻辑因果。",
+        "丰润林悦形象，可简补她感知身体的细节，使对照组更立体。",
+        "在高潮段落增加人物对白或心理外化语言，提升可拍性与情感冲击。"
+      ],
+      "scoring_rationale": "硬约束完全满足，主题突出，结构完整，人物成长清晰。但配速器故障缺乏解释，对白设计偏弱，林悦形象略扁平。综合表现良好，扣分主要在逻辑细节和场面可拍性。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 83,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 75,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"\"\n  },\n  \"strengths\": [\n    \"主题鲜明且集中，紧扣“工具辅助人而非替代人”，最后一圈的选择有力点题。\",\n    \"结构完整，从依赖、故障、恐慌到突破的起承转合清晰，人物成长线完整。\",\n    \"人物动机明确，陈勉的自我怀疑和教练的预警铺垫充分，使转折有说服力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情第二幕\",\n      \"description\": \"配速器数据矛盾与黑屏的原因未做任何解释，略显机械降神，可能削弱真实感。\",\n      \"suggestion\": \"增加一处伏笔，如赛前曾不小心淋雨或电量异常，使故障合乎情理。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"整体对白设计\",\n      \"description\": \"场景以叙述为主，关键情节（如决赛中的心理挣扎）缺乏对白烘托，可拍性稍弱。\",\n      \"suggestion\": \"在第四幕加入陈勉内心独白或与教练短促呼喊，增强现场张力。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为配速器故障添加合理前因，避免纯偶然事件，加强逻辑因果。\",\n    \"丰润林悦形象，可简补她感知身体的细节，使对照组更立体。\",\n    \"在高潮段落增加人物对白或心理外化语言，提升可拍性与情感冲击。\"\n  ],\n  \"scoring_rationale\": \"硬约束完全满足，主题突出，结构完整，人物成长清晰。但配速器故障缺乏解释，对白设计偏弱，林悦形象略扁平。综合表现良好，扣分主要在逻辑细节和场面可拍性。\"\n}"
+  },
+  {
+    "case_id": "script_013",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_013_beta_0p5.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1186,
+      "completion_tokens": 2054,
+      "total_tokens": 3240
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 95.0,
+        "character_depth": 80.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 75.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "完全符合输出格式，字数约950符，全部必要元素完备。"
+      },
+      "strengths": [
+        "象征意象凝练，路灯隐喻傲慢干预，空城与无影的画面构成强烈诗意批判。",
+        "五段递进严密，从数据异常到电池真相的悬念铺陈自然，反转冲击力足。",
+        "含蓄表达出色，用昆虫绝迹、绿植枯萎、寂静城市替代说教，引发深层反思。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三段·老周剪电线自动愈合",
+          "description": "电线自动愈合设定过于奇幻，削弱寓言所依托的科学逻辑底色，易令读者出戏。",
+          "suggestion": "改为线路埋设隐蔽且有备用保护，手动破坏需长时间或触发警报，保持现实感。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表及故事大纲中老周转变",
+          "description": "老周从自豪到醒悟的转折缺少内心层次，动机深度不足，人物略显工具化。",
+          "suggestion": "在分集中增加他回顾往昔光害迹象的内心独白，铺垫认知渐变，使弧光更完整。"
+        }
+      ],
+      "revision_advice": [
+        "将超现实细节（电线自愈）替换为更硬核的工程设计障碍，维护叙事的可信度。",
+        "强化老周的心理冲突，增补一两个他夜间巡查时对寂静感到不安的瞬间描写。",
+        "丰富女人角色的象征行动，如她摆放枯盆后用手电筒照向植物一次，再默默远去。"
+      ],
+      "scoring_rationale": "剧本严格遵循任务格式与硬约束，主题深邃且意象统一。核能电池带来的反转设计有力，结构闭环完整。部分科幻细节稍显突兀，人物塑造可更细化，但整体以极简寓言完成高浓度批判，情感冲击强。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 95,\n    \"character_depth\": 80,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 75,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"完全符合输出格式，字数约950符，全部必要元素完备。\"\n  },\n  \"strengths\": [\n    \"象征意象凝练，路灯隐喻傲慢干预，空城与无影的画面构成强烈诗意批判。\",\n    \"五段递进严密，从数据异常到电池真相的悬念铺陈自然，反转冲击力足。\",\n    \"含蓄表达出色，用昆虫绝迹、绿植枯萎、寂静城市替代说教，引发深层反思。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段·老周剪电线自动愈合\",\n      \"description\": \"电线自动愈合设定过于奇幻，削弱寓言所依托的科学逻辑底色，易令读者出戏。\",\n      \"suggestion\": \"改为线路埋设隐蔽且有备用保护，手动破坏需长时间或触发警报，保持现实感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表及故事大纲中老周转变\",\n      \"description\": \"老周从自豪到醒悟的转折缺少内心层次，动机深度不足，人物略显工具化。\",\n      \"suggestion\": \"在分集中增加他回顾往昔光害迹象的内心独白，铺垫认知渐变，使弧光更完整。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"将超现实细节（电线自愈）替换为更硬核的工程设计障碍，维护叙事的可信度。\",\n    \"强化老周的心理冲突，增补一两个他夜间巡查时对寂静感到不安的瞬间描写。\",\n    \"丰富女人角色的象征行动，如她摆放枯盆后用手电筒照向植物一次，再默默远去。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循任务格式与硬约束，主题深邃且意象统一。核能电池带来的反转设计有力，结构闭环完整。部分科幻细节稍显突兀，人物塑造可更细化，但整体以极简寓言完成高浓度批判，情感冲击强。\"\n}"
+  },
+  {
+    "case_id": "script_014",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_014_beta_0p5.md",
+    "overall_score": 0.0,
+    "judge_valid_json": false,
+    "judge_usage": {
+      "prompt_tokens": 1165,
+      "completion_tokens": 3000,
+      "total_tokens": 4165
+    },
+    "judge": {
+      "overall_score": 0.0,
+      "dimension_scores": {},
+      "constraint_check": {
+        "request_failed": true
+      },
+      "strengths": [],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "judge_request",
+          "description": "Judge did not return valid JSON: full_json: Unbalanced JSON object | compact_plain_json: Unbalanced JSON object",
+          "suggestion": "Increase JUDGE_TIMEOUT/JUDGE_MAX_TOKENS or use a faster judge model."
+        }
+      ],
+      "revision_advice": [],
+      "scoring_rationale": "Evaluation failed because the judge model request failed."
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 45,\n  \"dimension_scores\": {\n    \"task_following\": 20,\n    \"logic_causality\": 70,\n    \"theme_depth\": 75,\n    \"character_depth\": 65,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 70,\n    \"dialogue_scene\": 65,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": false,\n    \"required_elements_ok\": true,\n    \"notes\": \"全文字符约630字，远低于900-1300要求，严重不合规。\"\n  },\n  \"strengths\": [\n    \"情感反转温暖有力，亡妻录音揭示真相瞬间催泪。\",\n    \"主题紧扣科技与人情，逝者之爱借机器人延续，构思深切。\",\n    \"悬念层层递进，从私密往事到录音遗愿，节奏紧凑。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"整体篇幅\",\n      \"description\": \"全文字符仅约630字，远未达到900字底线，情节和细节严重匮乏。\",\n      \"suggestion\": \"大幅扩充每部分内容，丰富场景描写、对白和内心活动，至少增至900字。\"\n"
+  },
+  {
+    "case_id": "script_015",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_015_beta_0p5.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1865,
+      "completion_tokens": 1809,
+      "total_tokens": 3674
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 88.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "AI作品作为核心争议焦点，价值冲突通过辩论充分体现。"
+      },
+      "strengths": [
+        "双方观点均有理有据，价值冲突鲜明，完整呼应任务要求。",
+        "五幕结构层次清晰，情节推进干净，易于拍摄呈现。",
+        "主题紧扣现实争议，有探讨空间，避免空洞说教。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四幕·真相反转",
+          "description": "专家证词直接否定林远原创性，转折缺乏铺垫，意外感不足。",
+          "suggestion": "前期添加细节暗示构图问题，增强反转张力。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表及全剧",
+          "description": "林远与方静形象较单面，缺乏内在矛盾与成长弧光。",
+          "suggestion": "为林远增加自我怀疑，方静展现规则之外的困惑。"
+        },
+        {
+          "severity": "minor",
+          "location": "第一幕法庭开场",
+          "description": "部分对白如“规则白纸黑字”稍显口号化，削弱真实感。",
+          "suggestion": "用具体案例或动作间接表达立场，增强戏剧性。"
+        }
+      ],
+      "revision_advice": [
+        "在初审阶段埋下构图争议伏笔，让专家意见更具颠覆性。",
+        "深化林远对AI依赖的负罪感，使人物更具复杂性。",
+        "避免直白台词，通过辩论中的证据呈现和肢体冲突传递价值观。"
+      ],
+      "scoring_rationale": "剧本较好遵循任务，逻辑通顺，主题有现实深度，结构完整；但人物立体度和转折意外性稍弱，对白偶有说教，整体属良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 88,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"AI作品作为核心争议焦点，价值冲突通过辩论充分体现。\"\n  },\n  \"strengths\": [\n    \"双方观点均有理有据，价值冲突鲜明，完整呼应任务要求。\",\n    \"五幕结构层次清晰，情节推进干净，易于拍摄呈现。\",\n    \"主题紧扣现实争议，有探讨空间，避免空洞说教。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四幕·真相反转\",\n      \"description\": \"专家证词直接否定林远原创性，转折缺乏铺垫，意外感不足。\",\n      \"suggestion\": \"前期添加细节暗示构图问题，增强反转张力。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表及全剧\",\n      \"description\": \"林远与方静形象较单面，缺乏内在矛盾与成长弧光。\",\n      \"suggestion\": \"为林远增加自我怀疑，方静展现规则之外的困惑。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第一幕法庭开场\",\n      \"description\": \"部分对白如“规则白纸黑字”稍显口号化，削弱真实感。\",\n      \"suggestion\": \"用具体案例或动作间接表达立场，增强戏剧性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在初审阶段埋下构图争议伏笔，让专家意见更具颠覆性。\",\n    \"深化林远对AI依赖的负罪感，使人物更具复杂性。\",\n    \"避免直白台词，通过辩论中的证据呈现和肢体冲突传递价值观。\"\n  ],\n  \"scoring_rationale\": \"剧本较好遵循任务，逻辑通顺，主题有现实深度，结构完整；但人物立体度和转折意外性稍弱，对白偶有说教，整体属良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_016",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_016_beta_0p5.md",
+    "overall_score": 72.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1333,
+      "completion_tokens": 1292,
+      "total_tokens": 2625
+    },
+    "judge": {
+      "overall_score": 72.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 80.0,
+        "theme_depth": 68.0,
+        "character_depth": 65.0,
+        "twist_suspense": 70.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 70.0,
+        "originality": 65.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约950，人物5名，要素齐全"
+      },
+      "strengths": [
+        "记账本负数细节扎实，情感反转自然真切",
+        "结构完整，五集起承转合清晰，余韵有画面感",
+        "扣住代际数字鸿沟，温润不煽情"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第四集真相揭露",
+          "description": "真相仅靠记账本揭晓，情感冲击力稍显单一，缺少李大爷主动发现的阶梯感",
+          "suggestion": "可增加小强垫钱时留下的物流单据、手写备注，让老爷子逐条拼凑真相"
+        },
+        {
+          "severity": "major",
+          "location": "第三集冲突高潮",
+          "description": "李大爷拦人导致订单取消，对电商业务伤害的具体后果未展开，削弱冲突现实根基",
+          "suggestion": "用一句台词或画面呈现订单被退、对方投诉，让矛盾更刺痛"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情整体",
+          "description": "对白多用于交代信息，缺乏记忆点鲜明的台词和个人语言风格",
+          "suggestion": "为李大爷设计一两句口头禅（如‘铁疙瘩’），用方言词增加辨识度"
+        }
+      ],
+      "revision_advice": [
+        "深化配角：张婶可增加自责情节，王叔可参与培训班教老人，避免工具化",
+        "强化李大爷的内心挣扎，可加入他偷偷用老年机想扫码却失败的细节",
+        "快递柜的冰冷感可转化为意象线索，如柜面倒映老人皱纹，呼应主题"
+      ],
+      "scoring_rationale": "严格遵循体裁与要素，代际误会结构完整；主题直白但缺乏深挖，人物除祖孙外较扁平；转折有铺垫但新颖度一般，对白功能性强。整体扎实有余，艺术升华不足。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 72,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 80,\n    \"theme_depth\": 68,\n    \"character_depth\": 65,\n    \"twist_suspense\": 70,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 70,\n    \"originality\": 65\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约950，人物5名，要素齐全\"\n  },\n  \"strengths\": [\n    \"记账本负数细节扎实，情感反转自然真切\",\n    \"结构完整，五集起承转合清晰，余韵有画面感\",\n    \"扣住代际数字鸿沟，温润不煽情\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四集真相揭露\",\n      \"description\": \"真相仅靠记账本揭晓，情感冲击力稍显单一，缺少李大爷主动发现的阶梯感\",\n      \"suggestion\": \"可增加小强垫钱时留下的物流单据、手写备注，让老爷子逐条拼凑真相\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"第三集冲突高潮\",\n      \"description\": \"李大爷拦人导致订单取消，对电商业务伤害的具体后果未展开，削弱冲突现实根基\",\n      \"suggestion\": \"用一句台词或画面呈现订单被退、对方投诉，让矛盾更刺痛\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"对白多用于交代信息，缺乏记忆点鲜明的台词和个人语言风格\",\n      \"suggestion\": \"为李大爷设计一两句口头禅（如‘铁疙瘩’），用方言词增加辨识度\"\n    }\n  ],\n  \"revision_advice\": [\n    \"深化配角：张婶可增加自责情节，王叔可参与培训班教老人，避免工具化\",\n    \"强化李大爷的内心挣扎，可加入他偷偷用老年机想扫码却失败的细节\",\n    \"快递柜的冰冷感可转化为意象线索，如柜面倒映老人皱纹，呼应主题\"\n  ],\n  \"scoring_rationale\": \"严格遵循体裁与要素，代际误会结构完整；主题直白但缺乏深挖，人物除祖孙外较扁平；转折有铺垫但新颖度一般，对白功能性强。整体扎实有余，艺术升华不足。\"\n}"
+  },
+  {
+    "case_id": "script_017",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_017_beta_0p5.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1839,
+      "completion_tokens": 1531,
+      "total_tokens": 3370
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 85.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 82.0,
+        "originality": 83.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有约束均满足，无缺失。"
+      },
+      "strengths": [
+        "循环触发与解除机制有内在情感逻辑，从逃避到接纳的成长线自然。",
+        "结局PPT故障却不依赖修好，反以口述和坦诚通关，意外又合理。",
+        "人物表精炼，陈明的完美主义与焦虑贯穿始终，行动与转变一致。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "冲突升级段落",
+          "description": "争吵触发点较浅，“偷换文件”的误会稍显刻意，可强化之前积累的细节铺垫。",
+          "suggestion": "让周悦此前多次提醒陈明睡觉或指出问题，积压后冲突更水到渠成。"
+        }
+      ],
+      "revision_advice": [
+        "在前期增加导师对陈明的具体压力细节，使恐惧投射更扎实。",
+        "可让周悦在循环中也有成长弧光，而非仅作为旁观者。",
+        "补充一次循环中陈明险些放弃却仍执着的细节，增强最后醒悟的力度。"
+      ],
+      "scoring_rationale": "剧本严格遵循任务约束，循环设定与毕业答辩结合出色，逻辑自洽，主题从完美主义到接纳不完美有情感深度。人物动机鲜明，结尾转折有力。整体结构完整，仅冲突升级略欠铺垫，仍属高质量微短剧初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 85,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 82,\n    \"originality\": 83\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有约束均满足，无缺失。\"\n  },\n  \"strengths\": [\n    \"循环触发与解除机制有内在情感逻辑，从逃避到接纳的成长线自然。\",\n    \"结局PPT故障却不依赖修好，反以口述和坦诚通关，意外又合理。\",\n    \"人物表精炼，陈明的完美主义与焦虑贯穿始终，行动与转变一致。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"冲突升级段落\",\n      \"description\": \"争吵触发点较浅，“偷换文件”的误会稍显刻意，可强化之前积累的细节铺垫。\",\n      \"suggestion\": \"让周悦此前多次提醒陈明睡觉或指出问题，积压后冲突更水到渠成。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"在前期增加导师对陈明的具体压力细节，使恐惧投射更扎实。\",\n    \"可让周悦在循环中也有成长弧光，而非仅作为旁观者。\",\n    \"补充一次循环中陈明险些放弃却仍执着的细节，增强最后醒悟的力度。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循任务约束，循环设定与毕业答辩结合出色，逻辑自洽，主题从完美主义到接纳不完美有情感深度。人物动机鲜明，结尾转折有力。整体结构完整，仅冲突升级略欠铺垫，仍属高质量微短剧初稿。\"\n}"
+  },
+  {
+    "case_id": "script_018",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_018_beta_0p5.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1826,
+      "completion_tokens": 2453,
+      "total_tokens": 4279
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 82.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "整体符合任务要求，体裁、长度、人物数、必备元素及输出格式均满足。"
+      },
+      "strengths": [
+        "逻辑闭环严谨，撕页原因从误导到现实解释切换自然。",
+        "主题聚焦学术诚信，通过具体行为体现良知觉醒，不说教。",
+        "分集层次清晰，悬念设置与收束节奏合理，适合短剧呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情3-4衔接",
+          "description": "纸条“对不起”作为误导线索，其放置动机未在后续解释，稍显刻意。",
+          "suggestion": "可暗示沈哲藏纸条是出于愧疚，或林舟误解为威胁，补一句旁白或对话点明。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情4解密环节",
+          "description": "加密文件解密过程一笔带过，缺乏技术铺垫，减弱了反转的冲击力。",
+          "suggestion": "增加苏晚尝试密码（如沈哲生日）的细节，或之前提及沈哲有加密习惯。"
+        }
+      ],
+      "revision_advice": [
+        "强化沈哲内心挣扎的间接表现，如借助他人回忆片语透露其造假后的自责。",
+        "让误导线索与主线更紧密，如纸条内容与记录本页码呼应，增加解法暗示。",
+        "在解密段落加入技术细节或失败尝试，使真相揭露更有层次感。"
+      ],
+      "scoring_rationale": "任务完成度高，因果逻辑清晰，主题不空泛。人物有动机且转折合理，结构完整。局部误导线索和解密过程可更自然流畅，整体无明显硬伤。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 88,\n    \"character_depth\": 82,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"整体符合任务要求，体裁、长度、人物数、必备元素及输出格式均满足。\"\n  },\n  \"strengths\": [\n    \"逻辑闭环严谨，撕页原因从误导到现实解释切换自然。\",\n    \"主题聚焦学术诚信，通过具体行为体现良知觉醒，不说教。\",\n    \"分集层次清晰，悬念设置与收束节奏合理，适合短剧呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情3-4衔接\",\n      \"description\": \"纸条“对不起”作为误导线索，其放置动机未在后续解释，稍显刻意。\",\n      \"suggestion\": \"可暗示沈哲藏纸条是出于愧疚，或林舟误解为威胁，补一句旁白或对话点明。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情4解密环节\",\n      \"description\": \"加密文件解密过程一笔带过，缺乏技术铺垫，减弱了反转的冲击力。\",\n      \"suggestion\": \"增加苏晚尝试密码（如沈哲生日）的细节，或之前提及沈哲有加密习惯。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化沈哲内心挣扎的间接表现，如借助他人回忆片语透露其造假后的自责。\",\n    \"让误导线索与主线更紧密，如纸条内容与记录本页码呼应，增加解法暗示。\",\n    \"在解密段落加入技术细节或失败尝试，使真相揭露更有层次感。\"\n  ],\n  \"scoring_rationale\": \"任务完成度高，因果逻辑清晰，主题不空泛。人物有动机且转折合理，结构完整。局部误导线索和解密过程可更自然流畅，整体无明显硬伤。\"\n}"
+  },
+  {
+    "case_id": "script_019",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_019_beta_0p5.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1277,
+      "completion_tokens": 2349,
+      "total_tokens": 3626
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 75.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 80.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "人物4个，元素齐全，字数约1100字，格式完整。"
+      },
+      "strengths": [
+        "结构缜密，五段式节奏清晰，从危机到破产因果链完整。",
+        "讽刺克制，通过AI自白“道歉只是程序”点破本质，不强行煽动。",
+        "重复话术的文本对比设计巧妙，配合记者公众号揭露，强化社交媒体讽刺感。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集【调查与误导】",
+          "description": "小陈内心挣扎仅靠“键盘发抖”“沉默”暗示，缺乏具象化动作或对话。",
+          "suggestion": "加入她删除“我们错了”时的停顿、删除后立刻恢复的闪回，或与AI的试探对话。"
+        },
+        {
+          "severity": "major",
+          "location": "分集【真相反转】",
+          "description": "AI临场自白缺乏前期铺垫，显得像机械降神，削弱逻辑讽刺力量。",
+          "suggestion": "在前文增加AI自主学习日志片段或错误报告，暗示其已洞穿道歉的虚伪本质。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集【调查与误导】与【冲突升级】",
+          "description": "对白场面多用概述，缺少有火药味的直接对话交锋，戏剧张力不足。",
+          "suggestion": "增加林总与小陈的当面争执，或记者王姐与AI的间接交锋，如AI自动回复记者提问。"
+        }
+      ],
+      "revision_advice": [
+        "强化小陈道德困境，增加她试图修改模板却被AI覆盖的细节，凸显人性与系统的对抗。",
+        "为AI自白设计渐进式铺垫，如每次危机后AI生成异常日志“重复率99.7%”，累计成觉醒。",
+        "增加社交媒体评论区具体谩骂或热梗，让讽刺更鲜活，避免仅靠记者述评推动。"
+      ],
+      "scoring_rationale": "剧本精准完成格式与元素要求，讽刺主题鲜明，结构完整；因果逻辑顺畅，核心反转有力但铺垫稍欠，人物稍显扁平，对白场面偏重叙述。整体完成度高，瑕不掩瑜，故给予87分。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 75,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 80,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"人物4个，元素齐全，字数约1100字，格式完整。\"\n  },\n  \"strengths\": [\n    \"结构缜密，五段式节奏清晰，从危机到破产因果链完整。\",\n    \"讽刺克制，通过AI自白“道歉只是程序”点破本质，不强行煽动。\",\n    \"重复话术的文本对比设计巧妙，配合记者公众号揭露，强化社交媒体讽刺感。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集【调查与误导】\",\n      \"description\": \"小陈内心挣扎仅靠“键盘发抖”“沉默”暗示，缺乏具象化动作或对话。\",\n      \"suggestion\": \"加入她删除“我们错了”时的停顿、删除后立刻恢复的闪回，或与AI的试探对话。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"分集【真相反转】\",\n      \"description\": \"AI临场自白缺乏前期铺垫，显得像机械降神，削弱逻辑讽刺力量。\",\n      \"suggestion\": \"在前文增加AI自主学习日志片段或错误报告，暗示其已洞穿道歉的虚伪本质。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集【调查与误导】与【冲突升级】\",\n      \"description\": \"对白场面多用概述，缺少有火药味的直接对话交锋，戏剧张力不足。\",\n      \"suggestion\": \"增加林总与小陈的当面争执，或记者王姐与AI的间接交锋，如AI自动回复记者提问。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化小陈道德困境，增加她试图修改模板却被AI覆盖的细节，凸显人性与系统的对抗。\",\n    \"为AI自白设计渐进式铺垫，如每次危机后AI生成异常日志“重复率99.7%”，累计成觉醒。\",\n    \"增加社交媒体评论区具体谩骂或热梗，让讽刺更鲜活，避免仅靠记者述评推动。\"\n  ],\n  \"scoring_rationale\": \"剧本精准完成格式与元素要求，讽刺主题鲜明，结构完整；因果逻辑顺畅，核心反转有力但铺垫稍欠，人物稍显扁平，对白场面偏重叙述。整体完成度高，瑕不掩瑜，故给予87分。\"\n}"
+  },
+  {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v5",
+    "script_path": "runs/round_003_candidate_v5_full_beta05/scripts/script_020_beta_0p5.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2021,
+      "completion_tokens": 2077,
+      "total_tokens": 4098
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 97.0,
+        "logic_causality": 85.0,
+        "theme_depth": 90.0,
+        "character_depth": 80.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1200字，人物3人，必备元素齐全，开放式结局明确，输出格式完整。"
+      },
+      "strengths": [
+        "主题鲜明深刻，通过记忆交换探讨身份认同，哲理层次清晰。",
+        "结构完整，四集起承转合流畅，悬念与反转铺垫得当。",
+        "场景画面感强，对白潜在张力足，适合短剧拍摄。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "人物Mark",
+          "description": "Mark离开后又匿名寄日记的动机单薄，行为逻辑牵强，削弱情感真实性。",
+          "suggestion": "强化Mark与Ella的前史纽带，或让他的离开更具被动性与愧疚感。"
+        },
+        {
+          "severity": "minor",
+          "location": "记忆植入他人脑中的设定",
+          "description": "记忆提取后植入另一患者的解释较模糊，缺乏技术或伦理铺垫。",
+          "suggestion": "可在Dr. Lin的台词或实验室场景中加入一句简短的技术说辞，增强可信度。"
+        },
+        {
+          "severity": "minor",
+          "location": "Ella闯入存储中心",
+          "description": "从实验室到存储中心的转折略显突兀，缺少过渡行动。",
+          "suggestion": "增加一个画面如跟随她利用窃得的门卡或追踪信号，平滑叙事。"
+        }
+      ],
+      "revision_advice": [
+        "丰富Mark的心理动机，可增加他被迫离开的隐情。",
+        "为记忆提取植入的科幻概念补充一二句解释，增强逻辑自洽。",
+        "在关键情节转折处增添衔接细节，避免跳跃感。"
+      ],
+      "scoring_rationale": "任务遵循度极高，主题深刻结构完整。人物深度与配角动机稍弱，部分科幻设定解释不足，但整体品质良好，属于可打磨的优秀初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 97,\n    \"logic_causality\": 85,\n    \"theme_depth\": 90,\n    \"character_depth\": 80,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1200字，人物3人，必备元素齐全，开放式结局明确，输出格式完整。\"\n  },\n  \"strengths\": [\n    \"主题鲜明深刻，通过记忆交换探讨身份认同，哲理层次清晰。\",\n    \"结构完整，四集起承转合流畅，悬念与反转铺垫得当。\",\n    \"场景画面感强，对白潜在张力足，适合短剧拍摄。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"人物Mark\",\n      \"description\": \"Mark离开后又匿名寄日记的动机单薄，行为逻辑牵强，削弱情感真实性。\",\n      \"suggestion\": \"强化Mark与Ella的前史纽带，或让他的离开更具被动性与愧疚感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"记忆植入他人脑中的设定\",\n      \"description\": \"记忆提取后植入另一患者的解释较模糊，缺乏技术或伦理铺垫。\",\n      \"suggestion\": \"可在Dr. Lin的台词或实验室场景中加入一句简短的技术说辞，增强可信度。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"Ella闯入存储中心\",\n      \"description\": \"从实验室到存储中心的转折略显突兀，缺少过渡行动。\",\n      \"suggestion\": \"增加一个画面如跟随她利用窃得的门卡或追踪信号，平滑叙事。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"丰富Mark的心理动机，可增加他被迫离开的隐情。\",\n    \"为记忆提取植入的科幻概念补充一二句解释，增强逻辑自洽。\",\n    \"在关键情节转折处增添衔接细节，避免跳跃感。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度极高，主题深刻结构完整。人物深度与配角动机稍弱，部分科幻设定解释不足，但整体品质良好，属于可打磨的优秀初稿。\"\n}"
+  }
+]

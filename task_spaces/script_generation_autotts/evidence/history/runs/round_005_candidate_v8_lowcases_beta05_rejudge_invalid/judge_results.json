@@ -1,0 +1,228 @@
+[
+  {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v8",
+    "script_path": "runs/round_005_candidate_v8_lowcases_beta05_rejudge_invalid/scripts/script_001_beta_0p5.md",
+    "overall_score": 90.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1898,
+      "completion_tokens": 1894,
+      "total_tokens": 3792
+    },
+    "judge": {
+      "overall_score": 90.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 90.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "长度约1000字，人物3人，元素齐全。"
+      },
+      "strengths": [
+        "以午夜订单构建悬疑，情感内核意外而感人，执念与放手的主题鲜明。",
+        "误导线索老钱自然融入，反转铺垫充足，既意外又合理。",
+        "人物动机明确，收束温暖有力，可拍性强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第二段结尾",
+          "description": "老钱揭秘时被赵叔突然打断，节奏稍显急促，削弱了误导线的张力。",
+          "suggestion": "可延长老钱欲言又止的悬念，或让林阳先推理出部分真相再被阻止。"
+        }
+      ],
+      "revision_advice": [
+        "可提前铺垫赵叔对女儿的思念细节，如照片或口头提及，使反转更深刻。",
+        "强化午夜氛围与订单的神秘感，如增加环境描写和音效提示。",
+        "精简部分对话，让情感表达更内敛，避免直白倾诉。"
+      ],
+      "scoring_rationale": "悬念推理与情感反转结合巧妙，人物立体，逻辑严谨，仅个别触发点可更自然。整体为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 90,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 90\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"长度约1000字，人物3人，元素齐全。\"\n  },\n  \"strengths\": [\n    \"以午夜订单构建悬疑，情感内核意外而感人，执念与放手的主题鲜明。\",\n    \"误导线索老钱自然融入，反转铺垫充足，既意外又合理。\",\n    \"人物动机明确，收束温暖有力，可拍性强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第二段结尾\",\n      \"description\": \"老钱揭秘时被赵叔突然打断，节奏稍显急促，削弱了误导线的张力。\",\n      \"suggestion\": \"可延长老钱欲言又止的悬念，或让林阳先推理出部分真相再被阻止。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可提前铺垫赵叔对女儿的思念细节，如照片或口头提及，使反转更深刻。\",\n    \"强化午夜氛围与订单的神秘感，如增加环境描写和音效提示。\",\n    \"精简部分对话，让情感表达更内敛，避免直白倾诉。\"\n  ],\n  \"scoring_rationale\": \"悬念推理与情感反转结合巧妙，人物立体，逻辑严谨，仅个别触发点可更自然。整体为高质量初稿。\"\n}"
+  },
+  {
+    "case_id": "script_006",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v8",
+    "script_path": "runs/round_005_candidate_v8_lowcases_beta05_rejudge_invalid/scripts/script_006_beta_0p5.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1342,
+      "completion_tokens": 1459,
+      "total_tokens": 2801
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 92.0,
+        "character_depth": 88.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 82.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1300，格式完整，所有要求元素均已包含。"
+      },
+      "strengths": [
+        "焚烧信件而非拆阅，以“放下”深化主题，情感抉择极具张力。",
+        "人物动机扎实，老驿丞的愧疚与固守、沈娘子的误解与悟，命运感强。",
+        "结构层次分明，从引子发现到调查反转，节奏紧凑。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第三段投宿",
+          "description": "沈娘子十年后恰好投宿同一驿站，巧合感过重，削弱因果逻辑。",
+          "suggestion": "补充她借故寻来或驿站是必经之路的信息，增加必然性。"
+        },
+        {
+          "severity": "minor",
+          "location": "第三段驿簿",
+          "description": "十年旧簿保存完好且朱批清晰，缺乏交代，略显刻意。",
+          "suggestion": "添加驿站存档规矩或新驿卒清理旧档时偶然发现的细节。"
+        }
+      ],
+      "revision_advice": [
+        "强化沈娘子与老驿丞的互动，让她在质问中透出十年心结的层次。",
+        "新驿卒可增加个人成长弧，如从猎奇到理解责任，脱离工具感。",
+        "焚信场景可让残纸上的文字引发更多悬想，避免情感落点过实。"
+      ],
+      "scoring_rationale": "剧本紧扣任务，主题深刻，结构完整，以情感抉择为核，人物动机清晰。存在地点巧合和驿簿保存的微小逻辑瑕疵，对白场景因是概要略欠具体，原创性中上。整体瑕不掩瑜，完成度高。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 92,\n    \"character_depth\": 88,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 82\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1300，格式完整，所有要求元素均已包含。\"\n  },\n  \"strengths\": [\n    \"焚烧信件而非拆阅，以“放下”深化主题，情感抉择极具张力。\",\n    \"人物动机扎实，老驿丞的愧疚与固守、沈娘子的误解与悟，命运感强。\",\n    \"结构层次分明，从引子发现到调查反转，节奏紧凑。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段投宿\",\n      \"description\": \"沈娘子十年后恰好投宿同一驿站，巧合感过重，削弱因果逻辑。\",\n      \"suggestion\": \"补充她借故寻来或驿站是必经之路的信息，增加必然性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第三段驿簿\",\n      \"description\": \"十年旧簿保存完好且朱批清晰，缺乏交代，略显刻意。\",\n      \"suggestion\": \"添加驿站存档规矩或新驿卒清理旧档时偶然发现的细节。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化沈娘子与老驿丞的互动，让她在质问中透出十年心结的层次。\",\n    \"新驿卒可增加个人成长弧，如从猎奇到理解责任，脱离工具感。\",\n    \"焚信场景可让残纸上的文字引发更多悬想，避免情感落点过实。\"\n  ],\n  \"scoring_rationale\": \"剧本紧扣任务，主题深刻，结构完整，以情感抉择为核，人物动机清晰。存在地点巧合和驿簿保存的微小逻辑瑕疵，对白场景因是概要略欠具体，原创性中上。整体瑕不掩瑜，完成度高。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v8",
+    "script_path": "runs/round_005_candidate_v8_lowcases_beta05_rejudge_invalid/scripts/script_010_beta_0p5.md",
+    "overall_score": 89.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1732,
+      "completion_tokens": 1868,
+      "total_tokens": 3600
+    },
+    "judge": {
+      "overall_score": 89.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 90.0,
+        "character_depth": 88.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 90.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "硬约束全部满足，长度约1000字，人物2人，元素齐全，格式完整。"
+      },
+      "strengths": [
+        "人格分裂反转设定新颖，镜中警告与潜意识行为的对应巧妙，悬疑氛围浓厚。",
+        "人物动机清晰，陈默与阿默的争夺控制权关系立体，心理压力层层递进。",
+        "结构完整，分集剧情起承转合利落，真假反转既意外又合理。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第一场剧情",
+          "description": "劫匪持刀是陈默家中丢失的刀，但未解释如何流入劫匪手中，略显巧合。",
+          "suggestion": "可暗示陈默有梦游或潜意识行为将刀留在公共区域，增加因果链接。"
+        }
+      ],
+      "revision_advice": [
+        "补充刀去向的潜意识暗示，例如咖啡馆监控拍到陈默之前恍惚进出。",
+        "强化阿默作为良知人格的铺垫，如在警告中加入道德劝阻细节。",
+        "警察调查时可增加主人格记忆缺失的对话，夯实分裂逻辑。"
+      ],
+      "scoring_rationale": "剧本高度契合任务要求，主题鲜明，人物动机清晰，悬念设置与反转效果良好，结构完整。局部因果解释稍弱但整体逻辑成立。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 89,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 90,\n    \"character_depth\": 88,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 90\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"硬约束全部满足，长度约1000字，人物2人，元素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"人格分裂反转设定新颖，镜中警告与潜意识行为的对应巧妙，悬疑氛围浓厚。\",\n    \"人物动机清晰，陈默与阿默的争夺控制权关系立体，心理压力层层递进。\",\n    \"结构完整，分集剧情起承转合利落，真假反转既意外又合理。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第一场剧情\",\n      \"description\": \"劫匪持刀是陈默家中丢失的刀，但未解释如何流入劫匪手中，略显巧合。\",\n      \"suggestion\": \"可暗示陈默有梦游或潜意识行为将刀留在公共区域，增加因果链接。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"补充刀去向的潜意识暗示，例如咖啡馆监控拍到陈默之前恍惚进出。\",\n    \"强化阿默作为良知人格的铺垫，如在警告中加入道德劝阻细节。\",\n    \"警察调查时可增加主人格记忆缺失的对话，夯实分裂逻辑。\"\n  ],\n  \"scoring_rationale\": \"剧本高度契合任务要求，主题鲜明，人物动机清晰，悬念设置与反转效果良好，结构完整。局部因果解释稍弱但整体逻辑成立。\"\n}"
+  },
+  {
+    "case_id": "script_016",
+    "beta": 0.5,
+    "workflow_name": "candidate_reflective_blueprint_v8",
+    "script_path": "runs/round_005_candidate_v8_lowcases_beta05_rejudge_invalid/scripts/script_016_beta_0p5.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1196,
+      "completion_tokens": 2696,
+      "total_tokens": 3892
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 92.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "硬约束全部满足，无缺失"
+      },
+      "strengths": [
+        "以快递柜为支点，精准捕捉数字化乡村中的代际冲突，主题紧扣现实温度。",
+        "三人动机清晰，老刘的固执、林峻的焦虑、周婶的生存挣扎均推动情节，转变可信。",
+        "分集结构紧凑，从起纷争到和解环环相扣，「机器进柜，人情出柜」的收束点睛有力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "「调查与误导」段",
+          "description": "周婶贴纸条被监控拍到，迷雾过早消散，悬念张力削弱，意外性不足。",
+          "suggestion": "延后监控证据出现，先由老刘误认林峻报复，冲突白热化后再反转，增强戏剧性。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表（林峻）",
+          "description": "林峻性格停留在「急性子但要强」，缺乏更深层的背景，略显功能化。",
+          "suggestion": "补充一句他对乡镇空心化的焦虑或返乡创业挫败感，让人物更有厚度。"
+        },
+        {
+          "severity": "minor",
+          "location": "「余韵收束」解决方案",
+          "description": "林峻私人掏钱补贴的代取模式缺乏可持续逻辑，略显理想化。",
+          "suggestion": "改为村委提供公益岗位补贴，或周婶以志愿身份服务，体现共同治理的现实性。"
+        }
+      ],
+      "revision_advice": [
+        "深挖周婶动机：因代收点消失而失去每日与人攀谈的机会，她怕被遗忘，让使绊子更悲悯。",
+        "在冲突中增加老刘与林峻直接的情绪爆发对话，用具体的往事引爆代际刻板印象，再化解。",
+        "结尾加一个细节：某位老人用语音取件后，给城里孙子寄出山货，象征隔代互哺，余味更浓。"
+      ],
+      "scoring_rationale": "剧本完整呼应需求，以快递柜切入数字鸿沟，人物三角关系扎实，结局温暖。逻辑流畅，但对周婶的悬念处理过早，冲突解决偏理想化，削弱了转折力度。整体展现出现实关怀，结构工整，有提升空间。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 92,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"硬约束全部满足，无缺失\"\n  },\n  \"strengths\": [\n    \"以快递柜为支点，精准捕捉数字化乡村中的代际冲突，主题紧扣现实温度。\",\n    \"三人动机清晰，老刘的固执、林峻的焦虑、周婶的生存挣扎均推动情节，转变可信。\",\n    \"分集结构紧凑，从起纷争到和解环环相扣，「机器进柜，人情出柜」的收束点睛有力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"「调查与误导」段\",\n      \"description\": \"周婶贴纸条被监控拍到，迷雾过早消散，悬念张力削弱，意外性不足。\",\n      \"suggestion\": \"延后监控证据出现，先由老刘误认林峻报复，冲突白热化后再反转，增强戏剧性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表（林峻）\",\n      \"description\": \"林峻性格停留在「急性子但要强」，缺乏更深层的背景，略显功能化。\",\n      \"suggestion\": \"补充一句他对乡镇空心化的焦虑或返乡创业挫败感，让人物更有厚度。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"「余韵收束」解决方案\",\n      \"description\": \"林峻私人掏钱补贴的代取模式缺乏可持续逻辑，略显理想化。\",\n      \"suggestion\": \"改为村委提供公益岗位补贴，或周婶以志愿身份服务，体现共同治理的现实性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"深挖周婶动机：因代收点消失而失去每日与人攀谈的机会，她怕被遗忘，让使绊子更悲悯。\",\n    \"在冲突中增加老刘与林峻直接的情绪爆发对话，用具体的往事引爆代际刻板印象，再化解。\",\n    \"结尾加一个细节：某位老人用语音取件后，给城里孙子寄出山货，象征隔代互哺，余味更浓。\"\n  ],\n  \"scoring_rationale\": \"剧本完整呼应需求，以快递柜切入数字鸿沟，人物三角关系扎实，结局温暖。逻辑流畅，但对周婶的悬念处理过早，冲突解决偏理想化，削弱了转折力度。整体展现出现实关怀，结构工整，有提升空间。\"\n}"
+  }
+]

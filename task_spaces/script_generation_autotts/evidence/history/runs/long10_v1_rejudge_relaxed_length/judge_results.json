@@ -1,0 +1,191 @@
+[
+  {
+    "case_id": "script_028_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v1",
+    "script_path": "runs/long10_v1_rejudge_relaxed_length/scripts/script_028_10ep_beta_0p5_sample_01.md",
+    "overall_score": 87.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3012,
+      "completion_tokens": 2198,
+      "total_tokens": 5210
+    },
+    "judge": {
+      "overall_score": 87.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 82.0,
+        "twist_suspense": 88.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 75.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "表面统计因关键词未识别误报缺失，剧本实际包含全部所需元素：电梯被困、人物冲突、合作脱险及十集压力递进。"
+      },
+      "strengths": [
+        "利用录音、年检标签等细节线索构建信任重建，转折铺垫充分且合理。",
+        "压力递进层次清晰，从氧气消耗到渗水、内鬼猜疑，节奏掌控得当。",
+        "人物动机明确且相互制约，保安角色弧光完整，体现以小见大的社会批判。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情整体",
+          "description": "对白多为叙述性提示，缺乏具体台词，场面可拍性稍弱。",
+          "suggestion": "在关键冲突处增补简短对白，强化人物交流的即时感。"
+        },
+        {
+          "severity": "minor",
+          "location": "人物表与分集表现",
+          "description": "外卖员周平与中年妇女王秀娟工具性较强，深度不足。",
+          "suggestion": "为次要人物增加背景细节或主动推动情节的行动，避免单一功能。"
+        },
+        {
+          "severity": "minor",
+          "location": "第7-8集技术解释",
+          "description": "技术术语稍密集，可能影响一般观众理解。",
+          "suggestion": "通过人物之口用更白话的方式解释限速器、安全回路等概念。"
+        }
+      ],
+      "revision_advice": [
+        "为每位人物增加在压力下的独特行为细节，强化个性差异。",
+        "在分集中穿插2-3句高张力对白，提升听觉冲击与节奏感。",
+        "将部分技术推理转化为更直观的动作或比喻，降低理解门槛。"
+      ],
+      "scoring_rationale": "任务完成度高，逻辑因果严密，主题具体且递进合理；人物核心动机成立但配角略扁平，对白表现力待加强；整体为良好初稿，小幅修改后可提升表现力。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 87,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 82,\n    \"twist_suspense\": 88,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 75,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"表面统计因关键词未识别误报缺失，剧本实际包含全部所需元素：电梯被困、人物冲突、合作脱险及十集压力递进。\"\n  },\n  \"strengths\": [\n    \"利用录音、年检标签等细节线索构建信任重建，转折铺垫充分且合理。\",\n    \"压力递进层次清晰，从氧气消耗到渗水、内鬼猜疑，节奏掌控得当。\",\n    \"人物动机明确且相互制约，保安角色弧光完整，体现以小见大的社会批判。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情整体\",\n      \"description\": \"对白多为叙述性提示，缺乏具体台词，场面可拍性稍弱。\",\n      \"suggestion\": \"在关键冲突处增补简短对白，强化人物交流的即时感。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"人物表与分集表现\",\n      \"description\": \"外卖员周平与中年妇女王秀娟工具性较强，深度不足。\",\n      \"suggestion\": \"为次要人物增加背景细节或主动推动情节的行动，避免单一功能。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第7-8集技术解释\",\n      \"description\": \"技术术语稍密集，可能影响一般观众理解。\",\n      \"suggestion\": \"通过人物之口用更白话的方式解释限速器、安全回路等概念。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为每位人物增加在压力下的独特行为细节，强化个性差异。\",\n    \"在分集中穿插2-3句高张力对白，提升听觉冲击与节奏感。\",\n    \"将部分技术推理转化为更直观的动作或比喻，降低理解门槛。\"\n  ],\n  \"scoring_rationale\": \"任务完成度高，逻辑因果严密，主题具体且递进合理；人物核心动机成立但配角略扁平，对白表现力待加强；整体为良好初稿，小幅修改后可提升表现力。\"\n}"
+  },
+  {
+    "case_id": "script_039_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v1",
+    "script_path": "runs/long10_v1_rejudge_relaxed_length/scripts/script_039_10ep_beta_0p5_sample_01.md",
+    "overall_score": 82.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2988,
+      "completion_tokens": 591,
+      "total_tokens": 3579
+    },
+    "judge": {
+      "overall_score": 82.0,
+      "dimension_scores": {
+        "task_following": 85.0,
+        "logic_causality": 80.0,
+        "theme_depth": 82.0,
+        "character_depth": 83.0,
+        "twist_suspense": 78.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 78.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "表面未命中元素实际通过细节和结尾实现，如单一场景、沉默、暗示和克制结尾均隐含在分集中。"
+      },
+      "strengths": [
+        "通过汤、筷子、纸条等物件细节，将沉默中的家庭张力层层递进，情感克制而有力。",
+        "人物动机清晰，母亲焦虑、父亲自尊、儿子逃离、女儿试探，关系转折自然。",
+        "结构完整，从僵局到打破再到无声和解，起承转合紧扣餐桌场景。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第7集转折",
+          "description": "父亲首次喝汤的动机铺垫稍弱，仅凭纸条内容触发略显突然。",
+          "suggestion": "在前几集增加父亲对汤的细微关注或犹豫动作，强化内心转变的积累。"
+        },
+        {
+          "severity": "minor",
+          "location": "第9集母亲坦白",
+          "description": "母亲直接说出焦虑，稍显直白，削弱了细节暗示的克制风格。",
+          "suggestion": "改为通过动作或物件间接表达，如反复擦拭汤碗或调整筷子，保持沉默张力。"
+        },
+        {
+          "severity": "minor",
+          "location": "第10集结尾",
+          "description": "洗碗场景虽克制，但路灯亮起的意象略常规，新鲜感不足。",
+          "suggestion": "用更独特的细节收尾，如桌上残留的汤渍或未收的纸条，增强余味。"
+        }
+      ],
+      "revision_advice": [
+        "强化父亲喝汤前的铺垫，增加他对汤的微小试探动作。",
+        "避免人物直接说出内心焦虑，用物件和动作延续暗示风格。",
+        "结尾意象可更个性化，避免落入常见象征套路。"
+      ],
+      "scoring_rationale": "剧本严格遵循单一场景和硬约束，通过细节推进关系转折，人物立体，结构完整。局部转折铺垫稍弱，个别表达略直白，但整体克制有力，属良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 82,\n  \"dimension_scores\": {\n    \"task_following\": 85,\n    \"logic_causality\": 80,\n    \"theme_depth\": 82,\n    \"character_depth\": 83,\n    \"twist_suspense\": 78,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 78\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"表面未命中元素实际通过细节和结尾实现，如单一场景、沉默、暗示和克制结尾均隐含在分集中。\"\n  },\n  \"strengths\": [\n    \"通过汤、筷子、纸条等物件细节，将沉默中的家庭张力层层递进，情感克制而有力。\",\n    \"人物动机清晰，母亲焦虑、父亲自尊、儿子逃离、女儿试探，关系转折自然。\",\n    \"结构完整，从僵局到打破再到无声和解，起承转合紧扣餐桌场景。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第7集转折\",\n      \"description\": \"父亲首次喝汤的动机铺垫稍弱，仅凭纸条内容触发略显突然。\",\n      \"suggestion\": \"在前几集增加父亲对汤的细微关注或犹豫动作，强化内心转变的积累。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第9集母亲坦白\",\n      \"description\": \"母亲直接说出焦虑，稍显直白，削弱了细节暗示的克制风格。\",\n      \"suggestion\": \"改为通过动作或物件间接表达，如反复擦拭汤碗或调整筷子，保持沉默张力。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第10集结尾\",\n      \"description\": \"洗碗场景虽克制，但路灯亮起的意象略常规，新鲜感不足。\",\n      \"suggestion\": \"用更独特的细节收尾，如桌上残留的汤渍或未收的纸条，增强余味。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"强化父亲喝汤前的铺垫，增加他对汤的微小试探动作。\",\n    \"避免人物直接说出内心焦虑，用物件和动作延续暗示风格。\",\n    \"结尾意象可更个性化，避免落入常见象征套路。\"\n  ],\n  \"scoring_rationale\": \"剧本严格遵循单一场景和硬约束，通过细节推进关系转折，人物立体，结构完整。局部转折铺垫稍弱，个别表达略直白，但整体克制有力，属良好初稿。\"\n}"
+  },
+  {
+    "case_id": "script_040_10ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long10_v1",
+    "script_path": "runs/long10_v1_rejudge_relaxed_length/scripts/script_040_10ep_beta_0p5_sample_01.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 3331,
+      "completion_tokens": 1540,
+      "total_tokens": 4871
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 85.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 85.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，必备元素通过剧情自然体现。"
+      },
+      "strengths": [
+        "误会设计层层递进，从日程到财务，逻辑连贯。",
+        "结尾反思自然，将效率与温度平衡具象化为规则更新。",
+        "人物互动生动，喜剧反差通过尴尬场景有效呈现。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第5集重复出差",
+          "description": "昆明至深圳飞行1.5小时不准确，实际约2小时，影响可信度。",
+          "suggestion": "调整飞行时间或改为更近的城市。"
+        },
+        {
+          "severity": "minor",
+          "location": "第8集取消信用卡",
+          "description": "阿知冻结信用卡的理由是消费增长20.3%，但出差刷卡被冻结的因果稍显跳跃。",
+          "suggestion": "增加阿知误判盗刷风险的铺垫，如异常地点消费。"
+        }
+      ],
+      "revision_advice": [
+        "可深化陈稻的内心挣扎，增加其主动调整的细节。",
+        "部分误会解决方式雷同，可增加不同角色的反应变化。",
+        "配角如小张、小林可赋予更多个性，避免工具化。"
+      ],
+      "scoring_rationale": "剧本完整遵循任务，结构清晰，误会设计有因果，主题反思自然。人物稍显扁平，个别细节可信度不足，整体为良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 90,\n    \"theme_depth\": 85,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 85,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，必备元素通过剧情自然体现。\"\n  },\n  \"strengths\": [\n    \"误会设计层层递进，从日程到财务，逻辑连贯。\",\n    \"结尾反思自然，将效率与温度平衡具象化为规则更新。\",\n    \"人物互动生动，喜剧反差通过尴尬场景有效呈现。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第5集重复出差\",\n      \"description\": \"昆明至深圳飞行1.5小时不准确，实际约2小时，影响可信度。\",\n      \"suggestion\": \"调整飞行时间或改为更近的城市。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第8集取消信用卡\",\n      \"description\": \"阿知冻结信用卡的理由是消费增长20.3%，但出差刷卡被冻结的因果稍显跳跃。\",\n      \"suggestion\": \"增加阿知误判盗刷风险的铺垫，如异常地点消费。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"可深化陈稻的内心挣扎，增加其主动调整的细节。\",\n    \"部分误会解决方式雷同，可增加不同角色的反应变化。\",\n    \"配角如小张、小林可赋予更多个性，避免工具化。\"\n  ],\n  \"scoring_rationale\": \"剧本完整遵循任务，结构清晰，误会设计有因果，主题反思自然。人物稍显扁平，个别细节可信度不足，整体为良好初稿。\"\n}"
+  }
+]

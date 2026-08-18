@@ -1,0 +1,67 @@
+[
+  {
+    "case_id": "script_028b_30ep_blizzard_city",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v5_offstage_anchor_timeline",
+    "script_path": "runs/long30_v5_script028b_blizzard_anchor_timeline/scripts/script_028b_30ep_blizzard_city_beta_0p5_sample_01.md",
+    "overall_score": 50.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 36091,
+      "completion_tokens": 2023,
+      "total_tokens": 38114
+    },
+    "judge": {
+      "overall_score": 50.0,
+      "dimension_scores": {
+        "task_following": 20.0,
+        "logic_causality": 60.0,
+        "theme_depth": 75.0,
+        "character_depth": 65.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 30.0,
+        "dialogue_scene": 60.0,
+        "originality": 70.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "表面未命中基础设施失效，但剧本实际包含相关描写。"
+      },
+      "strengths": [
+        "人物设定详细，动机、隐瞒、转变轨迹完整，群像关系复杂。",
+        "主题贯穿始终，暴雪压力与道德困境层层递进，生死代价明确。",
+        "部分场景对白与动作描写具体，画面感强，适合短剧拍摄。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "分集剧情第7、8、13、14集",
+          "description": "第7、8集仅标题无内容，第13、14集内容极简或空白，严重违背完整写完30集的要求。",
+          "suggestion": "必须补全所有缺失集数，确保每集有完整情节、冲突与后果。"
+        },
+        {
+          "severity": "major",
+          "location": "整体逻辑连贯性",
+          "description": "因关键集缺失，部分人物转变和事件因果断裂，如孙姐叛变后情节不连贯。",
+          "suggestion": "补写缺失集后重新梳理情节衔接，保证信息增量与人物弧线完整。"
+        },
+        {
+          "severity": "minor",
+          "location": "部分集内容密度",
+          "description": "少数集（如第6、12、16等）结尾疑似截断，节奏仓促。",
+          "suggestion": "统一每集信息密度，避免突兀收尾，确保单集完整性。"
+        }
+      ],
+      "revision_advice": [
+        "立即补全第7、8、13、14集完整剧情，并检查其他疑似截断集。",
+        "强化缺失集之后的情节衔接，确保因果链不断裂。",
+        "统一单集长度与信息增量，避免过度依赖大纲弥补内容缺失。"
+      ],
+      "scoring_rationale": "任务遵循严重不足，多集空白导致结构残缺，但人物设定与主题深度较好，逻辑虽有断点但主线清晰。加权后整体不及格。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 50,\n  \"dimension_scores\": {\n    \"task_following\": 20,\n    \"logic_causality\": 60,\n    \"theme_depth\": 75,\n    \"character_depth\": 65,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 30,\n    \"dialogue_scene\": 60,\n    \"originality\": 70\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"表面未命中基础设施失效，但剧本实际包含相关描写。\"\n  },\n  \"strengths\": [\n    \"人物设定详细，动机、隐瞒、转变轨迹完整，群像关系复杂。\",\n    \"主题贯穿始终，暴雪压力与道德困境层层递进，生死代价明确。\",\n    \"部分场景对白与动作描写具体，画面感强，适合短剧拍摄。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"分集剧情第7、8、13、14集\",\n      \"description\": \"第7、8集仅标题无内容，第13、14集内容极简或空白，严重违背完整写完30集的要求。\",\n      \"suggestion\": \"必须补全所有缺失集数，确保每集有完整情节、冲突与后果。\"\n    },\n    {\n      \"severity\": \"major\",\n      \"location\": \"整体逻辑连贯性\",\n      \"description\": \"因关键集缺失，部分人物转变和事件因果断裂，如孙姐叛变后情节不连贯。\",\n      \"suggestion\": \"补写缺失集后重新梳理情节衔接，保证信息增量与人物弧线完整。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"部分集内容密度\",\n      \"description\": \"少数集（如第6、12、16等）结尾疑似截断，节奏仓促。\",\n      \"suggestion\": \"统一每集信息密度，避免突兀收尾，确保单集完整性。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"立即补全第7、8、13、14集完整剧情，并检查其他疑似截断集。\",\n    \"强化缺失集之后的情节衔接，确保因果链不断裂。\",\n    \"统一单集长度与信息增量，避免过度依赖大纲弥补内容缺失。\"\n  ],\n  \"scoring_rationale\": \"任务遵循严重不足，多集空白导致结构残缺，但人物设定与主题深度较好，逻辑虽有断点但主线清晰。加权后整体不及格。\"\n}"
+  }
+]

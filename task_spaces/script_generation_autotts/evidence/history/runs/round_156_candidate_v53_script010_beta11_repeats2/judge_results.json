@@ -1,0 +1,120 @@
+[
+  {
+    "case_id": "script_010",
+    "beta": 1.1,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v53",
+    "script_path": "runs/round_156_candidate_v53_script010_beta11_repeats2/scripts/script_010_beta_1p1_sample_01.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1816,
+      "completion_tokens": 1925,
+      "total_tokens": 3741
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 85.0,
+        "theme_depth": 88.0,
+        "character_depth": 90.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 90.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "人物表列出2人，剧情出现病患儿子，仍符合2-3人约束。"
+      },
+      "strengths": [
+        "主题聚焦内疚与救赎，心理压力层层递进，情感真实。",
+        "镜子意象贯穿全篇，象征人格分裂与自我对峙，视觉冲击强。",
+        "悬疑节奏紧凑，从警告到反转逐步升级，保持心理张力。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情·夜三·真相段落",
+          "description": "病患儿子突然出示遗嘱并原谅，事前缺乏铺垫，使反转略显生硬。",
+          "suggestion": "在前置剧情增加儿子跟踪或暗示其持有遗物，增强发现遗嘱的逻辑性。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情·夜二至夜三过渡",
+          "description": "镜中警告从‘杀死别人’转为‘杀死自己’，虽用保护人格解释，但转折稍显突兀。",
+          "suggestion": "在夜二加入镜中人矛盾言语或表情细节，提前暗示自我毁灭倾向。"
+        }
+      ],
+      "revision_advice": [
+        "为病患儿子增加一场跟踪或窥探戏份，铺垫其动机和救赎意图。",
+        "在夜二镜中警告后，添加林深回忆母亲手术时镜中自己流泪的片段，强化镜像关联。",
+        "调整结尾‘学会不完美活着’的独白，使其更贴合医生职业语境，避免说教感。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，主题深刻且人物动机清晰。悬疑设置与反转基本合理，但铺垫略有不足，局部转折可更平滑。整体为高质量心理悬疑初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 85,\n    \"theme_depth\": 88,\n    \"character_depth\": 90,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 95,\n    \"dialogue_scene\": 90,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"人物表列出2人，剧情出现病患儿子，仍符合2-3人约束。\"\n  },\n  \"strengths\": [\n    \"主题聚焦内疚与救赎，心理压力层层递进，情感真实。\",\n    \"镜子意象贯穿全篇，象征人格分裂与自我对峙，视觉冲击强。\",\n    \"悬疑节奏紧凑，从警告到反转逐步升级，保持心理张力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情·夜三·真相段落\",\n      \"description\": \"病患儿子突然出示遗嘱并原谅，事前缺乏铺垫，使反转略显生硬。\",\n      \"suggestion\": \"在前置剧情增加儿子跟踪或暗示其持有遗物，增强发现遗嘱的逻辑性。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情·夜二至夜三过渡\",\n      \"description\": \"镜中警告从‘杀死别人’转为‘杀死自己’，虽用保护人格解释，但转折稍显突兀。\",\n      \"suggestion\": \"在夜二加入镜中人矛盾言语或表情细节，提前暗示自我毁灭倾向。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"为病患儿子增加一场跟踪或窥探戏份，铺垫其动机和救赎意图。\",\n    \"在夜二镜中警告后，添加林深回忆母亲手术时镜中自己流泪的片段，强化镜像关联。\",\n    \"调整结尾‘学会不完美活着’的独白，使其更贴合医生职业语境，避免说教感。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，主题深刻且人物动机清晰。悬疑设置与反转基本合理，但铺垫略有不足，局部转折可更平滑。整体为高质量心理悬疑初稿。\"\n}"
+  },
+  {
+    "case_id": "script_010",
+    "beta": 1.1,
+    "sample_index": 2,
+    "workflow_name": "candidate_reflective_blueprint_v53",
+    "script_path": "runs/round_156_candidate_v53_script010_beta11_repeats2/scripts/script_010_beta_1p1_sample_02.md",
+    "overall_score": 86.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1270,
+      "completion_tokens": 2405,
+      "total_tokens": 3675
+    },
+    "judge": {
+      "overall_score": 86.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 88.0,
+        "character_depth": 82.0,
+        "twist_suspense": 90.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "含标题、主题、人物表、大纲、分集剧情；镜子、悬疑、心理压力、真假反转均完整呈现，字数约1100字。"
+      },
+      "strengths": [
+        "设定将时间悖论与心理创伤结合，内疚投射为镜像警告，悬念层层递进。",
+        "反转有力：日记揭示警告全是未竟事件的扭曲选择，完成从超自然到心魔的过渡。",
+        "人物关系推动悬疑，苏晴从观察者变为新警告的载体，拓展了叙事张力。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "分集剧情第四段镜中人冷笑说教",
+          "description": "直接解释“你干预的是幻想中的过去”削弱悬疑，使主题揭示过于直白，破坏心理恐怖氛围。",
+          "suggestion": "改为镜中人重现溺水画面或无声动作，让林浩自己领悟，保留暧昧与解读空间。"
+        },
+        {
+          "severity": "minor",
+          "location": "最后一段苏晴看到新警告",
+          "description": "苏晴突然看到镜像说“明天”，缺乏前兆，可能让反转显得突兀，她之前未受镜中人影响。",
+          "suggestion": "可在前面加入苏晴照镜子时一闪而过的异常，或暗示她内心的隐秘愧疚，使结局更具铺垫。"
+        }
+      ],
+      "revision_advice": [
+        "弱化解释性对白，用视觉化方式呈现核心反转，保持悬疑的余味。",
+        "为苏晴增加对照镜子的细微反应，让后续她看到警告更有依据，增强逻辑闭环。",
+        "可考虑将分集剧情拆分为独立的因果段落，凸显每场警告的干预后果，强化结构节奏。"
+      ],
+      "scoring_rationale": "任务完成度极高，元素齐全，心理悬念步步紧逼，反转巧妙连接内疚主题。人物动机清晰，但核心揭露过于直白，影响含蓄感。苏晴的结局有冲击力但铺垫稍弱，整体为扎实的心理悬疑短本。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 86,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 88,\n    \"character_depth\": 82,\n    \"twist_suspense\": 90,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"含标题、主题、人物表、大纲、分集剧情；镜子、悬疑、心理压力、真假反转均完整呈现，字数约1100字。\"\n  },\n  \"strengths\": [\n    \"设定将时间悖论与心理创伤结合，内疚投射为镜像警告，悬念层层递进。\",\n    \"反转有力：日记揭示警告全是未竟事件的扭曲选择，完成从超自然到心魔的过渡。\",\n    \"人物关系推动悬疑，苏晴从观察者变为新警告的载体，拓展了叙事张力。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"分集剧情第四段镜中人冷笑说教\",\n      \"description\": \"直接解释“你干预的是幻想中的过去”削弱悬疑，使主题揭示过于直白，破坏心理恐怖氛围。\",\n      \"suggestion\": \"改为镜中人重现溺水画面或无声动作，让林浩自己领悟，保留暧昧与解读空间。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"最后一段苏晴看到新警告\",\n      \"description\": \"苏晴突然看到镜像说“明天”，缺乏前兆，可能让反转显得突兀，她之前未受镜中人影响。\",\n      \"suggestion\": \"可在前面加入苏晴照镜子时一闪而过的异常，或暗示她内心的隐秘愧疚，使结局更具铺垫。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"弱化解释性对白，用视觉化方式呈现核心反转，保持悬疑的余味。\",\n    \"为苏晴增加对照镜子的细微反应，让后续她看到警告更有依据，增强逻辑闭环。\",\n    \"可考虑将分集剧情拆分为独立的因果段落，凸显每场警告的干预后果，强化结构节奏。\"\n  ],\n  \"scoring_rationale\": \"任务完成度极高，元素齐全，心理悬念步步紧逼，反转巧妙连接内疚主题。人物动机清晰，但核心揭露过于直白，影响含蓄感。苏晴的结局有冲击力但铺垫稍弱，整体为扎实的心理悬疑短本。\"\n}"
+  }
+]

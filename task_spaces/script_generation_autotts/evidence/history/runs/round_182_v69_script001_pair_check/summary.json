@@ -1,0 +1,43 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v69",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_182_v69_script001_pair_check/candidate_reflective_blueprint_v69_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 86.0,
+  "mean_quality_valid_judges": 86.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 2614,
+  "judge_tokens": 4625,
+  "direct_baseline_tokens": 2614,
+  "penalty_weight": 2.0,
+  "utility": 86.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 86.0,
+      "mean_quality_valid_judges": 86.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 2614,
+      "judge_tokens": 4625,
+      "utility": 86.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 86.0,
+    "production_tokens": 2614,
+    "script_preview": "标题：午夜订单\n\n具体主题：一个便利店夜班店员被每日午夜的神秘订单困扰，在追查中误解常客，最终发现订单背后是一段已故妻子的温暖遗愿，改变了他对孤独与关怀的认知。\n\n人物表：\n- 陈杰：28岁，便利店夜班店员，性格谨慎但易冲动，因午夜订单长期影响工作而焦虑，想揪出捣乱者。\n- 刘叔：65岁，常客，每晚零点来买打折面包，寡言且行踪固定，被陈杰视为嫌疑人。\n- 小敏：24岁，白班店员，陈杰女友，性格温和，常来送夜宵，无意中提供关键线索。\n\n故事大纲：陈杰发现连续一周每晚午夜都会生成一笔匿名订单，商品为热饮和饭团，但无人领取。他怀疑零点准时出现的刘叔故意下单恶作剧，通过监控和跟踪锁定刘叔住址。在刘叔家门口，他撞见订单外卖送到，才知订单是刘叔已故妻子生前设置的定时关怀服务，刘叔毫不知情。陈杰取消订单，并帮刘叔注册新账号，让孤独老人重新感受到连接。\n\n分集剧情：\n第一段：午夜十二点整，便利店自动收银机响起订单提示音。陈杰抬头看钟，叹气——连续第七天了。订单打印出来：热美式一杯、金枪鱼饭团一个，备注“别太晚”。他扫视空荡荡的店内，只有刘叔在货架旁挑面包。陈杰怀疑刘叔，因为每次订单都在刘叔进店前一分钟"
+  },
+  "issue_histogram": {
+    "minor": 3
+  }
+}

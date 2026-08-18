@@ -1,0 +1,179 @@
+[
+  {
+    "case_id": "script_021",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v75",
+    "script_path": "runs/search_restart_real_baseline_v75_rejudge8000/scripts/script_021_beta_0p5_sample_01.md",
+    "overall_score": 81.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1754,
+      "completion_tokens": 2617,
+      "total_tokens": 4371
+    },
+    "judge": {
+      "overall_score": 81.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 80.0,
+        "character_depth": 70.0,
+        "twist_suspense": 75.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 80.0,
+        "originality": 80.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，元素齐全，格式正确。"
+      },
+      "strengths": [
+        "雨天照相馆的设定富有诗意，与平行时空结合自然，温柔反转有情感力量。",
+        "场景画面感强，雨夜、灯光、消失的照相馆等细节营造出都市奇幻氛围。",
+        "主题聚焦珍惜当下，情感层次清晰，从羡慕到醒悟的转变基本合理。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情后半段",
+          "description": "林夕从大闹到独自返回照相馆的转变略显仓促，缺乏内心挣扎的过渡。",
+          "suggestion": "可增加一段她雨中独行的心理描写，或通过环境暗示，让醒悟更自然。"
+        }
+      ],
+      "revision_advice": [
+        "丰富林夕沉迷平行时空的细节，如多次拍摄的差异，增强对比与情感投入。",
+        "加强阿杰的动机与担忧，使两人的冲突更具张力，避免单薄对峙。",
+        "在最后一次拍照前，可铺垫照相馆的衰退迹象，使反转铺垫更充分。"
+      ],
+      "scoring_rationale": "任务遵循度高，结构完整，主题明确。人物转变稍显急促，冲突深度可加强，反转有温情但悬念设置较常规。整体为良好初稿，需局部打磨人物与节奏。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 81,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 80,\n    \"character_depth\": 70,\n    \"twist_suspense\": 75,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 80,\n    \"originality\": 80\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，元素齐全，格式正确。\"\n  },\n  \"strengths\": [\n    \"雨天照相馆的设定富有诗意，与平行时空结合自然，温柔反转有情感力量。\",\n    \"场景画面感强，雨夜、灯光、消失的照相馆等细节营造出都市奇幻氛围。\",\n    \"主题聚焦珍惜当下，情感层次清晰，从羡慕到醒悟的转变基本合理。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情后半段\",\n      \"description\": \"林夕从大闹到独自返回照相馆的转变略显仓促，缺乏内心挣扎的过渡。\",\n      \"suggestion\": \"可增加一段她雨中独行的心理描写，或通过环境暗示，让醒悟更自然。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"丰富林夕沉迷平行时空的细节，如多次拍摄的差异，增强对比与情感投入。\",\n    \"加强阿杰的动机与担忧，使两人的冲突更具张力，避免单薄对峙。\",\n    \"在最后一次拍照前，可铺垫照相馆的衰退迹象，使反转铺垫更充分。\"\n  ],\n  \"scoring_rationale\": \"任务遵循度高，结构完整，主题明确。人物转变稍显急促，冲突深度可加强，反转有温情但悬念设置较常规。整体为良好初稿，需局部打磨人物与节奏。\"\n}"
+  },
+  {
+    "case_id": "script_028",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v75",
+    "script_path": "runs/search_restart_real_baseline_v75_rejudge8000/scripts/script_028_beta_0p5_sample_01.md",
+    "overall_score": 75.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 1455,
+      "completion_tokens": 1536,
+      "total_tokens": 2991
+    },
+    "judge": {
+      "overall_score": 75.0,
+      "dimension_scores": {
+        "task_following": 90.0,
+        "logic_causality": 80.0,
+        "theme_depth": 70.0,
+        "character_depth": 70.0,
+        "twist_suspense": 65.0,
+        "structure_completeness": 85.0,
+        "dialogue_scene": 80.0,
+        "originality": 65.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "字数约1060，角色4人，所有必需元素齐全，格式完整。"
+      },
+      "strengths": [
+        "四种身份背景制造有效对立，冲突密度高。",
+        "从混乱到协作的转折完成度好，自救步骤清晰。",
+        "结尾互相道歉与搀扶走向出口，情绪闭环自然。"
+      ],
+      "issues": [
+        {
+          "severity": "major",
+          "location": "第三段陈岚对白",
+          "description": "人物表设定为幽闭恐惧症，对白却称恐高，前后矛盾，削弱角色可信度。",
+          "suggestion": "改为因幽闭发作手抖腿软无法攀爬，保持恐惧类型一致。"
+        },
+        {
+          "severity": "minor",
+          "location": "第四段数据线使用",
+          "description": "多条数据线连接作为承重绳强度不足，拉升孕妇时略显失真。",
+          "suggestion": "增加老周用衣物或皮带加固，或改为先拉较轻者。"
+        },
+        {
+          "severity": "minor",
+          "location": "第五段脱险后",
+          "description": "林芳前期腹痛描述较重，脱险后仅摸肚子笑，缺乏医学危险解除的交代。",
+          "suggestion": "加入简单对话暗示疼痛缓解或确认胎儿无碍。"
+        }
+      ],
+      "revision_advice": [
+        "修正陈岚恐惧症设定，统一为幽闭恐惧。",
+        "细化孕妇危机爆发与解除过程，增强紧张感。",
+        "可加入二次危机（如电梯下坠）增加转折力度。"
+      ],
+      "scoring_rationale": "完全遵循任务格式与约束，人物冲突设置有效。但陈岚恐惧设定前后矛盾为硬伤，拉低人物与逻辑项；主题停留在表层合作，转折平淡，缺乏深刻挖掘。整体完成度高，细节仍可打磨。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 75,\n  \"dimension_scores\": {\n    \"task_following\": 90,\n    \"logic_causality\": 80,\n    \"theme_depth\": 70,\n    \"character_depth\": 70,\n    \"twist_suspense\": 65,\n    \"structure_completeness\": 85,\n    \"dialogue_scene\": 80,\n    \"originality\": 65\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"字数约1060，角色4人，所有必需元素齐全，格式完整。\"\n  },\n  \"strengths\": [\n    \"四种身份背景制造有效对立，冲突密度高。\",\n    \"从混乱到协作的转折完成度好，自救步骤清晰。\",\n    \"结尾互相道歉与搀扶走向出口，情绪闭环自然。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"major\",\n      \"location\": \"第三段陈岚对白\",\n      \"description\": \"人物表设定为幽闭恐惧症，对白却称恐高，前后矛盾，削弱角色可信度。\",\n      \"suggestion\": \"改为因幽闭发作手抖腿软无法攀爬，保持恐惧类型一致。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第四段数据线使用\",\n      \"description\": \"多条数据线连接作为承重绳强度不足，拉升孕妇时略显失真。\",\n      \"suggestion\": \"增加老周用衣物或皮带加固，或改为先拉较轻者。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"第五段脱险后\",\n      \"description\": \"林芳前期腹痛描述较重，脱险后仅摸肚子笑，缺乏医学危险解除的交代。\",\n      \"suggestion\": \"加入简单对话暗示疼痛缓解或确认胎儿无碍。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"修正陈岚恐惧症设定，统一为幽闭恐惧。\",\n    \"细化孕妇危机爆发与解除过程，增强紧张感。\",\n    \"可加入二次危机（如电梯下坠）增加转折力度。\"\n  ],\n  \"scoring_rationale\": \"完全遵循任务格式与约束，人物冲突设置有效。但陈岚恐惧设定前后矛盾为硬伤，拉低人物与逻辑项；主题停留在表层合作，转折平淡，缺乏深刻挖掘。整体完成度高，细节仍可打磨。\"\n}"
+  },
+  {
+    "case_id": "script_037",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "candidate_reflective_blueprint_v75",
+    "script_path": "runs/search_restart_real_baseline_v75_rejudge8000/scripts/script_037_beta_0p5_sample_01.md",
+    "overall_score": 85.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 2012,
+      "completion_tokens": 3854,
+      "total_tokens": 5866
+    },
+    "judge": {
+      "overall_score": 85.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 85.0,
+        "theme_depth": 75.0,
+        "character_depth": 80.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 90.0,
+        "dialogue_scene": 85.0,
+        "originality": 75.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "所有硬约束均满足，格式完整，长度在要求范围内。"
+      },
+      "strengths": [
+        "紧张节奏拿捏到位，十分钟倒计时贯穿始终。",
+        "反转有铺垫，维修报告和热成像图使结局合理。",
+        "人物冲突鲜明，对峙场景动作与对白张力足。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "分集剧情三",
+          "description": "手枪出现略显突兀，缺乏太空站安保的铺垫。",
+          "suggestion": "可在人物表或前段简述站内配备应急武器。"
+        },
+        {
+          "severity": "minor",
+          "location": "分集剧情四",
+          "description": "站长态度转变稍快，内心挣扎刻画不足。",
+          "suggestion": "增加她查看报告时的犹豫和自责细节。"
+        }
+      ],
+      "revision_advice": [
+        "增加站长授权用枪的简短背景说明，使手枪出场更自然。",
+        "在关键转折点加入更细腻的表情或内心独白，强化人物转变的信服力。",
+        "结局可稍作延伸，暗示信任修复的具体第一步，避免戛然而止。"
+      ],
+      "scoring_rationale": "任务回应完整，逻辑清晰，情节紧凑，反转有铺垫；但人物动机层次稍浅，个别细节合理性可优化，整体属良好初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 85,\n  \"dimension_scores\": {\n    \"task_following\": 95,\n    \"logic_causality\": 85,\n    \"theme_depth\": 75,\n    \"character_depth\": 80,\n    \"twist_suspense\": 85,\n    \"structure_completeness\": 90,\n    \"dialogue_scene\": 85,\n    \"originality\": 75\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"所有硬约束均满足，格式完整，长度在要求范围内。\"\n  },\n  \"strengths\": [\n    \"紧张节奏拿捏到位，十分钟倒计时贯穿始终。\",\n    \"反转有铺垫，维修报告和热成像图使结局合理。\",\n    \"人物冲突鲜明，对峙场景动作与对白张力足。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情三\",\n      \"description\": \"手枪出现略显突兀，缺乏太空站安保的铺垫。\",\n      \"suggestion\": \"可在人物表或前段简述站内配备应急武器。\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"location\": \"分集剧情四\",\n      \"description\": \"站长态度转变稍快，内心挣扎刻画不足。\",\n      \"suggestion\": \"增加她查看报告时的犹豫和自责细节。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"增加站长授权用枪的简短背景说明，使手枪出场更自然。\",\n    \"在关键转折点加入更细腻的表情或内心独白，强化人物转变的信服力。\",\n    \"结局可稍作延伸，暗示信任修复的具体第一步，避免戛然而止。\"\n  ],\n  \"scoring_rationale\": \"任务回应完整，逻辑清晰，情节紧凑，反转有铺垫；但人物动机层次稍浅，个别细节合理性可优化，整体属良好初稿。\"\n}"
+  }
+]

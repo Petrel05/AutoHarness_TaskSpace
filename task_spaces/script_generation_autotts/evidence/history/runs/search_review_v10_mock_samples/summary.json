@@ -1,0 +1,58 @@
+{
+  "workflow_name": "search_review_v10",
+  "workflow_path": "workflows/search_review_candidate.py",
+  "workflow_snapshot": "runs/search_review_v10_mock_samples/search_review_v10_snapshot.py",
+  "stage": "full",
+  "betas": [
+    0.5
+  ],
+  "case_count": 5,
+  "repeats": 1,
+  "record_count": 5,
+  "production_tokens": 22555,
+  "by_case_beta": {
+    "script_021|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 4506,
+      "mean_production_tokens": 4506.0,
+      "min_production_tokens": 4506,
+      "max_production_tokens": 4506
+    },
+    "script_028|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 4459,
+      "mean_production_tokens": 4459.0,
+      "min_production_tokens": 4459,
+      "max_production_tokens": 4459
+    },
+    "script_037|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 4496,
+      "mean_production_tokens": 4496.0,
+      "min_production_tokens": 4496,
+      "max_production_tokens": 4496
+    },
+    "script_039|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 4528,
+      "mean_production_tokens": 4528.0,
+      "min_production_tokens": 4528,
+      "max_production_tokens": 4528
+    },
+    "script_040|beta=0.5": {
+      "record_count": 1,
+      "success_count": 1,
+      "production_tokens": 4566,
+      "mean_production_tokens": 4566.0,
+      "min_production_tokens": 4566,
+      "max_production_tokens": 4566
+    }
+  },
+  "records_path": "runs/search_review_v10_mock_samples/records.jsonl",
+  "artifacts_path": "runs/search_review_v10_mock_samples/artifacts",
+  "note": "Generator-only sample; no judge score is produced."
+}

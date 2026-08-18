@@ -1,0 +1,45 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v48",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_136_candidate_v48_targeted_subset/candidate_reflective_blueprint_v48_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 7,
+  "repeats": 1,
+  "record_count": 7,
+  "mean_quality": 69.57142857142857,
+  "mean_quality_valid_judges": 81.16666666666667,
+  "valid_judge_count": 6,
+  "invalid_judge_count": 1,
+  "production_tokens": 23986,
+  "judge_tokens": 21623,
+  "direct_baseline_tokens": 23986,
+  "penalty_weight": 2.0,
+  "utility": 69.57142857142857,
+  "by_beta": {
+    "0.5": {
+      "case_count": 7,
+      "mean_quality": 69.57142857142857,
+      "mean_quality_valid_judges": 81.16666666666667,
+      "valid_judge_count": 6,
+      "invalid_judge_count": 1,
+      "production_tokens": 23986,
+      "judge_tokens": 21623,
+      "utility": 69.57142857142857
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 83.0,
+    "production_tokens": 2359,
+    "script_preview": "标题：午夜订单\n\n具体主题：一个在便利店打工的男孩，因为一笔笔午夜订单，逐渐发现了店长隐藏的秘密，也正视了自己内心深处的道德困境。\n\n人物表：\n陈姐：35岁，便利店店长，表面温和实则精明，因经营亏损而铤而走险。\n李阳：19岁，兼职大学生，缺钱但正直，对午夜订单产生怀疑。\n王小虎：22岁，便利店常客，游手好闲的小混混，无意中发现秘密后威胁店长。\n神秘顾客：名字未知，每晚通过特定App下单，从不露面，是整件事的导火索。\n\n故事大纲：李阳在便利店值夜班，每天午夜都会收到一笔无人取货的奇怪订单。他开始追查，发现库存数据和监控对不上，怀疑是店长陈姐监守自盗。但同时，小混混王小虎也盯上了便利店，威胁陈姐要钱。李阳深入调查，却发现订单背后的真相与陈姐的苦衷有关，而真正的解释来自一个被忽略的细节——收款码被替换了。\n\n分集剧情：\n第一场：午夜，便利店。李阳正在上夜班，手机突然叮的一声，一条新的外卖订单跳出来：三瓶矿泉水。他迅速备好货，却迟迟没有骑手来取。十五分钟后，订单自动取消。陈姐从监控室走出来，说：“又是那个怪人，别管了。”李阳翻开系统记录，发现这已经是连续第七天午夜出现同样的订单。他偷偷查看了库"
+  },
+  "issue_histogram": {
+    "minor": 15,
+    "critical": 1,
+    "major": 3
+  }
+}

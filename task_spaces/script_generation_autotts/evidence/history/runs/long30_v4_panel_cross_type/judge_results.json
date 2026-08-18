@@ -1,0 +1,120 @@
+[
+  {
+    "case_id": "script_028_30ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v4_resilient_obligation_ledger",
+    "script_path": "runs/long30_v4_panel_cross_type/scripts/script_028_30ep_beta_0p5_sample_01.md",
+    "overall_score": 88.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 39211,
+      "completion_tokens": 1548,
+      "total_tokens": 40759
+    },
+    "judge": {
+      "overall_score": 88.0,
+      "dimension_scores": {
+        "task_following": 95.0,
+        "logic_causality": 90.0,
+        "theme_depth": 88.0,
+        "character_depth": 92.0,
+        "twist_suspense": 85.0,
+        "structure_completeness": 95.0,
+        "dialogue_scene": 86.0,
+        "originality": 84.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "30集完整，所有必备元素齐全，结构层次清晰。"
+      },
+      "strengths": [
+        "人物塑造立体，秘密与创伤层层递进，转变弧线可信密集。",
+        "每集压力递进明确，物理与心理冲突交织推进，节奏紧凑。",
+        "场景高度集中，对白与动作细节丰富，可拍性强。"
+      ],
+      "issues": [
+        {
+          "severity": "minor",
+          "location": "第6、17、22、24集等",
+          "description": "部分集数结尾存在截断感，情节在信息释放处突然中断。",
+          "suggestion": "每集结尾强化一个悬念钩子，使断点更具吸引力与完整性。"
+        },
+        {
+          "severity": "minor",
+          "location": "第15-16集间",
+          "description": "高瑞藏匿暴露到公开的过渡稍显急促，心理挣扎可稍加铺垫。",
+          "suggestion": "增加1-2个细节展现其坦白前内心犹豫，使转折更平滑。"
+        },
+        {
+          "severity": "minor",
+          "location": "第29-30集",
+          "description": "结局色彩偏亮，几乎无人牺牲，与前期高压略有反差。",
+          "suggestion": "保留希望感的同时，可增加一个轻微代价（如后遗症），加深真实感。"
+        }
+      ],
+      "revision_advice": [
+        "强化每集结尾悬念设计，避免情节断崖式中止。",
+        "在关键心理转折点增加细节描摹，让转变更有层次。",
+        "结局可微调，维持希望感的同时保留一丝沉重，使主题更持久。"
+      ],
+      "scoring_rationale": "剧本严格遵循30集灾难求生体裁，任务遵循度极高；逻辑因果严密，人物动机与冲突层层推进；主题深刻且具现实映射；人物立体饱满；结构完整；场面可拍性强。存在少数截断和过渡处可优化，整体为高质量初稿。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 88,\n  \"dimension_scores\": {\"task_following\": 95, \"logic_causality\": 90, \"theme_depth\": 88, \"character_depth\": 92, \"twist_suspense\": 85, \"structure_completeness\": 95, \"dialogue_scene\": 86, \"originality\": 84},\n  \"constraint_check\": {\"format_complete\": true, \"length_ok\": true, \"required_elements_ok\": true, \"notes\": \"30集完整，所有必备元素齐全，结构层次清晰。\"},\n  \"strengths\": [\"人物塑造立体，秘密与创伤层层递进，转变弧线可信密集。\", \"每集压力递进明确，物理与心理冲突交织推进，节奏紧凑。\", \"场景高度集中，对白与动作细节丰富，可拍性强。\"],\n  \"issues\": [{\"severity\": \"minor\", \"location\": \"第6、17、22、24集等\", \"description\": \"部分集数结尾存在截断感，情节在信息释放处突然中断。\", \"suggestion\": \"每集结尾强化一个悬念钩子，使断点更具吸引力与完整性。\"}, {\"severity\": \"minor\", \"location\": \"第15-16集间\", \"description\": \"高瑞藏匿暴露到公开的过渡稍显急促，心理挣扎可稍加铺垫。\", \"suggestion\": \"增加1-2个细节展现其坦白前内心犹豫，使转折更平滑。\"}, {\"severity\": \"minor\", \"location\": \"第29-30集\", \"description\": \"结局色彩偏亮，几乎无人牺牲，与前期高压略有反差。\", \"suggestion\": \"保留希望感的同时，可增加一个轻微代价（如后遗症），加深真实感。\"}],\n  \"revision_advice\": [\"强化每集结尾悬念设计，避免情节断崖式中止。\", \"在关键心理转折点增加细节描摹，让转变更有层次。\", \"结局可微调，维持希望感的同时保留一丝沉重，使主题更持久。\"],\n  \"scoring_rationale\": \"剧本严格遵循30集灾难求生体裁，任务遵循度极高；逻辑因果严密，人物动机与冲突层层推进；主题深刻且具现实映射；人物立体饱满；结构完整；场面可拍性强。存在少数截断和过渡处可优化，整体为高质量初稿。\"\n}"
+  },
+  {
+    "case_id": "script_039_30ep",
+    "beta": 0.5,
+    "sample_index": 1,
+    "workflow_name": "long30_v4_resilient_obligation_ledger",
+    "script_path": "runs/long30_v4_panel_cross_type/scripts/script_039_30ep_beta_0p5_sample_01.md",
+    "overall_score": 55.0,
+    "judge_valid_json": true,
+    "judge_usage": {
+      "prompt_tokens": 32252,
+      "completion_tokens": 1592,
+      "total_tokens": 33844
+    },
+    "judge": {
+      "overall_score": 55.0,
+      "dimension_scores": {
+        "task_following": 40.0,
+        "logic_causality": 75.0,
+        "theme_depth": 85.0,
+        "character_depth": 85.0,
+        "twist_suspense": 80.0,
+        "structure_completeness": 60.0,
+        "dialogue_scene": 85.0,
+        "originality": 85.0
+      },
+      "constraint_check": {
+        "format_complete": true,
+        "length_ok": true,
+        "required_elements_ok": true,
+        "notes": "第26集文本明显截断，未完整写完，严重违背任务要求。"
+      },
+      "strengths": [
+        "通过碗底符号、信件等细节构建悬疑，沉默对话手法独特且执行度高。",
+        "人物心理转变细腻，长女与次子的关系变化层次丰富。",
+        "场景高度统一，微动作与物品细节持续推动叙事，画面感强。"
+      ],
+      "issues": [
+        {
+          "severity": "critical",
+          "location": "第26集结尾",
+          "description": "分集剧情结尾在“出院证明（”处截断，未完成该集内容，违背“完整写完所有集”的要求。",
+          "suggestion": "补全第26集后半部分，确保剧情完整收束，并与下一集连贯。"
+        }
+      ],
+      "revision_advice": [
+        "立即补全第26集缺失的剧情，保证30集均完整。",
+        "检查其他集是否有类似截断或仓促收尾，统一节奏。",
+        "可精简部分重复的细节描写，避免因篇幅过长导致意外截断。"
+      ],
+      "scoring_rationale": "第26集截断属严重任务违背，导致整体不合格。但剧本其他维度表现出色，人物、主题和手法均有很高水准，故分数略低于及格线。"
+    },
+    "judge_raw_text": "{\n  \"overall_score\": 55,\n  \"dimension_scores\": {\n    \"task_following\": 40,\n    \"logic_causality\": 75,\n    \"theme_depth\": 85,\n    \"character_depth\": 85,\n    \"twist_suspense\": 80,\n    \"structure_completeness\": 60,\n    \"dialogue_scene\": 85,\n    \"originality\": 85\n  },\n  \"constraint_check\": {\n    \"format_complete\": true,\n    \"length_ok\": true,\n    \"required_elements_ok\": true,\n    \"notes\": \"第26集文本明显截断，未完整写完，严重违背任务要求。\"\n  },\n  \"strengths\": [\n    \"通过碗底符号、信件等细节构建悬疑，沉默对话手法独特且执行度高。\",\n    \"人物心理转变细腻，长女与次子的关系变化层次丰富。\",\n    \"场景高度统一，微动作与物品细节持续推动叙事，画面感强。\"\n  ],\n  \"issues\": [\n    {\n      \"severity\": \"critical\",\n      \"location\": \"第26集结尾\",\n      \"description\": \"分集剧情结尾在“出院证明（”处截断，未完成该集内容，违背“完整写完所有集”的要求。\",\n      \"suggestion\": \"补全第26集后半部分，确保剧情完整收束，并与下一集连贯。\"\n    }\n  ],\n  \"revision_advice\": [\n    \"立即补全第26集缺失的剧情，保证30集均完整。\",\n    \"检查其他集是否有类似截断或仓促收尾，统一节奏。\",\n    \"可精简部分重复的细节描写，避免因篇幅过长导致意外截断。\"\n  ],\n  \"scoring_rationale\": \"第26集截断属严重任务违背，导致整体不合格。但剧本其他维度表现出色，人物、主题和手法均有很高水准，故分数略低于及格线。\"\n}"
+  }
+]

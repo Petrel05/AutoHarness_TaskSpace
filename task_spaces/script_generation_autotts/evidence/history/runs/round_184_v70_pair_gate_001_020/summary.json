@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v70",
+  "workflow_path": "workflows/candidate_workflow.py",
+  "workflow_snapshot": "runs/round_184_v70_pair_gate_001_020/candidate_reflective_blueprint_v70_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 2,
+  "repeats": 1,
+  "record_count": 2,
+  "mean_quality": 84.5,
+  "mean_quality_valid_judges": 84.5,
+  "valid_judge_count": 2,
+  "invalid_judge_count": 0,
+  "production_tokens": 13013,
+  "judge_tokens": 7240,
+  "direct_baseline_tokens": 13013,
+  "penalty_weight": 2.0,
+  "utility": 84.5,
+  "by_beta": {
+    "0.5": {
+      "case_count": 2,
+      "mean_quality": 84.5,
+      "mean_quality_valid_judges": 84.5,
+      "valid_judge_count": 2,
+      "invalid_judge_count": 0,
+      "production_tokens": 13013,
+      "judge_tokens": 7240,
+      "utility": 84.5
+    }
+  },
+  "best_record": {
+    "case_id": "script_001",
+    "beta": 0.5,
+    "overall_score": 91.0,
+    "production_tokens": 2835,
+    "script_preview": "# 标题\n午夜订单\n\n# 具体主题\n夜班店员追查午夜神秘订单真相，在误解与跟踪后，发现订单背后是一位女子对逝去男友的纪念，最终以温暖信任化解孤独。\n\n# 人物表\n- 小陈：便利店夜班店员，性格内向但心思细腻，孤独感驱使他想解开订单谜团。\n- 林婉：年轻女子，每晚下单却从不露面，因男友去世而用订单寄托思念。\n- 王店长：严肃的中年人，要求小陈尽快解决订单异常，否则扣工资。\n\n# 故事大纲\n午夜12点，便利店自动打印机吐出一笔关东煮订单，但无人取货。小陈连遇三天，怀疑是恶作剧。他调监控发现一名女子在店外徘徊，跟踪后误以为她是小偷。通过订单电话联系，小陈得知女子林婉每晚下单是为了纪念因车祸去世的男友——他们曾在这家便利店相识。小陈主动帮她准备订单，两人在午夜达成和解。\n\n# 分集剧情\n第一段：午夜12点整，便利店荧光灯嗡鸣。小陈正擦柜台，打印机突然吐出订单：关东煮两份，备注“老地方”。他麻利装好，等了二十分钟，顾客没来。第二天同一时间，同样订单再次出现，依然无人认领。小陈皱眉，打电话给王店长。店长不耐烦：“再这样，你自己赔钱。”小陈盯着订单纸条，心里生疑——谁会在半夜下单却不来取？\n\n第二段"
+  },
+  "issue_histogram": {
+    "minor": 3,
+    "major": 1
+  }
+}

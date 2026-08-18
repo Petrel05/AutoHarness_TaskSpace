@@ -1,0 +1,44 @@
+{
+  "workflow_name": "candidate_reflective_blueprint_v58",
+  "workflow_path": "workflows/candidate_v58_memory_drug.py",
+  "workflow_snapshot": "runs/round_165_candidate_v58_script020_repeats3/candidate_reflective_blueprint_v58_snapshot.py",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_count": 1,
+  "repeats": 3,
+  "record_count": 3,
+  "mean_quality": 82.0,
+  "mean_quality_valid_judges": 82.0,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 17574,
+  "judge_tokens": 9833,
+  "direct_baseline_tokens": 17574,
+  "penalty_weight": 2.0,
+  "utility": 82.0,
+  "by_beta": {
+    "0.5": {
+      "case_count": 3,
+      "mean_quality": 82.0,
+      "mean_quality_valid_judges": 82.0,
+      "valid_judge_count": 3,
+      "invalid_judge_count": 0,
+      "production_tokens": 17574,
+      "judge_tokens": 9833,
+      "utility": 82.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_020",
+    "beta": 0.5,
+    "overall_score": 94.0,
+    "production_tokens": 6671,
+    "script_preview": "标题：梦债\n\n具体主题：当安眠药用美梦赎回亡子，却以丈夫的记忆为代价——幸福是否可以是偷来的？遗忘本身就是最残忍的清醒。\n\n人物表：林晴，30岁，丧子后重度失眠，依赖“梦忆”药片在梦中与五岁儿子团聚，逐渐失去关于丈夫的每一段记忆。陈默，林晴的丈夫，沉默隐忍，在妻子遗忘他的过程中试图拉住她，最后选择离开。\n\n故事大纲：林晴每晚服用“梦忆”做美梦，醒来丢失一段关于丈夫的记忆。陈默察觉妻子忘了纪念日、喜好甚至他的脸，找到药物副作用警告，劝她停药。林晴无法承受失眠与对儿子的思念，继续服药，逐渐彻底忘记丈夫。最后，在药瓶与结婚照之间，她陷入两难。\n\n分集剧情：\n\n第一场 深夜，林晴从床头柜取出蓝色药片，凝视片刻后吞下。她躺下，梦境中儿子在阳光草坪上张开双臂跑来，她笑着抱起他，闻着他头发上的青草香。清晨醒来，丈夫陈默在床头留了便签：“晚上吃火锅，你最爱的那家。”她盯着字条发愣，努力回忆火锅的味道，却只有空白。她心里一沉，但昨晚梦里的温暖让她说服自己：也许是最近太累了。她撕掉便签，决定不去深究那份缺失感。\n\n第二场 连续服药一周后，林晴每次醒来都发现丢失一件关于陈默的事：第一次忘记他们的结婚纪念日，"
+  },
+  "issue_histogram": {
+    "major": 2,
+    "minor": 5
+  }
+}

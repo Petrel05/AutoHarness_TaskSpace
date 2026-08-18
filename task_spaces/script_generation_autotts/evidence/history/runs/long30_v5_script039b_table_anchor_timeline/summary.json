@@ -1,0 +1,54 @@
+{
+  "workflow_name": "long30_v5_offstage_anchor_timeline",
+  "workflow_path": "workflows/long30_v5_anchor_workflow.py",
+  "workflow_snapshot": "runs/long30_v5_script039b_table_anchor_timeline/workflow_snapshot.py",
+  "prompts_path": "prompts_30ep_capacity_panel.jsonl",
+  "prompt_snapshot": "runs/long30_v5_script039b_table_anchor_timeline/prompt_snapshot.jsonl",
+  "rubric_hash": "c3a0107cb954a738",
+  "betas": [
+    0.5
+  ],
+  "case_ids": [
+    "script_039b_30ep_table_30years"
+  ],
+  "case_count": 1,
+  "repeats": 1,
+  "record_count": 1,
+  "mean_quality": 92.0,
+  "mean_quality_valid_judges": 92.0,
+  "valid_judge_count": 1,
+  "invalid_judge_count": 0,
+  "production_tokens": 264289,
+  "judge_tokens": 44883,
+  "records_path": "runs/long30_v5_script039b_table_anchor_timeline/records.jsonl",
+  "judge_results_path": "runs/long30_v5_script039b_table_anchor_timeline/judge_results.json",
+  "scripts_path": "runs/long30_v5_script039b_table_anchor_timeline/scripts",
+  "llm_checkpoint_path": "runs/long30_v5_script039b_table_anchor_timeline/llm_checkpoint.jsonl",
+  "reflection_path": "runs/long30_v5_script039b_table_anchor_timeline/reflection.md",
+  "reflection_template_path": "runs/long30_v5_script039b_table_anchor_timeline/reflection_template.md",
+  "long30_protocol_version": "long30_v1_same_dir_checkpoint_judge_reflection",
+  "judge_protocol_version": "script_rubric_v1_with_local_longform_stats",
+  "by_beta": {
+    "0.5": {
+      "case_count": 1,
+      "mean_quality": 92.0,
+      "mean_quality_valid_judges": 92.0,
+      "valid_judge_count": 1,
+      "invalid_judge_count": 0,
+      "production_tokens": 264289,
+      "judge_tokens": 44883,
+      "utility": 92.0
+    }
+  },
+  "best_record": {
+    "case_id": "script_039b_30ep_table_30years",
+    "beta": 0.5,
+    "overall_score": 92.0,
+    "production_tokens": 264289,
+    "script_preview": "## 标题\n餐桌上的三十年\n\n# 餐桌上的三十年\n\n## 具体主题\n一张从1965年传下来的旧餐桌，三十年间见证了一个家庭三代人如何在沉默、误解与秘密中各自成长与衰败。1992年的一次户口本修改，被误读为“父亲不认女儿”，成为横亘在陈国栋与长女陈明慧之间三十年的冰河。母亲林秀芝用录音机偷录日常，藏起自己确诊肺癌的消息，也藏起1995年夜那把菜刀的真实血迹——那不是暴力，而是一个父亲在债务危机中拼死保护家庭的代价。当第三代陈小桥用手指抠掉桌上白色蜡填层，露出外婆最后的抓痕，这个家庭被迫面对一个真相：沉默从不保护任何人，它只是把痛苦推迟给下一代去承担。和解的代价不是道歉，而是承认——承认那些年你没说出口的，和自己没敢问的。\n\n## 人物表\n\n**陈国栋（父亲）**，75岁，退休国企科长。外在目标：维持每周家庭聚餐，让餐桌永不空席。内在欲望：获得妻子和子女真诚的权威认可。恐惧：年老后，餐桌成为自己缺席的证明。性格矛盾：用沉默进行家庭惩罚，却极度渴望情感反馈。转变轨迹：从餐桌独裁者到锯掉新桌两条腿的妥协者，从不敢面对1992年户口本真相到第28集仓库里对女儿说出“你没必要恨我”。出场状态：活，"
+  },
+  "issue_histogram": {
+    "minor": 2
+  },
+  "note": "30集候选闭环目录；reflection.md 必须由 Codex 阅读脚本、trace、token 和 judge 反馈后完成，完成前不得设计下一版 workflow。"
+}

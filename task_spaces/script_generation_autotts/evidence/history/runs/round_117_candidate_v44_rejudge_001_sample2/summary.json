@@ -1,0 +1,12 @@
+{
+  "source_records": "runs/round_116_candidate_v44_eval_001_repeats3/records.jsonl",
+  "record_count": 3,
+  "mean_quality": 80.33333333333333,
+  "mean_quality_valid_judges": 80.33333333333333,
+  "valid_judge_count": 3,
+  "invalid_judge_count": 0,
+  "production_tokens": 11208,
+  "judge_tokens": 9037,
+  "records_path": "runs/round_117_candidate_v44_rejudge_001_sample2/records.jsonl",
+  "judge_results_path": "runs/round_117_candidate_v44_rejudge_001_sample2/judge_results.json"
+}
