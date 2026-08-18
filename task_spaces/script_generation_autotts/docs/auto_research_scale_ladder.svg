@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="620" viewBox="0 0 1180 620" role="img" aria-labelledby="title desc">
+  <title id="title">Scale Ladder As Research Instrument</title>
+  <desc id="desc">Scale ladder from small to medium to long horizon and the new control burden at each level.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .smallbox { fill: #ecfeff; stroke: #0891b2; stroke-width: 1.5; rx: 8; }
+      .midbox { fill: #f0fdf4; stroke: #16a34a; stroke-width: 1.5; rx: 8; }
+      .longbox { fill: #fff7ed; stroke: #ea580c; stroke-width: 1.5; rx: 8; }
+      .note { fill: #ffffff; stroke: #475569; stroke-width: 1.3; rx: 8; }
+      .title { font: 700 26px Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+      .h { font: 700 18px Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #111827; }
+      .t { font: 14px Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .small { font: 12px Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #475569; }
+      .arrow { stroke: #334155; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect class="bg" width="1180" height="620"/>
+  <text class="title" x="42" y="48">Scale Ladder As Research Instrument</text>
+  <text class="t" x="42" y="76">规模不是目标本身；每个尺度用于暴露一种新的控制负担</text>
+
+  <rect class="smallbox" x="70" y="150" width="290" height="210"/>
+  <text class="h" x="105" y="190">Small Scale</text>
+  <text class="t" x="105" y="222">快速发现 workflow directions</text>
+  <text class="t" x="105" y="250">测试 evaluator / baseline / gates</text>
+  <text class="t" x="105" y="278">低成本比较 shared panel</text>
+  <text class="t" x="105" y="306">适合发现大方向</text>
+  <text class="small" x="105" y="338">例：短篇 / 简单行程 / 小型方案</text>
+
+  <rect class="midbox" x="445" y="150" width="290" height="210"/>
+  <text class="h" x="480" y="190">Medium Scale</text>
+  <text class="t" x="480" y="222">暴露中程状态管理</text>
+  <text class="t" x="480" y="250">density / tail closure</text>
+  <text class="t" x="480" y="278">局部 repair / parser failure</text>
+  <text class="t" x="480" y="306">checkpoint 需求开始出现</text>
+  <text class="small" x="480" y="338">例：10 集 / 多日行程 / 多阶段计划</text>
+
+  <rect class="longbox" x="820" y="150" width="290" height="210"/>
+  <text class="h" x="855" y="190">Long Horizon</text>
+  <text class="t" x="855" y="222">暴露长程依赖与状态压缩</text>
+  <text class="t" x="855" y="250">planning contract / semantic memory</text>
+  <text class="t" x="855" y="278">observability / cost governance</text>
+  <text class="t" x="855" y="306">evaluator protocol 更困难</text>
+  <text class="small" x="855" y="338">例：30 集 / 长途复杂规划 / 研究项目</text>
+
+  <path class="arrow" d="M360 255 L445 255"/>
+  <path class="arrow" d="M735 255 L820 255"/>
+
+  <rect class="note" x="185" y="430" width="810" height="115"/>
+  <text class="h" x="225" y="468">Scale Transition Rule</text>
+  <text class="t" x="225" y="498">只有当上一尺度的机制和评估协议足够稳定，才扩大规模。</text>
+  <text class="t" x="225" y="526">扩规模的目标是暴露新 failure class，而不是证明模型能写更长。</text>
+</svg>

@@ -1,0 +1,46 @@
+candidate:
+  id: "long30_v20_contract_complete_adaptive"
+  parent_candidate: "long30_v19_adaptive_verifier"
+  task_spec_version: "imported-2026-07-12"
+  workflow_snapshot: "runtime/workflows/long30_v20_contract_complete_workflow.py"
+  status: validating
+
+hypothesis:
+  problem_statement: "v19 reduced cost but broke canonical assembly and its late state recovery could discover a repairable conflict after the repair route had closed."
+  proposed_mechanism: "Restore canonical assembly, require compact state deltas, bridge concrete late-recovery conflicts into one bounded local repair, then run a full verifier."
+  expected_effect: "Preserve v19 cost direction while restoring hard constraints and avoiding recoverable batch hard-failures."
+  falsification_condition: "Reject/pause if any panel case fails, architecture/cost gates fail, fact drift remains, or a compatible v18/v20 panel is unavailable."
+  applicability_assumptions: ["late conflict is batch-local and has a concrete repair contract", "full post-repair verification can close it"]
+
+workflow:
+  inputs: ["v18 contract/state", "adaptive risk route", "checkpoint"]
+  state_contracts: ["canonical story contract", "compact state delta", "continuity and fact assertions", "typed repair/hard-fail reasons"]
+  operators: [plan, rollout, light_verify, full_verify, recover_state, late_local_repair, assemble]
+  scheduler: ["two-episode checkpointed batches", "adaptive verifier route", "one late-recovery repair bridge"]
+  validators: ["canonical hard constraints", "full post-repair semantic verifier", "mechanism/cost audit"]
+  repair_policy: "Concrete recovery needs_repair may spend one remaining local repair; re-run full verifier; otherwise preserve uncertainty or hard-fail by typed rule."
+  budget_policy: "Bounded repair attempts and emergency cap; still fails cost_focus in imported evidence."
+
+experiment:
+  evidence_level: "real_diagnostic"
+  cases: ["script_040b_30ep_android_life", "script_039b_30ep_table_30years", "script_041b_30ep_old_case_archive", "script_042b_30ep_youth_esports_team", "script_028b_30ep_blizzard_city"]
+  evaluator_version: "script_rubric_v1_with_longform_consistency_audit_v2"
+  model_configuration: "See immutable records; imported evidence is not a fully paired/locked v18-v20 panel."
+  success_conditions: ["5/5 generation success", "valid judges", "canonical constraints", "paired quality non-worse", "architecture and cost gates pass"]
+  failure_conditions: ["any architecture fail", "unresolved fact drift", "unpaired historical mean used for promotion"]
+  expected_cost: "Observed 425173-492963 production tokens per completed case."
+
+mechanism_audit:
+  state_populated: true
+  state_passed_forward: true
+  affects_decision_or_artifact: true
+  evidence_paths: ["evidence/runs/long30_v20_capacity_remaining4/diagnostics.json", "evidence/runs/long30_v20_blizzard_late_repair_bridge/diagnostics.json", "evidence/runs/long30_v20_blizzard_late_repair_bridge/reflection.md"]
+
+result:
+  run_ids: ["long30_v20_android_contract_complete", "long30_v20_capacity_remaining4", "long30_v20_blizzard_late_repair_bridge"]
+  quality_summary: "Completed Android/family/crime/esports/blizzard scores 87/88/85/81/82; directional mean 84.6."
+  constraint_summary: "5/5 completed across combined runs; blizzard late-repair bridge closed two local conflicts, but manual audit found cross-batch background-fact drift and unpaid obligations."
+  cost_summary: "425173-492963 production tokens per completed case; cost_focus still fails."
+  validity_summary: "Valid stored judges for completed cases; batch_chain_observability and cost_focus fail; continuity_state warns."
+  decision: "retain_as_research_candidate_not_promoted"
+  rationale: "Promising quality/cost direction and checkpoint-safe recovery, but architecture gates and compatible five-case comparison are incomplete."

@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f4efe5">
+  <title>ScriptTTS 创作台</title>
+  <meta name="description" content="把一个剧本想法推进成完整、可追踪的 30 集中文短剧。">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <button class="brand" id="brand-home" type="button" aria-label="返回创作台首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span><strong>ScriptTTS</strong><small>长篇短剧创作台</small></span>
+      </button>
+      <div class="topbar-actions">
+        <span class="engine-pill"><span class="signal-dot"></span> V18 工作流</span>
+        <button class="ghost-button compact" id="new-job-top" type="button">新建创作</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="create-view" class="view create-view">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span>从灵感到交付</span><span>30 集 · 分阶段生成</span></p>
+            <h1>让故事一步步<br><em>长成一部剧。</em></h1>
+            <p class="hero-lead">不是一次性吐出三十集。先锁定人物、规则和结局，再分集规划、两集一写、逐批检查与局部修复。</p>
+            <div class="process-ribbon" aria-label="工作流概览">
+              <span>故事契约</span><b>→</b><span>分集规划</span><b>→</b><span>分批写作</span><b>→</b><span>校验修复</span>
+            </div>
+          </div>
+          <aside class="hero-note">
+            <p class="note-kicker">今天的创作方式</p>
+            <blockquote>“把复杂的幕后流程留给系统，把清楚的进度与作品留给创作者。”</blockquote>
+            <div class="mini-proof">
+              <span><strong>2 集</strong>每批生成</span>
+              <span><strong>15 批</strong>逐步推进</span>
+              <span><strong>全程</strong>状态可见</span>
+            </div>
+          </aside>
+        </div>
+
+        <div class="workspace-grid">
+          <form id="create-form" class="composer-card" autocomplete="off">
+            <div class="card-heading">
+              <div><span class="section-number">01</span><div><h2>说说你想写的剧本</h2><p>像给编剧搭档发需求一样写，人物、冲突、风格和结局期待都可以放进去。</p></div></div>
+              <span class="required-note">必填</span>
+            </div>
+
+            <label class="field prompt-field">
+              <span>剧本需求</span>
+              <textarea id="story-prompt" name="prompt" required minlength="20" maxlength="12000" placeholder="例如：写一个30集现实主义家庭悬疑短剧。一个多年不回家的女儿在父亲葬礼后发现，老宅每个房间都藏着一份写给不同家人的录音……要求秘密逐层揭开，每集有行动、选择和后果，结尾不是简单原谅。"></textarea>
+              <small><span id="prompt-count">0</span> / 12,000</small>
+            </label>
+
+            <div class="field-grid three">
+              <label class="field"><span>项目名称 <i>可选</i></span><input id="story-title" name="title" maxlength="120" placeholder="如：老宅回声"></label>
+              <label class="field"><span>类型 / 气质</span><input id="story-genre" name="genre" maxlength="160" placeholder="家庭悬疑、现实主义"></label>
+              <label class="field"><span>主要人物数</span><select id="story-characters" name="characters"><option value="4-7">4–7 人</option><option value="5-8">5–8 人</option><option value="3-5">3–5 人</option><option value="6-9">6–9 人</option></select></label>
+            </div>
+
+            <div class="field-grid two">
+              <label class="field"><span>主题线索 <i>可选</i></span><input id="story-theme" name="theme" maxlength="300" placeholder="误解如何变成一代人的沉默"></label>
+              <label class="field"><span>必须出现的元素 <i>用逗号分隔</i></span><input id="story-elements" name="elements" maxlength="1200" placeholder="老宅、录音带、葬礼、姐妹冲突"></label>
+            </div>
+
+            <div class="divider"><span>模型连接</span></div>
+
+            <div class="connection-heading">
+              <div><span class="section-number">02</span><div><h2>连接你的模型</h2><p>支持 OpenAI-compatible Chat Completions 接口。</p></div></div>
+              <span class="local-badge">仅本机使用</span>
+            </div>
+
+            <div class="field-grid two connection-grid">
+              <label class="field"><span>API 地址</span><input id="api-base" name="base_url" type="url" required value="https://api.openai.com/v1" spellcheck="false"></label>
+              <label class="field"><span>模型名称</span><input id="api-model" name="model" required placeholder="填写服务商提供的模型 ID" spellcheck="false"></label>
+            </div>
+            <label class="field"><span>Judge 模型 <i>可选，默认同生成模型</i></span><input id="judge-model" name="judge_model" placeholder="可填写更强的独立评审模型 ID" spellcheck="false"></label>
+            <label class="field key-field">
+              <span>API Key</span>
+              <div class="input-action-wrap"><input id="api-key" name="api_key" type="password" required placeholder="sk-..." spellcheck="false" autocomplete="new-password"><button id="toggle-key" type="button" aria-label="显示 API Key">显示</button></div>
+              <small class="security-copy"><span aria-hidden="true">⌁</span> 密钥只在本次本地运行的内存中使用，不写入任务文件、日志或浏览器存储。</small>
+            </label>
+
+            <div class="divider"><span>运行方式</span></div>
+
+            <div class="control-mode-heading">
+              <div><span class="section-number">03</span><div><h2>你想怎样参与创作？</h2><p>两种方式使用同一套工作流，只决定是否在阶段之间暂停。</p></div></div>
+              <span class="required-note">开始前选择</span>
+            </div>
+            <fieldset class="control-mode-options">
+              <legend>选择创作运行方式</legend>
+              <label class="control-mode-option">
+                <input type="radio" name="control-mode" value="auto">
+                <span class="control-mode-copy"><span class="mode-kicker">省心连续运行</span><strong>全自动生成</strong><small>规划、正文、AI Review 和局部修复连续完成，中途不等待人工确认。</small></span>
+                <i class="mode-choice" aria-hidden="true"></i>
+              </label>
+              <label class="control-mode-option">
+                <input type="radio" name="control-mode" value="manual" checked>
+                <span class="control-mode-copy"><span class="mode-kicker">推荐 · 可随时把关</span><strong>每阶段人工 Review</strong><small>每段规划和每批正文生成后暂停，可修改当前阶段；AI Review 后也能补充建议。</small></span>
+                <i class="mode-choice" aria-hidden="true"></i>
+              </label>
+            </fieldset>
+            <p id="control-mode-note" class="control-mode-note">当前选择：每阶段人工 Review。系统会在关键阶段等待你确认。</p>
+
+            <details class="advanced-settings">
+              <summary>运行与费用设置 <span>高级</span></summary>
+              <label class="field key-field">
+                <span>创作台访问令牌 <i>仅公网部署需要</i></span>
+                <input id="server-token" type="password" placeholder="由服务部署者提供" spellcheck="false" autocomplete="off">
+                <small class="security-copy"><span aria-hidden="true">⌁</span> 仅保留在当前页面内存中，用于 ScriptTTS HTTP API Bearer 认证，不写入浏览器存储。</small>
+              </label>
+              <div class="field-grid three">
+                <label class="field"><span>生成 Token 上限</span><select id="token-cap"><option value="500000">50 万 · 较省</option><option value="700000" selected>70 万 · 推荐</option><option value="900000">90 万 · 宽裕</option><option value="1200000">120 万 · 高上限</option></select></label>
+                <label class="field"><span>单次请求超时</span><select id="timeout-seconds"><option value="120">120 秒</option><option value="180" selected>180 秒</option><option value="300">300 秒</option><option value="600">600 秒</option></select></label>
+                <label class="field"><span>传输重试</span><select id="max-retries"><option value="0">不重试</option><option value="1" selected>1 次</option><option value="2">2 次</option></select></label>
+              </div>
+            </details>
+
+            <div id="form-error" class="form-error" role="alert" hidden></div>
+
+            <div class="submit-row">
+              <div class="cost-note"><strong>请留意模型费用</strong><span>30 集工作流会进行多次规划、生成、校验与修复调用。</span></div>
+              <button class="primary-button" id="start-button" type="submit"><span>开始创作</span><b aria-hidden="true">↗</b></button>
+            </div>
+          </form>
+
+          <aside class="history-panel">
+            <div class="history-heading"><div><p class="eyebrow small">本机记录</p><h2>最近创作</h2></div><button id="refresh-history" class="icon-button" type="button" aria-label="刷新任务列表">↻</button></div>
+            <div id="history-list" class="history-list"><div class="empty-history"><span>还没有作品</span><p>你的创作任务会出现在这里，API Key 不会被保存。</p></div></div>
+            <div class="workflow-card">
+              <span class="workflow-icon">V18</span>
+              <div><strong>长篇连续性工作流</strong><p>故事契约 · 事实账本 · 两集一批 · 局部修复</p></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="job-view" class="view job-view" hidden>
+        <div class="job-topline">
+          <button id="back-home" class="back-button" type="button">← 返回创作台</button>
+          <div class="job-actions"><button id="resume-job" class="ghost-button compact" type="button" hidden>从检查点继续</button><button id="cancel-job" class="danger-button" type="button">停止任务</button><a id="download-script" class="primary-button compact" href="#" hidden>下载剧本</a></div>
+        </div>
+
+        <section class="job-hero">
+          <div>
+            <p class="eyebrow"><span id="job-status-pill">正在准备</span><span>V18 · 30 集</span></p>
+            <h1 id="job-title">未命名创作</h1>
+            <p id="job-brief" class="job-brief"></p>
+          </div>
+          <div class="progress-orbit" id="progress-orbit" style="--progress: 0deg"><div><strong id="progress-value">0%</strong><span>整体进度</span></div></div>
+        </section>
+
+        <section id="human-review" class="human-review" hidden>
+          <div class="review-status"><span>Human in the loop</span><i></i></div>
+          <div class="review-copy">
+            <p class="eyebrow small">轮到你 Review</p>
+            <h2 id="human-review-title">当前阶段已完成</h2>
+            <p id="human-review-description"></p>
+          </div>
+          <label id="human-feedback-field" class="human-feedback-field">
+            <span id="human-feedback-label">对当前阶段的修改意见 <i>必填</i></span>
+            <textarea id="human-feedback" maxlength="4000" placeholder="写下你对当前剧情、人物选择、节奏或下一段走向的建议……"></textarea>
+            <small><span id="human-feedback-count">0</span> / 4,000 · <span id="human-feedback-note">AI 会重做当前阶段</span></small>
+          </label>
+          <div id="human-review-error" class="form-error" role="alert" hidden></div>
+          <div class="human-review-actions">
+            <button id="continue-without-feedback" class="ghost-button" type="button">按当前方案继续</button>
+            <button id="continue-stage" class="primary-button" type="button"><span>按意见修改当前阶段</span><b aria-hidden="true">↻</b></button>
+          </div>
+        </section>
+
+        <div class="job-layout">
+          <aside class="stage-panel">
+            <div class="panel-title"><span>创作流程</span><small id="active-label">正在准备</small></div>
+            <ol id="stage-list" class="stage-list"></ol>
+            <div class="usage-card">
+              <span>本次模型用量</span>
+              <strong id="usage-total">0</strong>
+              <p><span id="usage-calls">0 次调用</span><span id="usage-completion">生成 0 tokens</span></p>
+            </div>
+          </aside>
+
+          <section class="studio-panel">
+            <nav class="studio-tabs" aria-label="创作内容视图">
+              <button class="active" data-tab="live" type="button">生成与 AI Review</button>
+              <button data-tab="script" type="button">完整剧本 <span id="episode-count-badge">0</span></button>
+              <button data-tab="judge" type="button">质量报告</button>
+              <button data-tab="events" type="button">运行明细</button>
+            </nav>
+
+            <div class="tab-pane active" data-pane="live">
+              <div class="live-toolbar"><div><span class="pulse-dot"></span><strong id="live-heading">等待第一个阶段输出</strong></div><button id="copy-output" class="ghost-button compact" type="button">复制内容</button></div>
+              <div class="output-layout">
+                <div id="output-feed" class="output-feed"></div>
+                <article class="output-reader"><div class="reader-meta"><span id="reader-stage">阶段输出</span><small id="reader-usage"></small></div><pre id="reader-content">任务启动后，每完成一次规划、正文、AI Review 或修复，这里都会显示可读结果。</pre></article>
+              </div>
+            </div>
+
+            <div class="tab-pane" data-pane="script">
+              <div id="script-empty" class="pane-empty"><span>剧本还在生长</span><p>正文会按两集一批生成；完整交付后，可以逐集阅读、复制或下载。</p></div>
+              <div id="script-browser" class="script-browser" hidden><aside id="episode-nav" class="episode-nav"></aside><article><div class="script-toolbar"><strong id="script-reader-title">完整剧本</strong><button id="copy-script" class="ghost-button compact" type="button">复制剧本</button></div><pre id="script-reader"></pre></article></div>
+            </div>
+
+            <div class="tab-pane" data-pane="judge">
+              <div id="judge-empty" class="pane-empty"><span>质量报告尚未生成</span><p>完整剧本生成后，系统会按固定 rubric 检查任务遵循、逻辑因果、人物、结构与可拍性。</p></div>
+              <div id="judge-report" class="judge-report" hidden></div>
+            </div>
+
+            <div class="tab-pane" data-pane="events">
+              <div class="event-heading"><div><strong>最近阶段事件</strong><p>为创作者翻译后的运行轨迹，不包含 API Key。</p></div></div>
+              <div id="event-list" class="event-list"></div>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>ScriptTTS · Local Creator</span><span>让复杂工作流保持透明，也保持好用。</span></footer>
+  </div>
+  <dialog id="resume-dialog" class="resume-dialog">
+    <form id="resume-form">
+      <div class="dialog-heading"><div><p class="eyebrow small">Checkpoint Resume</p><h2>继续未完成任务</h2><p>重新提供模型连接和 API Key。密钥只留在本次恢复线程内存；已有规划与生成调用会按 purpose 顺序从 checkpoint 回放。</p></div><button id="resume-close" class="icon-button" type="button" aria-label="关闭">×</button></div>
+      <div class="field-grid two">
+        <label class="field"><span>OpenAI-compatible API 地址</span><input id="resume-api-base" type="url" required spellcheck="false"></label>
+        <label class="field"><span>模型名称</span><input id="resume-api-model" required spellcheck="false"></label>
+      </div>
+      <label class="field"><span>Judge 模型 <i>可选，默认同生成模型</i></span><input id="resume-judge-model" spellcheck="false"></label>
+      <label class="field resume-key"><span>API Key</span><input id="resume-api-key" type="password" required placeholder="sk-..." spellcheck="false" autocomplete="new-password"><small class="security-copy"><span aria-hidden="true">⌁</span> 不写入任务文件、checkpoint、日志或浏览器存储。</small></label>
+      <div id="resume-error" class="form-error" role="alert" hidden></div>
+      <div class="dialog-actions"><button id="resume-cancel" class="ghost-button compact" type="button">取消</button><button id="resume-submit" class="primary-button compact" type="submit">继续运行</button></div>
+    </form>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

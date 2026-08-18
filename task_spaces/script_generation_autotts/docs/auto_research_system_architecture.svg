@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="720" viewBox="0 0 1180 720" role="img" aria-labelledby="title desc">
+  <title id="title">Auto Research System Architecture</title>
+  <desc id="desc">Architecture diagram for a human-governed Auto Research system.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#374151"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .box { fill: #ffffff; stroke: #334155; stroke-width: 1.6; rx: 8; }
+      .soft { fill: #eef6ff; stroke: #2563eb; stroke-width: 1.4; rx: 8; }
+      .gate { fill: #fff7ed; stroke: #ea580c; stroke-width: 1.4; rx: 8; }
+      .human { fill: #f0fdf4; stroke: #16a34a; stroke-width: 1.4; rx: 8; }
+      .store { fill: #f5f3ff; stroke: #7c3aed; stroke-width: 1.4; rx: 8; }
+      .title { font: 700 26px Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #0f172a; }
+      .h { font: 700 18px Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #111827; }
+      .t { font: 14px Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #374151; }
+      .small { font: 12px Arial, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #475569; }
+      .arrow { stroke: #374151; stroke-width: 1.7; fill: none; marker-end: url(#arrow); }
+      .dash { stroke: #64748b; stroke-width: 1.4; fill: none; stroke-dasharray: 6 5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect class="bg" width="1180" height="720"/>
+  <text class="title" x="42" y="48">Auto Research System Architecture</text>
+  <text class="t" x="42" y="76">由生成器、评估器、证据系统、控制器、门控和人类治理组成的 workflow discovery 系统</text>
+
+  <rect class="box" x="60" y="130" width="210" height="130"/>
+  <text class="h" x="82" y="166">Task Environment</text>
+  <text class="t" x="82" y="194">任务族 / case pool</text>
+  <text class="t" x="82" y="218">输入约束 / 输出格式</text>
+  <text class="t" x="82" y="242">资源预算 / 风险边界</text>
+
+  <rect class="soft" x="360" y="115" width="230" height="160"/>
+  <text class="h" x="384" y="152">Workflow Candidate</text>
+  <text class="t" x="384" y="180">state + operators</text>
+  <text class="t" x="384" y="204">scheduler + memory</text>
+  <text class="t" x="384" y="228">verifier + repair</text>
+  <text class="t" x="384" y="252">budget policy</text>
+
+  <rect class="soft" x="690" y="115" width="210" height="160"/>
+  <text class="h" x="718" y="152">Generator</text>
+  <text class="t" x="718" y="180">执行候选 workflow</text>
+  <text class="t" x="718" y="204">生成 final artifact</text>
+  <text class="t" x="718" y="228">写入 trace / checkpoint</text>
+  <text class="t" x="718" y="252">记录 cost</text>
+
+  <rect class="box" x="950" y="130" width="180" height="130"/>
+  <text class="h" x="976" y="166">Evaluator</text>
+  <text class="t" x="976" y="194">固定 rubric</text>
+  <text class="t" x="976" y="218">最终 artifact 评价</text>
+  <text class="t" x="976" y="242">不进入生成流程</text>
+
+  <rect class="store" x="690" y="390" width="250" height="170"/>
+  <text class="h" x="720" y="428">Evidence Store</text>
+  <text class="t" x="720" y="456">outputs / scripts</text>
+  <text class="t" x="720" y="480">scores / judge issues</text>
+  <text class="t" x="720" y="504">traces / intermediate states</text>
+  <text class="t" x="720" y="528">cost / failures / reflection</text>
+
+  <rect class="soft" x="360" y="390" width="230" height="170"/>
+  <text class="h" x="390" y="428">Research Controller</text>
+  <text class="t" x="390" y="456">读取 evidence</text>
+  <text class="t" x="390" y="480">分类 failure family</text>
+  <text class="t" x="390" y="504">选择机制层</text>
+  <text class="t" x="390" y="528">实现 candidate</text>
+
+  <rect class="gate" x="70" y="400" width="210" height="150"/>
+  <text class="h" x="100" y="438">Promotion Gate</text>
+  <text class="t" x="100" y="466">同 panel 比较</text>
+  <text class="t" x="100" y="490">质量 / 无效率 / 成本</text>
+  <text class="t" x="100" y="514">机制审计 / reflection</text>
+
+  <rect class="human" x="390" y="615" width="390" height="72"/>
+  <text class="h" x="420" y="648">Human Governor</text>
+  <text class="t" x="420" y="672">审批真实运行、纠正过拟合、控制成本、决定 rubric version、审查 hardcoding</text>
+
+  <path class="arrow" d="M270 195 L360 195"/>
+  <path class="arrow" d="M590 195 L690 195"/>
+  <path class="arrow" d="M900 195 L950 195"/>
+  <path class="arrow" d="M1040 260 L930 390"/>
+  <path class="arrow" d="M790 275 L800 390"/>
+  <path class="arrow" d="M690 475 L590 475"/>
+  <path class="arrow" d="M360 475 L280 475"/>
+  <path class="arrow" d="M175 400 L175 260"/>
+  <path class="dash" d="M585 615 L500 560"/>
+  <path class="dash" d="M520 615 L240 550"/>
+  <path class="dash" d="M650 615 L780 560"/>
+
+  <text class="small" x="294" y="184">case + constraints</text>
+  <text class="small" x="615" y="184">execute</text>
+  <text class="small" x="914" y="184">judge</text>
+  <text class="small" x="604" y="462">evidence review</text>
+  <text class="small" x="296" y="462">gate decision</text>
+</svg>

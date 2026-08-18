@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "description": "v18/v20 evidence registry. run_record entries are machine-verifiable; report_only entries are directional evidence and must not be used as a formal promotion gate.",
+  "cases": [
+    {
+      "case_id": "script_040b_30ep_android_life",
+      "label": "Android",
+      "v18": {
+        "source_type": "run_record",
+        "records_path": "evidence/runs/long30_v18_android_scene_format_retry6/records.jsonl",
+        "expected_score": 82,
+        "expected_production_tokens": 479807
+      },
+      "v20": {
+        "source_type": "run_record",
+        "records_path": "evidence/runs/long30_v20_android_contract_complete/records.jsonl",
+        "expected_score": 87,
+        "expected_production_tokens": 425173
+      }
+    },
+    {
+      "case_id": "script_039b_30ep_table_30years",
+      "label": "家庭年代",
+      "v18": {
+        "source_type": "report_only",
+        "source_path": "docs/blog_from_prompt_tuning_to_script_autotts.md",
+        "expected_score": 85
+      },
+      "v20": {
+        "source_type": "run_record",
+        "records_path": "evidence/runs/long30_v20_capacity_remaining4/records.jsonl",
+        "expected_score": 88,
+        "expected_production_tokens": 492963
+      }
+    },
+    {
+      "case_id": "script_041b_30ep_old_case_archive",
+      "label": "旧案犯罪",
+      "v18": {
+        "source_type": "report_only",
+        "source_path": "docs/long30_v18_density_workflow_diagram.md",
+        "expected_score": 87
+      },
+      "v20": {
+        "source_type": "run_record",
+        "records_path": "evidence/runs/long30_v20_capacity_remaining4/records.jsonl",
+        "expected_score": 85,
+        "expected_production_tokens": 484617
+      }
+    },
+    {
+      "case_id": "script_042b_30ep_youth_esports_team",
+      "label": "青春电竞",
+      "v18": {
+        "source_type": "report_only",
+        "source_path": "docs/blog_from_prompt_tuning_to_script_autotts.md",
+        "expected_score": 83
+      },
+      "v20": {
+        "source_type": "run_record",
+        "records_path": "evidence/runs/long30_v20_capacity_remaining4/records.jsonl",
+        "expected_score": 81,
+        "expected_production_tokens": 449679
+      }
+    },
+    {
+      "case_id": "script_028b_30ep_blizzard_city",
+      "label": "城市暴雪",
+      "v18": {
+        "source_type": "report_only",
+        "source_path": "docs/long30_v18_density_workflow_diagram.md",
+        "expected_score": 84
+      },
+      "v20": {
+        "source_type": "run_record",
+        "records_path": "evidence/runs/long30_v20_blizzard_late_repair_bridge/records.jsonl",
+        "expected_score": 82,
+        "expected_production_tokens": 491147
+      }
+    }
+  ],
+  "report_only_aggregates": [
+    {
+      "versions": ["v18", "v20"],
+      "case_ids": [
+        "script_040b_30ep_android_life",
+        "script_039b_30ep_table_30years",
+        "script_042b_30ep_youth_esports_team"
+      ],
+      "claim": "v20 production tokens total is 35.5% lower than v18 on these three cases",
+      "source_path": "docs/long30_v20_contract_complete_candidate.md"
+    }
+  ]
+}

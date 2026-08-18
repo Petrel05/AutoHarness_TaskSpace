@@ -1,0 +1,72 @@
+{
+  "name": "script_rubric_v1",
+  "version": 1,
+  "score_range": [
+    0,
+    100
+  ],
+  "language": "zh-CN",
+  "dimensions": [
+    {
+      "key": "task_following",
+      "name": "任务遵循与硬约束",
+      "weight": 0.18,
+      "criteria": "完整回应用户要求，满足体裁、长度、人物数、必备元素和输出格式。"
+    },
+    {
+      "key": "logic_causality",
+      "name": "逻辑因果",
+      "weight": 0.16,
+      "criteria": "情节推进有清楚因果，冲突、线索和结尾解释不跳跃、不自相矛盾。"
+    },
+    {
+      "key": "theme_depth",
+      "name": "主题深度",
+      "weight": 0.14,
+      "criteria": "具体主题鲜明，有现实或情感层次，避免空泛口号和生硬说教。"
+    },
+    {
+      "key": "character_depth",
+      "name": "人物立体程度",
+      "weight": 0.14,
+      "criteria": "人物有清楚动机、关系和变化，选择与行动符合人物处境。"
+    },
+    {
+      "key": "twist_suspense",
+      "name": "转折与悬念设置",
+      "weight": 0.12,
+      "criteria": "悬念、误导或反转有铺垫，转折既意外又合理。"
+    },
+    {
+      "key": "structure_completeness",
+      "name": "结构完整性",
+      "weight": 0.1,
+      "criteria": "标题、具体主题、人物表、故事大纲、分集剧情层次清晰，起承转合完整。"
+    },
+    {
+      "key": "dialogue_scene",
+      "name": "对白与场面可拍性",
+      "weight": 0.08,
+      "criteria": "场景动作、对白张力和画面感足够，适合短剧或微电影呈现。"
+    },
+    {
+      "key": "originality",
+      "name": "原创性与新鲜感",
+      "weight": 0.08,
+      "criteria": "设定和解决方式有新意，避免模板化桥段和廉价反转。"
+    }
+  ],
+  "severity_policy": {
+    "critical": "严重违背任务、缺失核心结构、结尾无法解释或价值表达明显错误。",
+    "major": "影响整体质量的因果断裂、人物动机缺失、主题浅薄或关键约束未满足。",
+    "minor": "局部表达、节奏、铺垫、对白或细节可信度问题。"
+  },
+  "overall_score_policy": {
+    "90-100": "优秀，可直接作为高质量初稿。",
+    "80-89": "良好，有少量可改进处。",
+    "70-79": "合格，存在影响观感的明确问题。",
+    "60-69": "勉强可用，需要较多重写。",
+    "0-59": "不合格，核心要求或剧作质量失败。"
+  }
+}
+

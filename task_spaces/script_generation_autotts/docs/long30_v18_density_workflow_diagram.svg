@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2050" viewBox="0 0 1600 2050">
+  <defs>
+    <style>
+      .bg { fill: #f7f8fb; }
+      .title { font: 700 38px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; fill: #18202f; }
+      .subtitle { font: 400 20px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; fill: #556071; }
+      .lane-title { font: 700 22px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; fill: #263043; }
+      .node-title { font: 700 19px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; fill: #18202f; }
+      .node-text { font: 400 16px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; fill: #3f4a5c; }
+      .small { font: 400 14px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; fill: #536073; }
+      .tag { font: 700 14px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; fill: #ffffff; }
+      .card { fill: #ffffff; stroke: #cfd6e2; stroke-width: 2; rx: 12; }
+      .gate { fill: #fff7df; stroke: #d8ad3f; stroke-width: 2; }
+      .state { fill: #eef8f4; stroke: #73b79c; stroke-width: 2; rx: 12; }
+      .repair { fill: #fff0ef; stroke: #d37b75; stroke-width: 2; rx: 12; }
+      .artifact { fill: #eef3ff; stroke: #7c95d6; stroke-width: 2; rx: 12; }
+      .evidence { fill: #fbfbfd; stroke: #bfc7d6; stroke-width: 2; rx: 12; }
+      .arrow { stroke: #596579; stroke-width: 2.6; fill: none; marker-end: url(#arrow); }
+      .soft-arrow { stroke: #8792a5; stroke-width: 2.2; fill: none; stroke-dasharray: 8 7; marker-end: url(#arrow-soft); }
+      .fail-arrow { stroke: #b56059; stroke-width: 2.6; fill: none; marker-end: url(#arrow-fail); }
+      .ok-label { fill: #2f8b6e; font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; }
+      .fail-label { fill: #ad514b; font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; }
+      .warn-label { fill: #9c7330; font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#596579"/>
+    </marker>
+    <marker id="arrow-soft" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#8792a5"/>
+    </marker>
+    <marker id="arrow-fail" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#b56059"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="2050"/>
+
+  <text class="title" x="80" y="72">Long30 v18 Density 剧本生成流程</text>
+  <text class="subtitle" x="80" y="106">机制视图：contract-first planning → protected facts → 两集批量 rollout → semantic verifier / density repair → judge &amp; reflection</text>
+  <text class="subtitle" x="80" y="134">更新时间：2026-07-08；基于 long30_v18_density_* 系列反思与 run 证据</text>
+
+  <rect class="artifact" x="80" y="170" width="360" height="118"/>
+  <text class="node-title" x="108" y="206">输入任务</text>
+  <text class="node-text" x="108" y="236">30 集 prompt、题材、必备元素</text>
+  <text class="node-text" x="108" y="260">人物 / 集数 / 输出格式约束</text>
+
+  <rect class="card" x="560" y="170" width="420" height="118"/>
+  <text class="node-title" x="588" y="206">Contract-first Planning</text>
+  <text class="node-text" x="588" y="236">锁定 planning_contract</text>
+  <text class="node-text" x="588" y="260">标题、主题、主角、背景轴心、世界规则、时间线、终局义务</text>
+
+  <polygon class="gate" points="1220,164 1360,229 1220,294 1080,229"/>
+  <text class="node-title" x="1167" y="224">Contract</text>
+  <text class="node-title" x="1167" y="248">完整？</text>
+
+  <path class="arrow" d="M440 229 L560 229"/>
+  <path class="arrow" d="M980 229 L1080 229"/>
+  <path class="fail-arrow" d="M1220 294 L1220 352 L1000 352 L1000 288"/>
+  <text class="fail-label" x="1232" y="326">否：repair</text>
+  <path class="fail-arrow" d="M1360 229 L1470 229 L1470 360"/>
+  <text class="fail-label" x="1378" y="214">仍失败</text>
+
+  <rect class="repair" x="800" y="340" width="400" height="104"/>
+  <text class="node-title" x="828" y="376">Planning Repair</text>
+  <text class="node-text" x="828" y="406">补 JSON、补缺字段、补结构</text>
+  <text class="node-text" x="828" y="430">失败则不进入正文生成</text>
+
+  <rect class="repair" x="1310" y="360" width="220" height="92"/>
+  <text class="node-title" x="1336" y="396">generation_failed</text>
+  <text class="node-text" x="1336" y="425">记录失败，跳过 judge</text>
+
+  <path class="arrow" d="M1220 164 L1220 90"/>
+  <text class="ok-label" x="1230" y="151">是</text>
+
+  <rect class="card" x="170" y="520" width="360" height="116"/>
+  <text class="node-title" x="198" y="556">分段逐集计划</text>
+  <text class="node-text" x="198" y="586">5 集一段生成 episode_plan</text>
+  <text class="node-text" x="198" y="610">每集包含状态、冲突、信息、后果、终点</text>
+
+  <polygon class="gate" points="770,510 930,578 770,646 610,578"/>
+  <text class="node-title" x="703" y="574">30/30 集计划</text>
+  <text class="node-title" x="735" y="599">完整？</text>
+
+  <rect class="repair" x="1060" y="526" width="330" height="104"/>
+  <text class="node-title" x="1088" y="562">Episode-plan Patch</text>
+  <text class="node-text" x="1088" y="592">只补缺失或不完整集</text>
+  <text class="node-text" x="1088" y="616">失败则停止 rollout</text>
+
+  <path class="arrow" d="M1220 90 L350 90 L350 520"/>
+  <path class="arrow" d="M530 578 L610 578"/>
+  <path class="fail-arrow" d="M930 578 L1060 578"/>
+  <path class="fail-arrow" d="M1225 526 L1225 486 L770 486 L770 510"/>
+  <text class="fail-label" x="948" y="562">否</text>
+  <path class="arrow" d="M770 646 L770 710"/>
+  <text class="ok-label" x="784" y="674">是</text>
+
+  <rect class="card" x="515" y="720" width="510" height="126"/>
+  <text class="node-title" x="543" y="756">Planning Reconciliation</text>
+  <text class="node-text" x="543" y="786">对齐 canon_timeline / canon_world</text>
+  <text class="node-text" x="543" y="810">对齐 pressure_curve / ending_obligations / episode_plan</text>
+  <text class="node-text" x="543" y="834">修不好则 planning_reconciliation_failed</text>
+
+  <rect class="state" x="130" y="940" width="380" height="148"/>
+  <text class="node-title" x="158" y="976">global_invariants</text>
+  <text class="node-text" x="158" y="1006">叙事尺度、关系阶段、身份状态</text>
+  <text class="node-text" x="158" y="1030">终局义务、世界规则</text>
+  <text class="small" x="158" y="1060">用于保护高层承诺不被后文改写</text>
+
+  <rect class="state" x="610" y="940" width="380" height="148"/>
+  <text class="node-title" x="638" y="976">immutable_fact_register</text>
+  <text class="node-text" x="638" y="1006">死亡、永久离开、身份揭露</text>
+  <text class="node-text" x="638" y="1030">消耗性资源、关键承诺</text>
+  <text class="small" x="638" y="1060">不可逆事实优先于 stale plan</text>
+
+  <rect class="state" x="1090" y="940" width="380" height="148"/>
+  <text class="node-title" x="1118" y="976">continuity_state</text>
+  <text class="node-text" x="1118" y="1006">近期记忆、角色状态、未清义务</text>
+  <text class="node-text" x="1118" y="1030">fact_assertion_index、canon_delta_log</text>
+  <text class="small" x="1118" y="1060">每批 accepted 后回写</text>
+
+  <path class="arrow" d="M770 846 L770 900 L320 900 L320 940"/>
+  <path class="arrow" d="M770 846 L800 940"/>
+  <path class="arrow" d="M770 846 L770 900 L1280 900 L1280 940"/>
+
+  <rect class="artifact" x="500" y="1170" width="560" height="118"/>
+  <text class="node-title" x="528" y="1206">两集一批 Rollout</text>
+  <text class="node-text" x="528" y="1236">Batch prompt 携带：当前两集计划 + compact contract</text>
+  <text class="node-text" x="528" y="1260">protected facts + recent memory + unresolved obligations</text>
+
+  <path class="arrow" d="M320 1088 L320 1128 L780 1128 L780 1170"/>
+  <path class="arrow" d="M800 1088 L800 1170"/>
+  <path class="arrow" d="M1280 1088 L1280 1128 L780 1128"/>
+
+  <rect class="card" x="170" y="1370" width="360" height="148"/>
+  <text class="node-title" x="198" y="1406">本地结构检查</text>
+  <text class="node-text" x="198" y="1436">集数 / 标题 / 截断 / 结尾闭合</text>
+  <text class="node-text" x="198" y="1460">meta 文本清理</text>
+  <text class="node-text" x="198" y="1484">density 检查：正文不能只是短梗概</text>
+
+  <rect class="card" x="610" y="1370" width="420" height="148"/>
+  <text class="node-title" x="638" y="1406">Semantic Verifier</text>
+  <text class="node-text" x="638" y="1436">检查计划违背、时间线漂移、关系倒退</text>
+  <text class="node-text" x="638" y="1460">检查不可逆事实冲突</text>
+  <text class="node-text" x="638" y="1484">抽取 summaries / fact_assertions / canon deltas</text>
+
+  <polygon class="gate" points="1270,1356 1445,1444 1270,1532 1095,1444"/>
+  <text class="node-title" x="1195" y="1440">Batch</text>
+  <text class="node-title" x="1195" y="1465">可接受？</text>
+
+  <path class="arrow" d="M780 1288 L780 1328 L350 1328 L350 1370"/>
+  <path class="arrow" d="M530 1444 L610 1444"/>
+  <path class="arrow" d="M1030 1444 L1095 1444"/>
+
+  <rect class="repair" x="135" y="1630" width="360" height="128"/>
+  <text class="node-title" x="163" y="1666">Density Targeted Repair</text>
+  <text class="node-text" x="163" y="1696">只扩写被点名的短集</text>
+  <text class="node-text" x="163" y="1720">要求超过硬下限，不重写全剧</text>
+
+  <rect class="repair" x="610" y="1630" width="360" height="128"/>
+  <text class="node-title" x="638" y="1666">Local Semantic Repair</text>
+  <text class="node-text" x="638" y="1696">只修当前两集</text>
+  <text class="node-text" x="638" y="1720">避免把局部错误扩成全局重写</text>
+
+  <rect class="repair" x="1085" y="1630" width="360" height="128"/>
+  <text class="node-title" x="1113" y="1666">JSON Repair / Re-extraction</text>
+  <text class="node-text" x="1113" y="1696">verifier 坏 JSON 或空证据时</text>
+  <text class="node-text" x="1113" y="1720">重新抽取事实与 summaries</text>
+
+  <path class="fail-arrow" d="M1195 1510 L315 1510 L315 1630"/>
+  <text class="warn-label" x="760" y="1494">结构短 / density 不足</text>
+  <path class="fail-arrow" d="M1270 1532 L790 1532 L790 1630"/>
+  <text class="warn-label" x="930" y="1560">语义冲突</text>
+  <path class="fail-arrow" d="M1345 1510 L1265 1510 L1265 1630"/>
+  <text class="warn-label" x="1308" y="1560">坏 JSON / 空证据</text>
+
+  <path class="soft-arrow" d="M315 1758 L315 1810 L820 1810 L820 1518"/>
+  <path class="soft-arrow" d="M790 1758 L790 1810 L820 1810"/>
+  <path class="soft-arrow" d="M1265 1758 L1265 1810 L820 1810"/>
+  <text class="small" x="845" y="1802">post-repair verifier：修复后必须再验</text>
+
+  <rect class="state" x="1110" y="1795" width="360" height="134"/>
+  <text class="node-title" x="1138" y="1831">接受本批并回写状态</text>
+  <text class="node-text" x="1138" y="1861">recent_episode_memory</text>
+  <text class="node-text" x="1138" y="1885">fact_assertion_index / immutable facts</text>
+  <text class="node-text" x="1138" y="1909">canon_delta_log / unresolved obligations</text>
+
+  <path class="arrow" d="M1445 1444 L1515 1444 L1515 1862 L1470 1862"/>
+  <text class="ok-label" x="1456" y="1425">verified_accept</text>
+  <path class="soft-arrow" d="M1110 1862 L780 1862 L780 1288"/>
+  <text class="small" x="810" y="1850">还有下一批则回到 rollout</text>
+
+  <rect class="artifact" x="130" y="1905" width="400" height="104"/>
+  <text class="node-title" x="158" y="1941">Final Export + Artifacts</text>
+  <text class="node-text" x="158" y="1971">script.md、canon_bible_initial/final</text>
+  <text class="node-text" x="158" y="1995">stage_outputs、batch_reviews、diagnostics</text>
+
+  <rect class="artifact" x="640" y="1905" width="300" height="104"/>
+  <text class="node-title" x="668" y="1941">Judge</text>
+  <text class="node-text" x="668" y="1971">rubric v1</text>
+  <text class="node-text" x="668" y="1995">longform consistency protocol</text>
+
+  <rect class="artifact" x="1050" y="1905" width="360" height="104"/>
+  <text class="node-title" x="1078" y="1941">Reflection</text>
+  <text class="node-text" x="1078" y="1971">总结分数、剧本问题、workflow 失败</text>
+  <text class="node-text" x="1078" y="1995">决定下一机制层</text>
+
+  <path class="arrow" d="M1110 1862 L330 1862 L330 1905"/>
+  <path class="arrow" d="M530 1957 L640 1957"/>
+  <path class="arrow" d="M940 1957 L1050 1957"/>
+
+  <rect class="evidence" x="80" y="330" width="610" height="138"/>
+  <text class="lane-title" x="108" y="365">density 系列当前证据</text>
+  <text class="node-text" x="108" y="396">• blizzard retry5：judge 84，30 集完整，density repair 跑通</text>
+  <text class="node-text" x="108" y="422">• newtypes retry1：old-case 87；电竞案 planning 失败</text>
+  <text class="node-text" x="108" y="448">• remaining3 retry1：安卓 82；餐桌 / 电竞生成失败</text>
+
+  <rect class="evidence" x="80" y="760" width="360" height="112"/>
+  <text class="lane-title" x="108" y="795">当前主要缺口</text>
+  <text class="node-text" x="108" y="826">repair 仍太粗、成本高</text>
+  <text class="node-text" x="108" y="850">下一步：micro-patch repair、post-repair re-extraction、repair failure compression</text>
+</svg>

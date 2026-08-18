@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "format": "tar.gz split into lexically ordered .part-*.b64 files; each part is Base64 text",
+  "archives": [
+    {
+      "run_id": "long30_v18_android_scene_format_retry6",
+      "archive": "long30_v18_android_scene_format_retry6.tar.gz",
+      "parts": 9,
+      "sha256": "e5f4e7a6d479ee17089b8dd8edeb761f2ca28328a0e736ba1af746c3f97cf3ac"
+    },
+    {
+      "run_id": "long30_v19_android_adaptive_verifier",
+      "archive": "long30_v19_android_adaptive_verifier.tar.gz",
+      "parts": 8,
+      "sha256": "3c6583702e2b82d79085f0bf8a66a86caf0c38a193859a26763ea26581bbc6de"
+    },
+    {
+      "run_id": "long30_v20_android_contract_complete",
+      "archive": "long30_v20_android_contract_complete.tar.gz",
+      "parts": 7,
+      "sha256": "a3ed48a10d8a158f2b7d014155cc9835324b110ac161369054b13c81d4cc0c40"
+    },
+    {
+      "run_id": "long30_v20_blizzard_late_repair_bridge",
+      "archive": "long30_v20_blizzard_late_repair_bridge.tar.gz",
+      "parts": 8,
+      "sha256": "b10fe98b08c92017bf32ca8a2b8a4e55eac51a181693c1e888e5c9ad305f2646"
+    },
+    {
+      "run_id": "long30_v20_capacity_remaining4",
+      "archive": "long30_v20_capacity_remaining4.tar.gz",
+      "parts": 22,
+      "sha256": "d3e9991a0e68d097887f091a068ca282c873713eb0e8cf6d8bdcbdd37ecc31f8"
+    }
+  ]
+}

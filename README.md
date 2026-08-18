@@ -77,3 +77,10 @@ A task-space campaign is complete only when it has either:
 
 Passing mocks, a single attractive output, or an unverified repair is never a
 completion criterion.
+
+## Imported Task Spaces
+
+- [`task_spaces/script_generation_autotts/`](task_spaces/script_generation_autotts/README.md)
+  is a curated, checkpoint-resumable handoff from the Script AutoTTS research
+  campaign. It includes the executable runner, v18-v20 workflow snapshots,
+  fixed prompts/rubric, candidate records, and selected raw real-run evidence.

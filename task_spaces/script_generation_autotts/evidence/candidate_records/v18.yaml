@@ -1,0 +1,46 @@
+candidate:
+  id: "long30_v18_invariant_fact_assertion"
+  parent_candidate: null
+  task_spec_version: "imported-2026-07-12"
+  workflow_snapshot: "runtime/workflows/long30_v18_invariant_workflow.py"
+  status: validating
+
+hypothesis:
+  problem_statement: "Long-form scripts need operational global invariants, per-subject fact transitions, payable obligations, and local batch verification without topic hardcoding."
+  proposed_mechanism: "Contract-first planning, global invariant extraction, two-episode rollout, rolling continuity/fact-assertion state, semantic verification, and bounded local repair."
+  expected_effect: "Improve 30-episode completeness and cross-batch consistency."
+  falsification_condition: "Reject as a promotion candidate if the fixed panel is incomplete, architecture audit fails, quality is worse, or resource use exceeds the approved gate."
+  applicability_assumptions: ["30-episode Chinese screenplay task", "model supports long structured JSON and screenplay generation"]
+
+workflow:
+  inputs: ["story brief", "locked panel case", "beta/budget"]
+  state_contracts: ["story contract", "episode plan", "global invariants", "continuity ledger", "fact assertions", "obligations"]
+  operators: [plan, reconcile, rollout, verify, local_repair, assemble]
+  scheduler: ["segmented planning", "two episodes per rollout batch", "checkpointed model calls"]
+  validators: ["deterministic local structure", "semantic verifier", "final contract checks"]
+  repair_policy: "Bounded batch-local repair followed by re-verification."
+  budget_policy: "Emergency cap 700k tokens per case in the imported command examples."
+
+experiment:
+  evidence_level: "real_diagnostic"
+  cases: ["script_040b_30ep_android_life"]
+  evaluator_version: "script_rubric_v1_with_longform_consistency_audit_v2"
+  model_configuration: "See immutable run records; not normalized into a comparable five-case panel."
+  success_conditions: ["valid judge", "canonical complete output", "mechanism audit without fail"]
+  failure_conditions: ["promotion inferred from one case", "cost gate failure", "hard consistency failure"]
+  expected_cost: "Observed Android production tokens 479807; future cost must be approved."
+
+mechanism_audit:
+  state_populated: true
+  state_passed_forward: true
+  affects_decision_or_artifact: true
+  evidence_paths: ["evidence/runs/long30_v18_android_scene_format_retry6/diagnostics.json", "evidence/runs/long30_v18_android_scene_format_retry6/reflection.md"]
+
+result:
+  run_ids: ["long30_v18_android_scene_format_retry6"]
+  quality_summary: "Android 82 with valid judge; single-case evidence only."
+  constraint_summary: "Canonical 30-episode artifact passed local format/length/required-element checks."
+  cost_summary: "479807 production + 28924 judge tokens; verifier/repair cost high."
+  validity_summary: "1 valid judge, 0 invalid; architecture warnings for batch-chain observability and cost."
+  decision: "retain_as_product_fallback"
+  rationale: "Most established product line, but not promoted by an imported compatible five-case raw panel."
